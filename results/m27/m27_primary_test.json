@@ -1,0 +1,50 @@
+{
+ "caveats": [
+  "Outcome GWAS has 1,358 cases: power is low (see min_detectable_or_80pct).",
+  "Exposure is adult hand-grip strength in UK Biobank, not fetal or adolescent muscle force; MR estimates the effect of a lifelong genetic predisposition.",
+  "Absolute grip strength scales with body size; height and BMI are possible pleiotropic paths (analysis E1).",
+  "Instruments were selected in the exposure GWAS itself (winner's curse biases toward the null).",
+  "DEVIATION D2 (affects this test): the effect allele of GCST90179478 is not documented in the deposit. The design named two candidate conventions (Alt_Allele, Ref_Allele) and said 'not assessable' if neither reached 90 percent sign concordance with GCST008789; neither did (0.76, 0.24). After the outcome file was opened, and before any exposure-outcome estimate was computed, a third convention was added (effect allele = seventh column, the risk allele; EFFECT_RA is never negative) and passed the same rule (0.95). Under the literal text of the design this test would be 'not assessable'; the lead decides which label enters the family (results/m27/outcome_allele_orientation.json, CHANGELOG_m27.md section 2).",
+  "The primary outcome GWAS is GCST90179478 (ancestry-matched), not M3's primary study GCST008789; the cross-ancestry analysis with GCST008789 is a labelled secondary.",
+  "LD panel has 503 samples; r2 < 0.001 is at the sampling-noise floor and discards some independent variants.",
+  "A multi-allelic site is recognised only among stored rows of each extract."
+ ],
+ "ci95": [
+  0.3353840427,
+  0.9671251803
+ ],
+ "covariate_adjusted": false,
+ "design_logged_utc": "2026-11-30T18:13:06+00:00",
+ "direction": "two-sided",
+ "effect": 0.5695246726,
+ "effect_name": "odds ratio of AIS per 1 SD higher genetically predicted right-hand grip strength (IVW)",
+ "heterogeneity": {
+  "I2": 0.354519979,
+  "Q": 288.1576407,
+  "Q_df": 186,
+  "Q_p": 2.251733755e-06
+ },
+ "instrument_strength": {
+  "F_mean": 47.1806436,
+  "F_min": 29.92075075
+ },
+ "log_odds_ratio": -0.5629531737,
+ "log_odds_ratio_se": 0.2701712063,
+ "min_detectable_or_80pct": 1.732335665,
+ "minimum_instruments": 10,
+ "n_by_group": {
+  "exposure_gwas_n": 418827,
+  "instruments": 187,
+  "outcome_cases": 1358,
+  "outcome_controls": 12507
+ },
+ "n_total": 187,
+ "outcome": "supported",
+ "outcome_under_literal_design_text": "not assessable (deviation D2: outcome effect-allele convention outside the two named in the design)",
+ "p_value": 0.03718832967,
+ "primary_test": "Two-sample Mendelian randomisation, inverse-variance weighted (multiplicative random effects), two-sided: effect of genetically predicted right-hand grip strength (Pan-UK Biobank, European, GCST90691861) on adolescent idiopathic scoliosis (GCST90179478, European, 1,358 cases and 12,507 controls); instruments = independent genome-wide significant variants (LD clumping, r2 < 0.001 within 10 Mb, 1000 Genomes EUR panel); at least 10 instruments required.",
+ "question": "Is there evidence that muscle strength (hand-grip strength) causally affects the risk of adolescent idiopathic scoliosis?",
+ "reason_if_not_assessable": null,
+ "step": "M27",
+ "variance_explained_in_exposure": 0.02122197112
+}

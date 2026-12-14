@@ -1,0 +1,373 @@
+{
+  "m26/azphewas_catalog_list.json": {
+    "bytes": 2230,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:08:15.049902+00:00",
+    "sha256": "5ffe670ca7a378c751d73171647b9f87b6b4ea6bfefd809b4514c058a5908b32",
+    "url": "https://azphewas.com/api/phenotypes/v1/catalog/list"
+  },
+  "m26/finngen_r12_lof.json": {
+    "bytes": 6969804,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:32:58.450510+00:00",
+    "sha256": "fc0956c968e7a2d8b8f5fe7e29ba52982d1dba8102a1e22bce13a100629d6b87",
+    "url": "https://r12.finngen.fi/api/lof"
+  },
+  "m26/finngen_r12_phenos.json": {
+    "bytes": 1159803,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:08:16.288010+00:00",
+    "sha256": "199941bad236c2029aaad058155607ec982432e63c63426e8738d5cb64543316",
+    "url": "https://r12.finngen.fi/api/phenos"
+  },
+  "m26/genebass_calibration_130020_pLoF.json": {
+    "bytes": 3894015,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:43:52.495199+00:00",
+    "sha256": "a12896fe36db1b882ea5950360ad0b997ff9c5f593e01afec6499b7b1cbcf972",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-130020-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_calibration_130342_pLoF.json": {
+    "bytes": 3904295,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:43:55.230479+00:00",
+    "sha256": "a775bcb5cba42552a95413b1f7abe2a154e1d63b3d9585141a4ce8628d990a67",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-130342-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_calibration_130624_pLoF.json": {
+    "bytes": 3893895,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:43:58.086005+00:00",
+    "sha256": "6af4e0799a994b72d417779df847f8076f10dd274b92f1b3de674d60b827d8b2",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-130624-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_calibration_130718_pLoF.json": {
+    "bytes": 3901347,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:43:59.576956+00:00",
+    "sha256": "b1a7a6855777776cfb83d97c173a599d57be6d9506d4843bb83ab6f3dc5ba92e",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-130718-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_calibration_130904_pLoF.json": {
+    "bytes": 3898911,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:44:00.705565+00:00",
+    "sha256": "151f16994bef8266dfb57501b56f445e73e616bc4fb2365126d5b6aa6c2aec79",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-130904-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_calibration_130914_pLoF.json": {
+    "bytes": 3908470,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:44:02.927315+00:00",
+    "sha256": "66b60172c76d3fbd08ae36d2cebad2081b95b35dc5b83c2f9cf7097cacd10173",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-130914-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_calibration_131062_pLoF.json": {
+    "bytes": 3900653,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:44:03.923292+00:00",
+    "sha256": "f778dea9318270e21e3ce23894eb5427f1d2c36d1f6aeffe5bc5aa6672ee4aaa",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-131062-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_calibration_131064_pLoF.json": {
+    "bytes": 3902979,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:44:04.990011+00:00",
+    "sha256": "5647dd841433cff5f9943fc37f70ac371d03809e61a7783e3dc4854507de270c",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-131064-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_calibration_131086_pLoF.json": {
+    "bytes": 3889287,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:44:06.033058+00:00",
+    "sha256": "584665f6e7e7ebea4178795f192114e6c567f745551ecf1cf5f64e0826194d17",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-131086-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_calibration_131102_pLoF.json": {
+    "bytes": 3890992,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:44:07.071854+00:00",
+    "sha256": "50124da0214ac6a0294405ae516dbaa962a71a9c5a3ef5a99907ce65005e134e",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-131102-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_calibration_131158_pLoF.json": {
+    "bytes": 3889804,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:44:08.357996+00:00",
+    "sha256": "0a1dbaec7b1a1fcb8ae5bf2a18b06dff0308aac12b234bcf1f227758b942796c",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-131158-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_calibration_131184_pLoF.json": {
+    "bytes": 3908558,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:44:09.573239+00:00",
+    "sha256": "0bbeb7672e5d846d48271cd3d270dbdcfbc6a0b596e03205a472f09179c1485f",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-131184-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_calibration_131212_pLoF.json": {
+    "bytes": 3887763,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:44:10.648273+00:00",
+    "sha256": "5202290be377a8828a78582e7569bd9369c968a4cd7c615f29485d78200ea6db",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-131212-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_calibration_131234_pLoF.json": {
+    "bytes": 3893596,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:44:12.098320+00:00",
+    "sha256": "da64ce5662445ae8cef5b6b9936da3e910dfdb9becde5c1a405e88081826c1f3",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-131234-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_calibration_131236_pLoF.json": {
+    "bytes": 3891185,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:44:14.474971+00:00",
+    "sha256": "cd0e9c1777ec8623a4899cce629364d4876e68c0d4cdbf74915dabc0ef22a691",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-131236-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_calibration_131282_pLoF.json": {
+    "bytes": 3895871,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:44:15.527656+00:00",
+    "sha256": "bdf5adb10e7651e8f06170b8213cd8fbd4e83da85646aa5b9fd144cf56765cbe",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-131282-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_calibration_131304_pLoF.json": {
+    "bytes": 3913652,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:44:16.409547+00:00",
+    "sha256": "b0287d8e8c6b754ddc59d9ccef59fc0e1c42add9c3fe20bf0e45cac1dd56201d",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-131304-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_calibration_131382_pLoF.json": {
+    "bytes": 3904439,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:44:18.671535+00:00",
+    "sha256": "f35c30b4f3df49024f19c5d7c7d4c87c1e94330fa7d67969e704ccf1ef749a06",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-131382-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_calibration_131392_pLoF.json": {
+    "bytes": 3894103,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:44:19.655360+00:00",
+    "sha256": "b95d12dd17bc5599c4437ad03e1d58b435c31f8009d4440b3df262916cb2546b",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-131392-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_calibration_131480_pLoF.json": {
+    "bytes": 3906070,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:44:20.896439+00:00",
+    "sha256": "404d80056261d731632988608ab66ad783a156f4e6f51e1d8e8e640c3f230e94",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-131480-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_calibration_131490_pLoF.json": {
+    "bytes": 3913111,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:44:22.917101+00:00",
+    "sha256": "f9c56dbb0c8ea635a94864421dae08a299ba893f6386964a57be65f30e831356",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-131490-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_calibration_131540_pLoF.json": {
+    "bytes": 3884256,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:44:24.111788+00:00",
+    "sha256": "91632f853322362feb0bb94bda471fcc9dec03421a32ac9f8f48682bfa3ef0d6",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-131540-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_calibration_131554_pLoF.json": {
+    "bytes": 3900992,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:44:25.779763+00:00",
+    "sha256": "01b4c60a1019b8d624e5b62cbb2930fa8953c094e5a35a66b3ac720f7929ff4b",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-131554-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_calibration_131566_pLoF.json": {
+    "bytes": 3886062,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:44:27.332380+00:00",
+    "sha256": "12564f5844698cf326b0d8591a2683c50e3c99851a9e1dd875f1a0fed26866a7",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-131566-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_calibration_131574_pLoF.json": {
+    "bytes": 3898711,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:44:29.257879+00:00",
+    "sha256": "6b0dd78430b03bd2ab7aa43ca2da2da5be6d36791a02e70de3ccd940b83c26d9",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-131574-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_calibration_131626_pLoF.json": {
+    "bytes": 3885498,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:44:30.986682+00:00",
+    "sha256": "794c2a7c81ae586a8e908e6c71bbebf5bef6525712356b63833c6c0aa2a3d625",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-131626-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_calibration_131644_pLoF.json": {
+    "bytes": 3891738,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:44:32.337244+00:00",
+    "sha256": "fd868cb9ffa1c5274115eb2587d8f86f716fdc3ed65137d129b0dd658631a8a0",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-131644-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_calibration_131652_pLoF.json": {
+    "bytes": 3902643,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:44:34.143336+00:00",
+    "sha256": "43f633817943180f5e37c565e54f8128093ea6aef8eb2c01c942dee843b16858",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-131652-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_calibration_131678_pLoF.json": {
+    "bytes": 3902765,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:44:35.440381+00:00",
+    "sha256": "428e7600fb360ed01b8a8f4b9d82294a0d14699c65dba7c513d53973cbcfc517",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-131678-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_calibration_131680_pLoF.json": {
+    "bytes": 3908574,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:44:37.702274+00:00",
+    "sha256": "6185cd9b5ae49f2a080ec3096f399f7a9b07062660bdbdb90b8b721f2d52da40",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-131680-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_calibration_131730_pLoF.json": {
+    "bytes": 3911786,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:44:38.830051+00:00",
+    "sha256": "5e6b0e4cef058936ac8be0166eb776dc288b233ee4bf44538369a5a025d952bf",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-131730-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_calibration_131782_pLoF.json": {
+    "bytes": 3900166,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:44:39.806938+00:00",
+    "sha256": "0070235b51425f176c6a9af2b2c243f54a123d1b497826f954b552a30effa030",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-131782-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_calibration_131882_pLoF.json": {
+    "bytes": 3901349,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:44:40.907255+00:00",
+    "sha256": "5c4c2517856155d9f96a5bf7f51fa903d0b2f21cffa1aadb0418192de69cfd95",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-131882-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_calibration_131948_pLoF.json": {
+    "bytes": 3895427,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:44:44.351147+00:00",
+    "sha256": "abf0e3b3d25366098438eef93b8d008aef3809485e2c8979cb1fcd666ee48e01",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-131948-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_calibration_132034_pLoF.json": {
+    "bytes": 3902426,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:44:45.575796+00:00",
+    "sha256": "1405056c30780c33d7e31ca6bd7600b58510ea88041060b620f7bf2d4b9194a7",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-132034-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_calibration_132076_pLoF.json": {
+    "bytes": 3905221,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:44:46.910468+00:00",
+    "sha256": "85ba1476b867aa2dec92e392f70cb3b66b4be451b7a70824389bec6974dd49bf",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-132076-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_calibration_132082_pLoF.json": {
+    "bytes": 3897033,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:44:48.041966+00:00",
+    "sha256": "8568d197e475e4c225973d7b4f1dbb82a653c0a2e98b183dab5834c05da53a14",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-132082-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_calibration_132086_pLoF.json": {
+    "bytes": 3912879,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:44:50.243776+00:00",
+    "sha256": "9805a2baae4afbc8e1ea976340018eccc86bda1c813c99b84f95f150e1f3d567",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-132086-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_calibration_132138_pLoF.json": {
+    "bytes": 3924295,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:44:52.395319+00:00",
+    "sha256": "7f68bddc360bba9e380fd35a32b294e916e89054cf32981c5748833499a69c4f",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-132138-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_calibration_132280_pLoF.json": {
+    "bytes": 3925246,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:44:53.478163+00:00",
+    "sha256": "906fe8c79f9d6227ef30358effd691b7ef2cda7573c823271af9c3835da7b80a",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-132280-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_gene_manhattan_M40_kyphosis_lordosis_pLoF.json": {
+    "bytes": 3754739,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:33:04.600653+00:00",
+    "sha256": "fadbd349a9a294976c23c1742c806294259c8dfd4e64460d444a41742457a527",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-131904-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_gene_manhattan_M41_scoliosis_missense_LC.json": {
+    "bytes": 4220437,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:33:02.457616+00:00",
+    "sha256": "4fc72a800990710facd681923336718b0a85d8d7e47f6de64511d705d4c7714b",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-131906-both_sexes--/gene-manhattan?burdenSet=missense%7CLC"
+  },
+  "m26/genebass_gene_manhattan_M41_scoliosis_pLoF.json": {
+    "bytes": 3888933,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:32:59.660712+00:00",
+    "sha256": "1f5a14869029947624c8d39c895bfbe423ea3abebb42b8bb9ee1b91d9d6fef70",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-131906-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_gene_manhattan_M41_scoliosis_synonymous.json": {
+    "bytes": 4209736,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:33:03.618436+00:00",
+    "sha256": "2db028c1d46c2d77fe2bbd3c696d4bd92ca3213e26ba7367ee990d5a212981f5",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-131906-both_sexes--/gene-manhattan?burdenSet=synonymous"
+  },
+  "m26/genebass_gene_manhattan_Q76_congenital_spine_pLoF.json": {
+    "bytes": 3779239,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:33:06.629316+00:00",
+    "sha256": "86a13b9607405373c4b5b86c83a54ced0ab3942a1b114032b0008afe17683dfc",
+    "url": "https://main.genebass.org/api/analysis/icd_first_occurrence-132562-both_sexes--/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_gene_manhattan_selfreport_scoliosis_pLoF.json": {
+    "bytes": 3708811,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:33:07.511830+00:00",
+    "sha256": "ac54dd8dc90096f92c188414d834400dd9c8de8218b15bb93440d6115e91c69b",
+    "url": "https://main.genebass.org/api/analysis/categorical-20002-both_sexes-1535-/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/genebass_gene_qc_pLoF.json": {
+    "bytes": 10044959,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:20:55.088319+00:00",
+    "sha256": "2159099c1b49988663514c2297e7a6d9af8af600ec87c30ebbf6a34a7bcb5dd9",
+    "url": "https://main.genebass.org/api/gene-qc/burden-set/pLoF"
+  },
+  "m26/genebass_phenotypes.json": {
+    "bytes": 4316768,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:08:14.477050+00:00",
+    "sha256": "2068770e07db3061ec01c4d79aa6fd359bedc97756e5d370cf37f9404323af1e",
+    "url": "https://main.genebass.org/api/phenotypes"
+  },
+  "m26/genebass_schema_probe_height_pLoF.json": {
+    "bytes": 4052709,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:54:09.192646+00:00",
+    "sha256": "bfdb3db7c3854e69e3b6383a7b94a6d8fcea178f41d5f14886ac1a5baa16ed1f",
+    "url": "https://main.genebass.org/api/analysis/continuous-50-both_sexes--irnt/gene-manhattan?burdenSet=pLoF"
+  },
+  "m26/opentargets_gene_burden_scoliosis.json": {
+    "bytes": 1444,
+    "http_status": null,
+    "retrieved_utc": "2026-11-30T18:39:03.783103+00:00",
+    "sha256": "8ec92637b0d55d5d905192617602b2fbfec64590b9931e4b3e5b734a5c23ed92",
+    "url": "Open Targets Platform GraphQL API through the Open Targets MCP connector (query stored in the file); compact extract written by the M26 step"
+  }
+}

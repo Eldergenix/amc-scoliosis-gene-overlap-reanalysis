@@ -1,0 +1,24 @@
+{
+ "caveats": [
+  "M18 is outside the Tier 3 family of primary tests; it contributes no p-value to it.",
+  "TOST p-values of the bounded-null table are per-row re-expressions at alpha 0.05, uncorrected.",
+  "This posterior re-describes the same labels it was fitted to. It is not a validation: the time-split validation of the scoliosis annotation is M15.",
+  "AMC-only genes are unlabelled, not negative: a missing HPO scoliosis annotation is predictable from a gene's earlier phenotype profile, so 'not annotated' is not 'no scoliosis'."
+ ],
+ "ci95": [
+  null,
+  null
+ ],
+ "covariate_adjusted": false,
+ "design_logged_utc": "2026-11-30T11:12:16Z",
+ "effect": null,
+ "effect_name": null,
+ "n_by_group": {},
+ "n_total": null,
+ "outcome": "not assessable",
+ "p_value": null,
+ "primary_test": "none: M18 adds no new hypothesis test; it re-expresses existing results (bounded nulls) and re-describes the catalogue labels with a hierarchical Bayesian model",
+ "question": "How large an effect do the null results of M0-M13 still allow, and what does one model combining the gene-level layers say per AMC gene once study intensity is modelled?",
+ "reason_if_not_assessable": "no new test by design",
+ "step": "M18"
+}

@@ -1,0 +1,27 @@
+feature,layer,layer_name,kind,source,n_missing,n_carriers,in_model,dropped_reason,mean_raw,sd_raw
+mechanism_unknown,L0,annotation completeness,binary,m7_gene_mechanism_inheritance.parquet,0,92.0,True,,0.21052631578947367,0.40768245749551757
+inheritance_unknown,L0,annotation completeness,binary,m7_gene_mechanism_inheritance.parquet,0,29.0,True,,0.06636155606407322,0.24891303690411254
+not_in_network,L0,annotation completeness,binary,m11_module_membership.parquet,0,17.0,True,,0.038901601830663615,0.19336045926112225
+no_proteome_row,L0,annotation completeness,binary,m11_fetal_protein_detection.parquet,0,135.0,True,,0.30892448512585813,0.4620499406077027
+no_truncating_share,L0,annotation completeness,binary,m7_gene_mechanism_inheritance.parquet,0,41.0,True,,0.09382151029748284,0.2915802368182421
+limb_undetected,L0,annotation completeness,binary,results/m8/gene_specificity_scores.csv,0,7.0,False,fewer than 10 carriers or non-carriers,0.016018306636155607,0.12554569084068837
+heldout_signed_rwr,L1,"network (M1, M11)",continuous,results/m1/cv_task2_heldout_scores.parquet,17,,True,,-0.0005130676056765244,0.9295738226294225
+log10_degree,L1,"network (M1, M11)",continuous,m11_module_membership.parquet,17,,True,,1.4234903867205484,0.5665024563866681
+participation_coefficient,L1,"network (M1, M11)",continuous,m11_module_membership.parquet,17,,True,,0.3592461234171863,0.24233889630930155
+any_gof_or_dn,L2,mechanism and inheritance (M7),binary,m7_gene_mechanism_inheritance.parquet,0,49.0,True,,0.11212814645308924,0.315524048570127
+has_lof_evidence,L2,mechanism and inheritance (M7),binary,m7_gene_mechanism_inheritance.parquet,0,328.0,True,,0.7505720823798627,0.4326819057134459
+inh_AD,L2,mechanism and inheritance (M7),binary,m7_gene_mechanism_inheritance.parquet,0,74.0,True,,0.16933638443935928,0.37504876128893533
+inh_AD_AR,L2,mechanism and inheritance (M7),binary,m7_gene_mechanism_inheritance.parquet,0,97.0,True,,0.2219679633867277,0.41556971330533216
+inh_XL,L2,mechanism and inheritance (M7),binary,m7_gene_mechanism_inheritance.parquet,0,36.0,True,,0.08237986270022883,0.27494257749886664
+clinvar_truncating_share,L2,mechanism and inheritance (M7),continuous,m7_gene_mechanism_inheritance.parquet,41,,True,,0.701529889348154,0.2817083079962017
+limb_z_skeletal_myocyte,L3,fetal expression (M8),continuous,results/m8/gene_specificity_scores.csv,0,,True,,0.16293811619245535,1.5463338295153086
+limb_z_tenocyte_fibroblast,L3,fetal expression (M8),continuous,results/m8/gene_specificity_scores.csv,0,,True,,0.25761533678657783,0.8081794387590615
+limb_z_schwann_cell,L3,fetal expression (M8),continuous,results/m8/gene_specificity_scores.csv,0,,True,,0.07069839696224257,0.9651895234159377
+evodevo_prenatal_bias,L3,fetal expression (M8),continuous,results/m8/evodevo_window_per_gene.csv,0,,True,,0.9593078279653501,0.9052991483519967
+fetal_restricted_any,L3,fetal expression (M8),binary,results/m8/fetal_restricted_genes.csv,0,91.0,True,,0.20823798627002288,0.40604793724907495
+ais_gws_element_link,L4,regulatory DNA at AIS loci (M9),binary,results/m9/gene_level_table.parquet,0,1.0,False,fewer than 10 carriers or non-carriers,0.002288329519450801,0.0477817231529087
+ais_suggestive_element_link,L4,regulatory DNA at AIS loci (M9),binary,results/m9/gene_level_table.parquet,0,8.0,False,fewer than 10 carriers or non-carriers,0.018306636155606407,0.1340578353856001
+n_fetal_tissues_detected,L5,fetal proteome (M11),continuous,m11_fetal_protein_detection.parquet,0,,True,,2.139588100686499,2.6730646994689806
+imprinted,L6,epigenetic regulation (M13),binary,m13_gene_annotations.parquet,0,5.0,False,fewer than 10 carriers or non-carriers,0.011441647597254004,0.10635194543361327
+chromatin_regulator,L6,epigenetic regulation (M13),binary,m13_gene_annotations.parquet,0,24.0,True,,0.05491990846681922,0.22782386205315594
+episignature_levy2022,L6,epigenetic regulation (M13),binary,m13_gene_annotations.parquet,0,5.0,False,fewer than 10 carriers or non-carriers,0.011441647597254004,0.10635194543361327

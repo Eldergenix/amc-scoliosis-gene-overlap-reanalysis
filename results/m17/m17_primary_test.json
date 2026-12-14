@@ -1,0 +1,60 @@
+{
+  "step": "M17",
+  "question": "Do orthologues of intersection genes show spine-curvature phenotypes in zebrafish and mouse more often than orthologues of AMC-only genes?",
+  "primary_test": "Among AMC genes with at least one characterised mutant in mouse (MGI) or zebrafish (ZFIN stable mutants), genes whose orthologue has a spine-curvature phenotype (mouse: MP:0004174 and descendants; zebrafish: strict axial curvature) are more often intersection genes than AMC-only genes: Firth logistic regression of intersection membership on the phenotype label, adjusted for the M0 covariates (log CDS length, log publication count, tau, LOEUF); odds ratio with 95% profile-penalized-likelihood interval; one-sided penalized likelihood-ratio test (H1: odds ratio > 1). Supported if one-sided p < 0.05 and odds ratio > 1. Not assessable if fewer than 10 genes carry the label, fewer than 10 lack it, or either group has fewer than 30 genes.",
+  "design_logged_utc": "2026-11-30T08:07:58+00:00",
+  "design_draft_logged_utc": "2026-11-30T07:46:46+00:00",
+  "n_total": 420,
+  "n_by_group": {
+    "intersection": {
+      "n": 225,
+      "with_spine_curvature_label": 56
+    },
+    "amc_only": {
+      "n": 195,
+      "with_spine_curvature_label": 22
+    }
+  },
+  "n_amc_genes_not_characterised_excluded": 18,
+  "n_dropped_incomplete_covariates": 3,
+  "effect_name": "odds ratio of intersection membership for genes with the cross-species spine-curvature label (Firth logistic regression, adjusted for the four M0 covariates)",
+  "effect": 2.448643735423897,
+  "ci95": [
+    1.437888800495603,
+    4.288439013784624
+  ],
+  "p_value": 0.00042661471605775646,
+  "p_value_sidedness": "one-sided (H1: odds ratio > 1, intersection higher)",
+  "p_value_two_sided": 0.0008532294321155129,
+  "direction_prestated": "odds ratio > 1 (intersection higher)",
+  "outcome": "supported",
+  "reason_if_not_assessable": "",
+  "covariate_adjusted": true,
+  "unadjusted": {
+    "odds_ratio": 2.570370370370258,
+    "ci95": [
+      1.528021131620471,
+      4.451472473650059
+    ],
+    "p_one_sided": 0.000152941483296072,
+    "p_two_sided": 0.000305882966592144
+  },
+  "adjusted_plus_annotation_counts": {
+    "odds_ratio": 2.359899039927995,
+    "ci95": [
+      1.3436355515428509,
+      4.251370464442674
+    ],
+    "p_one_sided": 0.0013063775855154574,
+    "p_two_sided": 0.0026127551710309147
+  },
+  "caveats": [
+    "Model-organism curators and human case reports are not independent: a gene known for human scoliosis is more likely to be examined and annotated for spine phenotypes in animals. Only the IMPC label comes from a hypothesis-free screen.",
+    "The union label is driven by mouse; the zebrafish component has few events.",
+    "'Characterised' means at least one curated phenotype annotation of a mutant; in zebrafish the gene-level file holds abnormal statements only, so mutants found normal are not counted as characterised.",
+    "AMC-only means 'not annotated with scoliosis in the 2021 catalogue'; a missing scoliosis annotation is predictable from a gene's phenotype profile, so AMC-only genes are not verified negatives.",
+    "Mouse spine curvature is mostly kyphosis; embryonic-lethal mutants cannot show postnatal curvature.",
+    "Marginal counts for AMC genes as a whole (mouse 66 of 411, zebrafish 10 of 158) were known from a separate session before the design was logged; no count by partition had been computed.",
+    "Raw p-value; multiplicity across the Tier 3 family is handled by the lead."
+  ]
+}

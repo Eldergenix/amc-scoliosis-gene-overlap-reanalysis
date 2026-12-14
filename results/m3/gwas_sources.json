@@ -1,0 +1,360 @@
+{
+  "analysed": {
+    "GCST006902": {
+      "columns_used": {
+        "chr": "chromosome",
+        "p": "p_value",
+        "pos": "base_pair_location",
+        "rsid": "variant_id"
+      },
+      "discovery_ancestry": [
+        "20097 European (U.S.)",
+        "13379 East Asian (NR)"
+      ],
+      "downloadable": "genome-wide SNP-level summary statistics (one file)",
+      "file": "Genomewide_Summmary_Stats_TSRH.tsv.valid.gz",
+      "initial_sample": "2,295 East Asian ancestry cases, 11,084 East Asian ancestry controls, 1,503 European ancestry cases, 18,594 European ancestry controls",
+      "p_value_used": "column p_value",
+      "pubmed_id": 30395268,
+      "qc": {
+        "build_verification": {
+          "position_overlap_with": {
+            "GCST008789": {
+              "fraction_positions_shared": 0.948246043017995,
+              "fraction_shared_after_1kb_shift": 0.004580581870360338
+            },
+            "GCST90179478": {
+              "fraction_positions_shared": 0.9415523375843742,
+              "fraction_shared_after_1kb_shift": 0.004107354642224402
+            }
+          },
+          "rsid_check": {
+            "found_in_ensembl_GRCh37": 60,
+            "found_in_ensembl_GRCh38": 60,
+            "fraction_matching_GRCh37": 1.0,
+            "fraction_matching_GRCh38": 0.0,
+            "n_sentinel_rsids": 60
+          },
+          "top_association": {
+            "chr": 10,
+            "genes_within_250kb_in_grch37_model": [
+              "BTRC",
+              "KAZALD1",
+              "LBX1",
+              "LZTS2",
+              "MRPL43",
+              "PDZD7",
+              "SEMA4G",
+              "SFXN3",
+              "TLX1",
+              "TWNK"
+            ],
+            "p": 2.327e-55,
+            "pos": 102979207
+          }
+        },
+        "duplicated_chr_pos": 0,
+        "invalid_p_or_position": 0,
+        "lambda_gc": 1.0659177914999074,
+        "mean_chi2": 1.0952026714792547,
+        "min_p": 2.327e-55,
+        "n_p_below_5e-8": 411,
+        "non_autosomal_or_unparsed_chr": 69030,
+        "p_below_floor": 0,
+        "rows": 3483880,
+        "snps_used": 3414850,
+        "source": {
+          "bytes": 55486840,
+          "last_modified": "Tue, 21 Apr 2020 23:01:22 GMT",
+          "md5": "9b2aa55d3b00e27cc4f9f02ce744579d",
+          "md5_verified_against_publisher": true,
+          "retrieved_utc": "2026-11-29T07:53:24.863907+00:00",
+          "sha256": "216afc1f2b8fe034f32761f274155a1eb091b2f903adafd31296dd863e6bb4e9",
+          "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST006001-GCST007000/GCST006902/Genomewide_Summmary_Stats_TSRH.tsv.valid.gz"
+        }
+      },
+      "role": "secondary",
+      "trait": "Adolescent idiopathic scoliosis"
+    },
+    "GCST008789": {
+      "columns_used": {
+        "chr": "CHR",
+        "p": "P",
+        "pos": "BP"
+      },
+      "discovery_ancestry": [
+        "79211 East Asian (NR)"
+      ],
+      "downloadable": "genome-wide SNP-level summary statistics (one file)",
+      "file": "AIS_ImputationMETA.RSQR03_MAF005.txt.gz",
+      "initial_sample": "5,327 Japanese ancestry cases, 73,884 Japanese ancestry controls",
+      "p_value_used": "fixed-effect meta-analysis p (column P); the random-effects column P(R) is not used",
+      "pubmed_id": 31417091,
+      "qc": {
+        "build_verification": {
+          "position_overlap_with": {
+            "GCST006902": {
+              "fraction_positions_shared": 0.3485028430790213,
+              "fraction_shared_after_1kb_shift": 0.00168045864660764
+            },
+            "GCST90179478": {
+              "fraction_positions_shared": 0.5836273561964249,
+              "fraction_shared_after_1kb_shift": 0.0036736758962024585
+            }
+          },
+          "top_association": {
+            "chr": 10,
+            "genes_within_250kb_in_grch37_model": [
+              "BTRC",
+              "KAZALD1",
+              "LBX1",
+              "LZTS2",
+              "MRPL43",
+              "PDZD7",
+              "SEMA4G",
+              "SFXN3",
+              "TLX1",
+              "TWNK"
+            ],
+            "p": 2.009e-82,
+            "pos": 102979207
+          }
+        },
+        "duplicated_chr_pos": 0,
+        "invalid_p_or_position": 0,
+        "lambda_gc": 1.1608567679692101,
+        "mean_chi2": 1.2051422087524304,
+        "min_p": 2.009e-82,
+        "n_p_below_5e-8": 1112,
+        "non_autosomal_or_unparsed_chr": 278943,
+        "p_below_floor": 0,
+        "rows": 9570454,
+        "snps_used": 9291511,
+        "source": {
+          "bytes": 217991744,
+          "last_modified": "Tue, 01 Oct 2019 23:02:24 GMT",
+          "md5": "31c702165df7e29ba49923f8a30febeb",
+          "md5_verified_against_publisher": true,
+          "retrieved_utc": "2026-11-29T07:39:43.687604+00:00",
+          "sha256": "684519c2af37f297d0a5ede4f5f995e3c22f13256d66a452d2854bd9090f4a83",
+          "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST008001-GCST009000/GCST008789/AIS_ImputationMETA.RSQR03_MAF005.txt.gz"
+        }
+      },
+      "role": "primary",
+      "trait": "Adolescent idiopathic scoliosis"
+    },
+    "GCST90179478": {
+      "columns_used": {
+        "chr": "chromosome",
+        "p": "p_value",
+        "pos": "base_pair_location",
+        "rsid": "variant_id"
+      },
+      "discovery_ancestry": [
+        "13865 European (U.S.)"
+      ],
+      "downloadable": "genome-wide SNP-level summary statistics (one file)",
+      "file": "GCST90179478_buildGRCh37.tsv.gz",
+      "initial_sample": "1,358 European ancestry cases, 12,507 European ancestry controls",
+      "p_value_used": "column p_value",
+      "pubmed_id": 38277211,
+      "qc": {
+        "build_verification": {
+          "position_overlap_with": {
+            "GCST006902": {
+              "fraction_positions_shared": 0.40654907074064595,
+              "fraction_shared_after_1kb_shift": 0.0017561752528619246
+            },
+            "GCST008789": {
+              "fraction_positions_shared": 0.6856758613085598,
+              "fraction_shared_after_1kb_shift": 0.004294909987325293
+            }
+          },
+          "rsid_check": {
+            "found_in_ensembl_GRCh37": 59,
+            "found_in_ensembl_GRCh38": 59,
+            "fraction_matching_GRCh37": 0.847457627118644,
+            "fraction_matching_GRCh38": 0.0,
+            "n_sentinel_rsids": 60
+          },
+          "top_association": {
+            "chr": 21,
+            "genes_within_250kb_in_grch37_model": [
+              "DYRK1A",
+              "HLCS",
+              "PIGP",
+              "RIPPLY3",
+              "TTC3",
+              "VPS26C"
+            ],
+            "p": 2.387e-204,
+            "pos": 38524887
+          }
+        },
+        "duplicated_chr_pos": 0,
+        "invalid_p_or_position": 0,
+        "lambda_gc": 1.0426382528348657,
+        "mean_chi2": 1.052518159096288,
+        "min_p": 2.387e-204,
+        "n_p_below_5e-8": 62,
+        "non_autosomal_or_unparsed_chr": 201848,
+        "p_below_floor": 0,
+        "rows": 8110512,
+        "snps_used": 7908664,
+        "source": {
+          "bytes": 122437859,
+          "last_modified": "Wed, 17 Jun 2026 04:58:51 GMT",
+          "md5": "ff19b75efae12c582e87c5054643b073",
+          "md5_verified_against_publisher": true,
+          "retrieved_utc": "2026-11-29T07:52:03.954693+00:00",
+          "sha256": "4fbcde429a98ed02443510af800c4ec1b6f1a49f169118cdd6d279f9adb6ac16",
+          "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90179001-GCST90180000/GCST90179478/GCST90179478_buildGRCh37.tsv.gz"
+        }
+      },
+      "role": "secondary",
+      "trait": "Adolescent idiopathic scoliosis"
+    }
+  },
+  "gene_model": {
+    "autosomal": 17590,
+    "excluded_extended_mhc": 230,
+    "gene_universe": 17360,
+    "gnomad_rows": 19704,
+    "mapped_to_hgnc_protein_coding": 18333
+  },
+  "gene_sets": {
+    "harmonized_genes_in_gene_universe": {
+      "amc_only": 196,
+      "amc_sc_intersection": 203,
+      "scoliosis_only": 605
+    },
+    "harmonized_genes_total": {
+      "amc_only": 212,
+      "amc_sc_intersection": 229,
+      "scoliosis_only": 675
+    },
+    "top200_selected_from_atlas": 200,
+    "top200_with_gene_coordinates": 183
+  },
+  "gwas_catalog_query": "studies with EFO/MONDO trait 'adolescent idiopathic scoliosis' (REST API v2)",
+  "ld_scores": {
+    "error": "https://data.broadinstitute.org/alkesgroup/LDSCORE/eas_ldscores.tar.bz2: failed after 2 attempts (HTTP 404: <!DOCTYPE html>\n<html>\n<head>\n  <title>Alkes Group</title>\n</head>\n<body>\n  <div id=\"navigation\"></div>\n  <div id=\"listing\"></div>\n\n<script type=\"text/javascript\" src=\"https://ajax.googleapis.",
+    "obtained": false,
+    "url": "https://data.broadinstitute.org/alkesgroup/LDSCORE/eas_ldscores.tar.bz2"
+  },
+  "min_snps": 5,
+  "not_analysed": {
+    "GCST008788": "female-only subset of the primary study GCST008789 (same cohort)"
+  },
+  "studies_listed": [
+    {
+      "accession": "GCST002169",
+      "full_summary_stats": "NA",
+      "full_summary_stats_available": false,
+      "initial_sample": "554 Japanese ancestry cases, 1,474 Japanese ancestry controls",
+      "pubmed_id": 24023777,
+      "snp_count": 455121,
+      "trait": "Adolescent idiopathic scoliosis (severe)"
+    },
+    {
+      "accession": "GCST002819",
+      "full_summary_stats": "NA",
+      "full_summary_stats_available": false,
+      "initial_sample": "371 European ancestry female cases, 76 European ancestry male cases, 533 European ancestry female controls, 204 European ancestry male controls",
+      "pubmed_id": 25784220,
+      "snp_count": 727670,
+      "trait": "Adolescent idiopathic scoliosis"
+    },
+    {
+      "accession": "GCST003052",
+      "full_summary_stats": "NA",
+      "full_summary_stats_available": false,
+      "initial_sample": "2,109 Japanese ancestry cases, 11,140 Japanese ancestry controls",
+      "pubmed_id": 26211971,
+      "snp_count": 4420789,
+      "trait": "Adolescent idiopathic scoliosis"
+    },
+    {
+      "accession": "GCST003128",
+      "full_summary_stats": "NA",
+      "full_summary_stats_available": false,
+      "initial_sample": "960 Han Chinese ancestry cases, 1,499 Han Chinese ancestry controls",
+      "pubmed_id": 26394188,
+      "snp_count": 516220,
+      "trait": "Adolescent idiopathic scoliosis"
+    },
+    {
+      "accession": "GCST004288",
+      "full_summary_stats": "NA",
+      "full_summary_stats_available": false,
+      "initial_sample": "up to 1,456 Han Chinese ancestry cases, up to 2,104 Han Chinese ancestry controls",
+      "pubmed_id": 28334814,
+      "snp_count": 435183,
+      "trait": "Adolescent idiopathic scoliosis"
+    },
+    {
+      "accession": "GCST004981",
+      "full_summary_stats": "NA",
+      "full_summary_stats_available": false,
+      "initial_sample": "1,105 Japanese ancestry AIS progression cases, 832 Japanese ancestry AIS non-progression controls",
+      "pubmed_id": 29016859,
+      "snp_count": 7521072,
+      "trait": "Curve progression in adolescent idiopathic scoliosis"
+    },
+    {
+      "accession": "GCST006287",
+      "full_summary_stats": "NA",
+      "full_summary_stats_available": false,
+      "initial_sample": "196 cases, 303 controls",
+      "pubmed_id": 30019117,
+      "snp_count": null,
+      "trait": "Adolescent idiopathic scoliosis"
+    },
+    {
+      "accession": "GCST006902",
+      "full_summary_stats": "http://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST006001-GCST007000/GCST006902",
+      "full_summary_stats_available": true,
+      "initial_sample": "2,295 East Asian ancestry cases, 11,084 East Asian ancestry controls, 1,503 European ancestry cases, 18,594 European ancestry controls",
+      "pubmed_id": 30395268,
+      "snp_count": 3493832,
+      "trait": "Adolescent idiopathic scoliosis"
+    },
+    {
+      "accession": "GCST008788",
+      "full_summary_stats": "http://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST008001-GCST009000/GCST008788",
+      "full_summary_stats_available": true,
+      "initial_sample": "5,004 Japanese ancestry female cases, 33,679 Japanese ancestry female controls",
+      "pubmed_id": 31417091,
+      "snp_count": 9332516,
+      "trait": "Adolescent idiopathic scoliosis"
+    },
+    {
+      "accession": "GCST008789",
+      "full_summary_stats": "http://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST008001-GCST009000/GCST008789",
+      "full_summary_stats_available": true,
+      "initial_sample": "5,327 Japanese ancestry cases, 73,884 Japanese ancestry controls",
+      "pubmed_id": 31417091,
+      "snp_count": 9332516,
+      "trait": "Adolescent idiopathic scoliosis"
+    },
+    {
+      "accession": "GCST012369",
+      "full_summary_stats": "NA",
+      "full_summary_stats_available": false,
+      "initial_sample": "4,465 Japanese ancestry individuals",
+      "pubmed_id": 34159637,
+      "snp_count": null,
+      "trait": "Adolescent idiopathic scoliosis (Cobb angle)"
+    },
+    {
+      "accession": "GCST90179478",
+      "full_summary_stats": "http://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90179001-GCST90180000/GCST90179478",
+      "full_summary_stats_available": true,
+      "initial_sample": "1,358 European ancestry cases, 12,507 European ancestry controls",
+      "pubmed_id": 38277211,
+      "snp_count": 8110512,
+      "trait": "Adolescent idiopathic scoliosis"
+    }
+  ],
+  "window_bp": 10000
+}

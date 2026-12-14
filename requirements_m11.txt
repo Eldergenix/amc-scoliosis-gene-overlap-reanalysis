@@ -1,0 +1,4 @@
+# M11 adds no package to requirements.txt.
+# Imported directly although installed only as dependencies of pinned packages (versions in the amcsc environment):
+certifi==2026.11.20    # dependency of requests; TLS root store used for the CORUM download
+joblib==1.6.0          # dependency of scikit-learn; parallel Louvain runs and accessibility calculations

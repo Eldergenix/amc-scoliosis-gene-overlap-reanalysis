@@ -1,0 +1,55 @@
+{
+  "primary": {
+    "rows": 6658,
+    "dropped_complex_endpoint": 2051,
+    "dropped_unmapped_or_noncoding": 93,
+    "dropped_role_filter": 1831,
+    "dropped_resources": 117,
+    "dropped_shared_gene": 0,
+    "rows_kept": 2566,
+    "pairs": 2540
+  },
+  "res1": {
+    "rows": 6658,
+    "dropped_complex_endpoint": 2051,
+    "dropped_unmapped_or_noncoding": 93,
+    "dropped_role_filter": 1831,
+    "dropped_resources": 0,
+    "dropped_shared_gene": 0,
+    "rows_kept": 2683,
+    "pairs": 2657
+  },
+  "res3": {
+    "rows": 6658,
+    "dropped_complex_endpoint": 2051,
+    "dropped_unmapped_or_noncoding": 93,
+    "dropped_role_filter": 1831,
+    "dropped_resources": 280,
+    "dropped_shared_gene": 0,
+    "rows_kept": 2403,
+    "pairs": 2377
+  },
+  "no_role_filter": {
+    "rows": 6658,
+    "dropped_complex_endpoint": 2051,
+    "dropped_unmapped_or_noncoding": 93,
+    "dropped_role_filter": 0,
+    "dropped_resources": 420,
+    "dropped_shared_gene": 0,
+    "rows_kept": 4094,
+    "pairs": 3999
+  },
+  "with_complexes": {
+    "rows": 6658,
+    "dropped_complex_endpoint": 0,
+    "dropped_unmapped_or_noncoding": 95,
+    "dropped_role_filter": 2061,
+    "dropped_resources": 381,
+    "dropped_shared_gene": 1,
+    "rows_kept": 4120,
+    "pairs": 4090
+  },
+  "n_ambiguous_uniprot_accessions_dropped": 71,
+  "intercell_composite_ligand_proteins": 1527,
+  "intercell_composite_receptor_proteins": 4344
+}

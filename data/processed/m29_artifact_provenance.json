@@ -1,0 +1,363 @@
+{
+ "bundle_and_archive_versions": [
+  {
+   "bytes": 31664506,
+   "created_utc": "2026-11-29T15:08:41.777Z",
+   "filename": "amc_sc_mechanogenomics_repository.tar.gz",
+   "version": 1,
+   "version_id": "102b61fa-39d4-4f59-984b-b79bab356135"
+  },
+  {
+   "bytes": 141480379,
+   "created_utc": "2026-11-30T07:41:04.147Z",
+   "filename": "amc_sc_mechanogenomics_repository.tar.gz",
+   "version": 2,
+   "version_id": "95f2a032-237b-474b-87b6-7f74676a427b"
+  },
+  {
+   "bytes": 141519309,
+   "created_utc": "2026-11-30T07:56:58.130Z",
+   "filename": "amc_sc_mechanogenomics_repository.tar.gz",
+   "version": 3,
+   "version_id": "e9defdea-919e-4071-8465-ac3ba3c8422a"
+  },
+  {
+   "bytes": 162267952,
+   "created_utc": "2026-11-30T11:01:46.221Z",
+   "filename": "amc_sc_mechanogenomics_repository.tar.gz",
+   "version": 4,
+   "version_id": "e3edaa2f-7994-4987-8728-6d4ff35c794f"
+  },
+  {
+   "bytes": 176763011,
+   "created_utc": "2026-11-30T16:54:16.533Z",
+   "filename": "amc_sc_mechanogenomics_repository.tar.gz",
+   "version": 5,
+   "version_id": "9a1ceead-a614-49d8-8a80-9d949315baa7"
+  },
+  {
+   "bytes": 184970654,
+   "created_utc": "2026-12-01T00:56:25.722Z",
+   "filename": "amc_sc_mechanogenomics_repository.tar.gz",
+   "version": 6,
+   "version_id": "66db50db-4679-4dce-9d44-d8be6b76d2b6"
+  },
+  {
+   "bytes": 184970846,
+   "created_utc": "2026-12-01T01:15:56.703Z",
+   "filename": "amc_sc_mechanogenomics_repository.tar.gz",
+   "version": 7,
+   "version_id": "b39995f4-9ca5-41b9-9cf3-94ae5887daf5"
+  },
+  {
+   "bytes": 184997584,
+   "created_utc": "2026-12-01T02:35:03.194Z",
+   "filename": "amc_sc_mechanogenomics_repository.tar.gz",
+   "version": 8,
+   "version_id": "dfdd6a92-35af-48dd-a049-1e73c2f6ef51"
+  },
+  {
+   "bytes": 411524,
+   "created_utc": "2026-11-30T17:55:27.405Z",
+   "filename": "m19_track_bundle.tar.gz",
+   "version": 1,
+   "version_id": "75315c4e-1b7d-4430-9a94-40b41ddac963"
+  },
+  {
+   "bytes": 856124,
+   "created_utc": "2026-11-30T16:53:31.855Z",
+   "filename": "m20_track_bundle.tar.gz",
+   "version": 1,
+   "version_id": "3ab3792b-12d3-40b1-99ab-bf51d97073cc"
+  },
+  {
+   "bytes": 248642,
+   "created_utc": "2026-11-30T21:17:35.003Z",
+   "filename": "m22_track_bundle.tar.gz",
+   "version": 1,
+   "version_id": "fe909782-1d41-4a40-858b-7c0b3c6a1a07"
+  },
+  {
+   "bytes": 248803,
+   "created_utc": "2026-11-30T21:56:15.021Z",
+   "filename": "m22_track_bundle.tar.gz",
+   "version": 2,
+   "version_id": "b8c42887-99b7-4d6b-9613-f0ce53be0caf"
+  }
+ ],
+ "gene_tables": {
+  "gene_covariates.parquet": {
+   "archive_version": 1,
+   "archive_version_id": "102b61fa-39d4-4f59-984b-b79bab356135",
+   "created_utc": "2026-11-29T15:08:41.777Z",
+   "member": "amc-sc-mechanogenomics/data/processed/gene_covariates.parquet",
+   "sha256": "f749125650e7ace8575ff9a0a3a3219a8e9e8b40bde6d2287fccb1857e90834f"
+  },
+  "harmonized_gene_sets.parquet": {
+   "archive_version": 1,
+   "archive_version_id": "102b61fa-39d4-4f59-984b-b79bab356135",
+   "created_utc": "2026-11-29T15:08:41.777Z",
+   "member": "amc-sc-mechanogenomics/data/processed/harmonized_gene_sets.parquet",
+   "sha256": "259d8fbaa967934778fb5b5a377d06a2d36f5ac849b3d19c862f9a33c427735a"
+  }
+ },
+ "input_artifact_versions": [
+  {
+   "bytes": 4691,
+   "created_utc": "2026-11-30T06:23:45.972Z",
+   "filename": "CG_preregistration.md",
+   "frame_id": "94ed7805-330f-472d-ab83-47d6b8cfe249",
+   "sha256": "d2c22d5be7c159a076c6d4b1c74966b2bb0b82457f6227a048645ca587768427",
+   "version": 1,
+   "version_id": "130c273a-a0b5-4c0f-9fe1-7929ce051d73"
+  },
+  {
+   "bytes": 5676,
+   "created_utc": "2026-11-30T06:36:34.276Z",
+   "filename": "CG_preregistration.md",
+   "frame_id": "94ed7805-330f-472d-ab83-47d6b8cfe249",
+   "sha256": "07de05b3929abacd07226bc98941c0bd623bb2983e4d7cf3389bd185fb253169",
+   "version": 2,
+   "version_id": "62687d77-626a-48be-8689-555a11dda4d1"
+  },
+  {
+   "bytes": 5322,
+   "created_utc": "2026-11-30T06:28:04.490Z",
+   "filename": "CG_results.md",
+   "frame_id": "94ed7805-330f-472d-ab83-47d6b8cfe249",
+   "sha256": "9237c278e54cf135a46dc0865065cec67aff2438f5c24d7bcf90b76293cd1f2b",
+   "version": 1,
+   "version_id": "5d47bae0-4da6-4960-89fc-49e815fb7403"
+  },
+  {
+   "bytes": 6147,
+   "created_utc": "2026-11-30T06:36:34.282Z",
+   "filename": "CG_results.md",
+   "frame_id": "94ed7805-330f-472d-ab83-47d6b8cfe249",
+   "sha256": "5de101fd35fbe8a7475c1095edc835cb60d9a25fa788b7106ebb74e5b0526491",
+   "version": 2,
+   "version_id": "596add8d-eb7a-46b3-b502-fb3052b3c261"
+  },
+  {
+   "bytes": 6367,
+   "created_utc": "2026-11-30T07:18:27.125Z",
+   "filename": "CG_results.md",
+   "frame_id": "94ed7805-330f-472d-ab83-47d6b8cfe249",
+   "sha256": "61a744d242de93d0ae3e2ee934e448d6713e9eae7d201f2c8eeadc697c47fc8a",
+   "version": 3,
+   "version_id": "0d592409-dc5b-43eb-a57b-ab63b266c772"
+  },
+  {
+   "bytes": 7540,
+   "created_utc": "2026-11-30T05:59:04.636Z",
+   "filename": "HIGH_NOVELTY_TRACKS_SUMMARY.md",
+   "frame_id": "94ed7805-330f-472d-ab83-47d6b8cfe249",
+   "sha256": "4c96e963040168c6ed0d42e4206830d495e04d20e401e512c119906a3b3b15f4",
+   "version": 1,
+   "version_id": "d392b119-cdff-411f-bdc9-140bf5938e1a"
+  },
+  {
+   "bytes": 9755,
+   "created_utc": "2026-11-30T06:36:34.270Z",
+   "filename": "HIGH_NOVELTY_TRACKS_SUMMARY.md",
+   "frame_id": "94ed7805-330f-472d-ab83-47d6b8cfe249",
+   "sha256": "91650345a4e1beb33d28aeec615f9ede0f5633cc06fca133e269907290d47758",
+   "version": 2,
+   "version_id": "16bf311f-0d01-4425-9f6b-a650443cecfe"
+  },
+  {
+   "bytes": 68282,
+   "created_utc": "2026-11-30T06:23:45.958Z",
+   "filename": "cg_impc_r25_xray_genes.csv",
+   "frame_id": "94ed7805-330f-472d-ab83-47d6b8cfe249",
+   "sha256": "4c1280be330a1bfebf9b3cade78e7aa15e1767bb85dc4a814d5ddfd3f0a18393",
+   "version": 1,
+   "version_id": "eb9920cd-ab17-4628-b1f6-7e2f23ab97be"
+  },
+  {
+   "bytes": 1027264,
+   "created_utc": "2026-11-30T05:11:47.091Z",
+   "filename": "gp_forward_predictions_2026.csv",
+   "frame_id": "99320991-4c50-4dfe-bb49-087388ca9847",
+   "sha256": "2efe8290efebb8df3e5e20690e771337657548a2d96df4bef326a11ba36608f4",
+   "version": 1,
+   "version_id": "6182ecc0-d854-40b6-a980-d5b6ee6c2ff8"
+  },
+  {
+   "bytes": 16755,
+   "created_utc": "2026-11-30T04:49:11.426Z",
+   "filename": "gp_preregistration.md",
+   "frame_id": "99320991-4c50-4dfe-bb49-087388ca9847",
+   "sha256": "a2347622513fa4e3173f72044ff957d38436b9571c91c21220030c1babe9b680",
+   "version": 1,
+   "version_id": "b63c2f5e-fcb3-45fb-ae83-c3c30923b19e"
+  },
+  {
+   "bytes": 13853,
+   "created_utc": "2026-11-30T05:11:47.202Z",
+   "filename": "gp_results.md",
+   "frame_id": "99320991-4c50-4dfe-bb49-087388ca9847",
+   "sha256": "f41e4008e62c33369f3e467515d0f77d6fc14c745a5108572ca1963853a7cda7",
+   "version": 1,
+   "version_id": "f096bb9c-7b43-4b2b-98b2-a191c66d93f1"
+  }
+ ],
+ "note": "Read from the project artifact store (host.query / host.artifact_path) on 2026-12-01 by step M29; times are artifact-version creation times (UTC).",
+ "prediction_tables": {
+  "found": [
+   {
+    "bundle": "amc_sc_mechanogenomics_repository.tar.gz",
+    "created_utc": "2026-12-01T00:56:25.722Z",
+    "identical": true,
+    "member": "amc-sc-mechanogenomics/results/m19/predictions.csv",
+    "sha256": "880c942acc2f80d8ea9bf0666904bdf3a6e3c3a5278468bf8d056acf3f6f64c0",
+    "step": "m19",
+    "version": 6,
+    "version_id": "66db50db-4679-4dce-9d44-d8be6b76d2b6"
+   },
+   {
+    "bundle": "amc_sc_mechanogenomics_repository.tar.gz",
+    "created_utc": "2026-12-01T00:56:25.722Z",
+    "identical": true,
+    "member": "amc-sc-mechanogenomics/results/m20/predictions.csv",
+    "sha256": "b4ca473aa55942c1320df08d57d280f828f976fa091e591102864b89a6205f97",
+    "step": "m20",
+    "version": 6,
+    "version_id": "66db50db-4679-4dce-9d44-d8be6b76d2b6"
+   },
+   {
+    "bundle": "amc_sc_mechanogenomics_repository.tar.gz",
+    "created_utc": "2026-12-01T00:56:25.722Z",
+    "identical": true,
+    "member": "amc-sc-mechanogenomics/results/m22/predictions.csv",
+    "sha256": "63864fd4ad5137a212ad0ca0dff53bd96436122a825e14d68b9e47560850b33d",
+    "step": "m22",
+    "version": 6,
+    "version_id": "66db50db-4679-4dce-9d44-d8be6b76d2b6"
+   },
+   {
+    "bundle": "amc_sc_mechanogenomics_repository.tar.gz",
+    "created_utc": "2026-12-01T01:15:56.703Z",
+    "identical": true,
+    "member": "amc-sc-mechanogenomics/results/m19/predictions.csv",
+    "sha256": "880c942acc2f80d8ea9bf0666904bdf3a6e3c3a5278468bf8d056acf3f6f64c0",
+    "step": "m19",
+    "version": 7,
+    "version_id": "b39995f4-9ca5-41b9-9cf3-94ae5887daf5"
+   },
+   {
+    "bundle": "amc_sc_mechanogenomics_repository.tar.gz",
+    "created_utc": "2026-12-01T01:15:56.703Z",
+    "identical": true,
+    "member": "amc-sc-mechanogenomics/results/m20/predictions.csv",
+    "sha256": "b4ca473aa55942c1320df08d57d280f828f976fa091e591102864b89a6205f97",
+    "step": "m20",
+    "version": 7,
+    "version_id": "b39995f4-9ca5-41b9-9cf3-94ae5887daf5"
+   },
+   {
+    "bundle": "amc_sc_mechanogenomics_repository.tar.gz",
+    "created_utc": "2026-12-01T01:15:56.703Z",
+    "identical": true,
+    "member": "amc-sc-mechanogenomics/results/m22/predictions.csv",
+    "sha256": "63864fd4ad5137a212ad0ca0dff53bd96436122a825e14d68b9e47560850b33d",
+    "step": "m22",
+    "version": 7,
+    "version_id": "b39995f4-9ca5-41b9-9cf3-94ae5887daf5"
+   },
+   {
+    "bundle": "amc_sc_mechanogenomics_repository.tar.gz",
+    "created_utc": "2026-12-01T02:35:03.194Z",
+    "identical": true,
+    "member": "amc-sc-mechanogenomics/results/m19/predictions.csv",
+    "sha256": "880c942acc2f80d8ea9bf0666904bdf3a6e3c3a5278468bf8d056acf3f6f64c0",
+    "step": "m19",
+    "version": 8,
+    "version_id": "dfdd6a92-35af-48dd-a049-1e73c2f6ef51"
+   },
+   {
+    "bundle": "amc_sc_mechanogenomics_repository.tar.gz",
+    "created_utc": "2026-12-01T02:35:03.194Z",
+    "identical": true,
+    "member": "amc-sc-mechanogenomics/results/m20/predictions.csv",
+    "sha256": "b4ca473aa55942c1320df08d57d280f828f976fa091e591102864b89a6205f97",
+    "step": "m20",
+    "version": 8,
+    "version_id": "dfdd6a92-35af-48dd-a049-1e73c2f6ef51"
+   },
+   {
+    "bundle": "amc_sc_mechanogenomics_repository.tar.gz",
+    "created_utc": "2026-12-01T02:35:03.194Z",
+    "identical": true,
+    "member": "amc-sc-mechanogenomics/results/m22/predictions.csv",
+    "sha256": "63864fd4ad5137a212ad0ca0dff53bd96436122a825e14d68b9e47560850b33d",
+    "step": "m22",
+    "version": 8,
+    "version_id": "dfdd6a92-35af-48dd-a049-1e73c2f6ef51"
+   },
+   {
+    "bundle": "m19_track_bundle.tar.gz",
+    "created_utc": "2026-11-30T17:55:27.405Z",
+    "identical": true,
+    "member": "results/m19/predictions.csv",
+    "sha256": "880c942acc2f80d8ea9bf0666904bdf3a6e3c3a5278468bf8d056acf3f6f64c0",
+    "step": "m19",
+    "version": 1,
+    "version_id": "75315c4e-1b7d-4430-9a94-40b41ddac963"
+   },
+   {
+    "bundle": "m20_track_bundle.tar.gz",
+    "created_utc": "2026-11-30T16:53:31.855Z",
+    "identical": true,
+    "member": "results/m20/predictions.csv",
+    "sha256": "b4ca473aa55942c1320df08d57d280f828f976fa091e591102864b89a6205f97",
+    "step": "m20",
+    "version": 1,
+    "version_id": "3ab3792b-12d3-40b1-99ab-bf51d97073cc"
+   },
+   {
+    "bundle": "m22_track_bundle.tar.gz",
+    "created_utc": "2026-11-30T21:17:35.003Z",
+    "identical": true,
+    "member": "results/m22/predictions.csv",
+    "sha256": "63864fd4ad5137a212ad0ca0dff53bd96436122a825e14d68b9e47560850b33d",
+    "step": "m22",
+    "version": 1,
+    "version_id": "fe909782-1d41-4a40-858b-7c0b3c6a1a07"
+   },
+   {
+    "bundle": "m22_track_bundle.tar.gz",
+    "created_utc": "2026-11-30T21:56:15.021Z",
+    "identical": true,
+    "member": "results/m22/predictions.csv",
+    "sha256": "63864fd4ad5137a212ad0ca0dff53bd96436122a825e14d68b9e47560850b33d",
+    "step": "m22",
+    "version": 2,
+    "version_id": "b8c42887-99b7-4d6b-9613-f0ce53be0caf"
+   }
+  ],
+  "target": {
+   "m19": "880c942acc2f80d8ea9bf0666904bdf3a6e3c3a5278468bf8d056acf3f6f64c0",
+   "m20": "b4ca473aa55942c1320df08d57d280f828f976fa091e591102864b89a6205f97",
+   "m22": "63864fd4ad5137a212ad0ca0dff53bd96436122a825e14d68b9e47560850b33d"
+  }
+ },
+ "specificity_and_kit_versions": [
+  {
+   "bytes": 70437642,
+   "created_utc": "2026-11-30T04:30:15.535Z",
+   "filename": "amc_sc_analysis_kit.tar.gz",
+   "sha256": "ccb529096fb85354956621fce03b91cb13496c86680ac5c77404e6b826b68d35",
+   "version": 1,
+   "version_id": "0ace81e7-6ecb-4abd-84fa-4c19aab939d8"
+  },
+  {
+   "bytes": 1527674,
+   "created_utc": "2026-11-30T02:32:08.513Z",
+   "filename": "genomewide_specificity.parquet",
+   "sha256": "1f7ea2088d87d919c98543d7dead949ecad8a7d047ac946f80431708d0912fbc",
+   "version": 1,
+   "version_id": "65ce2548-8ac6-4e0c-80d9-d746cf0088f2"
+  }
+ ]
+}

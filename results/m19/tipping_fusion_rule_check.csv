@@ -1,0 +1,25 @@
+s,tau_k_weeks,Pi_F_last_without_curve,cobb_T_deg,fusion_max,m4_homeostatic_rule_differs,quantity_type
+1,0.5,1.70625,7.548928851,0.01201600948,False,dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data
+1,1,1.70625,9.404445553,0.01212389862,False,dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data
+1,2,1.7046875,8.459921196,0.009002070783,False,dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data
+1,4,1.7328125,9.65972654,0.004948910983,False,dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data
+1,8,1.8515625,9.695479254,0.0004052389949,False,dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data
+1,16,2.1546875,9.941588752,1.918047747e-07,False,dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data
+2,0.5,1.6625,6.615974925,0.02364883179,False,dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data
+2,1,1.6546875,5.724483532,0.02144482312,False,dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data
+2,2,1.65,7.278393159,0.01852384523,False,dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data
+2,4,1.675,5.407266377,0.007583902861,False,dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data
+2,8,1.8046875,7.98844271,0.00119065065,False,dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data
+2,16,2.1359375,9.671405305,2.700323147e-07,False,dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data
+4,0.5,1.628125,5.414090957,0.04007375768,False,dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data
+4,1,1.61875,8.599835993,0.04238541971,False,dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data
+4,2,1.609375,4.920694159,0.03084193783,False,dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data
+4,4,1.634375,3.872006506,0.01235541843,False,dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data
+4,8,1.7703125,3.951339655,0.0009839360462,False,dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data
+4,16,2.125,9.434127707,2.527725659e-07,False,dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data
+8,0.5,1.60625,4.434305994,0.05698569897,True,dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data
+8,1,1.5953125,8.11294947,0.06125248536,True,dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data
+8,2,1.584375,5.834424547,0.04857626274,False,dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data
+8,4,1.609375,3.780888743,0.01852616128,False,dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data
+8,8,1.75,2.841532459,0.0004408251411,False,dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data
+8,16,2.11875,9.820382519,6.487509775e-07,False,dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data

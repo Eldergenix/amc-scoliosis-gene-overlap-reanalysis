@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+data/raw/external/
+*.part
+*.egg-info/
+._*
+.DS_Store
+
+# local builds
+build/

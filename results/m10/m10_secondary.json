@@ -1,0 +1,123 @@
+{
+  "label": "secondary / exploratory; p-values uncorrected",
+  "1_missing_phenotype_counted_as_negative": {
+    "table": {
+      "a": 0,
+      "b": 6,
+      "c": 1,
+      "d": 27
+    },
+    "n_exposed": 6,
+    "n_control": 28,
+    "p_one_sided": 1.0,
+    "odds_ratio_conditional_mle": 0.0,
+    "ci95": [
+      0.0,
+      181.99999999999966
+    ],
+    "risk_difference": {
+      "risk_exposed": 0.0,
+      "risk_control": 0.03571428571428571,
+      "risk_difference": -0.03571428571428571,
+      "ci95": [
+        -0.1771219774335332,
+        0.3557242720153415
+      ]
+    }
+  },
+  "2_full_containment_definition": {
+    "counts": {
+      "chr5_records_ge_1kb": 3389,
+      "not_evaluated_ncbi36_only_non_deletions": 157,
+      "records_overlapping_anchor": 22,
+      "excluded_by_rule": {
+        "longer than 30 Mb": 5,
+        "not a deletion (gain, duplication or other type)": 7
+      },
+      "eligible_clinvar_records": 10,
+      "eligible_literature_cases": 0,
+      "index_patient_records_removed": 0,
+      "independent_units": 10,
+      "units_merged_from_several_records": []
+    },
+    "primary_rule": {
+      "table": {
+        "a": 0,
+        "b": 2,
+        "c": 0,
+        "d": 2
+      },
+      "n_exposed_informative": 2,
+      "n_control_informative": 2,
+      "min_per_group": 5,
+      "outcome": "not assessable",
+      "p_value": null,
+      "effect": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "reason_if_not_assessable": "fewer than 5 independent deletions with informative phenotype data in the exposed and the control group (exposed 2, control 2)"
+    },
+    "units_by_group": {
+      "exposed": 5,
+      "control": 5
+    }
+  },
+  "3_units_by_codeleted_gene": {
+    "SMAD5": {
+      "units": 1,
+      "units_with_informative_phenotype": 0,
+      "units_with_scoliosis": 0
+    },
+    "TGFBI": {
+      "units": 1,
+      "units_with_informative_phenotype": 0,
+      "units_with_scoliosis": 0
+    },
+    "P4HA2": {
+      "units": 6,
+      "units_with_informative_phenotype": 2,
+      "units_with_scoliosis": 0
+    }
+  },
+  "4_deletion_size_by_group": {
+    "exposed": {
+      "n": 6,
+      "median_bp": 9152869.5,
+      "min_bp": 6202269,
+      "max_bp": 16009038,
+      "informative": {
+        "n": 2,
+        "median_bp": 12229365.0
+      }
+    },
+    "control": {
+      "n": 28,
+      "median_bp": 90953.0,
+      "min_bp": 1222,
+      "max_bp": 19416389,
+      "informative": {
+        "n": 6,
+        "median_bp": 127627.0
+      }
+    },
+    "firth_regression": "not run: 8 informative units, fewer than the 20 fixed in the design"
+  },
+  "5_excluded_records": {
+    "chr5_records_ge_1kb": 3389,
+    "not_evaluated_ncbi36_only_non_deletions": 157,
+    "records_overlapping_anchor": 53,
+    "excluded_by_rule": {
+      "longer than 30 Mb": 5,
+      "not a deletion (gain, duplication or other type)": 13
+    },
+    "eligible_clinvar_records": 35,
+    "eligible_literature_cases": 1,
+    "index_patient_records_removed": 0,
+    "independent_units": 34,
+    "units_merged_from_several_records": [
+      "ClinVar:253630|ClinVar:528451|ClinVar:647942"
+    ]
+  }
+}

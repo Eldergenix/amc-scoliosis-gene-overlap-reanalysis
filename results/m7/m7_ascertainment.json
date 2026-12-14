@@ -1,0 +1,66 @@
+{
+  "any_gof_or_dn": {
+    "n_1": 49,
+    "n_0": 388,
+    "median_publications_1": 416.0,
+    "median_publications_0": 75.0,
+    "mannwhitney_u": 15139.5,
+    "mannwhitney_p": 1.3587484692695547e-11,
+    "auc_publications_predicting_1": 0.7963128550389228,
+    "or_per_sd_log_publications_alone": 2.8419757593042934,
+    "or_per_sd_log_publications_alone_ci95": [
+      2.079895199661507,
+      3.9763801462021133
+    ],
+    "or_per_sd_log_publications_alone_p_plrt": 6.8096831578434e-12,
+    "or_per_sd_log_publications_with_other_covariates": 2.695603060018422,
+    "or_per_sd_log_publications_with_other_covariates_ci95": [
+      1.9328765951222506,
+      3.8429515852026643
+    ],
+    "or_per_sd_log_publications_with_other_covariates_p_plrt": 1.7725109668933699e-09
+  },
+  "any_mechanism_evidence": {
+    "n_1": 345,
+    "n_0": 92,
+    "median_publications_1": 92.0,
+    "median_publications_0": 60.0,
+    "mannwhitney_u": 19129.0,
+    "mannwhitney_p": 0.0024661522313716108,
+    "auc_publications_predicting_1": 0.6026780088216761,
+    "or_per_sd_log_publications_alone": 1.4810501949053383,
+    "or_per_sd_log_publications_alone_ci95": [
+      1.160714819320957,
+      1.91306732353852
+    ],
+    "or_per_sd_log_publications_alone_p_plrt": 0.0013916856078525274,
+    "or_per_sd_log_publications_with_other_covariates": 1.5056683731258405,
+    "or_per_sd_log_publications_with_other_covariates_ci95": [
+      1.165989856712778,
+      1.9714738481630478
+    ],
+    "or_per_sd_log_publications_with_other_covariates_p_plrt": 0.0014852637254144801
+  },
+  "g2p_assessed": {
+    "n_1": 326,
+    "n_0": 111,
+    "median_publications_1": 94.5,
+    "median_publications_0": 67.0,
+    "mannwhitney_u": 21785.0,
+    "mannwhitney_p": 0.0013174059869576614,
+    "auc_publications_predicting_1": 0.602028408776875,
+    "or_per_sd_log_publications_alone": 1.496657996670547,
+    "or_per_sd_log_publications_alone_ci95": [
+      1.190772633706488,
+      1.9021021826053395
+    ],
+    "or_per_sd_log_publications_alone_p_plrt": 0.0004552982957396899,
+    "or_per_sd_log_publications_with_other_covariates": 1.3483274426680247,
+    "or_per_sd_log_publications_with_other_covariates_ci95": [
+      1.060258621415227,
+      1.7315937569597302
+    ],
+    "or_per_sd_log_publications_with_other_covariates_p_plrt": 0.014449322260470817
+  },
+  "truncating_share_unadjusted_mannwhitney_p": 0.15334610153559036
+}

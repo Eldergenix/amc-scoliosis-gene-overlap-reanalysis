@@ -1,0 +1,4 @@
+partition,n,in_baseline_file,scoliosis_baseline,in_endpoint_file,scoliosis_endpoint,gained_after_baseline,lost_after_baseline
+amc_only,212,184,5,187,22,18,1
+amc_sc_intersection,229,229,227,229,218,0,9
+scoliosis_only,675,670,659,668,608,0,51

@@ -1,0 +1,53 @@
+{
+  "curarizing_agents_rejected_CHRNG_CHRNA1_LoF": {
+    "met": true,
+    "observed": {
+      "all_rejected_for_CHRNG_LoF_and_CHRNA1_LoF": true,
+      "depolarizing_blockers_also_rejected": true,
+      "depolarizing_blockers_with_functional_override": [
+        "DECAMETHONIUM",
+        "SUXAMETHONIUM"
+      ],
+      "drugs": [
+        "ATRACURIUM",
+        "CISATRACURIUM",
+        "DOXACURIUM",
+        "GALLAMINE",
+        "METOCURINE",
+        "MIVACURIUM",
+        "PANCURONIUM",
+        "PIPECURONIUM",
+        "RAPACURONIUM",
+        "ROCURONIUM",
+        "TUBOCURARINE",
+        "VECURONIUM"
+      ],
+      "n_curarizing_drugs": 12,
+      "none_listed_in_safe_table_for_these_genes": true
+    }
+  },
+  "hif_modulator_positive_TNNI2_GoF": {
+    "met": true,
+    "observed": {
+      "n_hif_prolyl_hydroxylase_inhibitors": 5,
+      "n_with_defined_score_database_only_graph": 0,
+      "n_with_score_gt_0_augmented_graph": 5,
+      "scores_augmented_graph": {
+        "DAPRODUSTAT": 0.02054644667325074,
+        "ENARODUSTAT": 0.026116599326165422,
+        "MOLIDUSTAT": 0.02054644667325074,
+        "ROXADUSTAT": 0.02054644667325074,
+        "VADADUSTAT": 0.02054644667325074
+      }
+    }
+  },
+  "myosin_inhibitor_positive_MYH3_GoF": {
+    "met": false,
+    "observed": {
+      "note": "undefined when MYH3 has no outgoing signed edge within three steps",
+      "reversal_score_primary_graph_K_k1to3": null,
+      "score_defined": false,
+      "sensitivity_K0_k0to3_primary": 1.0
+    }
+  }
+}

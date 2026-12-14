@@ -1,0 +1,58 @@
+{
+  "caveats": [
+    "The mechanism label is a proxy: inheritance of the disease entities chosen by ClinVar submitters (M12) combined with gene-level mechanism evidence (M7); it is not a functional measurement of any allele.",
+    "The gain-of-function label of dominant RYR1 alleles rests on one abstract-level statement retrieved in M21 (PMID 42948550), not on M7 or M12; secondary analysis S1 excludes RYR1.",
+    "Gene2Phenotype calls dominant PIEZO2 distal arthrogryposis loss of function (inferred) while the curated quote of M5 says gain of function; S2 excludes PIEZO2.",
+    "AlphaFold monomer and fragment models: assembly interfaces, ligand and calcium binding and disulfide chemistry are not represented by a folding ddG.",
+    "ThermoMPNN was trained on small single domains; its accuracy on S669 (small soluble proteins) does not transfer automatically to large multidomain and membrane proteins.",
+    "Only pathogenic or likely pathogenic single amino-acid substitutions are compared; truncating alleles are not in the comparison.",
+    "Raw p-value; the Benjamini-Hochberg correction over the Tier 3 family is applied by the lead."
+  ],
+  "ci95": [
+    0.31010990214180384,
+    1.2325940753765705
+  ],
+  "ci95_method": "HC3 heteroscedasticity-consistent standard error, t quantile",
+  "covariate_adjusted": false,
+  "covariate_note": "M0 gene-level covariates do not apply: contrast between alleles within proteins",
+  "design_logged_utc": "2026-11-30T14:07:00Z",
+  "direction_pre_stated": "loss-type more destabilising (beta > 0)",
+  "effect": 0.7713519887591872,
+  "effect_name": "within-protein difference in mean predicted ddG, loss-type minus gain or dominant-negative (kcal/mol, ThermoMPNN; positive = loss-type more destabilising)",
+  "mean_ddg_gain_or_dn": 0.8323649350649351,
+  "mean_ddg_loss_type": 1.6097666666666666,
+  "n_by_group": {
+    "by_protein_loss_type/gain_or_dn": {
+      "MYH3": "3/14",
+      "PIEZO2": "3/11",
+      "RYR1": "12/52"
+    },
+    "gain_or_dn": 77,
+    "loss_type": 18
+  },
+  "n_total": 95,
+  "outcome": "supported",
+  "p_value": 0.0007199928000719992,
+  "p_value_method": "stratified permutation, 100000 permutations, one-sided upper tail, raw (uncorrected)",
+  "predictor": {
+    "commit": "370f76ec62bd929f7425e311d8df04a0d094990f",
+    "name": "ThermoMPNN",
+    "s669_n": 669,
+    "s669_pearson_ci95": [
+      0.36361429932593964,
+      0.48762426072855813
+    ],
+    "s669_pearson_r": 0.4276291640481933,
+    "validity_condition_met": true
+  },
+  "primary_test": "Within hub proteins that carry both classes, loss-type residue substitutions (alleles submitted only under recessive disease entities of a gene with loss-of-function evidence) have a higher ThermoMPNN-predicted ddG (more destabilising) than gain-of-function or dominant-negative substitutions (alleles submitted only under dominant entities); fixed-effects OLS with protein as stratum, stratified permutation test, one-sided (loss-type more destabilising), residues with pLDDT >= 70.",
+  "question": "Does predicted destabilisation of the fold differ between loss-type alleles and gain-of-function or dominant-negative alleles of the hub proteins?",
+  "reason_if_not_assessable": "",
+  "step": "M21",
+  "strata": [
+    "MYH3",
+    "PIEZO2",
+    "RYR1"
+  ],
+  "unit": "unique residue substitution"
+}

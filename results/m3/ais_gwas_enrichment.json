@@ -1,0 +1,1316 @@
+{
+  "heritability_enrichment": {
+    "ld_score_probe": {
+      "error": "https://data.broadinstitute.org/alkesgroup/LDSCORE/eas_ldscores.tar.bz2: failed after 2 attempts (HTTP 404: <!DOCTYPE html>\n<html>\n<head>\n  <title>Alkes Group</title>\n</head>\n<body>\n  <div id=\"navigation\"></div>\n  <div id=\"listing\"></div>\n\n<script type=\"text/javascript\" src=\"https://ajax.googleapis.",
+      "obtained": false,
+      "url": "https://data.broadinstitute.org/alkesgroup/LDSCORE/eas_ldscores.tar.bz2"
+    },
+    "reason": "stratified LD-score regression needs reference-panel LD scores; the LDSC project's published location could not be fetched (see ld_score_probe) and its files now sit behind storage.googleapis.com, which this sandbox cannot reach",
+    "status": "not assessed"
+  },
+  "method": {
+    "gene_statistic_primary": "mean chi-square(1) of SNPs within gene +/- 10 kb (not LD-aware)",
+    "gene_statistic_secondary": "-log10(min p) residualised on SNP count and gene length",
+    "target_decided_by": "regression_p_one_sided on mean_chi2 in the primary study GCST008789",
+    "tests": "one-sided Mann-Whitney; OLS of inverse-normal score on set indicator + log10(length) + log10(n_snps), HC3, one-sided; label permutation within n_snps quintiles"
+  },
+  "polygenic_convergence_ld_aware": {
+    "reason": "no LD reference; gene statistics are not LD-aware",
+    "status": "not assessed"
+  },
+  "studies": {
+    "GCST006902": {
+      "calibration": {
+        "random_sets_of_200_from_network_background": {
+          "fraction_p_below_0.01": 0.0105,
+          "fraction_p_below_0.05": 0.0455,
+          "ks_p_uniform": 0.23038545695856116,
+          "n_draws": 2000,
+          "set_size": 200,
+          "statistic": "mean_chi2"
+        },
+        "random_sets_of_229_from_all_genes": {
+          "fraction_p_below_0.01": 0.0095,
+          "fraction_p_below_0.05": 0.046,
+          "ks_p_uniform": 0.35317320449274525,
+          "n_draws": 2000,
+          "set_size": 229,
+          "statistic": "mean_chi2"
+        }
+      },
+      "comparisons": {
+        "exploratory_scoliosis_list_vs_all_other_genes": {
+          "mean_chi2": {
+            "auc": 0.5385455712500762,
+            "mannwhitney_p_one_sided": 0.0002348575175001659,
+            "mannwhitney_u": 5654987.0,
+            "mean_ref": 1.1120816847874302,
+            "mean_set": 1.4612429286527149,
+            "median_ref": 0.7850691167165895,
+            "median_set": 0.9083115414317908,
+            "n_ref": 14584,
+            "n_ref_requested": 16552,
+            "n_set": 720,
+            "n_set_requested": 808,
+            "perm_diff_mean_int": 0.13723945825175432,
+            "perm_p_one_sided": 0.0004999500049995,
+            "regression_beta": 0.10857265610697715,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps"
+            ],
+            "regression_p_one_sided": 0.002906730279477171,
+            "regression_se": 0.039364712725327024,
+            "regression_z": 2.758121388172157,
+            "statistic": "mean_chi2",
+            "status": "assessed"
+          },
+          "minp_adj": {
+            "auc": 0.5289573429024197,
+            "mannwhitney_p_one_sided": 0.0043012161104296,
+            "mannwhitney_u": 5554306.0,
+            "mean_ref": -0.008528106640793587,
+            "mean_set": 0.17274153784634286,
+            "median_ref": -0.1377857260498157,
+            "median_set": -0.09030754701832117,
+            "n_ref": 14584,
+            "n_ref_requested": 16552,
+            "n_set": 720,
+            "n_set_requested": 808,
+            "perm_diff_mean_int": 0.09782795884247131,
+            "perm_p_one_sided": 0.0022997700229977,
+            "regression_beta": 0.103499246581439,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps"
+            ],
+            "regression_p_one_sided": 0.00803051353077037,
+            "regression_se": 0.04298988044927522,
+            "regression_z": 2.4075258060687146,
+            "statistic": "minp_adj",
+            "status": "assessed"
+          }
+        },
+        "intersection_vs_all_other_genes": {
+          "mean_chi2": {
+            "auc": 0.5115753773653956,
+            "mannwhitney_p_one_sided": 0.2924001790106082,
+            "mannwhitney_u": 1453799.0,
+            "mean_ref": 1.1260535416815873,
+            "mean_set": 1.3258982101646875,
+            "median_ref": 0.7885484414651848,
+            "median_set": 0.8376430308597511,
+            "n_ref": 15116,
+            "n_ref_requested": 17157,
+            "n_set": 188,
+            "n_set_requested": 203,
+            "perm_diff_mean_int": 0.04785375412099237,
+            "perm_p_one_sided": 0.3438656134386561,
+            "regression_beta": 0.017905875794657786,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps"
+            ],
+            "regression_p_one_sided": 0.41029813396565357,
+            "regression_se": 0.07895768230782939,
+            "regression_z": 0.22677813318846937,
+            "statistic": "mean_chi2",
+            "status": "assessed"
+          },
+          "minp_adj": {
+            "auc": 0.519281035171975,
+            "mannwhitney_p_one_sided": 0.18138014008738162,
+            "mannwhitney_u": 1475697.0,
+            "mean_ref": -0.0017327473146385116,
+            "mean_set": 0.1393202574899411,
+            "median_ref": -0.1350462157508443,
+            "median_set": -0.12334211542808998,
+            "n_ref": 15116,
+            "n_ref_requested": 17157,
+            "n_set": 188,
+            "n_set_requested": 203,
+            "perm_diff_mean_int": 0.0884166475549854,
+            "perm_p_one_sided": 0.09579042095790422,
+            "regression_beta": 0.09439494067567547,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps"
+            ],
+            "regression_p_one_sided": 0.13844047461425163,
+            "regression_se": 0.08681170082155705,
+            "regression_z": 1.0873527391164228,
+            "statistic": "minp_adj",
+            "status": "assessed"
+          }
+        },
+        "intersection_vs_amc_only": {
+          "mean_chi2": {
+            "auc": 0.4947715183752418,
+            "mannwhitney_p_one_sided": 0.5686527328785589,
+            "mannwhitney_u": 16371.0,
+            "mean_ref": 1.2335280789417953,
+            "mean_set": 1.3258982101646875,
+            "median_ref": 0.8502758452246415,
+            "median_set": 0.8376430308597511,
+            "n_ref": 176,
+            "n_ref_requested": 196,
+            "n_set": 188,
+            "n_set_requested": 203,
+            "perm_diff_mean_int": -0.0073196219230303936,
+            "perm_p_one_sided": 0.6018398160183982,
+            "regression_beta": -0.03087294807418618,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps"
+            ],
+            "regression_p_one_sided": 0.6080141464272836,
+            "regression_se": 0.11261460295634543,
+            "regression_z": -0.27414693355668934,
+            "statistic": "mean_chi2",
+            "status": "assessed"
+          },
+          "minp_adj": {
+            "auc": 0.5234223887814313,
+            "mannwhitney_p_one_sided": 0.22005034190102796,
+            "mannwhitney_u": 17319.0,
+            "mean_ref": 0.002987749229259426,
+            "mean_set": 0.1393202574899411,
+            "median_ref": -0.14660392384451626,
+            "median_set": -0.12334211542808998,
+            "n_ref": 176,
+            "n_ref_requested": 196,
+            "n_set": 188,
+            "n_set_requested": 203,
+            "perm_diff_mean_int": 0.10977455243030065,
+            "perm_p_one_sided": 0.1673832616738326,
+            "regression_beta": 0.1019327625191775,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps"
+            ],
+            "regression_p_one_sided": 0.20055232388834,
+            "regression_se": 0.12139910764210579,
+            "regression_z": 0.839650014724024,
+            "statistic": "minp_adj",
+            "status": "assessed"
+          }
+        },
+        "top200_candidates_vs_background": {
+          "mean_chi2": {
+            "auc": 0.5557057990048627,
+            "mannwhitney_p_one_sided": 0.006354643905034823,
+            "mannwhitney_u": 1180502.5,
+            "mean_ref": 1.113309005553405,
+            "mean_set": 1.2930279400681843,
+            "median_ref": 0.7832888274521221,
+            "median_set": 0.9175883418532322,
+            "n_ref": 12570,
+            "n_ref_requested": 14237,
+            "n_set": 169,
+            "n_set_requested": 183,
+            "perm_diff_mean_int": 0.2049941730666737,
+            "perm_p_one_sided": 0.009099090090990901,
+            "regression_beta": 0.1794193797718908,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps"
+            ],
+            "regression_p_one_sided": 0.0064758168061601305,
+            "regression_se": 0.07219815523291591,
+            "regression_z": 2.4850964570088014,
+            "statistic": "mean_chi2",
+            "status": "assessed"
+          },
+          "minp_adj": {
+            "auc": 0.5738665838170153,
+            "mannwhitney_p_one_sided": 0.00047627542390442785,
+            "mannwhitney_u": 1219082.0,
+            "mean_ref": -0.012730623398757404,
+            "mean_set": 0.1675426678017879,
+            "median_ref": -0.14338583876126448,
+            "median_set": -0.003001208518174203,
+            "n_ref": 12570,
+            "n_ref_requested": 14237,
+            "n_set": 169,
+            "n_set_requested": 183,
+            "perm_diff_mean_int": 0.26353052239021396,
+            "perm_p_one_sided": 0.00029997000299970003,
+            "regression_beta": 0.26862106437207733,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps"
+            ],
+            "regression_p_one_sided": 0.00027287764047148193,
+            "regression_se": 0.07769830995451694,
+            "regression_z": 3.4572317535519472,
+            "statistic": "minp_adj",
+            "status": "assessed"
+          }
+        },
+        "top200_candidates_vs_background_degree_adjusted": {
+          "mean_chi2": {
+            "auc": 0.5557057990048627,
+            "mannwhitney_p_one_sided": 0.006354643905034823,
+            "mannwhitney_u": 1180502.5,
+            "mean_ref": 1.113309005553405,
+            "mean_set": 1.2930279400681843,
+            "median_ref": 0.7832888274521221,
+            "median_set": 0.9175883418532322,
+            "n_ref": 12570,
+            "n_ref_requested": 14237,
+            "n_set": 169,
+            "n_set_requested": 183,
+            "perm_diff_mean_int": 0.2049941730666737,
+            "perm_p_one_sided": 0.007599240075992401,
+            "regression_beta": 0.17796485839389725,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps",
+              "log10_degree"
+            ],
+            "regression_p_one_sided": 0.006808182792294665,
+            "regression_se": 0.07213150303977683,
+            "regression_z": 2.4672279225314178,
+            "statistic": "mean_chi2",
+            "status": "assessed"
+          },
+          "minp_adj": {
+            "auc": 0.5738665838170153,
+            "mannwhitney_p_one_sided": 0.00047627542390442785,
+            "mannwhitney_u": 1219082.0,
+            "mean_ref": -0.012730623398757404,
+            "mean_set": 0.1675426678017879,
+            "median_ref": -0.14338583876126448,
+            "median_set": -0.003001208518174203,
+            "n_ref": 12570,
+            "n_ref_requested": 14237,
+            "n_set": 169,
+            "n_set_requested": 183,
+            "perm_diff_mean_int": 0.26353052239021396,
+            "perm_p_one_sided": 0.00029997000299970003,
+            "regression_beta": 0.2693790281645077,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps",
+              "log10_degree"
+            ],
+            "regression_p_one_sided": 0.0002652897314467445,
+            "regression_se": 0.07774682425686698,
+            "regression_z": 3.464823556966249,
+            "statistic": "minp_adj",
+            "status": "assessed"
+          }
+        }
+      },
+      "comparisons_excluding_genome_wide_significant_loci": {
+        "exploratory_scoliosis_list_vs_all_other_genes": {
+          "mean_chi2": {
+            "auc": 0.5362336508671016,
+            "mannwhitney_p_one_sided": 0.0005209386757701697,
+            "mannwhitney_u": 5599429.0,
+            "mean_ref": 1.1120816847874302,
+            "mean_set": 1.2461926208045468,
+            "median_ref": 0.7850691167165895,
+            "median_set": 0.8947968828348702,
+            "n_ref": 14584,
+            "n_ref_requested": 16552,
+            "n_set": 716,
+            "n_set_requested": 804,
+            "perm_diff_mean_int": 0.12315989613587677,
+            "perm_p_one_sided": 0.0026997300269973002,
+            "regression_beta": 0.09490201824966345,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps"
+            ],
+            "regression_p_one_sided": 0.007182468934945453,
+            "regression_se": 0.03876707387862227,
+            "regression_z": 2.4480057108977795,
+            "statistic": "mean_chi2",
+            "status": "assessed"
+          }
+        },
+        "intersection_vs_all_other_genes": {
+          "mean_chi2": {
+            "auc": 0.5090524819974729,
+            "mannwhitney_p_one_sided": 0.33499085568680076,
+            "mannwhitney_u": 1438649.0,
+            "mean_ref": 1.1174698445421682,
+            "mean_set": 1.190114689145176,
+            "median_ref": 0.7883827120701387,
+            "median_set": 0.8365007669624902,
+            "n_ref": 15113,
+            "n_ref_requested": 17154,
+            "n_set": 187,
+            "n_set_requested": 202,
+            "perm_diff_mean_int": 0.028756570339599743,
+            "perm_p_one_sided": 0.45545445455454453,
+            "regression_beta": -0.0009173404955274815,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps"
+            ],
+            "regression_p_one_sided": 0.5047543954287651,
+            "regression_se": 0.076972404087276,
+            "regression_z": -0.011917784125429483,
+            "statistic": "mean_chi2",
+            "status": "assessed"
+          }
+        },
+        "intersection_vs_amc_only": {
+          "mean_chi2": {
+            "auc": 0.4920697617890131,
+            "mannwhitney_p_one_sided": 0.6032307767235695,
+            "mannwhitney_u": 16195.0,
+            "mean_ref": 1.2335280789417953,
+            "mean_set": 1.190114689145176,
+            "median_ref": 0.8502758452246415,
+            "median_set": 0.8365007669624902,
+            "n_ref": 176,
+            "n_ref_requested": 196,
+            "n_set": 187,
+            "n_set_requested": 202,
+            "perm_diff_mean_int": -0.02687349995552704,
+            "perm_p_one_sided": 0.6598340165983402,
+            "regression_beta": -0.04997567064013855,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps"
+            ],
+            "regression_p_one_sided": 0.6734189483015869,
+            "regression_se": 0.11121182909304353,
+            "regression_z": -0.44937369565540763,
+            "statistic": "mean_chi2",
+            "status": "assessed"
+          }
+        },
+        "top200_candidates_vs_background": {
+          "mean_chi2": {
+            "auc": 0.5557057990048627,
+            "mannwhitney_p_one_sided": 0.006354643905034823,
+            "mannwhitney_u": 1180502.5,
+            "mean_ref": 1.113309005553405,
+            "mean_set": 1.2930279400681843,
+            "median_ref": 0.7832888274521221,
+            "median_set": 0.9175883418532322,
+            "n_ref": 12570,
+            "n_ref_requested": 14237,
+            "n_set": 169,
+            "n_set_requested": 183,
+            "perm_diff_mean_int": 0.2049941730666737,
+            "perm_p_one_sided": 0.0072992700729927005,
+            "regression_beta": 0.1794193797718908,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps"
+            ],
+            "regression_p_one_sided": 0.0064758168061601305,
+            "regression_se": 0.07219815523291591,
+            "regression_z": 2.4850964570088014,
+            "statistic": "mean_chi2",
+            "status": "assessed"
+          }
+        },
+        "top200_candidates_vs_background_degree_adjusted": {
+          "mean_chi2": {
+            "auc": 0.5557057990048627,
+            "mannwhitney_p_one_sided": 0.006354643905034823,
+            "mannwhitney_u": 1180502.5,
+            "mean_ref": 1.113309005553405,
+            "mean_set": 1.2930279400681843,
+            "median_ref": 0.7832888274521221,
+            "median_set": 0.9175883418532322,
+            "n_ref": 12570,
+            "n_ref_requested": 14237,
+            "n_set": 169,
+            "n_set_requested": 183,
+            "perm_diff_mean_int": 0.2049941730666737,
+            "perm_p_one_sided": 0.0057994200579942,
+            "regression_beta": 0.17796485839389725,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps",
+              "log10_degree"
+            ],
+            "regression_p_one_sided": 0.006808182792294665,
+            "regression_se": 0.07213150303977683,
+            "regression_z": 2.4672279225314178,
+            "statistic": "mean_chi2",
+            "status": "assessed"
+          }
+        }
+      },
+      "genes_at_genome_wide_significant_loci_in_lists": [
+        "ADGRG6",
+        "BNC2",
+        "CDH13",
+        "LBX1"
+      ],
+      "n_genes_at_genome_wide_significant_loci": 4,
+      "n_genes_scored": 15304
+    },
+    "GCST008789": {
+      "calibration": {
+        "random_sets_of_200_from_network_background": {
+          "fraction_p_below_0.01": 0.0085,
+          "fraction_p_below_0.05": 0.0455,
+          "ks_p_uniform": 0.9705868698944987,
+          "n_draws": 2000,
+          "set_size": 200,
+          "statistic": "mean_chi2"
+        },
+        "random_sets_of_229_from_all_genes": {
+          "fraction_p_below_0.01": 0.0135,
+          "fraction_p_below_0.05": 0.047,
+          "ks_p_uniform": 0.5715625165222786,
+          "n_draws": 2000,
+          "set_size": 229,
+          "statistic": "mean_chi2"
+        }
+      },
+      "comparisons": {
+        "exploratory_scoliosis_list_vs_all_other_genes": {
+          "mean_chi2": {
+            "auc": 0.5132859635547925,
+            "mannwhitney_p_one_sided": 0.10075362413381245,
+            "mannwhitney_u": 6835248.5,
+            "mean_ref": 1.249724547395202,
+            "mean_set": 1.4304570154529523,
+            "median_ref": 1.0282712751959109,
+            "median_set": 1.0588044850037193,
+            "n_ref": 16481,
+            "n_ref_requested": 16552,
+            "n_set": 808,
+            "n_set_requested": 808,
+            "perm_diff_mean_int": 0.06714735060524442,
+            "perm_p_one_sided": 0.025197480251974803,
+            "regression_beta": 0.05759179953187216,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps"
+            ],
+            "regression_p_one_sided": 0.05839194293589644,
+            "regression_se": 0.03671970258381548,
+            "regression_z": 1.5684168301857715,
+            "statistic": "mean_chi2",
+            "status": "assessed"
+          },
+          "minp_adj": {
+            "auc": 0.5126018199174447,
+            "mannwhitney_p_one_sided": 0.11285237507687362,
+            "mannwhitney_u": 6826138.0,
+            "mean_ref": -0.01039757470772795,
+            "mean_set": 0.21208221380945574,
+            "median_ref": -0.15897841558564663,
+            "median_set": -0.14271806065563297,
+            "n_ref": 16481,
+            "n_ref_requested": 16552,
+            "n_set": 808,
+            "n_set_requested": 808,
+            "perm_diff_mean_int": 0.06833848300959466,
+            "perm_p_one_sided": 0.028097190280971903,
+            "regression_beta": 0.06854231269582903,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps"
+            ],
+            "regression_p_one_sided": 0.04023886747326739,
+            "regression_se": 0.039213625106193827,
+            "regression_z": 1.747920844099739,
+            "statistic": "minp_adj",
+            "status": "assessed"
+          }
+        },
+        "intersection_vs_all_other_genes": {
+          "mean_chi2": {
+            "auc": 0.510689188106069,
+            "mannwhitney_p_one_sided": 0.2999844231762118,
+            "mannwhitney_u": 1771304.0,
+            "mean_ref": 1.2570281105240022,
+            "mean_set": 1.3543706290305582,
+            "median_ref": 1.0289783592650057,
+            "median_set": 1.0606795062432681,
+            "n_ref": 17086,
+            "n_ref_requested": 17157,
+            "n_set": 203,
+            "n_set_requested": 203,
+            "perm_diff_mean_int": 0.0409771028343905,
+            "perm_p_one_sided": 0.22177782221777823,
+            "regression_beta": 0.035588767067101595,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps"
+            ],
+            "regression_p_one_sided": 0.3124377720674647,
+            "regression_se": 0.0727857808385019,
+            "regression_z": 0.48895219172088633,
+            "statistic": "mean_chi2",
+            "status": "assessed"
+          },
+          "minp_adj": {
+            "auc": 0.4998500774695845,
+            "mannwhitney_p_one_sided": 0.5029373235153877,
+            "mannwhitney_u": 1733709.0,
+            "mean_ref": -0.0010430676633813364,
+            "mean_set": 0.08779238471186909,
+            "median_ref": -0.1579687181796281,
+            "median_set": -0.15976935495844802,
+            "n_ref": 17086,
+            "n_ref_requested": 17157,
+            "n_set": 203,
+            "n_set_requested": 203,
+            "perm_diff_mean_int": 0.014912815882097778,
+            "perm_p_one_sided": 0.40585941405859416,
+            "regression_beta": 0.01252388041558353,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps"
+            ],
+            "regression_p_one_sided": 0.4332995840200128,
+            "regression_se": 0.07455587029001398,
+            "regression_z": 0.1679798031579142,
+            "statistic": "minp_adj",
+            "status": "assessed"
+          }
+        },
+        "intersection_vs_amc_only": {
+          "mean_chi2": {
+            "auc": 0.5093495526289333,
+            "mannwhitney_p_one_sided": 0.3735049965199755,
+            "mannwhitney_u": 20266.0,
+            "mean_ref": 1.2798779505763151,
+            "mean_set": 1.3543706290305582,
+            "median_ref": 0.9710830828300789,
+            "median_set": 1.0606795062432681,
+            "n_ref": 196,
+            "n_ref_requested": 196,
+            "n_set": 203,
+            "n_set_requested": 203,
+            "perm_diff_mean_int": 0.015320633734514585,
+            "perm_p_one_sided": 0.4026597340265973,
+            "regression_beta": 0.0015637346969252482,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps"
+            ],
+            "regression_p_one_sided": 0.4939048476833617,
+            "regression_se": 0.10234618963184998,
+            "regression_z": 0.015278875574656629,
+            "statistic": "mean_chi2",
+            "status": "assessed"
+          },
+          "minp_adj": {
+            "auc": 0.4729566703528702,
+            "mannwhitney_p_one_sided": 0.8250431617007778,
+            "mannwhitney_u": 18818.0,
+            "mean_ref": 0.08943125645590218,
+            "mean_set": 0.08779238471186909,
+            "median_ref": -0.08151221319995794,
+            "median_set": -0.15976935495844802,
+            "n_ref": 196,
+            "n_ref_requested": 196,
+            "n_set": 203,
+            "n_set_requested": 203,
+            "perm_diff_mean_int": -0.08532018381773031,
+            "perm_p_one_sided": 0.7712228777122287,
+            "regression_beta": -0.10317055022491677,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps"
+            ],
+            "regression_p_one_sided": 0.834096700387984,
+            "regression_se": 0.1063086338550453,
+            "regression_z": -0.9704813850358815,
+            "statistic": "minp_adj",
+            "status": "assessed"
+          }
+        },
+        "top200_candidates_vs_background": {
+          "mean_chi2": {
+            "auc": 0.5111222298986607,
+            "mannwhitney_p_one_sided": 0.30277030955869355,
+            "mannwhitney_u": 1319828.0,
+            "mean_ref": 1.2519229564698502,
+            "mean_set": 1.2866187260143032,
+            "median_ref": 1.031060456924584,
+            "median_set": 1.0083120859789518,
+            "n_ref": 14188,
+            "n_ref_requested": 14237,
+            "n_set": 182,
+            "n_set_requested": 183,
+            "perm_diff_mean_int": 0.05160550160706542,
+            "perm_p_one_sided": 0.2642735726427357,
+            "regression_beta": 0.04980256554655338,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps"
+            ],
+            "regression_p_one_sided": 0.24892009664392112,
+            "regression_se": 0.07346681761931342,
+            "regression_z": 0.677891967563067,
+            "statistic": "mean_chi2",
+            "status": "assessed"
+          },
+          "minp_adj": {
+            "auc": 0.5180631674499732,
+            "mannwhitney_p_one_sided": 0.20080473571827268,
+            "mannwhitney_u": 1337751.0,
+            "mean_ref": -0.008697057637662282,
+            "mean_set": 0.0620066634116868,
+            "median_ref": -0.156672741914328,
+            "median_set": -0.08081235437998524,
+            "n_ref": 14188,
+            "n_ref_requested": 14237,
+            "n_set": 182,
+            "n_set_requested": 183,
+            "perm_diff_mean_int": 0.06652125594780185,
+            "perm_p_one_sided": 0.18298170182981702,
+            "regression_beta": 0.06380378605776292,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps"
+            ],
+            "regression_p_one_sided": 0.20406102662055098,
+            "regression_se": 0.07713196365539438,
+            "regression_z": 0.8272029264394422,
+            "statistic": "minp_adj",
+            "status": "assessed"
+          }
+        },
+        "top200_candidates_vs_background_degree_adjusted": {
+          "mean_chi2": {
+            "auc": 0.5111222298986607,
+            "mannwhitney_p_one_sided": 0.30277030955869355,
+            "mannwhitney_u": 1319828.0,
+            "mean_ref": 1.2519229564698502,
+            "mean_set": 1.2866187260143032,
+            "median_ref": 1.031060456924584,
+            "median_set": 1.0083120859789518,
+            "n_ref": 14188,
+            "n_ref_requested": 14237,
+            "n_set": 182,
+            "n_set_requested": 183,
+            "perm_diff_mean_int": 0.05160550160706542,
+            "perm_p_one_sided": 0.26507349265073493,
+            "regression_beta": 0.049089648454389956,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps",
+              "log10_degree"
+            ],
+            "regression_p_one_sided": 0.2519380857591339,
+            "regression_se": 0.07344315382088758,
+            "regression_z": 0.6684033282953683,
+            "statistic": "mean_chi2",
+            "status": "assessed"
+          },
+          "minp_adj": {
+            "auc": 0.5180631674499732,
+            "mannwhitney_p_one_sided": 0.20080473571827268,
+            "mannwhitney_u": 1337751.0,
+            "mean_ref": -0.008697057637662282,
+            "mean_set": 0.0620066634116868,
+            "median_ref": -0.156672741914328,
+            "median_set": -0.08081235437998524,
+            "n_ref": 14188,
+            "n_ref_requested": 14237,
+            "n_set": 182,
+            "n_set_requested": 183,
+            "perm_diff_mean_int": 0.06652125594780185,
+            "perm_p_one_sided": 0.17698230176982302,
+            "regression_beta": 0.06364863985442673,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps",
+              "log10_degree"
+            ],
+            "regression_p_one_sided": 0.2046657830384629,
+            "regression_se": 0.07714327414836741,
+            "regression_z": 0.8250705010525371,
+            "statistic": "minp_adj",
+            "status": "assessed"
+          }
+        }
+      },
+      "comparisons_excluding_genome_wide_significant_loci": {
+        "exploratory_scoliosis_list_vs_all_other_genes": {
+          "mean_chi2": {
+            "auc": 0.5084725906338264,
+            "mannwhitney_p_one_sided": 0.2090666285458918,
+            "mannwhitney_u": 6673147.5,
+            "mean_ref": 1.2437921192836383,
+            "mean_set": 1.2766575521974768,
+            "median_ref": 1.0266719623523213,
+            "median_set": 1.048565701251127,
+            "n_ref": 16446,
+            "n_ref_requested": 16517,
+            "n_set": 798,
+            "n_set_requested": 798,
+            "perm_diff_mean_int": 0.039626324795109004,
+            "perm_p_one_sided": 0.11028897110288971,
+            "regression_beta": 0.02967703964910048,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps"
+            ],
+            "regression_p_one_sided": 0.20172303863721758,
+            "regression_se": 0.03552083791168194,
+            "regression_z": 0.8354825334607443,
+            "statistic": "mean_chi2",
+            "status": "assessed"
+          }
+        },
+        "intersection_vs_all_other_genes": {
+          "mean_chi2": {
+            "auc": 0.5069419084241995,
+            "mannwhitney_p_one_sided": 0.3673342269088486,
+            "mannwhitney_u": 1736602.0,
+            "mean_ref": 1.2452210398265147,
+            "mean_set": 1.2531131275075291,
+            "median_ref": 1.0272902313368832,
+            "median_set": 1.0569294637641704,
+            "n_ref": 17043,
+            "n_ref_requested": 17114,
+            "n_set": 201,
+            "n_set_requested": 201,
+            "perm_diff_mean_int": 0.015360981345739417,
+            "perm_p_one_sided": 0.35296470352964704,
+            "regression_beta": 0.01003283255496322,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps"
+            ],
+            "regression_p_one_sided": 0.44309445854401164,
+            "regression_se": 0.07009681577589312,
+            "regression_z": 0.14312822121677024,
+            "statistic": "mean_chi2",
+            "status": "assessed"
+          }
+        },
+        "intersection_vs_amc_only": {
+          "mean_chi2": {
+            "auc": 0.5044928419128846,
+            "mannwhitney_p_one_sided": 0.4386443125913845,
+            "mannwhitney_u": 19875.0,
+            "mean_ref": 1.2798779505763151,
+            "mean_set": 1.2531131275075291,
+            "median_ref": 0.9710830828300789,
+            "median_set": 1.0569294637641704,
+            "n_ref": 196,
+            "n_ref_requested": 196,
+            "n_set": 201,
+            "n_set_requested": 201,
+            "perm_diff_mean_int": -0.015339991977821144,
+            "perm_p_one_sided": 0.5048495150484952,
+            "regression_beta": -0.028788028856496683,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps"
+            ],
+            "regression_p_one_sided": 0.6128106325002679,
+            "regression_se": 0.10042846759372859,
+            "regression_z": -0.2866520773069567,
+            "statistic": "mean_chi2",
+            "status": "assessed"
+          }
+        },
+        "top200_candidates_vs_background": {
+          "mean_chi2": {
+            "auc": 0.509494441573688,
+            "mannwhitney_p_one_sided": 0.3300918926386299,
+            "mannwhitney_u": 1305445.0,
+            "mean_ref": 1.2457431743141227,
+            "mean_set": 1.2732377523930385,
+            "median_ref": 1.0299257602780272,
+            "median_set": 1.0003752217353614,
+            "n_ref": 14156,
+            "n_ref_requested": 14205,
+            "n_set": 181,
+            "n_set_requested": 182,
+            "perm_diff_mean_int": 0.04501882475220281,
+            "perm_p_one_sided": 0.2900709929007099,
+            "regression_beta": 0.0429840447470006,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps"
+            ],
+            "regression_p_one_sided": 0.27809613945782496,
+            "regression_se": 0.07303918408544341,
+            "regression_z": 0.5885066390763153,
+            "statistic": "mean_chi2",
+            "status": "assessed"
+          }
+        },
+        "top200_candidates_vs_background_degree_adjusted": {
+          "mean_chi2": {
+            "auc": 0.509494441573688,
+            "mannwhitney_p_one_sided": 0.3300918926386299,
+            "mannwhitney_u": 1305445.0,
+            "mean_ref": 1.2457431743141227,
+            "mean_set": 1.2732377523930385,
+            "median_ref": 1.0299257602780272,
+            "median_set": 1.0003752217353614,
+            "n_ref": 14156,
+            "n_ref_requested": 14205,
+            "n_set": 181,
+            "n_set_requested": 182,
+            "perm_diff_mean_int": 0.04501882475220281,
+            "perm_p_one_sided": 0.28787121287871215,
+            "regression_beta": 0.0423168381668761,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps",
+              "log10_degree"
+            ],
+            "regression_p_one_sided": 0.28111983560523657,
+            "regression_se": 0.07302074231135339,
+            "regression_z": 0.5795180496309006,
+            "statistic": "mean_chi2",
+            "status": "assessed"
+          }
+        }
+      },
+      "genes_at_genome_wide_significant_loci_in_lists": [
+        "ADGRG6",
+        "ARF1",
+        "BNC2",
+        "CDH13",
+        "DSE",
+        "LBX1",
+        "PIGO",
+        "SF3B4",
+        "SIGMAR1",
+        "TBX1"
+      ],
+      "n_genes_at_genome_wide_significant_loci": 45,
+      "n_genes_scored": 17289
+    },
+    "GCST90179478": {
+      "calibration": {
+        "random_sets_of_200_from_network_background": {
+          "fraction_p_below_0.01": 0.0105,
+          "fraction_p_below_0.05": 0.0495,
+          "ks_p_uniform": 0.8545733532448146,
+          "n_draws": 2000,
+          "set_size": 200,
+          "statistic": "mean_chi2"
+        },
+        "random_sets_of_229_from_all_genes": {
+          "fraction_p_below_0.01": 0.0085,
+          "fraction_p_below_0.05": 0.044,
+          "ks_p_uniform": 0.1383639428493476,
+          "n_draws": 2000,
+          "set_size": 229,
+          "statistic": "mean_chi2"
+        }
+      },
+      "comparisons": {
+        "exploratory_scoliosis_list_vs_all_other_genes": {
+          "mean_chi2": {
+            "auc": 0.4997788971003257,
+            "mannwhitney_p_one_sided": 0.5083186533929817,
+            "mannwhitney_u": 6219464.5,
+            "mean_ref": 1.054508426885508,
+            "mean_set": 1.0996934046943738,
+            "median_ref": 0.8535489051445855,
+            "median_set": 0.8379069823745968,
+            "n_ref": 16016,
+            "n_ref_requested": 16552,
+            "n_set": 777,
+            "n_set_requested": 808,
+            "perm_diff_mean_int": 0.018453896940847755,
+            "perm_p_one_sided": 0.4470552944705529,
+            "regression_beta": 0.0002183349647802663,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps"
+            ],
+            "regression_p_one_sided": 0.4976035138575446,
+            "regression_se": 0.0363459330468823,
+            "regression_z": 0.006007136052846351,
+            "statistic": "mean_chi2",
+            "status": "assessed"
+          },
+          "minp_adj": {
+            "auc": 0.5017207695779125,
+            "mannwhitney_p_one_sided": 0.4355502333557541,
+            "mannwhitney_u": 6243630.0,
+            "mean_ref": -0.001137157442947261,
+            "mean_set": 0.023439785851054044,
+            "median_ref": -0.12106754095900985,
+            "median_set": -0.1311395522709926,
+            "n_ref": 16016,
+            "n_ref_requested": 16552,
+            "n_set": 777,
+            "n_set_requested": 808,
+            "perm_diff_mean_int": 0.0034321226978343074,
+            "perm_p_one_sided": 0.4303569643035696,
+            "regression_beta": 0.02129267255885596,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps"
+            ],
+            "regression_p_one_sided": 0.2932221199683036,
+            "regression_se": 0.03914123152470492,
+            "regression_z": 0.5439959789056863,
+            "statistic": "minp_adj",
+            "status": "assessed"
+          }
+        },
+        "intersection_vs_all_other_genes": {
+          "mean_chi2": {
+            "auc": 0.48472123681068496,
+            "mannwhitney_p_one_sided": 0.7693260737672625,
+            "mannwhitney_u": 1576804.0,
+            "mean_ref": 1.0569039824257096,
+            "mean_set": 1.0307823679914432,
+            "median_ref": 0.8535924027538775,
+            "median_set": 0.7987806334259777,
+            "n_ref": 16597,
+            "n_ref_requested": 17157,
+            "n_set": 196,
+            "n_set_requested": 203,
+            "perm_diff_mean_int": -0.04039870088205139,
+            "perm_p_one_sided": 0.7843215678432157,
+            "regression_beta": -0.06173341709005839,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps"
+            ],
+            "regression_p_one_sided": 0.8144894674686445,
+            "regression_se": 0.0690096273605095,
+            "regression_z": -0.894562388629635,
+            "statistic": "mean_chi2",
+            "status": "assessed"
+          },
+          "minp_adj": {
+            "auc": 0.4987190333143561,
+            "mannwhitney_p_one_sided": 0.5246252315456182,
+            "mannwhitney_u": 1622339.0,
+            "mean_ref": 5.5851233120611856e-05,
+            "mean_set": -0.0047294026330467346,
+            "median_ref": -0.12080571868174794,
+            "median_set": -0.14308592793634556,
+            "n_ref": 16597,
+            "n_ref_requested": 17157,
+            "n_set": 196,
+            "n_set_requested": 203,
+            "perm_diff_mean_int": 0.0036887988233180007,
+            "perm_p_one_sided": 0.46635336466353366,
+            "regression_beta": 0.01214043298677662,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps"
+            ],
+            "regression_p_one_sided": 0.4335225523572306,
+            "regression_se": 0.07251786717394423,
+            "regression_z": 0.16741299020358796,
+            "statistic": "minp_adj",
+            "status": "assessed"
+          }
+        },
+        "intersection_vs_amc_only": {
+          "mean_chi2": {
+            "auc": 0.5246777658431794,
+            "mannwhitney_p_one_sided": 0.20097988880918888,
+            "mannwhitney_u": 19539.0,
+            "mean_ref": 0.9795393804332566,
+            "mean_set": 1.0307823679914432,
+            "median_ref": 0.7879696052580673,
+            "median_set": 0.7987806334259777,
+            "n_ref": 190,
+            "n_ref_requested": 196,
+            "n_set": 196,
+            "n_set_requested": 203,
+            "perm_diff_mean_int": 0.1081440815391255,
+            "perm_p_one_sided": 0.20127987201279873,
+            "regression_beta": 0.08701069043818122,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps"
+            ],
+            "regression_p_one_sided": 0.19310599691654878,
+            "regression_se": 0.10041540879355236,
+            "regression_z": 0.8665073566256113,
+            "statistic": "mean_chi2",
+            "status": "assessed"
+          },
+          "minp_adj": {
+            "auc": 0.5178302900107411,
+            "mannwhitney_p_one_sided": 0.272443283901713,
+            "mannwhitney_u": 19284.0,
+            "mean_ref": -0.034245973084138445,
+            "mean_set": -0.0047294026330467346,
+            "median_ref": -0.18135390049083644,
+            "median_set": -0.14308592793634556,
+            "n_ref": 190,
+            "n_ref_requested": 196,
+            "n_set": 196,
+            "n_set_requested": 203,
+            "perm_diff_mean_int": 0.056170236795186845,
+            "perm_p_one_sided": 0.31526847315268475,
+            "regression_beta": 0.04792865696752185,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps"
+            ],
+            "regression_p_one_sided": 0.3237529972128176,
+            "regression_se": 0.1048240370327873,
+            "regression_z": 0.4572296424009173,
+            "statistic": "minp_adj",
+            "status": "assessed"
+          }
+        },
+        "top200_candidates_vs_background": {
+          "mean_chi2": {
+            "auc": 0.51339923768403,
+            "mannwhitney_p_one_sided": 0.2686215533896057,
+            "mannwhitney_u": 1268015.0,
+            "mean_ref": 1.0579151105554228,
+            "mean_set": 1.0929703935097272,
+            "median_ref": 0.8559489552169981,
+            "median_set": 0.865164410443198,
+            "n_ref": 13798,
+            "n_ref_requested": 14237,
+            "n_set": 179,
+            "n_set_requested": 183,
+            "perm_diff_mean_int": 0.04546700815708565,
+            "perm_p_one_sided": 0.3457654234576542,
+            "regression_beta": 0.026305085567356112,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps"
+            ],
+            "regression_p_one_sided": 0.3586386337831945,
+            "regression_se": 0.0726459046114443,
+            "regression_z": 0.36210004828286124,
+            "statistic": "mean_chi2",
+            "status": "assessed"
+          },
+          "minp_adj": {
+            "auc": 0.515699789703147,
+            "mannwhitney_p_one_sided": 0.23486416692943618,
+            "mannwhitney_u": 1273697.0,
+            "mean_ref": -0.002653166666117878,
+            "mean_set": 0.07533442365841339,
+            "median_ref": -0.12145501484334031,
+            "median_set": -0.10174755460410512,
+            "n_ref": 13798,
+            "n_ref_requested": 14237,
+            "n_set": 179,
+            "n_set_requested": 183,
+            "perm_diff_mean_int": 0.09290834694455527,
+            "perm_p_one_sided": 0.10588941105889411,
+            "regression_beta": 0.09693439692903459,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps"
+            ],
+            "regression_p_one_sided": 0.11371774377483673,
+            "regression_se": 0.08031076568939839,
+            "regression_z": 1.2069913179999807,
+            "statistic": "minp_adj",
+            "status": "assessed"
+          }
+        },
+        "top200_candidates_vs_background_degree_adjusted": {
+          "mean_chi2": {
+            "auc": 0.51339923768403,
+            "mannwhitney_p_one_sided": 0.2686215533896057,
+            "mannwhitney_u": 1268015.0,
+            "mean_ref": 1.0579151105554228,
+            "mean_set": 1.0929703935097272,
+            "median_ref": 0.8559489552169981,
+            "median_set": 0.865164410443198,
+            "n_ref": 13798,
+            "n_ref_requested": 14237,
+            "n_set": 179,
+            "n_set_requested": 183,
+            "perm_diff_mean_int": 0.04546700815708565,
+            "perm_p_one_sided": 0.35126487351264873,
+            "regression_beta": 0.025854484069817014,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps",
+              "log10_degree"
+            ],
+            "regression_p_one_sided": 0.36097573460471466,
+            "regression_se": 0.07265517791745955,
+            "regression_z": 0.3558519132550909,
+            "statistic": "mean_chi2",
+            "status": "assessed"
+          },
+          "minp_adj": {
+            "auc": 0.515699789703147,
+            "mannwhitney_p_one_sided": 0.23486416692943618,
+            "mannwhitney_u": 1273697.0,
+            "mean_ref": -0.002653166666117878,
+            "mean_set": 0.07533442365841339,
+            "median_ref": -0.12145501484334031,
+            "median_set": -0.10174755460410512,
+            "n_ref": 13798,
+            "n_ref_requested": 14237,
+            "n_set": 179,
+            "n_set_requested": 183,
+            "perm_diff_mean_int": 0.09290834694455527,
+            "perm_p_one_sided": 0.10738926107389261,
+            "regression_beta": 0.09759081020941487,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps",
+              "log10_degree"
+            ],
+            "regression_p_one_sided": 0.11217469501528865,
+            "regression_se": 0.08031875967041538,
+            "regression_z": 1.2150437906396292,
+            "statistic": "minp_adj",
+            "status": "assessed"
+          }
+        }
+      },
+      "comparisons_excluding_genome_wide_significant_loci": {
+        "exploratory_scoliosis_list_vs_all_other_genes": {
+          "mean_chi2": {
+            "auc": 0.49925856992564854,
+            "mannwhitney_p_one_sided": 0.5278536679951584,
+            "mannwhitney_u": 6203443.5,
+            "mean_ref": 1.0499300828185518,
+            "mean_set": 1.071613102304077,
+            "median_ref": 0.853503906089584,
+            "median_set": 0.8366373924184551,
+            "n_ref": 16012,
+            "n_ref_requested": 16548,
+            "n_set": 776,
+            "n_set_requested": 807,
+            "perm_diff_mean_int": 0.014504560849066445,
+            "perm_p_one_sided": 0.49935006499350065,
+            "regression_beta": -0.003900373694219501,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps"
+            ],
+            "regression_p_one_sided": 0.5431020542319012,
+            "regression_se": 0.036030539645896975,
+            "regression_z": -0.10825188111396108,
+            "statistic": "mean_chi2",
+            "status": "assessed"
+          }
+        },
+        "intersection_vs_all_other_genes": {
+          "mean_chi2": {
+            "auc": 0.4848666925786708,
+            "mannwhitney_p_one_sided": 0.7671872895792144,
+            "mannwhitney_u": 1576802.0,
+            "mean_ref": 1.051170377853923,
+            "mean_set": 1.0307823679914432,
+            "median_ref": 0.8535489051445855,
+            "median_set": 0.7987806334259777,
+            "n_ref": 16592,
+            "n_ref_requested": 17152,
+            "n_set": 196,
+            "n_set_requested": 203,
+            "perm_diff_mean_int": -0.039372235231787296,
+            "perm_p_one_sided": 0.7893210678932107,
+            "regression_beta": -0.06087292710741042,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps"
+            ],
+            "regression_p_one_sided": 0.8111251578242761,
+            "regression_se": 0.06901299958581479,
+            "regression_z": -0.8820501568217952,
+            "statistic": "mean_chi2",
+            "status": "assessed"
+          }
+        },
+        "intersection_vs_amc_only": {
+          "mean_chi2": {
+            "auc": 0.5246777658431794,
+            "mannwhitney_p_one_sided": 0.20097988880918888,
+            "mannwhitney_u": 19539.0,
+            "mean_ref": 0.9795393804332566,
+            "mean_set": 1.0307823679914432,
+            "median_ref": 0.7879696052580673,
+            "median_set": 0.7987806334259777,
+            "n_ref": 190,
+            "n_ref_requested": 196,
+            "n_set": 196,
+            "n_set_requested": 203,
+            "perm_diff_mean_int": 0.1081440815391255,
+            "perm_p_one_sided": 0.2004799520047995,
+            "regression_beta": 0.08701069043818122,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps"
+            ],
+            "regression_p_one_sided": 0.19310599691654878,
+            "regression_se": 0.10041540879355236,
+            "regression_z": 0.8665073566256113,
+            "statistic": "mean_chi2",
+            "status": "assessed"
+          }
+        },
+        "top200_candidates_vs_background": {
+          "mean_chi2": {
+            "auc": 0.5135468987811882,
+            "mannwhitney_p_one_sided": 0.2663842324371273,
+            "mannwhitney_u": 1268012.0,
+            "mean_ref": 1.0526015815960614,
+            "mean_set": 1.0929703935097272,
+            "median_ref": 0.8558305947376973,
+            "median_set": 0.865164410443198,
+            "n_ref": 13794,
+            "n_ref_requested": 14233,
+            "n_set": 179,
+            "n_set_requested": 183,
+            "perm_diff_mean_int": 0.04643105898956897,
+            "perm_p_one_sided": 0.35166483351664835,
+            "regression_beta": 0.02711409348748278,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps"
+            ],
+            "regression_p_one_sided": 0.354457593862847,
+            "regression_se": 0.07263090973578602,
+            "regression_z": 0.37331342242741283,
+            "statistic": "mean_chi2",
+            "status": "assessed"
+          }
+        },
+        "top200_candidates_vs_background_degree_adjusted": {
+          "mean_chi2": {
+            "auc": 0.5135468987811882,
+            "mannwhitney_p_one_sided": 0.2663842324371273,
+            "mannwhitney_u": 1268012.0,
+            "mean_ref": 1.0526015815960614,
+            "mean_set": 1.0929703935097272,
+            "median_ref": 0.8558305947376973,
+            "median_set": 0.865164410443198,
+            "n_ref": 13794,
+            "n_ref_requested": 14233,
+            "n_set": 179,
+            "n_set_requested": 183,
+            "perm_diff_mean_int": 0.04643105898956897,
+            "perm_p_one_sided": 0.3488651134886511,
+            "regression_beta": 0.026704271853655814,
+            "regression_covariates": [
+              "log10_length",
+              "log10_n_snps",
+              "log10_degree"
+            ],
+            "regression_p_one_sided": 0.3565777123481485,
+            "regression_se": 0.07264065447000505,
+            "regression_z": 0.36762157566576725,
+            "statistic": "mean_chi2",
+            "status": "assessed"
+          }
+        }
+      },
+      "genes_at_genome_wide_significant_loci_in_lists": [
+        "LBX1"
+      ],
+      "n_genes_at_genome_wide_significant_loci": 5,
+      "n_genes_scored": 16793
+    }
+  }
+}

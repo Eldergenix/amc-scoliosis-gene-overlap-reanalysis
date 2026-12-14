@@ -1,0 +1,46 @@
+EUR/chr1 661226 22384
+EUR/chr10 436648 12339
+EUR/chr11 424230 17644
+EUR/chr12 410205 12460
+EUR/chr13 313005 5691
+EUR/chr14 281157 7415
+EUR/chr15 244691 8783
+EUR/chr16 266568 7132
+EUR/chr17 229019 14487
+EUR/chr18 243711 3443
+EUR/chr19 201344 6063
+EUR/chr2 714082 28064
+EUR/chr20 188605 9972
+EUR/chr21 120528 2193
+EUR/chr22 121435 4246
+EUR/chr3 602454 12719
+EUR/chr4 624694 15111
+EUR/chr5 537015 17102
+EUR/chr6 580057 42907
+EUR/chr7 506637 13653
+EUR/chr8 470749 20662
+EUR/chr9 372149 9535
+{
+ "population": "EUR",
+ "archive_sha256": "579e9c9aa8c567211bf73fa93671186afc08d1b8de71ae7307a589c81126bf5a",
+ "archive_bytes": 233872899,
+ "source": "project artifact: LD reference panel, 1000 Genomes Phase 3 v5b, GRCh37, biallelic SNPs, MAF >= 0.01 (see LD_PANEL_STATUS.md)",
+ "chromosomes": 22,
+ "variants_total": 8550209,
+ "all_variant_counts_match_manifest": true,
+ "all_sample_counts_match_manifest": true,
+ "all_ids_are_chr_pos_a2_a1": true,
+ "all_positions_sorted": true,
+ "ld_decay_chr22": {
+  "mean_r2_0_10000": 0.19383706103828668,
+  "pairs_0_10000": 11735,
+  "mean_r2_100000_200000": 0.014480848899710633,
+  "pairs_100000_200000": 107775,
+  "mean_r2_1000000_2000000": 0.0021117712333950218,
+  "pairs_1000000_2000000": 848197
+ },
+ "unlinked_expectation_1_over_n": 0.0019880715705765406,
+ "positions_wanted": 311520,
+ "subset_variants": 294005,
+ "subset_positions_found": 294005
+}

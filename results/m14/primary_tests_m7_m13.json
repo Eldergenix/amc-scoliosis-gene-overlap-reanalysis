@@ -1,0 +1,12 @@
+{
+ "family": "m7_m13",
+ "family_size": 7,
+ "alpha": 0.05,
+ "n_assessable": 5,
+ "outcomes": {
+  "not supported": 4,
+  "not assessable": 2,
+  "supported": 1
+ },
+ "rule": "Benjamini-Hochberg with fixed family size; not-assessable tests count towards the family size"
+}

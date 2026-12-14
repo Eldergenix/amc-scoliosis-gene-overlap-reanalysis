@@ -1,0 +1,53 @@
+{
+  "build_verification": {
+    "position_overlap_with": {
+      "GCST006902": {
+        "fraction_positions_shared": 0.40654907074064595,
+        "fraction_shared_after_1kb_shift": 0.0017561752528619246
+      },
+      "GCST008789": {
+        "fraction_positions_shared": 0.6856758613085598,
+        "fraction_shared_after_1kb_shift": 0.004294909987325293
+      }
+    },
+    "rsid_check": {
+      "found_in_ensembl_GRCh37": 59,
+      "found_in_ensembl_GRCh38": 59,
+      "fraction_matching_GRCh37": 0.847457627118644,
+      "fraction_matching_GRCh38": 0.0,
+      "n_sentinel_rsids": 60
+    },
+    "top_association": {
+      "chr": 21,
+      "genes_within_250kb_in_grch37_model": [
+        "DYRK1A",
+        "HLCS",
+        "PIGP",
+        "RIPPLY3",
+        "TTC3",
+        "VPS26C"
+      ],
+      "p": 2.387e-204,
+      "pos": 38524887
+    }
+  },
+  "duplicated_chr_pos": 0,
+  "invalid_p_or_position": 0,
+  "lambda_gc": 1.0426382528348657,
+  "mean_chi2": 1.052518159096288,
+  "min_p": 2.387e-204,
+  "n_p_below_5e-8": 62,
+  "non_autosomal_or_unparsed_chr": 201848,
+  "p_below_floor": 0,
+  "rows": 8110512,
+  "snps_used": 7908664,
+  "source": {
+    "bytes": 122437859,
+    "last_modified": "Wed, 17 Jun 2026 04:58:51 GMT",
+    "md5": "ff19b75efae12c582e87c5054643b073",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T07:52:03.954693+00:00",
+    "sha256": "4fbcde429a98ed02443510af800c4ec1b6f1a49f169118cdd6d279f9adb6ac16",
+    "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90179001-GCST90180000/GCST90179478/GCST90179478_buildGRCh37.tsv.gz"
+  }
+}

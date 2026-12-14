@@ -1,0 +1,57 @@
+{
+  "aim2": "amc_sc.m26.run_partition_contrast (Firth, M0 covariates from data/processed/gene_covariates.parquet)",
+  "aim3": {
+    "genes": [
+      "MYH3",
+      "PIEZO2",
+      "RYR1",
+      "FBN2",
+      "TNNI2"
+    ],
+    "min_carriers_per_group": 5,
+    "tests": "class Fisher, position KS with carrier-label permutation (1000), domain Fisher"
+  },
+  "calibration": {
+    "K1_sample_label_permutation": 1000,
+    "K2": "negative-control phenotypes, empirical and centre-shifted p as in M26",
+    "K3": "synonymous mask"
+  },
+  "entry_point": "run_cohort(manifest, out_dir, counts=None, vcf=None, ...)",
+  "gene_set_test": "amc_sc.m26.matched_test (van Elteren, 10 x 5 nested cells of log10 CDS length x LOEUF, bootstrap 2,000, gene-label permutation 10,000, seed 42)",
+  "genotype_filters": {
+    "min_allele_balance_het": 0.2,
+    "min_dp": 10,
+    "min_dp_haploid": 5,
+    "min_gq": 20
+  },
+  "guards": [
+    "refuses input paths naming GCST006902",
+    "refuses output directories inside the repository's results/ or data/"
+  ],
+  "input_modes": {
+    "C": "long table sample_id, ensembl_gene_id, mask, n_alleles + sample manifest",
+    "G": "gene-level results ensembl_gene_id, mask, p_burden, beta_burden (frame_from_gene_results)",
+    "V": "biallelic VEP-annotated VCF (CSQ with Allele, Consequence, Gene, LoF; Protein_position and CANONICAL used if present) + sample manifest"
+  },
+  "manifest": "sample_id, scoliosis (1/0); optional stratum column, covariates, further 0/1 phenotypes used as negative controls",
+  "masks": {
+    "missense|LC": "missense, in-frame insertions/deletions, LOFTEE low-confidence LoF",
+    "pLoF": "LOFTEE high-confidence LoF",
+    "synonymous": "synonymous (negative-control mask)"
+  },
+  "max_maf_group": 0.01,
+  "minimums": {
+    "amc_genes": 200,
+    "cases": 1000,
+    "universe_genes": 5000
+  },
+  "module": "amc_sc.m30_pipeline",
+  "per_gene_statistic": "two-sided Fisher exact test of carriers (cases vs controls); signed z = sign(case - control carrier fraction) x Phi^-1(1 - p/2); secondary: Firth logistic with covariates",
+  "reference": "data/processed/m30_gene_reference.parquet (or reference_from_gnomad(gnomAD v2.1.1 file))",
+  "runs_only_in": "the Approved User's NIST SP 800-171 compliant environment (or an NIH-supported platform named in the data access request); tested here on SYNTHETIC data only",
+  "seed": 42,
+  "sources": {
+    "masks_and_filters": "Karczewski et al. 2022 Cell Genomics 2:100168, PMC9903662 (Europe PMC full text), Methods",
+    "statistic_and_matching": "CHANGELOG_m26.md section 1; amc_sc.m26 / amc_sc.burden (this repository)"
+  }
+}

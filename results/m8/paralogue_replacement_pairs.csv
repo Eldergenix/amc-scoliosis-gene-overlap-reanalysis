@@ -1,0 +1,124 @@
+hgnc_id,gene,partition,ensembl_gene_id,paralogue_hgnc_id,paralogue,paralogue_ensembl_id,paralogue_is_amc_gene,paralogue_type,taxonomy_level,context,gene_fetal_max_tpm,gene_adult_max_tpm,paralogue_fetal_max_tpm,paralogue_adult_max_tpm
+HGNC:59,ABCC8,amc_only,ENSG00000006071,HGNC:54,ABCC3,ENSG00000108846,False,other_paralog,Opisthokonta,Evo-Devo kidney,6,0.3,4,8
+HGNC:19048,ASPM,amc_only,ENSG00000066279,HGNC:32394,SMTNL1,ENSG00000214872,False,other_paralog,Bilateria,skeletal muscle (Cao 2020 fetal cells vs GTEx v8 adult tissue),13.1565998,0.0401708,92.66213083,220.426
+HGNC:1392,CACNA1E,amc_only,ENSG00000198216,HGNC:1389,CACNA1B,ENSG00000148408,False,other_paralog,Opisthokonta,Evo-Devo testis,9,0.9,2,10
+HGNC:1392,CACNA1E,amc_only,ENSG00000198216,HGNC:17116,CATSPER1,ENSG00000175294,False,other_paralog,Opisthokonta,Evo-Devo testis,9,0.9,0.4,85
+HGNC:1392,CACNA1E,amc_only,ENSG00000198216,HGNC:18810,CATSPER2,ENSG00000166762,False,other_paralog,Opisthokonta,Evo-Devo testis,9,0.9,4,28
+HGNC:1392,CACNA1E,amc_only,ENSG00000198216,HGNC:20819,CATSPER3,ENSG00000152705,False,other_paralog,Opisthokonta,Evo-Devo testis,9,0.9,3,87
+HGNC:1392,CACNA1E,amc_only,ENSG00000198216,HGNC:23220,CATSPER4,ENSG00000188782,False,other_paralog,Opisthokonta,Evo-Devo testis,9,0.9,3,65
+HGNC:1392,CACNA1E,amc_only,ENSG00000198216,HGNC:10590,SCN3A,ENSG00000153253,False,other_paralog,Opisthokonta,Evo-Devo testis,9,0.9,2,5
+HGNC:17104,CDON,amc_sc_intersection,ENSG00000064309,HGNC:2173,CNTN3,ENSG00000113805,False,other_paralog,Bilateria,Evo-Devo liver,8,0.8,0.9,3
+HGNC:17104,CDON,amc_sc_intersection,ENSG00000064309,HGNC:26384,IGSF10,ENSG00000152580,False,other_paralog,Bilateria,Evo-Devo liver,8,0.8,1,2
+HGNC:17104,CDON,amc_sc_intersection,ENSG00000064309,HGNC:28246,IGSF21,ENSG00000117154,False,other_paralog,Bilateria,Evo-Devo liver,8,0.8,2,5
+HGNC:17104,CDON,amc_sc_intersection,ENSG00000064309,HGNC:7657,NCAM2,ENSG00000154654,False,other_paralog,Bilateria,Evo-Devo liver,8,0.8,2,4
+HGNC:17104,CDON,amc_sc_intersection,ENSG00000064309,HGNC:29866,NFASC,ENSG00000163531,False,other_paralog,Bilateria,Evo-Devo liver,8,0.8,0.4,2
+HGNC:17104,CDON,amc_sc_intersection,ENSG00000064309,HGNC:7994,NRCAM,ENSG00000091129,False,other_paralog,Bilateria,Evo-Devo liver,8,0.8,2,10
+HGNC:17104,CDON,amc_sc_intersection,ENSG00000064309,HGNC:17985,ROBO4,ENSG00000154133,False,other_paralog,Bilateria,Evo-Devo liver,8,0.8,5,19
+HGNC:17104,CDON,amc_sc_intersection,ENSG00000064309,HGNC:21293,HMCN2,ENSG00000148357,False,other_paralog,Bilateria,skeletal muscle (Cao 2020 fetal cells vs GTEx v8 adult tissue),22.71421735,0.400725,0.8590148282,3.57703
+HGNC:2171,CNTN1,amc_only,ENSG00000018236,HGNC:21293,HMCN2,ENSG00000148357,False,other_paralog,Bilateria,skeletal muscle (Cao 2020 fetal cells vs GTEx v8 adult tissue),10.24326917,0.124798,0.8590148282,3.57703
+HGNC:2187,COL11A2,amc_only,ENSG00000204248,HGNC:2204,COL4A3,ENSG00000169031,False,other_paralog,Bilateria,skeletal muscle (Cao 2020 fetal cells vs GTEx v8 adult tissue),28.09982828,0.76431,2.169889952,11.9175
+HGNC:2187,COL11A2,amc_only,ENSG00000204248,HGNC:2206,COL4A4,ENSG00000081052,False,other_paralog,Bilateria,skeletal muscle (Cao 2020 fetal cells vs GTEx v8 adult tissue),28.09982828,0.76431,0.5919953022,3.87645
+HGNC:2190,COL13A1,amc_sc_intersection,ENSG00000197467,HGNC:22442,COL28A1,ENSG00000215018,False,other_paralog,Bilateria,Evo-Devo heart,18,0.6,2,4
+HGNC:2190,COL13A1,amc_sc_intersection,ENSG00000197467,HGNC:2204,COL4A3,ENSG00000169031,False,other_paralog,Bilateria,Evo-Devo heart,18,0.6,0.2,3
+HGNC:2190,COL13A1,amc_sc_intersection,ENSG00000197467,HGNC:2206,COL4A4,ENSG00000081052,False,other_paralog,Bilateria,Evo-Devo heart,18,0.6,2,8
+HGNC:2190,COL13A1,amc_sc_intersection,ENSG00000197467,HGNC:2204,COL4A3,ENSG00000169031,False,other_paralog,Bilateria,skeletal muscle (Cao 2020 fetal cells vs GTEx v8 adult tissue),29.78667797,0.551298,2.169889952,11.9175
+HGNC:2190,COL13A1,amc_sc_intersection,ENSG00000197467,HGNC:2206,COL4A4,ENSG00000081052,False,other_paralog,Bilateria,skeletal muscle (Cao 2020 fetal cells vs GTEx v8 adult tissue),29.78667797,0.551298,0.5919953022,3.87645
+HGNC:2200,COL2A1,amc_sc_intersection,ENSG00000139219,HGNC:2193,COL16A1,ENSG00000084636,False,other_paralog,Bilateria,Evo-Devo forebrain,806,0.4,19,69
+HGNC:2200,COL2A1,amc_sc_intersection,ENSG00000139219,HGNC:2204,COL4A3,ENSG00000169031,False,other_paralog,Bilateria,Evo-Devo forebrain,806,0.4,1,2
+HGNC:2200,COL2A1,amc_sc_intersection,ENSG00000139219,HGNC:14864,COL5A3,ENSG00000080573,False,other_paralog,Bilateria,Evo-Devo forebrain,806,0.4,6,64
+HGNC:2200,COL2A1,amc_sc_intersection,ENSG00000139219,HGNC:22442,COL28A1,ENSG00000215018,False,other_paralog,Bilateria,Evo-Devo heart,705,0.3,2,4
+HGNC:2200,COL2A1,amc_sc_intersection,ENSG00000139219,HGNC:2204,COL4A3,ENSG00000169031,False,other_paralog,Bilateria,Evo-Devo heart,705,0.3,0.2,3
+HGNC:2200,COL2A1,amc_sc_intersection,ENSG00000139219,HGNC:2206,COL4A4,ENSG00000081052,False,other_paralog,Bilateria,Evo-Devo heart,705,0.3,2,8
+HGNC:2200,COL2A1,amc_sc_intersection,ENSG00000139219,HGNC:22442,COL28A1,ENSG00000215018,False,other_paralog,Bilateria,Evo-Devo liver,508,0.2,0.3,2
+HGNC:2200,COL2A1,amc_sc_intersection,ENSG00000139219,HGNC:2202,COL4A1,ENSG00000187498,False,other_paralog,Bilateria,Evo-Devo liver,508,0.2,48,146
+HGNC:2200,COL2A1,amc_sc_intersection,ENSG00000139219,HGNC:2206,COL4A4,ENSG00000081052,False,other_paralog,Bilateria,Evo-Devo liver,508,0.2,0.4,1
+HGNC:2200,COL2A1,amc_sc_intersection,ENSG00000139219,HGNC:14864,COL5A3,ENSG00000080573,False,other_paralog,Bilateria,Evo-Devo liver,508,0.2,0.4,7
+HGNC:2200,COL2A1,amc_sc_intersection,ENSG00000139219,HGNC:2204,COL4A3,ENSG00000169031,False,other_paralog,Bilateria,skeletal muscle (Cao 2020 fetal cells vs GTEx v8 adult tissue),10.47540231,0.0165019,2.169889952,11.9175
+HGNC:2200,COL2A1,amc_sc_intersection,ENSG00000139219,HGNC:2206,COL4A4,ENSG00000081052,False,other_paralog,Bilateria,skeletal muscle (Cao 2020 fetal cells vs GTEx v8 adult tissue),10.47540231,0.0165019,0.5919953022,3.87645
+HGNC:2714,DCX,amc_sc_intersection,ENSG00000077279,HGNC:6888,MAPKAPK3,ENSG00000114738,False,other_paralog,Opisthokonta,skeletal muscle (Cao 2020 fetal cells vs GTEx v8 adult tissue),132.9936097,0.00272747,31.1035882,98.4651
+HGNC:2714,DCX,amc_sc_intersection,ENSG00000077279,HGNC:7111,MKNK2,ENSG00000099875,False,other_paralog,Opisthokonta,skeletal muscle (Cao 2020 fetal cells vs GTEx v8 adult tissue),132.9936097,0.00272747,107.807092,761.867
+HGNC:3431,ERBB3,amc_only,ENSG00000065361,HGNC:3767,FLT4,ENSG00000037280,False,other_paralog,Bilateria,skeletal muscle (Cao 2020 fetal cells vs GTEx v8 adult tissue),501.1479407,0.55758,0.9394011726,2.1537
+HGNC:3687,FGF9,amc_only,ENSG00000102678,HGNC:3678,FGF21,ENSG00000105550,False,other_paralog,Bilateria,Evo-Devo liver,6,0.7,0,37
+HGNC:3687,FGF9,amc_only,ENSG00000102678,HGNC:3667,FGF11,ENSG00000161958,False,other_paralog,Bilateria,skeletal muscle (Cao 2020 fetal cells vs GTEx v8 adult tissue),31.25499483,0.386402,1.350921228,2.98876
+HGNC:3689,FGFR2,amc_sc_intersection,ENSG00000066468,HGNC:9967,RET,ENSG00000165731,True,other_paralog,Bilateria,Evo-Devo heart,51,0.5,2,6
+HGNC:4319,GLI3,amc_only,ENSG00000106571,HGNC:12872,ZIC1,ENSG00000152977,False,other_paralog,Bilateria,Evo-Devo liver,11,0.5,0.3,6
+HGNC:4319,GLI3,amc_only,ENSG00000106571,HGNC:12873,ZIC2,ENSG00000043355,True,other_paralog,Bilateria,Evo-Devo liver,11,0.5,0.2,4
+HGNC:4319,GLI3,amc_only,ENSG00000106571,HGNC:20393,ZIC4,ENSG00000174963,False,other_paralog,Bilateria,Evo-Devo liver,11,0.5,0.1,2
+HGNC:4319,GLI3,amc_only,ENSG00000106571,HGNC:13199,ZXDB,ENSG00000198455,False,other_paralog,Bilateria,Evo-Devo liver,11,0.5,5,11
+HGNC:19181,KIF14,amc_only,ENSG00000118193,HGNC:19167,KIF17,ENSG00000117245,False,other_paralog,Opisthokonta,Evo-Devo forebrain,49,0.8,9,30
+HGNC:19181,KIF14,amc_only,ENSG00000118193,HGNC:6390,KIF25,ENSG00000125337,False,other_paralog,Opisthokonta,Evo-Devo forebrain,49,0.8,2,14
+HGNC:19181,KIF14,amc_only,ENSG00000118193,HGNC:29443,KIF2B,ENSG00000141200,False,other_paralog,Opisthokonta,Evo-Devo forebrain,49,0.8,0,6
+HGNC:19181,KIF14,amc_only,ENSG00000118193,HGNC:6323,KIF5A,ENSG00000155980,False,other_paralog,Opisthokonta,Evo-Devo forebrain,49,0.8,381,1067
+HGNC:19181,KIF14,amc_only,ENSG00000118193,HGNC:21202,KIF6,ENSG00000164627,False,other_paralog,Opisthokonta,Evo-Devo forebrain,49,0.8,1,3
+HGNC:19181,KIF14,amc_only,ENSG00000118193,HGNC:19167,KIF17,ENSG00000117245,False,other_paralog,Opisthokonta,Evo-Devo heart,29,0.1,2,6
+HGNC:19181,KIF14,amc_only,ENSG00000118193,HGNC:26735,KIF19,ENSG00000196169,False,other_paralog,Opisthokonta,Evo-Devo heart,29,0.1,0.5,1
+HGNC:19181,KIF14,amc_only,ENSG00000118193,HGNC:6317,KIF1C,ENSG00000129250,False,other_paralog,Opisthokonta,skeletal muscle (Cao 2020 fetal cells vs GTEx v8 adult tissue),6.799734868,0.0297999,83.27852144,308.173
+HGNC:888,KIF1A,amc_sc_intersection,ENSG00000130294,HGNC:6317,KIF1C,ENSG00000129250,False,other_paralog,Opisthokonta,skeletal muscle (Cao 2020 fetal cells vs GTEx v8 adult tissue),8.326612287,0.115408,83.27852144,308.173
+HGNC:6325,KIF5C,amc_only,ENSG00000168280,HGNC:6317,KIF1C,ENSG00000129250,False,other_paralog,Opisthokonta,skeletal muscle (Cao 2020 fetal cells vs GTEx v8 adult tissue),12.15059227,0.347538,83.27852144,308.173
+HGNC:30497,KIF7,amc_only,ENSG00000166813,HGNC:6317,KIF1C,ENSG00000129250,False,other_paralog,Opisthokonta,skeletal muscle (Cao 2020 fetal cells vs GTEx v8 adult tissue),6.20784596,0.923428,83.27852144,308.173
+HGNC:6354,KLHL3,amc_only,ENSG00000146021,HGNC:23177,KEAP1,ENSG00000079999,False,other_paralog,Bilateria,skeletal muscle (Cao 2020 fetal cells vs GTEx v8 adult tissue),7.307390067,0.97431,39.23525124,88.3333
+HGNC:6354,KLHL3,amc_only,ENSG00000146021,HGNC:24770,KLHL30,ENSG00000168427,False,other_paralog,Bilateria,skeletal muscle (Cao 2020 fetal cells vs GTEx v8 adult tissue),7.307390067,0.97431,37.64981314,109.976
+HGNC:6354,KLHL3,amc_only,ENSG00000146021,HGNC:31952,KLHL33,ENSG00000185271,False,other_paralog,Bilateria,skeletal muscle (Cao 2020 fetal cells vs GTEx v8 adult tissue),7.307390067,0.97431,0.3001381532,11.216
+HGNC:6354,KLHL3,amc_only,ENSG00000146021,HGNC:26634,KLHL34,ENSG00000185915,False,other_paralog,Bilateria,skeletal muscle (Cao 2020 fetal cells vs GTEx v8 adult tissue),7.307390067,0.97431,0.1640471616,8.52414
+HGNC:6354,KLHL3,amc_only,ENSG00000146021,HGNC:34435,KLHL38,ENSG00000175946,False,other_paralog,Bilateria,skeletal muscle (Cao 2020 fetal cells vs GTEx v8 adult tissue),7.307390067,0.97431,1.119012315,89.6363
+HGNC:6470,L1CAM,amc_only,ENSG00000198910,HGNC:21293,HMCN2,ENSG00000148357,False,other_paralog,Bilateria,skeletal muscle (Cao 2020 fetal cells vs GTEx v8 adult tissue),9.429830162,0.432549,0.8590148282,3.57703
+HGNC:6901,MASP1,amc_sc_intersection,ENSG00000127241,HGNC:6902,MASP2,ENSG00000009724,False,within_species_paralog,Gnathostomata,skeletal muscle (Cao 2020 fetal cells vs GTEx v8 adult tissue),10.01867458,0.566151,0.8283900129,2.00528
+HGNC:29634,MEGF10,amc_sc_intersection,ENSG00000145794,HGNC:4168,GAS6,ENSG00000183087,False,other_paralog,Bilateria,Evo-Devo kidney,34,0.1,26,89
+HGNC:29634,MEGF10,amc_sc_intersection,ENSG00000145794,HGNC:29635,MEGF11,ENSG00000157890,False,other_paralog,Bilateria,Evo-Devo testis,36,0.7,2,7
+HGNC:7550,MYBPC2,amc_only,ENSG00000086967,HGNC:7549,MYBPC1,ENSG00000196091,True,other_paralog,Bilateria,Evo-Devo testis,5,0.9,0.5,7
+HGNC:7550,MYBPC2,amc_only,ENSG00000086967,HGNC:30434,MYBPHL,ENSG00000221986,False,other_paralog,Bilateria,Evo-Devo testis,5,0.9,0.4,2
+HGNC:18150,MYO18B,amc_sc_intersection,ENSG00000133454,HGNC:26295,CCDC102B,ENSG00000150636,False,other_paralog,Opisthokonta,Evo-Devo liver,9,0.2,1,6
+HGNC:18150,MYO18B,amc_sc_intersection,ENSG00000133454,HGNC:26374,CCDC158,ENSG00000163749,False,other_paralog,Opisthokonta,Evo-Devo liver,9,0.2,0.3,1
+HGNC:18150,MYO18B,amc_sc_intersection,ENSG00000133454,HGNC:7569,MYH11,ENSG00000133392,False,other_paralog,Opisthokonta,Evo-Devo liver,9,0.2,2,16
+HGNC:18150,MYO18B,amc_sc_intersection,ENSG00000133454,HGNC:7574,MYH4,ENSG00000264424,False,other_paralog,Opisthokonta,Evo-Devo liver,9,0.2,0.6,17
+HGNC:18150,MYO18B,amc_sc_intersection,ENSG00000133454,HGNC:7577,MYH7,ENSG00000092054,False,other_paralog,Opisthokonta,Evo-Devo liver,9,0.2,1,3
+HGNC:18150,MYO18B,amc_sc_intersection,ENSG00000133454,HGNC:15906,MYH7B,ENSG00000078814,True,other_paralog,Opisthokonta,Evo-Devo liver,9,0.2,0.9,2
+HGNC:18150,MYO18B,amc_sc_intersection,ENSG00000133454,HGNC:7596,MYO1B,ENSG00000128641,False,other_paralog,Opisthokonta,Evo-Devo liver,9,0.2,46,139
+HGNC:18150,MYO18B,amc_sc_intersection,ENSG00000133454,HGNC:7600,MYO1F,ENSG00000142347,False,other_paralog,Opisthokonta,Evo-Devo liver,9,0.2,7,18
+HGNC:7601,MYO3A,amc_only,ENSG00000095777,HGNC:7569,MYH11,ENSG00000133392,False,other_paralog,Opisthokonta,Evo-Devo forebrain,13,0.7,0.4,18
+HGNC:7601,MYO3A,amc_only,ENSG00000095777,HGNC:23212,MYH14,ENSG00000105357,True,other_paralog,Opisthokonta,Evo-Devo forebrain,13,0.7,5,13
+HGNC:7601,MYO3A,amc_only,ENSG00000095777,HGNC:15906,MYH7B,ENSG00000078814,True,other_paralog,Opisthokonta,Evo-Devo forebrain,13,0.7,2,17
+HGNC:7601,MYO3A,amc_only,ENSG00000095777,HGNC:7600,MYO1F,ENSG00000142347,False,other_paralog,Opisthokonta,Evo-Devo forebrain,13,0.7,2,9
+HGNC:7601,MYO3A,amc_only,ENSG00000095777,HGNC:13880,MYO1G,ENSG00000136286,False,other_paralog,Opisthokonta,Evo-Devo forebrain,13,0.7,0.5,2
+HGNC:8008,NRXN1,amc_sc_intersection,ENSG00000179915,HGNC:8739,PCOLCE2,ENSG00000163710,False,other_paralog,Bilateria,Evo-Devo kidney,8,0.1,9,52
+HGNC:8617,PAX3,amc_sc_intersection,ENSG00000135903,HGNC:21536,DRGX,ENSG00000165606,False,other_paralog,Bilateria,Evo-Devo forebrain,39,0.2,0.7,4
+HGNC:9004,PITX1,amc_only,ENSG00000069011,HGNC:21536,DRGX,ENSG00000165606,False,other_paralog,Bilateria,Evo-Devo forebrain,5,0.1,0.7,4
+HGNC:9461,PRPH,amc_only,ENSG00000135406,HGNC:1041,BFSP2,ENSG00000170819,False,other_paralog,Bilateria,Evo-Devo kidney,61,0.3,1,2
+HGNC:9461,PRPH,amc_only,ENSG00000135406,HGNC:6445,KRT7,ENSG00000135480,False,other_paralog,Bilateria,Evo-Devo kidney,61,0.3,29,76
+HGNC:10257,ROR2,amc_sc_intersection,ENSG00000169071,HGNC:2433,CSF1R,ENSG00000182578,False,other_paralog,Bilateria,Evo-Devo forebrain,55,0.8,16,48
+HGNC:10257,ROR2,amc_sc_intersection,ENSG00000169071,HGNC:3431,ERBB3,ENSG00000065361,True,other_paralog,Bilateria,Evo-Devo forebrain,55,0.8,25,74
+HGNC:10257,ROR2,amc_sc_intersection,ENSG00000169071,HGNC:3765,FLT3,ENSG00000122025,False,other_paralog,Bilateria,Evo-Devo forebrain,55,0.8,1,3
+HGNC:10257,ROR2,amc_sc_intersection,ENSG00000169071,HGNC:6721,LTK,ENSG00000062524,False,other_paralog,Bilateria,Evo-Devo forebrain,55,0.8,0.5,9
+HGNC:10257,ROR2,amc_sc_intersection,ENSG00000169071,HGNC:9967,RET,ENSG00000165731,True,other_paralog,Bilateria,Evo-Devo forebrain,55,0.8,2,5
+HGNC:10257,ROR2,amc_sc_intersection,ENSG00000169071,HGNC:10261,ROS1,ENSG00000047936,False,other_paralog,Bilateria,Evo-Devo forebrain,55,0.8,0,2
+HGNC:10723,SEMA3A,amc_only,ENSG00000075213,HGNC:10729,SEMA4A,ENSG00000196189,False,other_paralog,Bilateria,Evo-Devo liver,12,0.4,3,6
+HGNC:10882,SIM1,amc_only,ENSG00000112246,HGNC:3374,EPAS1,ENSG00000116016,False,other_paralog,Bilateria,Evo-Devo forebrain,7,0,25,59
+HGNC:10882,SIM1,amc_only,ENSG00000112246,HGNC:18983,NPAS4,ENSG00000174576,False,other_paralog,Bilateria,Evo-Devo forebrain,7,0,2,19
+HGNC:10882,SIM1,amc_only,ENSG00000112246,HGNC:3374,EPAS1,ENSG00000116016,False,other_paralog,Bilateria,skeletal muscle (Cao 2020 fetal cells vs GTEx v8 adult tissue),15.57060458,0.200032,9.43330655,36.7629
+HGNC:13444,SLC2A10,amc_sc_intersection,ENSG00000197496,HGNC:11007,SLC2A3,ENSG00000059804,False,other_paralog,Opisthokonta,skeletal muscle (Cao 2020 fetal cells vs GTEx v8 adult tissue),19.83538202,0.604863,5.240086813,17.1318
+HGNC:13444,SLC2A10,amc_sc_intersection,ENSG00000197496,HGNC:11009,SLC2A4,ENSG00000181856,False,other_paralog,Opisthokonta,skeletal muscle (Cao 2020 fetal cells vs GTEx v8 adult tissue),19.83538202,0.604863,42.26458954,148.579
+HGNC:11025,SLC3A1,amc_only,ENSG00000138079,HGNC:4180,GBE1,ENSG00000114480,True,other_paralog,Opisthokonta,skeletal muscle (Cao 2020 fetal cells vs GTEx v8 adult tissue),11.31008686,0.0904329,24.55834343,82.1418
+HGNC:11025,SLC3A1,amc_only,ENSG00000138079,HGNC:11026,SLC3A2,ENSG00000168003,False,other_paralog,Opisthokonta,skeletal muscle (Cao 2020 fetal cells vs GTEx v8 adult tissue),11.31008686,0.0904329,20.75840973,47.7306
+HGNC:14025,SLC5A7,amc_sc_intersection,ENSG00000115665,HGNC:11036,SLC5A1,ENSG00000100170,False,other_paralog,Bilateria,Evo-Devo kidney,36,0.8,1,4
+HGNC:14025,SLC5A7,amc_sc_intersection,ENSG00000115665,HGNC:23155,SLC5A10,ENSG00000154025,False,other_paralog,Bilateria,Evo-Devo kidney,36,0.8,0.4,14
+HGNC:14025,SLC5A7,amc_sc_intersection,ENSG00000115665,HGNC:23091,SLC5A11,ENSG00000158865,False,other_paralog,Bilateria,Evo-Devo kidney,36,0.8,3,8
+HGNC:14025,SLC5A7,amc_sc_intersection,ENSG00000115665,HGNC:28750,SLC5A12,ENSG00000148942,False,other_paralog,Bilateria,Evo-Devo kidney,36,0.8,11,71
+HGNC:14025,SLC5A7,amc_sc_intersection,ENSG00000115665,HGNC:11037,SLC5A2,ENSG00000140675,False,other_paralog,Bilateria,Evo-Devo kidney,36,0.8,4,16
+HGNC:14025,SLC5A7,amc_sc_intersection,ENSG00000115665,HGNC:11036,SLC5A1,ENSG00000100170,False,other_paralog,Bilateria,Evo-Devo testis,11,0.4,3,7
+HGNC:14025,SLC5A7,amc_sc_intersection,ENSG00000115665,HGNC:11037,SLC5A2,ENSG00000140675,False,other_paralog,Bilateria,Evo-Devo testis,11,0.4,0.8,15
+HGNC:14025,SLC5A7,amc_sc_intersection,ENSG00000115665,HGNC:22146,SLC5A9,ENSG00000117834,False,other_paralog,Bilateria,Evo-Devo testis,11,0.4,8,20
+HGNC:11510,SYT2,amc_sc_intersection,ENSG00000143858,HGNC:19859,TC2N,ENSG00000165929,False,other_paralog,Bilateria,Evo-Devo heart,13,0.9,2,9
+HGNC:11604,TBX5,amc_sc_intersection,ENSG00000089225,HGNC:11594,TBX15,ENSG00000092607,True,other_paralog,Bilateria,Evo-Devo liver,12,0.1,0.3,13
+HGNC:11604,TBX5,amc_sc_intersection,ENSG00000089225,HGNC:11599,TBX21,ENSG00000073861,False,other_paralog,Bilateria,Evo-Devo liver,12,0.1,0.4,3
+HGNC:11604,TBX5,amc_sc_intersection,ENSG00000089225,HGNC:11605,TBX6,ENSG00000149922,False,other_paralog,Bilateria,Evo-Devo liver,12,0.1,1,2
+HGNC:22942,TNN,amc_only,ENSG00000120332,HGNC:19705,ANGPTL5,ENSG00000187151,False,other_paralog,Bilateria,Evo-Devo testis,7,0.5,0.2,2
+HGNC:22942,TNN,amc_only,ENSG00000120332,HGNC:24078,ANGPTL7,ENSG00000171819,False,other_paralog,Bilateria,Evo-Devo testis,7,0.5,1,5
+HGNC:22942,TNN,amc_only,ENSG00000120332,HGNC:3661,FGA,ENSG00000171560,False,other_paralog,Bilateria,Evo-Devo testis,7,0.5,8,128
+HGNC:22942,TNN,amc_only,ENSG00000120332,HGNC:3662,FGB,ENSG00000171564,False,other_paralog,Bilateria,Evo-Devo testis,7,0.5,25,148
+HGNC:22942,TNN,amc_only,ENSG00000120332,HGNC:3694,FGG,ENSG00000171557,False,other_paralog,Bilateria,Evo-Devo testis,7,0.5,3,103
+HGNC:22942,TNN,amc_only,ENSG00000120332,HGNC:3695,FGL1,ENSG00000104760,False,other_paralog,Bilateria,Evo-Devo testis,7,0.5,3,43
+HGNC:22942,TNN,amc_only,ENSG00000120332,HGNC:26668,FNDC7,ENSG00000143107,False,other_paralog,Bilateria,Evo-Devo testis,7,0.5,0.4,4
+HGNC:22942,TNN,amc_only,ENSG00000120332,HGNC:11953,TNR,ENSG00000116147,False,other_paralog,Bilateria,Evo-Devo testis,7,0.5,0.2,1
+HGNC:18083,TRPV4,amc_sc_intersection,ENSG00000111199,HGNC:18082,TRPV2,ENSG00000187688,False,other_paralog,Opisthokonta,Evo-Devo forebrain,5,0.7,2,8
+HGNC:18083,TRPV4,amc_sc_intersection,ENSG00000111199,HGNC:18084,TRPV3,ENSG00000167723,False,other_paralog,Opisthokonta,Evo-Devo forebrain,5,0.7,2,5
+HGNC:30829,TUBB2B,amc_only,ENSG00000137285,HGNC:12407,TUBA4A,ENSG00000127824,False,other_paralog,Opisthokonta,skeletal muscle (Cao 2020 fetal cells vs GTEx v8 adult tissue),78.37273691,0.973724,55.07605957,203.543

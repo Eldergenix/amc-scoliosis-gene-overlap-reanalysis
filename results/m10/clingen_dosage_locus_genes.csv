@@ -1,0 +1,367 @@
+gene_id,hgnc_id,external_name,biotype,locus,entrez_id,Haploinsufficiency Score,Haploinsufficiency Description,Triplosensitivity Score,Triplosensitivity Description,Date Last Evaluated,clingen_dosage
+ENSG00000196900,HGNC:33767,SPMIP10,protein_coding,chr5 interval (260667),389320,,,,,,not curated by ClinGen
+ENSG00000213630,HGNC:51442,BOLA3P3,processed_pseudogene,chr5 interval (260667),644754,,,,,,not curated by ClinGen
+ENSG00000249768,HGNC:49329,HSPE1P10,processed_pseudogene,chr5 interval (260667),100288235,,,,,,not curated by ClinGen
+ENSG00000241888,HGNC:35844,RPSAP37,processed_pseudogene,chr5 interval (260667),100270915,,,,,,not curated by ClinGen
+ENSG00000230929,,,processed_pseudogene,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000250080,,,processed_pseudogene,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000279118,,,TEC,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000186367,HGNC:33914,MINAR2,protein_coding,chr5 interval (260667),100127206,,,,,,not curated by ClinGen
+ENSG00000271585,HGNC:53723,SELENOTP2,processed_pseudogene,chr5 interval (260667),100130316,,,,,,not curated by ClinGen
+ENSG00000250956,,,processed_pseudogene,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000214743,HGNC:29778,MRPS5P3,processed_pseudogene,chr5 interval (260667),133615,,,,,,not curated by ClinGen
+ENSG00000250329,HGNC:39193,POGLUT2P1,processed_pseudogene,chr5 interval (260667),100144494,,,,,,not curated by ClinGen
+ENSG00000252185,HGNC:47715,RNU6-752P,snRNA,chr5 interval (260667),106481417,,,,,,not curated by ClinGen
+ENSG00000265691,HGNC:41795,MIR4460,miRNA,chr5 interval (260667),100616325,,,,,,not curated by ClinGen
+ENSG00000202082,HGNC:47253,RNU6-290P,snRNA,chr5 interval (260667),106481270,,,,,,not curated by ClinGen
+ENSG00000249577,,,processed_pseudogene,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000271766,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000250859,HGNC:42374,HNRNPKP1,processed_pseudogene,chr5 interval (260667),389322,,,,,,not curated by ClinGen
+ENSG00000282925,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000251032,HGNC:49567,CUL1P1,processed_pseudogene,chr5 interval (260667),100288463,,,,,,not curated by ClinGen
+ENSG00000250603,HGNC:59128,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000248634,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000288697,,,unprocessed_pseudogene,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000264563,HGNC:41822,MIR4633,miRNA,chr5 interval (260667),100616175,,,,,,not curated by ClinGen
+ENSG00000279446,,,TEC,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000207290,,Y_RNA,misc_RNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000294118,HGNC:59125,,lncRNA,chr5 interval (260667),105379163,,,,,,not curated by ClinGen
+ENSG00000286274,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000249421,HGNC:40797,ADAMTS19-AS1,lncRNA,chr5 interval (260667),103689846,,,,,,not curated by ClinGen
+ENSG00000295238,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000298097,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000286615,HGNC:59126,,lncRNA,chr5 interval (260667),105379199,,,,,,not curated by ClinGen
+ENSG00000298128,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000283897,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000250602,HGNC:41069,,lncRNA,chr5 interval (260667),101927514,,,,,,not curated by ClinGen
+ENSG00000248107,HGNC:52879,LINC02039,lncRNA,chr5 interval (260667),102546228,,,,,,not curated by ClinGen
+ENSG00000301797,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000251072,HGNC:53089,LMNB1-DT,lncRNA,chr5 interval (260667),102723557,,,,,,not curated by ClinGen
+ENSG00000306091,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000248752,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000245937,HGNC:49565,SLC12A2-DT,lncRNA,chr5 interval (260667),644873,,,,,,not curated by ClinGen
+ENSG00000248799,HGNC:59127,,lncRNA,chr5 interval (260667),105379164,,,,,,not curated by ClinGen
+ENSG00000307575,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000307589,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000307925,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000251680,HGNC:58253,CHSY3-AS1,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000164241,HGNC:40051,C5orf63,protein_coding,chr5 interval (260667),401207,,,,,,not curated by ClinGen
+ENSG00000113396,HGNC:11000,SLC27A6,protein_coding,chr5 interval (260667),28965,,,,,,not curated by ClinGen
+ENSG00000145794,HGNC:29634,MEGF10,protein_coding,chr5 interval (260667),84466,,,,,,not curated by ClinGen
+ENSG00000164902,HGNC:10241,PHAX,protein_coding,chr5 interval (260667),51808,,,,,,not curated by ClinGen
+ENSG00000164244,HGNC:28164,PRRC1,protein_coding,chr5 interval (260667),133619,,,,,,not curated by ClinGen
+ENSG00000066583,HGNC:24254,ISOC1,protein_coding,chr5 interval (260667),51015,,,,,,not curated by ClinGen
+ENSG00000113368,HGNC:6637,LMNB1,protein_coding,chr5 interval (260667),4001,0,No evidence available,3,Sufficient evidence for dosage pathogenicity,2023-10-25,curated
+ENSG00000155324,HGNC:24911,GRAMD2B,protein_coding,chr5 interval (260667),65983,,,,,,not curated by ClinGen
+ENSG00000230561,HGNC:49566,CCDC192,protein_coding,chr5 interval (260667),728586,,,,,,not curated by ClinGen
+ENSG00000138829,HGNC:3604,FBN2,protein_coding,chr5 interval (260667),2201,0,No evidence available,0,No evidence available,2024-02-28,curated
+ENSG00000173926,HGNC:28728,MARCHF3,protein_coding,chr5 interval (260667),115123,,,,,,not curated by ClinGen
+ENSG00000198108,HGNC:24293,CHSY3,protein_coding,chr5 interval (260667),337876,,,,,,not curated by ClinGen
+ENSG00000205279,HGNC:31110,CTXN3,protein_coding,chr5 interval (260667),613212,,,,,,not curated by ClinGen
+ENSG00000145808,HGNC:17111,ADAMTS19,protein_coding,chr5 interval (260667),171019,,,,,,not curated by ClinGen
+ENSG00000064651,HGNC:10911,SLC12A2,protein_coding,chr5 interval (260667),6558,,,,,,not curated by ClinGen
+ENSG00000164904,HGNC:877,ALDH7A1,protein_coding,chr5 interval (260667),501,,,,,,not curated by ClinGen
+ENSG00000249418,,,processed_pseudogene,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000248648,HGNC:58527,COXFA4P3,processed_pseudogene,chr5 interval (260667),107986374,,,,,,not curated by ClinGen
+ENSG00000279370,,,TEC,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000287054,HGNC:59144,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000279691,,,TEC,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000244192,,,processed_pseudogene,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000229738,,,processed_pseudogene,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000279584,,,TEC,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000286408,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000234758,HGNC:40771,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000250405,,,processed_pseudogene,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000248955,,,processed_pseudogene,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000283782,,,protein_coding,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000286676,HGNC:137,ACTBP4,processed_pseudogene,chr5 interval (260667),64,,,,,,not curated by ClinGen
+ENSG00000272203,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000281938,,,protein_coding,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000235253,HGNC:56207,EEF1A1P50,processed_pseudogene,chr5 interval (260667),100421798,,,,,,not curated by ClinGen
+ENSG00000225364,HGNC:41935,ATP6V0E1P1,processed_pseudogene,chr5 interval (260667),100874502,,,,,,not curated by ClinGen
+ENSG00000273217,,,protein_coding,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000164399,HGNC:6011,IL3,protein_coding,chr5 interval (260667),3562,,,,,,not curated by ClinGen
+ENSG00000198944,HGNC:27033,SOWAHA,protein_coding,chr5 interval (260667),134548,,,,,,not curated by ClinGen
+ENSG00000230612,HGNC:59132,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000248610,HGNC:44919,HSPA8P4,processed_pseudogene,chr5 interval (260667),100420028,,,,,,not curated by ClinGen
+ENSG00000249312,HGNC:39448,ARL2BPP4,processed_pseudogene,chr5 interval (260667),100130265,,,,,,not curated by ClinGen
+ENSG00000252514,HGNC:34149,RNU7-53P,snRNA,chr5 interval (260667),100151649,,,,,,not curated by ClinGen
+ENSG00000221562,HGNC:46909,RNU6ATAC10P,snRNA,chr5 interval (260667),106480540,,,,,,not curated by ClinGen
+ENSG00000199455,HGNC:43091,RNA5SP191,rRNA_pseudogene,chr5 interval (260667),100873453,,,,,,not curated by ClinGen
+ENSG00000275939,,,misc_RNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000199677,,Y_RNA,misc_RNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000202417,,Y_RNA,misc_RNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000253067,,,snoRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000227616,,,unprocessed_pseudogene,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000235775,,,unprocessed_pseudogene,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000224431,,,processed_pseudogene,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000283678,HGNC:49966,MIR6830,miRNA,chr5 interval (260667),102465498,,,,,,not curated by ClinGen
+ENSG00000263597,HGNC:38947,MIR3936,miRNA,chr5 interval (260667),100500865,,,,,,not curated by ClinGen
+ENSG00000202533,,Y_RNA,misc_RNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000201274,HGNC:43092,RNA5SP192,rRNA_pseudogene,chr5 interval (260667),100873454,,,,,,not curated by ClinGen
+ENSG00000169194,HGNC:5973,IL13,protein_coding,chr5 interval (260667),3596,,,,,,not curated by ClinGen
+ENSG00000249073,HGNC:51639,WSPAR,lncRNA,chr5 interval (260667),105664404,,,,,,not curated by ClinGen
+ENSG00000240611,HGNC:36903,RPL6P15,processed_pseudogene,chr5 interval (260667),100270843,,,,,,not curated by ClinGen
+ENSG00000250409,HGNC:59134,,lncRNA,chr5 interval (260667),105379180,,,,,,not curated by ClinGen
+ENSG00000221287,HGNC:35282,MIR1289-2,miRNA,chr5 interval (260667),100302134,,,,,,not curated by ClinGen
+ENSG00000280104,,,TEC,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000279197,,,TEC,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000251243,,,processed_pseudogene,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000295603,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000237714,HGNC:43560,P4HA2-AS1,lncRNA,chr5 interval (260667),100861518,,,,,,not curated by ClinGen
+ENSG00000251616,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000233006,HGNC:40538,MIR3936HG,lncRNA,chr5 interval (260667),553103,,,,,,not curated by ClinGen
+ENSG00000248245,HGNC:59133,,lncRNA,chr5 interval (260667),105379181,,,,,,not curated by ClinGen
+ENSG00000197536,HGNC:33838,CARINH,lncRNA,chr5 interval (260667),441108,,,,,,not curated by ClinGen
+ENSG00000238160,HGNC:41290,LINC02863,lncRNA,chr5 interval (260667),102723741,,,,,,not curated by ClinGen
+ENSG00000298170,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000298220,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000298238,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000224015,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000299066,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000299814,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000299818,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000303023,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000290020,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000303119,HGNC:59130,,lncRNA,chr5 interval (260667),105379174,,,,,,not curated by ClinGen
+ENSG00000287390,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000272023,HGNC:55235,AFF4-DT,lncRNA,chr5 interval (260667),124901065,,,,,,not curated by ClinGen
+ENSG00000305378,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000223442,HGNC:40495,TH2LCRR,lncRNA,chr5 interval (260667),101927761,,,,,,not curated by ClinGen
+ENSG00000249478,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000250244,HGNC:58420,FSTL4-AS1,lncRNA,chr5 interval (260667),124901067,,,,,,not curated by ClinGen
+ENSG00000231585,HGNC:40773,,lncRNA,chr5 interval (260667),124901062,,,,,,not curated by ClinGen
+ENSG00000223548,HGNC:40772,ACSL6-AS1,lncRNA,chr5 interval (260667),101927693,,,,,,not curated by ClinGen
+ENSG00000309416,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000288758,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000297482,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000164400,HGNC:2434,CSF2,protein_coding,chr5 interval (260667),1437,,,,,,not curated by ClinGen
+ENSG00000131437,HGNC:6319,KIF3A,protein_coding,chr5 interval (260667),11127,,,,,,not curated by ClinGen
+ENSG00000164404,HGNC:4224,GDF9,protein_coding,chr5 interval (260667),2661,,,,,,not curated by ClinGen
+ENSG00000164398,HGNC:16496,ACSL6,protein_coding,chr5 interval (260667),23305,,,,,,not curated by ClinGen
+ENSG00000155329,HGNC:25954,ZCCHC10,protein_coding,chr5 interval (260667),54819,,,,,,not curated by ClinGen
+ENSG00000125347,HGNC:6116,IRF1,protein_coding,chr5 interval (260667),3659,,,,,,not curated by ClinGen
+ENSG00000158987,HGNC:20655,RAPGEF6,protein_coding,chr5 interval (260667),51735,,,,,,not curated by ClinGen
+ENSG00000170606,HGNC:5237,HSPA4,protein_coding,chr5 interval (260667),3308,,,,,,not curated by ClinGen
+ENSG00000113522,HGNC:9816,RAD50,protein_coding,chr5 interval (260667),10111,1,Little evidence for dosage pathogenicity,0,No evidence available,2025-03-12,curated
+ENSG00000164402,HGNC:16511,SEPTIN8,protein_coding,chr5 interval (260667),23176,,,,,,not curated by ClinGen
+ENSG00000217128,HGNC:29418,FNIP1,protein_coding,chr5 interval (260667),96459,,,,,,not curated by ClinGen
+ENSG00000186687,HGNC:28072,LYRM7,protein_coding,chr5 interval (260667),90624,30,Gene associated with autosomal recessive phenotype,0,No evidence available,2016-08-22,curated
+ENSG00000197208,HGNC:10968,SLC22A4,protein_coding,chr5 interval (260667),6583,,,,,,not curated by ClinGen
+ENSG00000113520,HGNC:6014,IL4,protein_coding,chr5 interval (260667),3565,,,,,,not curated by ClinGen
+ENSG00000072682,HGNC:8547,P4HA2,protein_coding,chr5 interval (260667),8974,,,,,,not curated by ClinGen
+ENSG00000239642,HGNC:51253,MEIKIN,protein_coding,chr5 interval (260667),728637,,,,,,not curated by ClinGen
+ENSG00000072364,HGNC:17869,AFF4,protein_coding,chr5 interval (260667),27125,,,,,,not curated by ClinGen
+ENSG00000164403,HGNC:24084,SHROOM1,protein_coding,chr5 interval (260667),134549,,,,,,not curated by ClinGen
+ENSG00000169567,HGNC:4912,HINT1,protein_coding,chr5 interval (260667),3094,,,,,,not curated by ClinGen
+ENSG00000197375,HGNC:10969,SLC22A5,protein_coding,chr5 interval (260667),6584,,,,,,not curated by ClinGen
+ENSG00000131435,HGNC:16501,PDLIM4,protein_coding,chr5 interval (260667),8572,,,,,,not curated by ClinGen
+ENSG00000164406,HGNC:29571,LEAP2,protein_coding,chr5 interval (260667),116842,,,,,,not curated by ClinGen
+ENSG00000053108,HGNC:21389,FSTL4,protein_coding,chr5 interval (260667),23105,,,,,,not curated by ClinGen
+ENSG00000158985,HGNC:18547,CDC42SE2,protein_coding,chr5 interval (260667),56990,,,,,,not curated by ClinGen
+ENSG00000164405,HGNC:29594,UQCRQ,protein_coding,chr5 interval (260667),27089,,,,,,not curated by ClinGen
+ENSG00000113525,HGNC:6016,IL5,protein_coding,chr5 interval (260667),3567,,,,,,not curated by ClinGen
+ENSG00000205089,HGNC:33869,CCNI2,protein_coding,chr5 interval (260667),645121,,,,,,not curated by ClinGen
+ENSG00000145839,HGNC:6029,IL9,protein_coding,chr5 interval (260667),3578,,,,,,not curated by ClinGen
+ENSG00000250947,HGNC:40937,TRPC7-AS2,lncRNA,chr5 interval (260667),106478968,,,,,,not curated by ClinGen
+ENSG00000254239,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000253927,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000069018,HGNC:20754,TRPC7,protein_coding,chr5 interval (260667),57113,,,,,,not curated by ClinGen
+ENSG00000207459,HGNC:48274,RNU6-1311P,snRNA,chr5 interval (260667),106480138,,,,,,not curated by ClinGen
+ENSG00000201298,HGNC:48127,RNU6-1164P,snRNA,chr5 interval (260667),106480644,,,,,,not curated by ClinGen
+ENSG00000222266,HGNC:47720,RNU6-757P,snRNA,chr5 interval (260667),106479901,,,,,,not curated by ClinGen
+ENSG00000241179,,,processed_pseudogene,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000270892,,,processed_pseudogene,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000279799,,,TEC,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000207222,HGNC:47419,RNU6-456P,snRNA,chr5 interval (260667),106481323,,,,,,not curated by ClinGen
+ENSG00000240250,HGNC:46557,RN7SL541P,misc_RNA,chr5 interval (260667),106481069,,,,,,not curated by ClinGen
+ENSG00000280420,,,TEC,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000251380,HGNC:24459,DCANP1,protein_coding,chr5 interval (260667),140947,,,,,,not curated by ClinGen
+ENSG00000266751,HGNC:38892,MIR3661,miRNA,chr5 interval (260667),100500905,,,,,,not curated by ClinGen
+ENSG00000239615,,,processed_pseudogene,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000279469,,,TEC,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000244921,HGNC:51976,MTCYBP18,processed_pseudogene,chr5 interval (260667),107075130,,,,,,not curated by ClinGen
+ENSG00000249119,HGNC:39467,MTND6P4,processed_pseudogene,chr5 interval (260667),106478943,,,,,,not curated by ClinGen
+ENSG00000248923,HGNC:42273,MTND5P11,processed_pseudogene,chr5 interval (260667),100506169,,,,,,not curated by ClinGen
+ENSG00000247627,HGNC:42199,MTND4P12,processed_pseudogene,chr5 interval (260667),100293090,,,,,,not curated by ClinGen
+ENSG00000198868,HGNC:42264,MTND4LP30,processed_pseudogene,chr5 interval (260667),107075244,,,,,,not curated by ClinGen
+ENSG00000263963,,,miRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000249192,HGNC:52172,MTND3P25,processed_pseudogene,chr5 interval (260667),107075297,,,,,,not curated by ClinGen
+ENSG00000152705,HGNC:20819,CATSPER3,protein_coding,chr5 interval (260667),347732,,,,,,not curated by ClinGen
+ENSG00000250167,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000181965,HGNC:7764,NEUROG1,protein_coding,chr5 interval (260667),4762,,,,,,not curated by ClinGen
+ENSG00000251045,HGNC:27965,SLC25A48-AS1,lncRNA,chr5 interval (260667),340074,,,,,,not curated by ClinGen
+ENSG00000223539,,,unprocessed_pseudogene,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000265924,HGNC:43506,MIR5692C1,miRNA,chr5 interval (260667),100847082,,,,,,not curated by ClinGen
+ENSG00000250378,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000272772,,,protein_coding,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000273345,,,protein_coding,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000271128,,,processed_pseudogene,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000164616,HGNC:13600,FBXL21P,transcribed_unitary_pseudogene,chr5 interval (260667),26223,,,,,,not curated by ClinGen
+ENSG00000293402,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000270123,HGNC:37054,VTRNA2-1,vault_RNA,chr5 interval (260667),100126299,,,,,,not curated by ClinGen
+ENSG00000277859,,,misc_RNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000275646,,,misc_RNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000277524,,,misc_RNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000274934,,,misc_RNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000271824,HGNC:53640,SMIM32,protein_coding,chr5 interval (260667),389332,,,,,,not curated by ClinGen
+ENSG00000277619,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000270021,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000248351,HGNC:35136,HSPD1P18,processed_pseudogene,chr5 interval (260667),100359397,,,,,,not curated by ClinGen
+ENSG00000213568,HGNC:39131,HNRNPA1P13,processed_pseudogene,chr5 interval (260667),100131130,,,,,,not curated by ClinGen
+ENSG00000248559,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000293902,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000294929,HGNC:59148,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000294952,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000294972,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000295057,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000295076,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000295093,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000249639,HGNC:41047,,lncRNA,chr5 interval (260667),124901073,,,,,,not curated by ClinGen
+ENSG00000296800,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000249803,,CTB-1I21.1,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000298397,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000298415,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000250994,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000300625,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000300647,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000250564,HGNC:56115,LINC02999,lncRNA,chr5 interval (260667),102546229,,,,,,not curated by ClinGen
+ENSG00000251169,HGNC:52659,LINC01843,lncRNA,chr5 interval (260667),101927934,,,,,,not curated by ClinGen
+ENSG00000249647,HGNC:27964,LINC02900,lncRNA,chr5 interval (260667),340073,,,,,,not curated by ClinGen
+ENSG00000248482,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000301931,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000301950,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000302418,HGNC:59136,,lncRNA,chr5 interval (260667),124901070,,,,,,not curated by ClinGen
+ENSG00000303201,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000279240,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000304530,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000224186,HGNC:48332,PITX1-AS1,lncRNA,chr5 interval (260667),100996485,,,,,,not curated by ClinGen
+ENSG00000249082,HGNC:49679,EPIST,lncRNA,chr5 interval (260667),101927953,,,,,,not curated by ClinGen
+ENSG00000164621,HGNC:30586,SMAD5-AS1,lncRNA,chr5 interval (260667),9597,,,,,,not curated by ClinGen
+ENSG00000248211,HGNC:40936,TRPC7-AS1,lncRNA,chr5 interval (260667),100874024,,,,,,not curated by ClinGen
+ENSG00000306797,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000308968,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000243648,,,transcribed_processed_pseudogene,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000299601,HGNC:59146,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000305397,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000310592,,,protein_coding,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000300583,HGNC:59147,,lncRNA,chr5 interval (260667),124901071,,,,,,not curated by ClinGen
+ENSG00000295438,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000309135,HGNC:59135,,lncRNA,chr5 interval (260667),105379183,,,,,,not curated by ClinGen
+ENSG00000271737,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000309104,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000309150,HGNC:59145,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000309115,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000307917,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000270177,HGNC:55266,PPP2CA-DT,lncRNA,chr5 interval (260667),118732304,,,,,,not curated by ClinGen
+ENSG00000307934,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000069011,HGNC:9004,PITX1,protein_coding,chr5 interval (260667),5307,,,,,,not curated by ClinGen
+ENSG00000113615,HGNC:10703,SEC24A,protein_coding,chr5 interval (260667),10802,,,,,,not curated by ClinGen
+ENSG00000120708,HGNC:11771,TGFBI,protein_coding,chr5 interval (260667),7045,,,,,,not curated by ClinGen
+ENSG00000152700,HGNC:10535,SAR1B,protein_coding,chr5 interval (260667),51128,,,,,,not curated by ClinGen
+ENSG00000213585,HGNC:12669,VDAC1,protein_coding,chr5 interval (260667),7416,,,,,,not curated by ClinGen
+ENSG00000255833,HGNC:34024,TIFAB,protein_coding,chr5 interval (260667),497189,,,,,,not curated by ClinGen
+ENSG00000113658,HGNC:6771,SMAD5,protein_coding,chr5 interval (260667),4090,,,,,,not curated by ClinGen
+ENSG00000164615,HGNC:1471,CAMLG,protein_coding,chr5 interval (260667),819,,,,,,not curated by ClinGen
+ENSG00000113558,HGNC:10899,SKP1,protein_coding,chr5 interval (260667),6500,,,,,,not curated by ClinGen
+ENSG00000145833,HGNC:18681,DDX46,protein_coding,chr5 interval (260667),9879,,,,,,not curated by ClinGen
+ENSG00000081059,HGNC:11639,TCF7,protein_coding,chr5 interval (260667),6932,,,,,,not curated by ClinGen
+ENSG00000113575,HGNC:9299,PPP2CA,protein_coding,chr5 interval (260667),5515,,,,,,not curated by ClinGen
+ENSG00000119048,HGNC:12473,UBE2B,protein_coding,chr5 interval (260667),7320,,,,,,not curated by ClinGen
+ENSG00000132570,HGNC:24474,PCBD2,protein_coding,chr5 interval (260667),84105,,,,,,not curated by ClinGen
+ENSG00000113583,HGNC:20656,C5orf15,protein_coding,chr5 interval (260667),56951,,,,,,not curated by ClinGen
+ENSG00000145826,HGNC:6550,LECT2,protein_coding,chr5 interval (260667),3950,,,,,,not curated by ClinGen
+ENSG00000006837,HGNC:15483,CDKL3,protein_coding,chr5 interval (260667),51265,,,,,,not curated by ClinGen
+ENSG00000145832,HGNC:30451,SLC25A48,protein_coding,chr5 interval (260667),153328,,,,,,not curated by ClinGen
+ENSG00000113648,HGNC:4740,MACROH2A1,protein_coding,chr5 interval (260667),9555,,,,,,not curated by ClinGen
+ENSG00000237190,HGNC:30545,CDKN2AIPNL,protein_coding,chr5 interval (260667),91368,,,,,,not curated by ClinGen
+ENSG00000043143,HGNC:22984,JADE2,protein_coding,chr5 interval (260667),23338,,,,,,not curated by ClinGen
+ENSG00000113621,HGNC:20652,TXNDC15,protein_coding,chr5 interval (260667),79770,,,,,,not curated by ClinGen
+ENSG00000145824,HGNC:10640,CXCL14,protein_coding,chr5 interval (260667),9547,,,,,,not curated by ClinGen
+ENSG00000181904,HGNC:26746,C5orf24,protein_coding,chr5 interval (260667),134553,,,,,,not curated by ClinGen
+ENSG00000249904,,,processed_pseudogene,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000249950,,,processed_pseudogene,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000222107,HGNC:45841,RN7SKP117,misc_RNA,chr5 interval (260667),106479147,,,,,,not curated by ClinGen
+ENSG00000250402,,,lncRNA,chr5 interval (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000260192,HGNC:53118,LINC02240,lncRNA,chr5 interval (260667),101927460,,,,,,not curated by ClinGen
+ENSG00000168916,HGNC:29238,ZNF608,protein_coding,chr5 flank (260667),57507,,,,,,not curated by ClinGen
+ENSG00000235275,HGNC:33384,KRT18P16,processed_pseudogene,chr5 flank (260667),391827,,,,,,not curated by ClinGen
+ENSG00000242814,,,processed_pseudogene,chr5 flank (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000248296,,,lncRNA,chr5 flank (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000248443,,,lncRNA,chr5 flank (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000248600,,,lncRNA,chr5 flank (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000249112,HGNC:59124,,lncRNA,chr5 flank (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000249261,,,lncRNA,chr5 flank (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000250194,,,processed_pseudogene,chr5 flank (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000250438,,,lncRNA,chr5 flank (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000250721,HGNC:39107,HMGB1P22,processed_pseudogene,chr5 flank (260667),644659,,,,,,not curated by ClinGen
+ENSG00000250862,HGNC:39120,HMGB1P29,processed_pseudogene,chr5 flank (260667),100873892,,,,,,not curated by ClinGen
+ENSG00000251214,,,lncRNA,chr5 flank (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000251421,,,lncRNA,chr5 flank (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000251456,,,lncRNA,chr5 flank (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000253807,HGNC:49542,LINC01170,lncRNA,chr5 flank (260667),103724389,,,,,,not curated by ClinGen
+ENSG00000288008,,,lncRNA,chr5 flank (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000289458,,,lncRNA,chr5 flank (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000294182,,,lncRNA,chr5 flank (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000294473,,,lncRNA,chr5 flank (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000296985,,,lncRNA,chr5 flank (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000297714,,,lncRNA,chr5 flank (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000297736,,,lncRNA,chr5 flank (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000297759,,,lncRNA,chr5 flank (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000303105,,,lncRNA,chr5 flank (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000303365,,,lncRNA,chr5 flank (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000308684,,,lncRNA,chr5 flank (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000309809,,,lncRNA,chr5 flank (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000152377,HGNC:11251,SPOCK1,protein_coding,chr5 flank (260667),6695,,,,,,not curated by ClinGen
+ENSG00000222285,HGNC:43093,RNA5SP193,rRNA_pseudogene,chr5 flank (260667),100873455,,,,,,not curated by ClinGen
+ENSG00000248616,HGNC:54621,ANKRD49P3,processed_pseudogene,chr5 flank (260667),391834,,,,,,not curated by ClinGen
+ENSG00000293943,,,lncRNA,chr5 flank (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000295352,HGNC:59149,,lncRNA,chr5 flank (260667),105379192,,,,,,not curated by ClinGen
+ENSG00000299682,,,lncRNA,chr5 flank (260667),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000126970,HGNC:24931,ZC4H2,protein_coding,chrX interval (262492),55906,3,Sufficient evidence for dosage pathogenicity,0,No evidence available,2020-04-22,curated
+ENSG00000102053,HGNC:17407,ZC3H12B,protein_coding,chrX interval (262492),340554,,,,,,not curated by ClinGen
+ENSG00000237971,,,processed_pseudogene,chrX interval (262492),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000147065,HGNC:7373,MSN,protein_coding,chrX interval (262492),4478,,,,,,not curated by ClinGen
+ENSG00000231809,HGNC:23107,NANOGP9,processed_pseudogene,chrX interval (262492),349386,,,,,,not curated by ClinGen
+ENSG00000299699,,,lncRNA,chrX interval (262492),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000276689,,,processed_pseudogene,chrX interval (262492),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000233833,HGNC:3480,ETF1P3,processed_pseudogene,chrX interval (262492),100132121,,,,,,not curated by ClinGen
+ENSG00000230039,HGNC:54656,CCNYL5,processed_pseudogene,chrX interval (262492),100130724,,,,,,not curated by ClinGen
+ENSG00000237311,,,lncRNA,chrX interval (262492),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000217835,HGNC:54979,RBMXP5,processed_pseudogene,chrX interval (262492),100288788,,,,,,not curated by ClinGen
+ENSG00000001497,HGNC:25726,LAS1L,protein_coding,chrX flank (262492),81887,,,,,,not curated by ClinGen
+ENSG00000225569,HGNC:35141,CCT4P2,processed_pseudogene,chrX flank (262492),100131638,,,,,,not curated by ClinGen
+ENSG00000227534,HGNC:54978,AP1M2P1,processed_pseudogene,chrX flank (262492),645388,,,,,,not curated by ClinGen
+ENSG00000227942,HGNC:24690,FRMD8P1,processed_pseudogene,chrX flank (262492),83957,,,,,,not curated by ClinGen
+ENSG00000228158,HGNC:39438,TLE1P1,processed_pseudogene,chrX flank (262492),645381,,,,,,not curated by ClinGen
+ENSG00000231857,HGNC:35425,MORF4L1P5,processed_pseudogene,chrX flank (262492),100129288,,,,,,not curated by ClinGen
+ENSG00000237963,HGNC:54977,PRXL2CP1,processed_pseudogene,chrX flank (262492),650181,,,,,,not curated by ClinGen
+ENSG00000297011,,,lncRNA,chrX flank (262492),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000301275,,,lncRNA,chrX flank (262492),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000089472,HGNC:4866,HEPH,protein_coding,chrX flank (262492),9843,,,,,,not curated by ClinGen
+ENSG00000131080,HGNC:17756,EDA2R,protein_coding,chrX flank (262492),60401,,,,,,not curated by ClinGen
+ENSG00000155659,HGNC:17032,VSIG4,protein_coding,chrX flank (262492),11326,,,,,,not curated by ClinGen
+ENSG00000215168,HGNC:54980,ATXN7L3P1,processed_pseudogene,chrX flank (262492),392485,,,,,,not curated by ClinGen
+ENSG00000222667,HGNC:47357,RNU6-394P,snRNA,chrX flank (262492),106480698,,,,,,not curated by ClinGen
+ENSG00000226820,,,unprocessed_pseudogene,chrX flank (262492),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000231356,HGNC:54981,MTFR1P1,processed_pseudogene,chrX flank (262492),100128171,,,,,,not curated by ClinGen
+ENSG00000235892,HGNC:44244,PKMP2,processed_pseudogene,chrX flank (262492),402408,,,,,,not curated by ClinGen
+ENSG00000237294,HGNC:37942,EIF4BP9,processed_pseudogene,chrX flank (262492),100129692,,,,,,not curated by ClinGen
+ENSG00000274536,HGNC:54520,MIR223HG,lncRNA,chrX flank (262492),115891964,,,,,,not curated by ClinGen
+ENSG00000284567,HGNC:31603,MIR223,miRNA,chrX flank (262492),407008,,,,,,not curated by ClinGen
+ENSG00000102043,HGNC:16825,MTMR8,protein_coding,chrX flank (262492),55613,,,,,,not curated by ClinGen
+ENSG00000184675,HGNC:26837,AMER1,protein_coding,chrX flank (262492),139285,,,,,,not curated by ClinGen
+ENSG00000198881,HGNC:19763,ASB12,protein_coding,chrX flank (262492),142689,,,,,,not curated by ClinGen
+ENSG00000213754,HGNC:54976,KPNA4P1,processed_pseudogene,chrX flank (262492),100421109,,,,,,not curated by ClinGen
+ENSG00000225814,HGNC:41970,GRPEL2P2,processed_pseudogene,chrX flank (262492),100129994,,,,,,not curated by ClinGen
+ENSG00000226010,,,processed_pseudogene,chrX flank (262492),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000226502,HGNC:33379,KRT8P27,processed_pseudogene,chrX flank (262492),442455,,,,,,not curated by ClinGen
+ENSG00000227261,HGNC:39028,YWHAZP7,processed_pseudogene,chrX flank (262492),100130640,,,,,,not curated by ClinGen
+ENSG00000230889,HGNC:10841,SHC1P1,processed_pseudogene,chrX flank (262492),6465,,,,,,not curated by ClinGen
+ENSG00000232794,HGNC:5038,HNRNPDP1,processed_pseudogene,chrX flank (262492),8251,,,,,,not curated by ClinGen
+ENSG00000236982,HGNC:51427,BLOC1S2P1,processed_pseudogene,chrX flank (262492),100131924,,,,,,not curated by ClinGen
+ENSG00000244006,HGNC:46815,RN7SL799P,misc_RNA,chrX flank (262492),106480382,,,,,,not curated by ClinGen
+ENSG00000283349,HGNC:53808,PFN5P,transcribed_unitary_pseudogene,chrX flank (262492),112422909,,,,,,not curated by ClinGen
+ENSG00000287370,,,lncRNA,chrX flank (262492),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000293387,,,lncRNA,chrX flank (262492),,,,,,,not assessed (no HGNC / Entrez ID)
+ENSG00000295275,,,lncRNA,chrX flank (262492),,,,,,,not assessed (no HGNC / Entrez ID)

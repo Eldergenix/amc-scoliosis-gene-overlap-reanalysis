@@ -1,0 +1,55 @@
+[
+ {
+  "host": "www.ebi.ac.uk",
+  "what": "Europe PMC search K1",
+  "status": "ok",
+  "hits": 755
+ },
+ {
+  "host": "www.ebi.ac.uk",
+  "what": "Europe PMC search K2",
+  "status": "ok",
+  "hits": 223
+ },
+ {
+  "host": "eutils.ncbi.nlm.nih.gov",
+  "what": "efetch pmc 4481580",
+  "status": "ok",
+  "bytes": 8785
+ },
+ {
+  "host": "eutils.ncbi.nlm.nih.gov",
+  "what": "efetch pmc 8008270",
+  "status": "ok",
+  "bytes": 8348
+ },
+ {
+  "host": "pmc.ncbi.nlm.nih.gov",
+  "what": "article page PMC4481580",
+  "status": "ok",
+  "bytes": 233216
+ },
+ {
+  "host": "cdn.ncbi.nlm.nih.gov",
+  "what": "Walklate 2016 Table 1 image",
+  "status": "ok",
+  "bytes": 151711
+ },
+ {
+  "host": "pmc.ncbi.nlm.nih.gov",
+  "what": "article pages PMC8008270, PMC4858979",
+  "status": "ok"
+ },
+ {
+  "host": "www.ebi.ac.uk",
+  "what": "Europe PMC search P1",
+  "status": "ok",
+  "hits": 179
+ },
+ {
+  "host": "www.ebi.ac.uk",
+  "what": "Europe PMC search P2",
+  "status": "ok",
+  "hits": 90
+ }
+]

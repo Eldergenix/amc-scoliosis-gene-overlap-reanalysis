@@ -1,0 +1,7 @@
+gene,uniprot_acc,pdb_id,title,method,release_date,pubmed_id,doi,status
+MYH3,P11055,,,,,,,not assessed (PDBe-KB lists no experimental complex for this accession)
+PIEZO2,Q9H5I5,9vee,The cryo-EM structure of human Piezo2-MDFIC2 complex (composite map),Electron Microscopy,20260408,,,"assessed (PDBe-KB interface residues, M11)"
+PIEZO2,Q9H5I5,9vef,The cryo-EM structure of human Piezo2-MDFIC complex (composite map),Electron Microscopy,20260408,,,"assessed (PDBe-KB interface residues, M11)"
+RYR1,P21817,,,,,,,not assessed (PDBe-KB lists no experimental complex for this accession)
+FBN2,P35556,,,,,,,not assessed (PDBe-KB lists no experimental complex for this accession)
+TNNI2,P48788,2mkp,N domain of cardiac troponin C bound to the switch fragment of fast skeletal troponin I at pH 6,Solution NMR,20140226,24333682,10.1016/j.abb.2013.12.003,"assessed (PDBe-KB interface residues, M11)"

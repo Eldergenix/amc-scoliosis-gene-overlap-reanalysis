@@ -1,0 +1,37 @@
+{
+  "GCST006902": {
+    "n_shifts": 15437,
+    "n_shifts_ge_observed": 1295,
+    "null_mean": -0.05076446786427187,
+    "null_sd": 0.3520603048603251,
+    "p_one_sided": 0.08394869801787797,
+    "statistic": 0.8131567801704312
+  },
+  "GCST008789": {
+    "n_shifts": 15437,
+    "n_shifts_ge_observed": 8079,
+    "null_mean": -0.05047004596327568,
+    "null_sd": 1.0051978676703661,
+    "p_one_sided": 0.5233838580126959,
+    "statistic": -0.0864409341741959
+  },
+  "GCST90179478": {
+    "n_shifts": 15437,
+    "n_shifts_ge_observed": 1500,
+    "null_mean": -0.050754472529224444,
+    "null_sd": 0.31836022610364606,
+    "p_one_sided": 0.09722762015805156,
+    "statistic": -0.1065019826265128
+  },
+  "description": "score statistic of the primary model under circular shifts of the AMC labels along genomic order (chromosome, start) of the universe; one-sided",
+  "label": "not LD-aware (fixed 500 kb distance windows; no clumping, no fine-mapping)",
+  "post_hoc_S4_suggestive_threshold": {
+    "n_shifts": 15437,
+    "n_shifts_ge_observed": 592,
+    "note": "POST HOC, exploratory: added after the secondary results had been seen, because S4 was nominally significant; same statistic with y defined at p < 1e-5 in the primary study",
+    "null_mean": -0.04963735094682478,
+    "null_sd": 1.9673092217453803,
+    "p_one_sided": 0.03841171136157533,
+    "statistic": 3.983113731768226
+  }
+}

@@ -1,0 +1,5 @@
+source,predictor,n,n_intersection,n_amc_only,n_exposed,n_exposed_intersection,n_exposed_amc_only,model,covariate_adjusted,status,reason,odds_ratio,ci_low,ci_high,log_or,se,p_plrt
+CORUM,member of at least one complex,437,228,209,193,106,87,unadjusted,False,ok,,1.217142857,0.8334914108,1.777386924,0.1965061918,0.1931826906,0.3075354313
+CORUM,member of at least one complex,437,228,209,193,106,87,adjusted_m0_covariates,True,ok,,0.9558500738,0.6303674805,1.449391652,-0.04515420476,0.2123970013,0.8304331774
+ComplexPortal,member of at least one complex,437,228,209,135,74,61,unadjusted,False,ok,,1.164338148,0.7749131909,1.749464765,0.1521528125,0.2077332041,0.4621073129
+ComplexPortal,member of at least one complex,437,228,209,135,74,61,adjusted_m0_covariates,True,ok,,1.126974795,0.7402944979,1.715630999,0.1195368703,0.2144102409,0.5742020227

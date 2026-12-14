@@ -1,0 +1,3 @@
+group,scoliosis,no_scoliosis_term,no_phenotype_data,informative_total
+control (FBN2 alone),1,5,22,6
+"exposed (FBN2 + SMAD5, TGFBI or P4HA2)",0,2,4,2

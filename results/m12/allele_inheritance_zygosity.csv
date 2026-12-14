@@ -1,0 +1,449 @@
+gene,protein_change,position,clinvar_variation_id,cls_primary,cls_piezo2,class_condition_ids,class_entity_inheritance,entity_inheritance,submitter_mode_of_inheritance,n_homozygote,n_single_heterozygote,n_compound_heterozygote,n_hemizygote,origins,n_scv_counting
+FBN2,p.G355D,355,183327,not_defined,not_defined,,,,,0,0,0,0,germline,1
+FBN2,p.E391K,391,520,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.N542S,542,4971977,not_defined,not_defined,,,,,0,0,0,0,germline,1
+FBN2,p.C795Y,795,945309,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.C856R,856,4971969,not_defined,not_defined,,,,,0,0,0,0,germline,1
+FBN2,p.C1027R,1027,3690082,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.C1077Y,1077,2583090,not_defined,not_defined,,,AD,Autosomal dominant inheritance,1,1,1,1,de novo,1
+FBN2,p.G1087R,1087,652062,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.N1091Y,1091,4855287,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.C1098Y,1098,2700086,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.C1100S,1100,1493488,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.C1100G,1100,2851145,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.D1115H,1115,525,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.C1142F,1142,526,not_defined,not_defined,,,AD,,0,0,0,0,germline,2
+FBN2,p.C1142R,1142,989339,not_defined,not_defined,,,AD,,0,0,0,0,germline|unknown,3
+FBN2,p.C1142G,1142,1675083,not_defined,not_defined,,,AD,,0,0,0,0,germline,2
+FBN2,p.C1142Y,1142,2506364,not_defined,not_defined,,,AD,,0,0,0,0,de novo,1
+FBN2,p.C1142S,1142,3775501,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.Y1146C,1146,1030504,not_defined,not_defined,,,AD,,0,0,0,0,germline,4
+FBN2,p.C1156F,1156,547356,not_defined,not_defined,,,AD,,0,0,0,0,germline,3
+FBN2,p.C1156R,1156,986104,not_defined,not_defined,,,AD,,0,0,0,0,germline,3
+FBN2,p.E1161G,1161,2094881,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.C1162W,1162,519859,not_defined,not_defined,,,,,0,0,0,0,germline,1
+FBN2,p.C1169R,1169,2751137,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.C1169Y,1169,3639195,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.G1172C,1172,487464,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.C1174Y,1174,1346549,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.G1179C,1179,2136329,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.C1183R,1183,2775405,not_defined,not_defined,,,AD,,0,1,0,0,unknown,1
+FBN2,p.C1183S,1183,3645354,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.C1185Y,1185,3645353,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.H1189P,1189,213311,not_defined,not_defined,,,,,0,0,0,0,germline,1
+FBN2,p.C1198R,1198,930869,not_defined,not_defined,,,AD,,0,0,0,0,unknown,1
+FBN2,p.C1198W,1198,2876237,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.C1198S,1198,3849211,not_defined,not_defined,,,,,0,0,0,0,germline,1
+FBN2,p.C1225Y,1225,3663694,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.C1240Y,1240,519834,not_defined,not_defined,,,AD,,0,0,0,0,germline,2
+FBN2,p.C1240G,1240,547358,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.C1246R,1246,458763,not_defined,not_defined,,,AD,,0,0,0,0,germline,3
+FBN2,p.C1246G,1246,1459134,not_defined,not_defined,,,AD,,0,0,0,0,germline,2
+FBN2,p.C1246Y,1246,1921411,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.C1246S,1246,4822864,not_defined,not_defined,,,,,0,0,0,0,germline,1
+FBN2,p.C1253Y,1253,519,not_defined,not_defined,,,AD,,0,0,0,0,germline,2
+FBN2,p.C1253W,1253,527,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.C1253S,1253,4741634,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.C1253G,1253,4971954,not_defined,not_defined,,,,,0,0,0,0,germline,1
+FBN2,p.C1257G,1257,859756,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.C1257Y,1257,2760917,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.N1259K,1259,18402,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.S1260P,1260,1708150,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.C1268F,1268,1003175,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.C1268S,1268,1003634,not_defined,not_defined,,,AD,,0,0,0,0,germline,2
+FBN2,p.C1268Y,1268,4971953,not_defined,not_defined,,,,,0,0,0,0,de novo,1
+FBN2,p.G1271V,1271,3773733,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,0,0,0,unknown,1
+FBN2,p.C1310G,1310,4738948,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.C1323G,1323,640396,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.C1323S,1323,1806068,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,0,0,0,germline,1
+FBN2,p.D1325N,1325,446528,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,1,0,0,de novo,1
+FBN2,p.C1329Y,1329,844617,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.C1352W,1352,528417,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.C1352S,1352,930425,not_defined,not_defined,,,AD,,0,0,0,0,unknown,1
+FBN2,p.C1365G,1365,3671577,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.C1371F,1371,2711866,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.C1378Y,1378,4857229,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,1,0,0,inherited,1
+FBN2,p.C1384R,1384,4880818,not_defined,not_defined,,,,,0,0,0,0,germline,1
+FBN2,p.L1385P,1385,689685,not_defined,not_defined,,,,,0,0,0,0,de novo,1
+FBN2,p.C1393R,1393,2699414,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.C1395Y,1395,1509864,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.C1406S,1406,4743957,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.C1406R,1406,4971947,not_defined,not_defined,,,,,0,0,0,0,germline,1
+FBN2,p.C1406S,1406,4971948,not_defined,not_defined,,,,,0,0,0,0,germline,1
+FBN2,p.D1408N,1408,2136328,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.C1425Y,1425,2662863,not_defined,not_defined,,,,,0,0,0,0,germline,3
+FBN2,p.C1425R,1425,2734777,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.C1425F,1425,4255472,not_defined,not_defined,,,,,0,0,0,0,germline,1
+FBN2,p.P1429T,1429,411835,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.C1434S,1434,945271,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.C1434G,1434,2032858,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.C1434Y,1434,2771608,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.C1436R,1436,411834,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.C1447Y,1447,1524703,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.C1447F,1447,1739861,not_defined,not_defined,,,AD,,0,0,0,0,germline,2
+FBN2,p.C1489Y,1489,2176896,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.C1517Y,1517,384436,not_defined,not_defined,,,,,0,0,0,0,germline,1
+FBN2,p.F1670C,1670,4281621,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,0,0,0,inherited,1
+FBN2,p.D2010H,2010,935823,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.S2038C,2038,3380995,not_defined,not_defined,,,,,0,0,0,0,germline,1
+FBN2,p.C2041Y,2041,1067400,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+FBN2,p.C2083F,2083,3235959,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,0,0,0,germline,1
+FBN2,p.D2695G,2695,3767121,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+MYH3,p.M91L,91,452380,unlabelled,not_defined,,,,,0,0,0,0,germline,1
+MYH3,p.R109H,109,1321646,unlabelled,not_defined,,,,,0,0,0,0,germline,1
+MYH3,p.T178I,178,14140,distal_arthrogryposis,not_defined,MONDO:0008675|MONDO:0032751|MedGen:C0265224|MedGen:C5193098|OMIM:193700|OMIM:618436|ORPHA:2053,AD,AD,,0,0,0,0,germline|unknown,10
+MYH3,p.N188I,188,3252994,unlabelled,not_defined,,,,,0,0,0,0,germline,1
+MYH3,p.K235E,235,2575060,both,not_defined,MONDO:0008338|MONDO:0008675|MONDO:0032751|MedGen:C0265224|MedGen:C1867440|MedGen:C5193098|OMIM:178110|OMIM:193700|OMIM:618436|ORPHA:2053|ORPHA:65743,AD,AD,Autosomal dominant inheritance,0,1,0,0,de novo,1
+MYH3,p.T236P,236,520870,unlabelled,not_defined,,,,,0,0,0,0,germline,1
+MYH3,p.S261F,261,694358,distal_arthrogryposis,not_defined,MONDO:0032751|MedGen:C5193098|OMIM:618436,AD,AD,,0,0,0,0,unknown,1
+MYH3,p.E281K,281,1065361,unlabelled,not_defined,,,,,0,0,0,0,de novo|germline,2
+MYH3,p.Y284D,284,281212,unlabelled,not_defined,,,,,0,0,0,0,germline,1
+MYH3,p.F287V,287,634841,vertebral_fusion,not_defined,MONDO:0008338|MedGen:C1867440|OMIM:178110|ORPHA:65743,AD,AD,,0,0,0,0,germline|unknown,2
+MYH3,p.T333R,333,634839,vertebral_fusion,not_defined,MONDO:0008338|MedGen:C1867440|OMIM:178110|ORPHA:65743,AD,AD,,0,0,0,0,germline|unknown,2
+MYH3,p.Y387C,387,631471,distal_arthrogryposis,not_defined,MONDO:0032751|MedGen:C5193098|OMIM:618436,AD,AD,,0,0,0,0,germline,2
+MYH3,p.Q420R,420,3063618,unlabelled,not_defined,,,,,0,0,0,0,germline,1
+MYH3,p.A424V,424,3337353,unlabelled,not_defined,,,,,0,0,0,0,germline,1
+MYH3,p.D462E,462,4875642,distal_arthrogryposis,not_defined,MONDO:0008675|MedGen:C0265224|OMIM:193700|ORPHA:2053,AD,AD,,0,1,0,0,de novo,1
+MYH3,p.E467A,467,1065362,unlabelled,not_defined,,,,,0,0,0,0,de novo,1
+MYH3,p.E467V,467,4819362,distal_arthrogryposis,not_defined,MONDO:0008675|MedGen:C0265224|OMIM:193700|ORPHA:2053,AD,AD,,0,0,0,0,germline,1
+MYH3,p.F495V,495,1721781,unlabelled,not_defined,,,,,0,0,0,0,germline,1
+MYH3,p.Y502D,502,211550,distal_arthrogryposis,not_defined,MONDO:0008675|MedGen:C0265224|OMIM:193700|ORPHA:2053,AD,AD,,0,0,0,0,germline,1
+MYH3,p.I512T,512,2629417,unlabelled,not_defined,,,,,0,0,0,0,germline,1
+MYH3,p.M516T,516,5019775,both,not_defined,MONDO:0008338|MONDO:0008675|MONDO:0020746|MONDO:0032751|MedGen:C0265224|MedGen:C1867440|MedGen:C5193098|MedGen:C5193114|OMIM:178110|OMIM:193700|OMIM:618436|OMIM:618469|ORPHA:2053|ORPHA:65743,AD|AR,AD|AR,,0,0,0,0,germline,1
+MYH3,p.P542T,542,1330222,distal_arthrogryposis,not_defined,MONDO:0032751|MedGen:C5193098|OMIM:618436,AD,AD,,0,0,0,0,de novo,1
+MYH3,p.Y583S,583,694360,both,not_defined,MONDO:0008338|MONDO:0008675|MONDO:0020746|MONDO:0032751|MedGen:C0265224|MedGen:C1867440|MedGen:C5193098|MedGen:C5193114|OMIM:178110|OMIM:193700|OMIM:618436|OMIM:618469|ORPHA:2053|ORPHA:65743,AD|AR,AD|AR,,0,0,0,0,germline|unknown,2
+MYH3,p.P601R,601,4056487,distal_arthrogryposis,not_defined,MONDO:0032751|MedGen:C5193098|OMIM:618436,AD,AD,Autosomal dominant inheritance,0,1,0,0,de novo,1
+MYH3,p.S613F,613,1013383,unlabelled,not_defined,,,,,0,0,0,0,germline,1
+MYH3,p.F645C,645,617792,vertebral_fusion,not_defined,MONDO:0010094|MedGen:C1848934|OMIM:272460|ORPHA:3275,AR,AR,,0,0,1,0,unknown,1
+MYH3,p.E654K,654,4933858,unlabelled,not_defined,,,,,0,0,0,0,de novo,1
+MYH3,p.R672H,672,14138,both,not_defined,MONDO:0008338|MONDO:0008675|MONDO:0020746|MONDO:0032751|MedGen:C0265224|MedGen:C1867440|MedGen:C5193098|MedGen:C5193114|OMIM:178110|OMIM:193700|OMIM:618436|OMIM:618469|ORPHA:2053|ORPHA:65743,AD|AR,AD|AR,Autosomal dominant inheritance|Unknown mechanism,0,2,0,0,de novo|germline|unknown,15
+MYH3,p.R672C,672,14139,both,not_defined,MONDO:0008338|MONDO:0008675|MONDO:0032751|MedGen:C0265224|MedGen:C1867440|MedGen:C5193098|OMIM:178110|OMIM:193700|OMIM:618436|ORPHA:2053|ORPHA:65743,AD,AD,Autosomal dominant inheritance,0,0,0,0,germline|maternal,6
+MYH3,p.P682Q,682,1299400,vertebral_fusion,not_defined,MONDO:0020746|MedGen:C5193114|OMIM:618469,AR,AR,Autosomal recessive inheritance,0,0,1,0,unknown,1
+MYH3,p.V699D,699,2579122,distal_arthrogryposis,not_defined,MONDO:0008675|MedGen:C0265224|OMIM:193700|ORPHA:2053,AD,AD,,0,0,0,0,germline,1
+MYH3,p.L700P,700,423544,unlabelled,not_defined,,,,,0,0,0,0,germline,1
+MYH3,p.E701D,701,1299399,vertebral_fusion,not_defined,MONDO:0020746|MedGen:C5193114|OMIM:618469,AR,AR,Autosomal recessive inheritance,0,0,1,0,unknown,1
+MYH3,p.G769D,769,1335252,unlabelled,not_defined,,,,,0,0,0,0,germline,2
+MYH3,p.G769A,769,4071972,distal_arthrogryposis,not_defined,MONDO:0008675|MedGen:C0265224|OMIM:193700|ORPHA:2053,AD,AD|HP:0003829,Autosomal dominant inheritance,0,0,0,0,germline,1
+MYH3,p.V825D,825,14141,distal_arthrogryposis,not_defined,MONDO:0008675|MedGen:C0265224|OMIM:193700|ORPHA:2053,AD,AD,,0,0,0,0,germline,2
+MYH3,p.F834S,834,1177399,vertebral_fusion,not_defined,MONDO:0020746|MedGen:C5193114|OMIM:618469,AR,AR,,0,0,0,0,germline,1
+MYH3,p.K838Q,838,995417,unlabelled,not_defined,,,,,0,0,0,0,maternal,1
+MYH3,p.S867P,867,4933853,unlabelled,not_defined,,,,,0,0,0,0,germline,1
+MYH3,p.L874P,874,418357,unlabelled,not_defined,,,,,0,0,0,0,germline,1
+MYH3,p.Q1075P,1075,203471,vertebral_fusion,not_defined,MONDO:0008338|MedGen:C1867440|OMIM:178110|ORPHA:65743,AD,AD,,0,0,0,0,germline|inherited,2
+MYH3,p.Q1090P,1090,521706,unlabelled,not_defined,,,,,0,0,0,0,germline,1
+MYH3,p.L1415R,1415,1065365,unlabelled,not_defined,,,,,0,0,0,0,inherited,1
+PIEZO2,p.G128R,128,2920682,not_defined,recessive_daipt,MONDO:0014941|MedGen:C4310692|OMIM:617146,AR,AR,,0,0,0,0,maternal,1
+PIEZO2,p.E163K,163,2577145,not_defined,unlabelled,,,,,0,0,0,0,germline,1
+PIEZO2,p.F495C,495,3236261,not_defined,dominant_da,MONDO:0007252|MedGen:C0220666|OMIM:114300|ORPHA:376,AD,AD|HP:0003829,Autosomal recessive inheritance,0,0,0,0,germline,1
+PIEZO2,p.M712V,712,137633,not_defined,dominant_da,MONDO:0007158|MedGen:C1862472|OMIM:108145|ORPHA:1154,AD,AD,,0,0,0,0,de novo|germline,6
+PIEZO2,p.I791K,791,1686066,not_defined,dominant_da,MONDO:0007158|MedGen:C1862472|OMIM:108145|ORPHA:1154,AD,AD,,0,0,0,0,germline,1
+PIEZO2,p.I791L,791,4813466,not_defined,dominant_da,MONDO:0007158|MedGen:C1862472|OMIM:108145|ORPHA:1154,AD,AD,,0,0,0,0,de novo,1
+PIEZO2,p.I802F,802,96704,not_defined,dominant_da,MONDO:0007158|MedGen:C1862472|OMIM:108145|ORPHA:1154,AD,AD,,0,0,0,0,germline,1
+PIEZO2,p.M1023T,998,235843,not_defined,dominant_da,MONDO:0007158|MedGen:C1862472|OMIM:108145|ORPHA:1154,AD,AD,,0,0,0,0,de novo,1
+PIEZO2,p.M1023I,998,3340624,not_defined,dominant_da,MONDO:0007158|MedGen:C1862472|OMIM:108145|ORPHA:1154,AD,AD,,0,0,0,0,germline,2
+PIEZO2,p.R1308K,1283,3252617,not_defined,unlabelled,,,,,0,0,0,0,germline,1
+PIEZO2,p.L1388P,1363,520914,not_defined,unlabelled,,,,,0,0,0,0,germline,1
+PIEZO2,p.R1743P,1685,265869,not_defined,recessive_daipt,MONDO:0014941|MedGen:C4310692|OMIM:617146,AR,AR,,0,0,0,0,germline,1
+PIEZO2,p.T2334I,2221,235842,not_defined,dominant_da,MONDO:0007158|MedGen:C1862472|OMIM:108145|ORPHA:1154,AD,AD,,0,0,0,0,de novo,1
+PIEZO2,p.S2336L,2223,235841,not_defined,dominant_da,MONDO:0007158|MedGen:C1862472|OMIM:108145|ORPHA:1154,AD,AD,,0,0,0,0,de novo,1
+PIEZO2,p.P2345R,2232,3338509,not_defined,unlabelled,,,,,0,0,0,0,germline,1
+PIEZO2,p.V2350A,2237,3340988,not_defined,unlabelled,,,,,0,0,0,0,germline,1
+PIEZO2,p.W2408R,2295,3345071,not_defined,unlabelled,,,,,0,0,0,0,germline,1
+PIEZO2,p.W2478C,2365,4983256,not_defined,unlabelled,,,,,0,0,0,0,germline,1
+PIEZO2,p.G2519R,2406,3377454,not_defined,recessive_daipt,MONDO:0014941|MedGen:C4310692|OMIM:617146,AR,AR,Autosomal dominant inheritance,0,0,0,0,de novo|germline,2
+PIEZO2,p.R2799H,2686,137629,not_defined,both,MONDO:0007158|MONDO:0007252|MONDO:0014941|MedGen:C0220666|MedGen:C1862472|MedGen:C4310692|OMIM:108145|OMIM:114300|OMIM:617146|ORPHA:1154|ORPHA:376,AD|AR,AD|AR|HP:0003829,Autosomal dominant inheritance,0,1,0,0,de novo|germline|unknown,19
+PIEZO2,p.R2799C,2686,137630,not_defined,dominant_da,MONDO:0007252|MONDO:0009564|MedGen:C0220666|MedGen:C0796033|OMIM:114300|OMIM:248700|ORPHA:2461|ORPHA:376,AD,AD,,0,1,0,0,de novo|germline,4
+PIEZO2,p.R2799G,2686,973945,not_defined,both,MONDO:0007158|MONDO:0007252|MONDO:0009564|MONDO:0014941|MedGen:C0220666|MedGen:C0796033|MedGen:C1862472|MedGen:C4310692|OMIM:108145|OMIM:114300|OMIM:248700|OMIM:617146|ORPHA:1154|ORPHA:2461|ORPHA:376,AD|AR,AD|AR,Autosomal dominant inheritance,0,2,0,0,germline|somatic,3
+PIEZO2,p.S2803R,2690,4938095,not_defined,unlabelled,,,,,0,0,0,0,germline,1
+PIEZO2,p.R2831L,2718,137631,not_defined,dominant_da,MONDO:0007158|MedGen:C1862472|OMIM:108145|ORPHA:1154,AD,AD,,0,0,0,0,germline|inherited,2
+PIEZO2,p.R2831Q,2718,631524,not_defined,dominant_da,MONDO:0007252|MedGen:C0220666|OMIM:114300|ORPHA:376,AD,AD,,0,0,0,0,germline,2
+PIEZO2,p.S2852P,2739,137634,not_defined,dominant_da,MONDO:0007158|MedGen:C1862472|OMIM:108145|ORPHA:1154,AD,AD,,0,0,0,0,germline|inherited,2
+RYR1,p.L13R,13,133129,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,0,0,0,germline|unknown,6
+RYR1,p.K33E,33,55831,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,0,0,0,germline,2
+RYR1,p.K33N,33,3629468,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,0,0,0,germline,1
+RYR1,p.C35R,35,132995,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,1,0,0,germline,5
+RYR1,p.C35W,35,5042608,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,0,0,0,germline,1
+RYR1,p.N43T,43,2572642,not_defined,not_defined,,,AR,,0,0,0,0,germline,1
+RYR1,p.R44C,44,133045,not_defined,not_defined,,,AD|AR,Autosomal dominant inheritance|Autosomal recessive inheritance,0,3,0,0,germline,10
+RYR1,p.R44P,44,2829750,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.D60G,60,548651,not_defined,not_defined,,,,,0,1,0,0,germline,1
+RYR1,p.M115I,115,3233276,not_defined,not_defined,,,,,0,0,0,0,unknown,1
+RYR1,p.A152D,152,448182,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,0,0,0,germline,1
+RYR1,p.A152V,152,3903338,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.Q155K,155,133132,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,0,0,0,germline,1
+RYR1,p.G159R,159,478232,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.R163C,163,12967,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,1,0,0,germline|maternal|paternal,12
+RYR1,p.R163L,163,133137,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,0,0,0,germline,1
+RYR1,p.R177C,177,133147,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,0,0,0,germline,5
+RYR1,p.Y178C,178,1330371,not_defined,not_defined,,,,Autosomal dominant inheritance,0,0,0,0,germline,1
+RYR1,p.C229R,229,807480,not_defined,not_defined,,,AR,Autosomal recessive inheritance,0,0,1,0,maternal,1
+RYR1,p.R242K,242,3233234,not_defined,not_defined,,,,,0,0,0,0,germline|unknown,2
+RYR1,p.G248R,248,12965,not_defined,not_defined,,,AD|AR,Autosomal dominant inheritance,0,0,0,0,germline,7
+RYR1,p.G248R,248,133203,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,1,0,0,germline|maternal,14
+RYR1,p.R328W,328,133245,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,1,0,0,germline|maternal,6
+RYR1,p.G341R,341,12969,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,3,0,0,germline|unknown,12
+RYR1,p.G341R,341,132992,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,0,0,0,germline,2
+RYR1,p.G341W,341,4857185,not_defined,not_defined,,,AD,,0,1,0,0,maternal,1
+RYR1,p.E342K,342,1214000,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,0,0,0,germline,1
+RYR1,p.E396K,396,374199,not_defined,not_defined,,,,,0,0,0,0,unknown,1
+RYR1,p.R401C,401,133029,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,3,0,0,germline|unknown,12
+RYR1,p.R401H,401,133030,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,1,0,0,germline|unknown,7
+RYR1,p.R401L,401,983140,not_defined,not_defined,,,AD|AR,Autosomal dominant inheritance|Autosomal recessive inheritance,0,0,0,0,germline|unknown,4
+RYR1,p.M402T,402,42099,not_defined,not_defined,,,AD|AR,,0,0,0,0,germline|unknown,2
+RYR1,p.L417P,417,544398,not_defined,not_defined,,,AD|AR,,0,1,0,0,germline|paternal,10
+RYR1,p.Q464K,464,4820220,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+RYR1,p.Q474L,474,1691866,not_defined,not_defined,,,AD,,0,0,0,0,unknown,1
+RYR1,p.Y522S,522,12993,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,0,0,0,germline,1
+RYR1,p.Y522C,522,133100,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,0,0,0,germline,1
+RYR1,p.R530H,530,133101,not_defined,not_defined,,,AD|AR,Autosomal dominant inheritance,0,18,0,0,germline|paternal|unknown,24
+RYR1,p.R530S,530,1500771,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.R533C,533,133102,not_defined,not_defined,,,AD|AR,Autosomal dominant inheritance,0,1,0,0,germline,8
+RYR1,p.F539L,539,133104,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,0,0,0,germline,3
+RYR1,p.F539V,539,1210317,not_defined,not_defined,,,,Autosomal dominant inheritance,0,0,0,0,germline,1
+RYR1,p.D544Y,544,1210298,not_defined,not_defined,,,AD|AR,Autosomal dominant inheritance,0,0,0,0,germline,3
+RYR1,p.R552W,552,133106,not_defined,not_defined,,,AD|AR,Autosomal dominant inheritance,0,1,0,0,germline,7
+RYR1,p.S557F,557,854823,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.P571L,571,4533558,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.K597N,597,4684999,not_defined,not_defined,,,AR,Autosomal recessive inheritance,0,0,0,0,paternal,1
+RYR1,p.A612D,612,692290,not_defined,not_defined,,,,,0,0,0,0,unknown,1
+RYR1,p.R614C,614,12964,not_defined,not_defined,,,AD|AR,Autosomal dominant inheritance,0,47,0,0,germline|paternal|unknown,32
+RYR1,p.R614L,614,133108,not_defined,not_defined,,,AD|AR,Autosomal dominant inheritance,0,2,0,0,germline|unknown,8
+RYR1,p.R614G,614,544395,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.R614H,614,635268,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,1,0,0,germline|unknown,4
+RYR1,p.T634R,634,436621,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.E664Q,664,523378,not_defined,not_defined,,,,,0,0,0,0,unknown,1
+RYR1,p.R682G,682,870618,not_defined,not_defined,,,,,0,0,0,0,paternal,1
+RYR1,p.G723R,723,692284,not_defined,not_defined,,,,,0,0,0,0,unknown,1
+RYR1,p.N759S,759,2906637,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.R789L,789,2736874,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.L931P,931,1341374,not_defined,not_defined,,,,,0,0,0,0,maternal,1
+RYR1,p.P966T,966,5036838,not_defined,not_defined,,,AR,,0,0,0,0,germline,1
+RYR1,p.D1056H,1056,1210300,not_defined,not_defined,,,,Autosomal dominant inheritance,0,0,0,0,germline,2
+RYR1,p.R1075W,1075,1066833,not_defined,not_defined,,,AR,,0,0,0,0,germline|maternal,3
+RYR1,p.Y1088C,1088,3233238,not_defined,not_defined,,,,,0,0,0,0,biparental,1
+RYR1,p.P1267R,1267,161370,not_defined,not_defined,,,,,0,0,0,0,germline,6
+RYR1,p.P1267A,1267,2117609,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.V1294F,1294,870619,not_defined,not_defined,,,AR,,0,0,0,0,maternal,1
+RYR1,p.M1572T,1572,870621,not_defined,not_defined,,,AR,,0,0,0,0,maternal,1
+RYR1,p.R1645L,1645,478234,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.C1685R,1685,1912705,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.C1685G,1685,3019533,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.S1728F,1728,133144,not_defined,not_defined,,,AD|AR,Autosomal dominant inheritance,0,9,0,0,germline|maternal|unknown,19
+RYR1,p.L1812P,1812,1174881,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.N1972I,1972,1175194,not_defined,not_defined,,,AD|AR,,0,0,0,0,germline,2
+RYR1,p.E1997K,1997,870400,not_defined,not_defined,,,,,0,0,0,0,germline,3
+RYR1,p.V2117L,2117,133156,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,0,0,0,germline,4
+RYR1,p.V2117A,2117,2904258,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.D2129E,2129,133157,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,0,0,0,germline,1
+RYR1,p.R2163C,2163,12973,not_defined,not_defined,,,AD|AR,Autosomal dominant inheritance,0,2,0,0,germline|unknown,10
+RYR1,p.R2163H,2163,12974,not_defined,not_defined,,,AD|AR,Autosomal dominant inheritance,0,0,0,0,germline|unknown,8
+RYR1,p.R2163P,2163,133159,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,0,0,0,germline,2
+RYR1,p.R2163L,2163,590571,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,1,0,0,germline|inherited,5
+RYR1,p.R2163G,2163,2760642,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.I2167S,2167,2444194,not_defined,not_defined,,,AD,,0,0,0,0,unknown,1
+RYR1,p.V2168M,2168,12976,not_defined,not_defined,,,AD|AR,Autosomal dominant inheritance|Autosomal recessive inheritance,0,0,1,0,germline|maternal|unknown,11
+RYR1,p.A2200V,2200,133162,not_defined,not_defined,,,AD|AR,Autosomal dominant inheritance,0,0,0,0,germline,7
+RYR1,p.T2206M,2206,12977,not_defined,not_defined,,,AD|AR,Autosomal dominant inheritance,0,12,0,0,germline|maternal|unknown,29
+RYR1,p.V2210F,2210,133165,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,1,0,0,germline|maternal,5
+RYR1,p.M2211L,2211,430273,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.R2234S,2234,4277460,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+RYR1,p.Q2247E,2247,3341993,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.H2253Y,2253,590575,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,1,0,0,germline,4
+RYR1,p.V2280I,2280,133172,not_defined,not_defined,,,AD|AR,Autosomal dominant inheritance,0,47,0,0,germline|inherited|unknown,20
+RYR1,p.L2286V,2286,1980358,not_defined,not_defined,,,AD|AR,Autosomal dominant inheritance,0,0,0,0,germline,3
+RYR1,p.R2336H,2336,133174,not_defined,not_defined,,,AD|AR,Autosomal dominant inheritance,0,0,0,0,germline,11
+RYR1,p.R2336C,2336,1516407,not_defined,not_defined,,,,,0,0,0,0,germline,3
+RYR1,p.R2336L,2336,2038577,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.S2345R,2345,590578,not_defined,not_defined,,,AD|AR,,0,0,0,0,germline,2
+RYR1,p.S2345R,2345,1210320,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,0,0,0,germline,2
+RYR1,p.S2345N,2345,4850775,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,0,0,0,germline,1
+RYR1,p.A2350T,2350,133182,not_defined,not_defined,,,AD|AR,Autosomal dominant inheritance,0,0,0,0,germline,8
+RYR1,p.V2354M,2354,590580,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,1,0,0,germline,6
+RYR1,p.R2355W,2355,133183,not_defined,not_defined,,,AD|AR,Autosomal dominant inheritance|Autosomal recessive inheritance,0,5,1,0,germline|paternal|unknown,15
+RYR1,p.R2359Q,2359,573252,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,5,0,0,germline,11
+RYR1,p.E2362K,2362,1214002,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,0,0,0,germline|unknown,3
+RYR1,p.F2364V,2364,133185,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,0,0,0,germline,2
+RYR1,p.E2371K,2371,374164,not_defined,not_defined,,,AD|AR,,0,0,0,0,germline|unknown,5
+RYR1,p.G2375A,2375,133189,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,0,0,0,germline,1
+RYR1,p.G2375R,2375,590582,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,0,0,0,germline,2
+RYR1,p.G2375R,2375,803554,not_defined,not_defined,,,AD|AR,Autosomal dominant inheritance,0,0,0,0,germline|unknown,3
+RYR1,p.G2375E,2375,1012447,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.G2419V,2419,4942106,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.A2428T,2428,133193,not_defined,not_defined,,,AD|AR,Autosomal dominant inheritance,0,6,0,0,germline|inherited|unknown,16
+RYR1,p.A2428S,2428,3065285,not_defined,not_defined,,,AD|AR,,0,0,0,0,germline,1
+RYR1,p.D2431N,2431,133194,not_defined,not_defined,,,AD|AR,Autosomal dominant inheritance,0,4,0,0,germline,10
+RYR1,p.D2431Y,2431,133195,not_defined,not_defined,,,AD|AR,Autosomal dominant inheritance,0,0,0,0,germline|unknown,6
+RYR1,p.D2431V,2431,1210302,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,0,0,0,germline,1
+RYR1,p.G2434R,2434,12970,not_defined,not_defined,,,AD|AR,Autosomal dominant inheritance|Autosomal unknown,0,14,0,0,germline|paternal|unknown,36
+RYR1,p.R2435H,2435,12966,not_defined,not_defined,,,AD|AR,Autosomal dominant inheritance,0,0,0,0,germline,10
+RYR1,p.R2435L,2435,133196,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,0,0,0,germline,5
+RYR1,p.A2437V,2437,133197,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,0,0,0,germline,2
+RYR1,p.G2448D,2448,642226,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.R2452W,2452,65979,not_defined,not_defined,,,AD|AR,Autosomal dominant inheritance,0,0,0,0,germline|unknown,17
+RYR1,p.R2452G,2452,4687995,not_defined,not_defined,,,AD|AR,,0,0,0,0,germline,1
+RYR1,p.I2453T,2453,65953,not_defined,not_defined,,,AD|AR,Autosomal dominant inheritance,0,1,0,0,germline|unknown,4
+RYR1,p.R2454H,2454,65980,not_defined,not_defined,,,AD|AR,Autosomal dominant inheritance,0,3,0,0,germline|unknown,19
+RYR1,p.R2454C,2454,133202,not_defined,not_defined,,,AD|AR,Autosomal dominant inheritance,0,1,0,0,germline|maternal,15
+RYR1,p.R2454S,2454,2745548,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.R2458C,2458,12971,not_defined,not_defined,,,AD|AR,Autosomal dominant inheritance,0,0,0,0,germline|paternal|unknown,12
+RYR1,p.R2458L,2458,590585,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,0,0,0,germline,2
+RYR1,p.R2508C,2508,65981,not_defined,not_defined,,,AD|AR,Autosomal dominant inheritance,0,2,0,0,germline|unknown,13
+RYR1,p.R2508H,2508,133207,not_defined,not_defined,,,AD,Autosomal dominant inheritance|Unknown mechanism,0,0,0,0,germline,7
+RYR1,p.R2508S,2508,3237453,not_defined,not_defined,,,AR,,0,0,0,0,unknown,1
+RYR1,p.R2508P,2508,3692780,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.V2627L,2627,1330358,not_defined,not_defined,,,,Autosomal dominant inheritance,0,0,0,0,germline,4
+RYR1,p.T2675K,2675,692287,not_defined,not_defined,,,,,0,0,0,0,maternal|unknown,2
+RYR1,p.R2676W,2676,133217,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,2,0,0,germline|inherited,10
+RYR1,p.R2676Q,2676,1508739,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.D2730G,2730,133219,not_defined,not_defined,,,,Autosomal dominant inheritance,0,0,0,0,germline,1
+RYR1,p.L2963P,2963,642707,not_defined,not_defined,,,AR,Autosomal recessive inheritance,0,0,0,0,biparental|germline|unknown,11
+RYR1,p.Y3016C,3016,478296,not_defined,not_defined,,,,,0,0,0,0,germline,2
+RYR1,p.S3074F,3074,2736881,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.E3104K,3104,133240,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,2,0,0,germline,8
+RYR1,p.C3304R,3304,2584344,not_defined,not_defined,,,AD|AR,Autosomal recessive inheritance,0,0,0,0,germline,1
+RYR1,p.C3402G,3402,42098,not_defined,not_defined,,,AD|AR,Autosomal recessive inheritance|Autosomal unknown,0,0,0,0,germline|unknown,9
+RYR1,p.G3521R,3521,1677886,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.P3527S,3527,12983,not_defined,not_defined,,,AR,,0,0,0,0,germline,1
+RYR1,p.R3550W,3550,281479,not_defined,not_defined,,,AD|AR,Autosomal dominant inheritance|Autosomal recessive inheritance,0,0,0,0,germline,8
+RYR1,p.R3577G,3577,1341375,not_defined,not_defined,,,AR,,0,0,0,0,maternal,1
+RYR1,p.L3606P,3606,65958,not_defined,not_defined,,,AD|AR,,0,0,0,0,germline|unknown,2
+RYR1,p.L3641P,3641,478155,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.Y3642D,3642,978722,not_defined,not_defined,,,AD|AR,,0,0,0,0,paternal,1
+RYR1,p.T3711K,3711,3636243,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.R3772Q,3772,133012,not_defined,not_defined,,,AD,Autosomal dominant inheritance|Autosomal recessive inheritance,0,1,0,0,germline|unknown,16
+RYR1,p.E3853Q,3853,2694212,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.Q3899R,3899,4763900,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.R3903Q,3903,133017,not_defined,not_defined,,,AD|AR,Autosomal dominant inheritance|Autosomal recessive inheritance,0,4,0,0,germline,9
+RYR1,p.R3903L,3903,2901490,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.Q3905H,3905,1695404,not_defined,not_defined,,,AD|AR,,0,0,0,0,paternal,1
+RYR1,p.R3983H,3983,4850776,not_defined,not_defined,,,AD|AR,Autosomal dominant inheritance,0,0,0,0,de novo,1
+RYR1,p.D3986E,3986,133026,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,0,0,0,germline|unknown,4
+RYR1,p.G3990V,3990,133027,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,0,0,0,germline,2
+RYR1,p.E4049L,4049,1471186,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.E4049Q,4049,2794367,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.E4049D,4049,2892845,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.S4050Y,4050,133033,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,0,0,0,germline,4
+RYR1,p.S4112L,4112,81136,not_defined,not_defined,,,AD|AR,Autosomal recessive inheritance,0,0,0,0,germline,4
+RYR1,p.R4179C,4179,1482988,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.R4179H,4179,3791598,not_defined,not_defined,,,,,0,0,0,0,germline,2
+RYR1,p.F4194L,4194,578395,not_defined,not_defined,,,,,0,0,0,0,germline,3
+RYR1,p.F4194L,4194,1443288,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.Q4208R,4208,3390957,not_defined,not_defined,,,AD|AR,,0,0,0,0,germline,1
+RYR1,p.V4234L,4234,133040,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,1,0,0,germline,7
+RYR1,p.V4234L,4234,1071064,not_defined,not_defined,,,,Autosomal dominant inheritance,0,0,0,0,germline,3
+RYR1,p.E4243K,4243,544454,not_defined,not_defined,,,,,0,0,0,0,germline,2
+RYR1,p.E4243D,4243,1061001,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.A4329D,4329,65924,not_defined,not_defined,,,AD|AR,,0,0,0,0,unknown,1
+RYR1,p.F4552I,4552,427029,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.L4556P,4556,3382725,not_defined,not_defined,,,AD|AR,,0,0,0,0,germline,1
+RYR1,p.R4558G,4558,646594,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.R4558W,4558,4772988,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.N4575T,4575,590436,not_defined,not_defined,,,AD|AR,,0,0,0,0,germline,2
+RYR1,p.N4575S,4575,1508627,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.Y4631N,4631,66002,not_defined,not_defined,,,AD|AR,,0,0,0,0,unknown,1
+RYR1,p.Y4631C,4631,590440,not_defined,not_defined,,,,,0,0,0,0,germline,2
+RYR1,p.Y4631S,4631,653142,not_defined,not_defined,,,,Autosomal dominant inheritance,0,1,0,0,germline|unknown,3
+RYR1,p.L4633P,4633,478191,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.L4633Q,4633,573342,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.E4634K,4634,65934,not_defined,not_defined,,,AD|AR,,0,0,0,0,germline|unknown,2
+RYR1,p.E4635K,4635,478192,not_defined,not_defined,,,,,0,0,0,0,germline,2
+RYR1,p.T4637A,4637,12992,not_defined,not_defined,,,,,0,0,0,0,germline,5
+RYR1,p.T4637I,4637,65995,not_defined,not_defined,,,AD|AR,,0,0,0,0,germline|unknown,3
+RYR1,p.G4638V,4638,3256762,not_defined,not_defined,,,AD,,0,0,0,0,inherited,1
+RYR1,p.M4640R,4640,590442,not_defined,not_defined,,,,,0,0,0,0,germline,3
+RYR1,p.L4647P,4647,544414,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.L4647Q,4647,3233239,not_defined,not_defined,,,,,0,0,0,0,unknown,1
+RYR1,p.H4651P,4651,65951,not_defined,not_defined,,,AD|AR,,0,0,0,0,germline|unknown,3
+RYR1,p.H4651R,4651,478194,not_defined,not_defined,,,,,0,0,0,0,germline,2
+RYR1,p.L4665P,4665,1067471,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.T4709R,4709,2132034,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.R4737W,4737,133060,not_defined,not_defined,,,AD|AR,Autosomal dominant inheritance,1,0,0,0,germline,9
+RYR1,p.R4737Q,4737,133061,not_defined,not_defined,,,AD|AR,Autosomal dominant inheritance,0,2,0,0,germline|maternal|unknown,14
+RYR1,p.G4743S,4743,1487442,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.G4743V,4743,3393241,not_defined,not_defined,,,AD|AR,,0,0,0,0,germline,1
+RYR1,p.D4773G,4773,5005990,not_defined,not_defined,,,AR,,0,0,0,0,germline,1
+RYR1,p.H4804R,4804,617545,not_defined,not_defined,,,AD|AR,Autosomal recessive inheritance,0,0,0,0,germline,1
+RYR1,p.N4806D,4806,265505,not_defined,not_defined,,,AD|AR,,0,0,0,0,germline|maternal|unknown,8
+RYR1,p.F4808C,4808,665348,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.F4808S,4808,4886414,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.H4813Y,4813,1180698,not_defined,not_defined,,,,,0,0,0,0,de novo|germline|unknown,3
+RYR1,p.H4813R,4813,2687747,not_defined,not_defined,,,AD|AR,,0,0,0,0,unknown,1
+RYR1,p.L4814F,4814,65964,not_defined,not_defined,,,AD|AR,,0,0,0,0,unknown,1
+RYR1,p.D4816G,4816,870616,not_defined,not_defined,,,AD|AR,,0,0,0,0,de novo,1
+RYR1,p.R4825C,4825,65985,not_defined,not_defined,,,AD|AR|HP:0003829,,0,0,0,0,germline|unknown,4
+RYR1,p.T4826I,4826,12978,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,0,0,0,germline,4
+RYR1,p.S4830Y,4830,478200,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.S4830P,4830,2412687,not_defined,not_defined,,,,Autosomal dominant inheritance,0,0,0,0,germline,1
+RYR1,p.T4832N,4832,379719,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.H4833Y,4833,133072,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,0,0,0,germline,2
+RYR1,p.L4838V,4838,133074,not_defined,not_defined,,,AD,Autosomal dominant inheritance,0,0,0,0,germline,1
+RYR1,p.L4838R,4838,4879812,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.V4847L,4847,590456,not_defined,not_defined,,,,Autosomal dominant inheritance,0,0,0,0,germline,3
+RYR1,p.V4849F,4849,965443,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.Y4850S,4850,4526964,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.L4851P,4851,426450,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.L4851V,4851,4087686,not_defined,not_defined,,,,Autosomal dominant inheritance,0,0,0,0,germline,1
+RYR1,p.Y4852C,4852,284245,not_defined,not_defined,,,,,0,0,0,0,germline,2
+RYR1,p.T4853N,4853,2001954,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.F4857S,4857,840563,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.F4857L,4857,1451182,not_defined,not_defined,,,AD|AR,,0,0,0,0,germline,2
+RYR1,p.F4857Y,4857,1468610,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.N4858D,4858,65969,not_defined,not_defined,,,AD|AR,,0,0,0,0,unknown,1
+RYR1,p.F4860S,4860,808572,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.R4861G,4861,943431,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.R4861P,4861,1066439,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.K4862T,4862,574633,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.Y4864C,4864,66004,not_defined,not_defined,,,AD|AR,,0,0,0,0,germline|unknown,2
+RYR1,p.Y4864S,4864,1341372,not_defined,not_defined,,,AD|AR,,0,0,0,0,paternal,1
+RYR1,p.K4866E,4866,1709977,not_defined,not_defined,,,AD|AR,,0,0,0,0,germline,1
+RYR1,p.S4867R,4867,4710547,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.K4876R,4876,133081,not_defined,not_defined,,,,Autosomal dominant inheritance,0,0,0,0,germline,2
+RYR1,p.Y4884H,4884,1341368,not_defined,not_defined,,,,,0,0,0,0,de novo,1
+RYR1,p.H4887Y,4887,65952,not_defined,not_defined,,,AD|AR,,0,0,0,0,germline|unknown,2
+RYR1,p.G4891R,4891,65945,not_defined,not_defined,,,AD|AR,,0,0,0,0,unknown,1
+RYR1,p.G4891S,4891,4819359,not_defined,not_defined,,,AD,,0,0,0,0,germline,1
+RYR1,p.R4893P,4893,65987,not_defined,not_defined,,,AD|AR,,0,0,0,0,unknown,1
+RYR1,p.R4893W,4893,65989,not_defined,not_defined,,,AD|AR,Autosomal dominant inheritance,0,0,0,0,germline|unknown,8
+RYR1,p.R4893L,4893,2738605,not_defined,not_defined,,,AD|AR,,0,0,0,0,germline,2
+RYR1,p.G4895V,4895,662610,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.G4897V,4897,65947,not_defined,not_defined,,,AD|AR,,0,0,0,0,unknown,1
+RYR1,p.G4897D,4897,582126,not_defined,not_defined,,,,Autosomal dominant inheritance,0,0,0,0,germline,3
+RYR1,p.G4899E,4899,65948,not_defined,not_defined,,,AD|AR,Autosomal dominant inheritance,0,0,0,0,de novo|germline|unknown,3
+RYR1,p.A4906V,4906,65926,not_defined,not_defined,,,AD|AR,,0,0,0,0,germline|unknown,4
+RYR1,p.Y4913C,4913,1180845,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.R4914G,4914,65990,not_defined,not_defined,,,AD|AR,,0,0,0,0,germline|unknown,2
+RYR1,p.R4914T,4914,65991,not_defined,not_defined,,,AD|AR,,0,0,0,0,germline|unknown,3
+RYR1,p.R4914W,4914,4814018,not_defined,not_defined,,,AR,Autosomal recessive inheritance,0,0,0,0,germline,1
+RYR1,p.F4917L,4917,4942198,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.D4918N,4918,940673,not_defined,not_defined,,,AD|AR,,0,0,0,0,germline,2
+RYR1,p.T4920N,4920,65997,not_defined,not_defined,,,AD|AR,,0,0,0,0,germline|unknown,2
+RYR1,p.T4920I,4920,843552,not_defined,not_defined,,,,,0,0,0,0,germline,2
+RYR1,p.T4920P,4920,4879553,not_defined,not_defined,,,AD|AR,,0,0,0,0,germline,1
+RYR1,p.F4921T,4921,12995,not_defined,not_defined,,,,,0,0,0,0,germline,2
+RYR1,p.F4921S,4921,65939,not_defined,not_defined,,,AD|AR,,0,0,0,0,germline|unknown,3
+RYR1,p.F4921L,4921,4077477,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.F4921L,4921,4531722,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.V4927F,4927,133091,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.L4930W,4930,4072122,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.Q4934L,4934,2865439,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.G4935S,4935,1210316,not_defined,not_defined,,,,Autosomal dominant inheritance,0,0,0,0,germline,2
+RYR1,p.G4935D,4935,3024255,not_defined,not_defined,,,AD|AR,,0,0,0,0,de novo,1
+RYR1,p.L4936R,4936,590473,not_defined,not_defined,,,,,0,0,0,0,germline,2
+RYR1,p.I4937M,4937,1341373,not_defined,not_defined,,,AD|AR,,0,0,0,0,de novo|germline,2
+RYR1,p.D4939Y,4939,2581842,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.F4941C,4941,590476,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.Q4948K,4948,436629,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.P4973L,4973,133098,not_defined,not_defined,,,AD|AR,Autosomal dominant inheritance|Autosomal recessive inheritance,0,6,0,0,germline|unknown,24
+RYR1,p.F4976L,4976,201154,not_defined,not_defined,,,AD|AR,Autosomal recessive inheritance,0,0,0,0,germline|unknown,8
+RYR1,p.F4976L,4976,2760740,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.E4977K,4977,4282367,not_defined,not_defined,,,,,0,0,0,0,germline,1
+RYR1,p.G5006S,5006,590479,not_defined,not_defined,,,AD|AR,Autosomal dominant inheritance,0,0,0,0,germline,4
+TNNI2,p.K106E,106,1212076,not_defined,not_defined,MONDO:0020820|MedGen:C5193014|OMIM:601680|ORPHA:1147,AD,AD,,0,0,0,0,germline,2
+TNNI2,p.L141V,141,1707817,not_defined,not_defined,,,,,0,0,0,0,germline,1
+TNNI2,p.W161G,161,4865778,not_defined,not_defined,,,,,0,0,0,0,germline,1
+TNNI2,p.R162S,162,3064439,not_defined,not_defined,MONDO:0020820|MedGen:C5193014|OMIM:601680|ORPHA:1147,AD,AD,,0,0,0,0,germline,1
+TNNI2,p.R162S,162,4293088,not_defined,not_defined,MONDO:0020820|MedGen:C5193014|OMIM:601680|ORPHA:1147,AD,AD,,0,0,0,0,germline,1
+TNNI2,p.I165F,165,694070,not_defined,not_defined,MONDO:0020820|MedGen:C5193014|OMIM:601680|ORPHA:1147,AD,AD,,0,0,0,0,germline,1
+TNNI2,p.R174Q,174,12435,not_defined,not_defined,MONDO:0020820|MedGen:C5193014|OMIM:601680|ORPHA:1147,AD,AD,,0,0,0,0,de novo|germline,8
+TNNI2,p.R174W,174,1333897,not_defined,not_defined,MONDO:0020820|MedGen:C5193014|OMIM:601680|ORPHA:1147,AD,AD,,0,0,0,0,germline,3
+TNNI2,p.K175N,175,212411,not_defined,not_defined,MONDO:0020820|MedGen:C5193014|OMIM:601680|ORPHA:1147,AD,AD,Autosomal dominant inheritance,0,0,0,0,germline,3

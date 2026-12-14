@@ -1,0 +1,93 @@
+{
+  "all_drug_scores": {
+    "n_defined_only_with_m11_layer": 2858,
+    "n_defined_without_m11_layer": 0,
+    "n_drugs_with_directed_target": 3717,
+    "n_positive_G2": 1820,
+    "n_positive_G3": 1819,
+    "note": "Every score against the MYH3 vector is defined only because of the curated layer when MYH3 has no outgoing database edge. The ranking is not validated."
+  },
+  "beta": 0.024086181307495215,
+  "beta_source": "results/m5/graph_summary.json (0.5 / spectral radius of the database graph)",
+  "beta_times_spectral_radius": 0.49999999999999994,
+  "caveats": [
+    "The layer is hand-curated from six papers; it is not a systematic review and its coverage is uneven.",
+    "MYH3 -> SMAD3 / MAPK14 rest on over-expression of wild-type MYH3 in HEK cells; in the same paper the spondylocarpotarsal-synostosis alleles lower this signalling, so a gain-of-function vector of +1 on MYH3 does not represent those alleles.",
+    "The hypercontractile distal-arthrogryposis alleles (Whittle 2020) act through muscle tension on the notochord; that route is mechanical and has no gene-level target in the retrieved sources.",
+    "Signs for FLNB and FBN2 edges are inferred from knock-out phenotypes; 'p38' and 'TGF-beta' are mapped to MAPK14 and TGFB1 by assumption."
+  ],
+  "disclaimer": "Computational research hypotheses only; not treatment guidance.",
+  "graphs": {
+    "G0_database_only": {
+      "edges": 30311,
+      "m11_curated_edges": 0,
+      "m5_curated_edges": 0,
+      "myh3_outgoing_edges": 0
+    },
+    "G1_plus_m5_curated": {
+      "edges": 30313,
+      "m11_curated_edges": 0,
+      "m5_curated_edges": 2,
+      "myh3_outgoing_edges": 0
+    },
+    "G2_plus_m11_gene_level": {
+      "edges": 30326,
+      "m11_curated_edges": 13,
+      "m5_curated_edges": 2,
+      "myh3_outgoing_edges": 2
+    },
+    "G3_plus_m11_all": {
+      "edges": 30327,
+      "m11_curated_edges": 14,
+      "m5_curated_edges": 2,
+      "myh3_outgoing_edges": 3
+    }
+  },
+  "interpretation": "Para-aminoblebbistatin has one directed target, MYH3 (tau = -1), which is the disease gene itself (m = +1). Its propagated vector is therefore exactly the negative of the propagated disease vector and the reversal score equals +1 whenever MYH3 has an outgoing edge. The score is defined only because of the curated M11 edges; its value carries no information about efficacy, and it does not depend on which curated edges are used or on their signs.",
+  "layer": {
+    "all_quotes_found_verbatim": true,
+    "by_evidence_level": {
+      "gene_level": 13,
+      "process_level": 1
+    },
+    "by_tier": {
+      "1 sarcomere force -> signalling": 3,
+      "2 mechanosensing -> signalling": 8,
+      "3 ECM -> growth-factor signalling": 3
+    },
+    "edges_already_in_database_graph": 0,
+    "gap": "No admitted edge links sarcomere force to a named mechanosensor gene; MYH3 connects directly to signalling nodes. Candidates that failed the admission rules are listed in mechanical_coupling_not_admitted.csv.",
+    "max_edges_by_design": 20,
+    "n_edges": 14,
+    "source_type": "literature_curated_m11",
+    "text_checked": {
+      "open-access full text": 13,
+      "title and abstract": 1
+    }
+  },
+  "myh3_footprint": {
+    "G2_plus_m11_gene_level": {
+      "amc_only_genes_reached": 65,
+      "intersection_genes_reached": 59,
+      "nodes_reached": 2960
+    },
+    "G3_plus_m11_all": {
+      "amc_only_genes_reached": 65,
+      "intersection_genes_reached": 60,
+      "nodes_reached": 3009
+    }
+  },
+  "myh3_reversal_score_K_k1to3": {
+    "G0_database_only": null,
+    "G1_plus_m5_curated": null,
+    "G2_plus_m11_gene_level": 1.0,
+    "G3_plus_m11_all": 1.0
+  },
+  "myh3_score_defined_only_because_of_curated_edges": true,
+  "myh3_score_defined_with_m11_layer": {
+    "G2_plus_m11_gene_level": true,
+    "G3_plus_m11_all": true
+  },
+  "myh3_score_defined_without_m11_layer": false,
+  "spectral_radius_database_graph_recomputed": 20.758790844292463
+}

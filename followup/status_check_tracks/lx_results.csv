@@ -1,0 +1,8 @@
+analysis,tp,fn,fp,tn,sensitivity,sens_lo,sens_hi,specificity,spec_lo,spec_hi,pairs,n_exact,n_model_more,n_model_fewer,rho_n,k_exact,rho_k,k_mae,sum_n_model,sum_n_truth,sum_k_model,sum_k_truth,truth_pairs_with_exclusion,truth_excluded_individuals,model_pairs_verified_absent,model_pairs_unverified_absent,both,model_only,truth_only,curated_exclusions_recovered,model_absent_individuals_verified,quotes,quotes_verified,flagged_supplement_or_image_only
+"PRIMARY: any scoliosis, verified calls vs curated truth (raw)",13.0,0.0,2.0,59.0,1.0,0.7719046248681998,1.0,0.9672131147540983,0.8881050949020723,0.9909621096830188,,,,,,,,,,,,,,,,,,,,,,,,
+"S5: any scoliosis, calls without the quote requirement",13.0,0.0,2.0,59.0,1.0,0.7719046248681998,1.0,0.9672131147540983,0.8881050949020723,0.9909621096830188,,,,,,,,,,,,,,,,,,,,,,,,
+"S1: adjudicated truth (2 curation gaps reclassified; analyst, not blind)",15.0,0.0,0.0,59.0,1.0,0.7961166964035129,1.0,1.0,0.9388706285678009,0.9999999999999999,,,,,,,,,,,,,,,,,,,,,,,,
+"S2: counts, all test pairs",,,,,,,,,,,74.0,49.0,20.0,5.0,0.7563821205253949,67.0,0.9310278856323582,0.17567567567567569,688.0,564.0,76.0,69.0,,,,,,,,,,,,
+"S2: counts, without cohorts above 100 individuals",,,,,,,,,,,72.0,48.0,19.0,5.0,0.7320830609911932,67.0,0.9173072391648367,0.09722222222222222,390.0,271.0,43.0,38.0,,,,,,,,,,,,
+S3: explicit absences,,,,,,,,,,,74.0,,,,,,,,,,,,15.0,291.0,9.0,2.0,7.0,2.0,8.0,100.0,112.0,,,
+S4: quotes and coverage,,,,,,,,,,,74.0,,,,,,,,,,,,,,,,,,,,,41.0,40.0,8.0

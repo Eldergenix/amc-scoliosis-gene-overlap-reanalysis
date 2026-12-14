@@ -1,0 +1,305 @@
+{
+ "convergence": {
+  "covariates_only": {
+   "arviz_build_stage": {
+    "ess_bulk_min": 4808.77138,
+    "ess_tail_min": 2658.932206,
+    "rhat_max": 1.004121912
+   },
+   "criteria_met": true,
+   "divergences_per_chain": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "divergences_total": 0,
+   "ebfmi_per_chain": [
+    1.154766756,
+    1.012059288,
+    1.060935525,
+    0.9759415189
+   ],
+   "ess_bulk_min": 4808.77138,
+   "ess_tail_min": 2658.932206,
+   "max_tree_steps": 7,
+   "n_parameters_checked": 5,
+   "rhat_max": 1.004121912,
+   "target_accept": 0.9,
+   "target_accept_history": [
+    {
+     "divergences": 0,
+     "target_accept": 0.9
+    }
+   ]
+  },
+  "criteria": {
+   "divergences": 0,
+   "ebfmi_gt": 0.3,
+   "ess_bulk_ge": 400.0,
+   "ess_tail_ge": 400.0,
+   "rhat_lt": 1.01
+  },
+  "full": {
+   "arviz_build_stage": {
+    "ess_bulk_min": 1306.975427,
+    "ess_tail_min": 1069.850579,
+    "rhat_max": 1.002950123
+   },
+   "criteria_met": true,
+   "divergences_per_chain": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "divergences_total": 0,
+   "ebfmi_per_chain": [
+    0.7282717006,
+    0.9143800018,
+    0.7812011033,
+    0.77457166
+   ],
+   "ess_bulk_min": 1306.975427,
+   "ess_tail_min": 1069.850579,
+   "max_tree_steps": 63,
+   "n_parameters_checked": 60,
+   "rhat_max": 1.002950123,
+   "target_accept": 0.9,
+   "target_accept_history": [
+    {
+     "divergences": 0,
+     "target_accept": 0.9
+    }
+   ]
+  }
+ },
+ "data": {
+  "design_sha256": "851f153f2778caad17f5c847d370885a0ef9b619193453f0e98455a62842b629",
+  "n_amc_genes_not_assessed": 4,
+  "n_amc_only": 209,
+  "n_genes": 437,
+  "n_intersection": 228
+ },
+ "descriptive_discrimination": {
+  "auroc_in_sample_covariates_only": 0.5829346093,
+  "auroc_in_sample_full": 0.7605976664,
+  "auroc_loo_predictive_covariates_only": 0.5473012675,
+  "auroc_loo_predictive_full": 0.6941996139,
+  "auroc_reference_bias_posterior": 0.6936120205,
+  "note": "computed on the labels the model was fitted to; not a validation"
+ },
+ "loo": {
+  "arviz_build_stage": {
+   "compare": {
+    "cov": {
+     "dse": 7.238676387,
+     "elpd_diff": 33.66761926,
+     "elpd_loo": -301.9797587,
+     "rank": 1,
+     "weight": 0.01369626583
+    },
+    "full": {
+     "dse": 0.0,
+     "elpd_diff": 0.0,
+     "elpd_loo": -268.3121394,
+     "rank": 0,
+     "weight": 0.9863037342
+    }
+   },
+   "covariates_only": {
+    "elpd_loo": -301.9797587,
+    "n_pareto_k_gt_0.7": 0,
+    "p_loo": 5.100006793,
+    "pareto_k_max": 0.2587583728,
+    "se": 3.502942419
+   },
+   "full": {
+    "elpd_loo": -268.3121394,
+    "n_pareto_k_gt_0.7": 0,
+    "p_loo": 19.08176327,
+    "pareto_k_max": 0.5397834925,
+    "se": 7.856435116
+   }
+  },
+  "caveat": "The cross-fitted M1 score of a gene used the labels of other genes, so leave-one-out is not fully clean for layer L1; the comparison is in-catalogue and descriptive, with no p-value.",
+  "covariates_only": {
+   "elpd_loo": -301.9797587,
+   "p_loo": 5.100006793,
+   "reff": 1.254956884,
+   "se": 3.502942419
+  },
+  "elpd_diff_full_minus_covariates_only": 33.66761926,
+  "full": {
+   "elpd_loo": -268.3121394,
+   "p_loo": 19.08176327,
+   "reff": 0.9398509794,
+   "se": 7.856435116
+  },
+  "n_pareto_k_gt_0.7": {
+   "covariates_only": 0,
+   "full": 0
+  },
+  "pareto_k_max": {
+   "covariates_only": 0.2587583728,
+   "full": 0.5397834925
+  },
+  "se_diff": 7.238676387
+ },
+ "model": {
+  "comparison_model": "covariates only: alpha + c_i' gamma",
+  "covariates": [
+   "z_log_pubmed",
+   "z_log_cds",
+   "z_tau",
+   "z_loeuf"
+  ],
+  "excluded_by_stopping_rule_R2": [
+   "limb_z_chondrocyte",
+   "limb_z_osteoblast"
+  ],
+  "features_dropped": [
+   {
+    "dropped_reason": "fewer than 10 carriers or non-carriers",
+    "feature": "limb_undetected",
+    "layer": "L0"
+   },
+   {
+    "dropped_reason": "fewer than 10 carriers or non-carriers",
+    "feature": "ais_gws_element_link",
+    "layer": "L4"
+   },
+   {
+    "dropped_reason": "fewer than 10 carriers or non-carriers",
+    "feature": "ais_suggestive_element_link",
+    "layer": "L4"
+   },
+   {
+    "dropped_reason": "fewer than 10 carriers or non-carriers",
+    "feature": "imprinted",
+    "layer": "L6"
+   },
+   {
+    "dropped_reason": "fewer than 10 carriers or non-carriers",
+    "feature": "episignature_levy2022",
+    "layer": "L6"
+   }
+  ],
+  "layers": {
+   "L0": [
+    "mechanism_unknown",
+    "inheritance_unknown",
+    "not_in_network",
+    "no_proteome_row",
+    "no_truncating_share"
+   ],
+   "L1": [
+    "heldout_signed_rwr",
+    "log10_degree",
+    "participation_coefficient"
+   ],
+   "L2": [
+    "any_gof_or_dn",
+    "has_lof_evidence",
+    "inh_AD",
+    "inh_AD_AR",
+    "inh_XL",
+    "clinvar_truncating_share"
+   ],
+   "L3": [
+    "limb_z_skeletal_myocyte",
+    "limb_z_tenocyte_fibroblast",
+    "limb_z_schwann_cell",
+    "evodevo_prenatal_bias",
+    "fetal_restricted_any"
+   ],
+   "L5": [
+    "n_fetal_tissues_detected"
+   ],
+   "L6": [
+    "chromatin_regulator"
+   ]
+  },
+  "layers_not_assessed_in_model": [
+   "L4"
+  ],
+  "likelihood": "y_i ~ Bernoulli(logit^-1(alpha + c_i' gamma + sum_l sum_j beta_lj x_ilj))",
+  "prior_scale_factor_applied": 1.0,
+  "priors": {
+   "alpha": "Normal(0, 1.5)",
+   "beta_lj": "tau_l * b_lj, b_lj ~ Normal(0, 1)",
+   "gamma_k": "Normal(0, 1)",
+   "lambda_l": "HalfNormal(1)",
+   "tau_0": "HalfNormal(0.5)",
+   "tau_l": "tau_0 * lambda_l"
+  },
+  "study_bias_term": "z_log_pubmed"
+ },
+ "negatives_caveat": "AMC-only genes are unlabelled, not negative: a missing HPO scoliosis annotation is predictable from a gene's earlier phenotype profile, so 'not annotated' is not 'no scoliosis'.",
+ "posterior_predictive": {
+  "checks_outside_95pct": [],
+  "n_checks": 27,
+  "n_observed_outside_95pct": 0,
+  "ppp_max": 0.976,
+  "ppp_min": 0.1885
+ },
+ "posterior_summary": {
+  "n_amc_only_genes_with_p_mean_ge_0.5": 79,
+  "n_intersection_genes_with_p_mean_lt_0.5": 59,
+  "spearman_p_mean_vs_p_refbias": 0.7670971173,
+  "study_bias_coefficient_mean": 0.1910754856,
+  "study_bias_coefficient_q05_q95": [
+   -0.02161953186,
+   0.395951453
+  ],
+  "tau0_mean": 0.3408788207
+ },
+ "prior_predictive": {
+  "fraction_gene_probabilities_outside_0.01_0.99": 0.1405629291,
+  "history_build_stage": [
+   {
+    "fraction_p_outside_0.01_0.99": 0.1405629291,
+    "prior_scale_factor": 1.0
+   }
+  ],
+  "n_prior_draws": 2000,
+  "prior_auroc_median": 0.4980168723,
+  "prior_auroc_q025_q975": [
+   0.3946686393,
+   0.6067950978
+  ],
+  "prior_prevalence_mean": 0.505083524,
+  "rule": "halve prior scales once if this fraction exceeds 0.20",
+  "rule_triggered": false
+ },
+ "sampler": {
+  "chain_method": "sequential",
+  "draws_sha256": {
+   "cov": "a932d77471a9812e03f32c45c3239eb34aa83e8eead53688e1601d20143eb52f",
+   "full": "187128cf667dea81a9d6233207e634fee3316aab08edd22960d4b7c46e5bb697"
+  },
+  "environment": "amcsc-bayes",
+  "n_chains": 4,
+  "n_draws_per_chain": 1000,
+  "n_warmup": 1000,
+  "prng_keys": {
+   "covariates_only": 43,
+   "full": 42,
+   "prior": 44
+  },
+  "seed": 42,
+  "software": "NumPyro NUTS",
+  "versions": {
+   "arviz": "0.23.4",
+   "jax": "0.10.2",
+   "machine": "arm64",
+   "numpy": "2.4.6",
+   "numpyro": "0.22.0",
+   "pandas": "3.1.1",
+   "platform": "macOS-26.7.3-arm64-arm-64bit",
+   "python": "3.11.18"
+  },
+  "x64": true
+ },
+ "statement": "This posterior re-describes the same labels it was fitted to. It is not a validation: the time-split validation of the scoliosis annotation is M15."
+}

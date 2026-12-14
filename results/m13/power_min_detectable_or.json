@@ -1,0 +1,21 @@
+{
+  "n_intersection": 229,
+  "n_amc_only": 212,
+  "m_imprinted_amc": 5,
+  "alpha": 0.05,
+  "power_target": 0.8,
+  "method": "two-sided Fisher exact test, conditional on the margins; Fisher non-central hypergeometric distribution",
+  "min_detectable_or_greater": null,
+  "min_detectable_or_less": 0.041487309640419044,
+  "power_at_or": {
+    "2.0": 0.0031018681816680684,
+    "3.0": 0.00071533083543389,
+    "5.0": 9.166596711135111e-05,
+    "10.0": 4.322405758591251e-06
+  },
+  "rejection_region_k_intersection": [
+    0
+  ],
+  "max_power_or_to_infinity": 6.77576042926968e-31,
+  "note": "null = power target not attainable at any odds ratio up to 1e6"
+}

@@ -1,0 +1,16 @@
+signature,n_landmark_genes,scored
+GSE110359|AIS_vs_healthy,946,True
+GSE311180|AIS_vs_control,885,True
+GSE324067|apex_vs_noncurve,889,True
+GSE324067|concave_vs_convex,865,True
+GSE254300|idiopathic_concave_vs_convex,916,True
+GSE254300|congenital_concave_vs_convex,926,True
+GSE100331|Myh3_KO_vs_WT_quadriceps,904,True
+GSE100331|Myh3_KO_vs_WT_tibialis_anterior,902,True
+GSE100331|Myh3_KO_vs_WT_gastrocnemius,906,True
+GSE100331|Myh3_KO_vs_WT_diaphragm,908,True
+GSE103854|RYR1_patients_vs_controls,849,True
+GSE32401|Tnni2_K175del_vs_WT_bone,545,True
+GSE208171|ZC4H2_knockdown_vs_control,924,True
+GSE256369|Piezo2_cKO_vs_control_soleus,847,True
+GSE256369|Piezo2_cKO_vs_control_gastrocnemius,844,True

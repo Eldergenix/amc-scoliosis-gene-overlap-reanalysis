@@ -1,0 +1,10 @@
+{
+  "milestone": "m28",
+  "tests": 49,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "gate_passed": true,
+  "git_commit": "",
+  "utc": "2026-12-01T02:34:23+00:00"
+}

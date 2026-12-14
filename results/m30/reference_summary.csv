@@ -1,0 +1,6 @@
+partition,n_genes,n_with_cds_and_loeuf
+amc_only,211,210
+amc_sc_intersection,228,228
+none,18150,16962
+scoliosis_only,667,658
+all,19256,18058

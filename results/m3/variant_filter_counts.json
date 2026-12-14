@@ -1,0 +1,561 @@
+{
+  "clinvar": {
+    "filter": "header line + every row whose GeneID is one of gene_ids (all assemblies, all classifications)",
+    "gene_ids": [
+      2201,
+      4621,
+      6261,
+      7136,
+      63895
+    ],
+    "route": "variant_summary.txt.gz",
+    "source_bytes": 458570768,
+    "source_last_modified": "Mon, 23 Nov 2026 13:53:33 GMT",
+    "source_md5": "9e8e8c10955c57fa2d0386870200a4c1",
+    "source_rows": 9356209,
+    "source_sha256": "1d910abfb5b576d92abcf042e118dd7ae1c6cf9e91382931093ae5555816206a",
+    "source_url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz"
+  },
+  "clinvar_route_cross_check": {
+    "label_crosstab_primary_by_other": {
+      "mixed / contracture_only": 1,
+      "scoliosis_positive / scoliosis_positive": 182,
+      "scoliosis_positive / unlabelled": 54,
+      "unlabelled / unlabelled": 210
+    },
+    "other_route": "E-utilities esummary",
+    "other_route_db_build": "Build261123-1425.2",
+    "other_route_retrieved_utc": "2026-11-29T06:17:36.097277+00:00",
+    "same_label": 392,
+    "same_protein_change": 447,
+    "status": "run",
+    "variants_in_both": 447,
+    "variants_other_route": 447,
+    "variants_primary_route": 448
+  },
+  "hpo": {
+    "contracture_terms": 45,
+    "hpoa_header": {
+      "description": "\"HPO annotations for rare diseases [8478: OMIM; 47: DECIPHER; 4357 ORPHANET]\"",
+      "hpo-version": "http://purl.obolibrary.org/obo/hp/releases/2026-09-01/hp.json",
+      "tracker": "https://github.com/obophenotype/human-phenotype-ontology/issues",
+      "version": "2026-09-02"
+    },
+    "release_tag": "v2026-09-01",
+    "scoliosis_terms": 11
+  },
+  "label_rule": "disease-level HPO annotation of the submitted condition; not a per-patient phenotype",
+  "per_gene": {
+    "FBN2": {
+      "clinical_significance_labels": {
+        "Likely pathogenic": 92,
+        "Pathogenic": 38,
+        "Pathogenic/Likely pathogenic": 8
+      },
+      "labels": {
+        "scoliosis_positive": 76,
+        "unlabelled": 14
+      },
+      "pathogenic_or_likely_pathogenic": 138,
+      "reference_residue_check": {
+        "excluded_examples": [],
+        "mane_protein": "ENSP00000262464",
+        "mane_protein_equals_model_sequence": true,
+        "mane_protein_length": 2912,
+        "mane_refseq": "NM_001999",
+        "mane_residues_with_identical_model_residue": 2912,
+        "mane_transcript": "ENST00000262464",
+        "missense_variants": 90,
+        "model_sequence_length": 2912,
+        "no_identical_residue_in_model": 0,
+        "not_named_on_mane_transcript": 0,
+        "reference_absent_from_mane_protein": 0,
+        "reference_matches": 90,
+        "reference_matches_direct_model_numbering": 90,
+        "reference_mismatches": 0,
+        "renumbered_by_alignment": 0
+      },
+      "retained_labels": {
+        "scoliosis_positive": 76,
+        "unlabelled": 14
+      },
+      "retained_plddt_below_70": 3,
+      "retained_unique_positions": 61,
+      "retained_variants": 90,
+      "review_status": {
+        "criteria provided, multiple submitters, no conflicts": 11,
+        "criteria provided, single submitter": 72,
+        "no assertion criteria provided": 7
+      },
+      "rows_geneid_all_assemblies": 8599,
+      "rows_grch38": 4288,
+      "single_amino_acid_substitution": 90,
+      "unique_variation_ids_grch38": 4288,
+      "unique_variation_ids_missense": 90,
+      "variant_types": {
+        "single nucleotide variant": 90
+      }
+    },
+    "MYH3": {
+      "clinical_significance_labels": {
+        "Likely pathogenic": 74,
+        "Pathogenic": 57,
+        "Pathogenic/Likely pathogenic": 9
+      },
+      "labels": {
+        "scoliosis_positive": 23,
+        "unlabelled": 20
+      },
+      "pathogenic_or_likely_pathogenic": 140,
+      "reference_residue_check": {
+        "excluded_examples": [],
+        "mane_protein": "ENSP00000464317",
+        "mane_protein_equals_model_sequence": true,
+        "mane_protein_length": 1940,
+        "mane_refseq": "NM_002470",
+        "mane_residues_with_identical_model_residue": 1940,
+        "mane_transcript": "ENST00000583535",
+        "missense_variants": 43,
+        "model_sequence_length": 1940,
+        "no_identical_residue_in_model": 0,
+        "not_named_on_mane_transcript": 0,
+        "reference_absent_from_mane_protein": 0,
+        "reference_matches": 43,
+        "reference_matches_direct_model_numbering": 43,
+        "reference_mismatches": 0,
+        "renumbered_by_alignment": 0
+      },
+      "retained_labels": {
+        "scoliosis_positive": 23,
+        "unlabelled": 20
+      },
+      "retained_plddt_below_70": 7,
+      "retained_unique_positions": 40,
+      "retained_variants": 43,
+      "review_status": {
+        "criteria provided, multiple submitters, no conflicts": 5,
+        "criteria provided, single submitter": 31,
+        "no assertion criteria provided": 7
+      },
+      "rows_geneid_all_assemblies": 4016,
+      "rows_grch38": 2004,
+      "single_amino_acid_substitution": 43,
+      "unique_variation_ids_grch38": 2004,
+      "unique_variation_ids_missense": 43,
+      "variant_types": {
+        "single nucleotide variant": 43
+      }
+    },
+    "PIEZO2": {
+      "clinical_significance_labels": {
+        "Likely pathogenic": 82,
+        "Pathogenic": 57,
+        "Pathogenic/Likely pathogenic": 12
+      },
+      "labels": {
+        "scoliosis_positive": 18,
+        "unlabelled": 8
+      },
+      "pathogenic_or_likely_pathogenic": 151,
+      "reference_residue_check": {
+        "excluded_examples": [],
+        "mane_protein": "ENSP00000501957",
+        "mane_protein_equals_model_sequence": false,
+        "mane_protein_length": 2865,
+        "mane_refseq": "NM_001378183",
+        "mane_residues_with_identical_model_residue": 2751,
+        "mane_transcript": "ENST00000674853",
+        "missense_variants": 26,
+        "model_sequence_length": 2752,
+        "no_identical_residue_in_model": 0,
+        "not_named_on_mane_transcript": 0,
+        "reference_absent_from_mane_protein": 0,
+        "reference_matches": 26,
+        "reference_matches_direct_model_numbering": 8,
+        "reference_mismatches": 0,
+        "renumbered_by_alignment": 19
+      },
+      "retained_labels": {
+        "scoliosis_positive": 18,
+        "unlabelled": 8
+      },
+      "retained_plddt_below_70": 3,
+      "retained_unique_positions": 21,
+      "retained_variants": 26,
+      "review_status": {
+        "criteria provided, multiple submitters, no conflicts": 6,
+        "criteria provided, single submitter": 12,
+        "no assertion criteria provided": 8
+      },
+      "rows_geneid_all_assemblies": 3169,
+      "rows_grch38": 1579,
+      "single_amino_acid_substitution": 26,
+      "unique_variation_ids_grch38": 1579,
+      "unique_variation_ids_missense": 26,
+      "variant_types": {
+        "single nucleotide variant": 26
+      }
+    },
+    "RYR1": {
+      "clinical_significance_labels": {
+        "Likely pathogenic": 367,
+        "Likely pathogenic; drug response": 10,
+        "Pathogenic": 337,
+        "Pathogenic/Likely pathogenic": 80,
+        "Pathogenic/Likely pathogenic; drug response": 2,
+        "Pathogenic; drug response": 20
+      },
+      "labels": {
+        "mixed": 1,
+        "scoliosis_positive": 113,
+        "unlabelled": 166
+      },
+      "pathogenic_or_likely_pathogenic": 816,
+      "reference_residue_check": {
+        "excluded_examples": [],
+        "mane_protein": "ENSP00000352608",
+        "mane_protein_equals_model_sequence": true,
+        "mane_protein_length": 5038,
+        "mane_refseq": "NM_000540",
+        "mane_residues_with_identical_model_residue": 5038,
+        "mane_transcript": "ENST00000359596",
+        "missense_variants": 280,
+        "model_sequence_length": 5038,
+        "no_identical_residue_in_model": 0,
+        "not_named_on_mane_transcript": 0,
+        "reference_absent_from_mane_protein": 0,
+        "reference_matches": 280,
+        "reference_matches_direct_model_numbering": 280,
+        "reference_mismatches": 0,
+        "renumbered_by_alignment": 0
+      },
+      "retained_labels": {
+        "mixed": 1,
+        "scoliosis_positive": 113,
+        "unlabelled": 166
+      },
+      "retained_plddt_below_70": 16,
+      "retained_unique_positions": 199,
+      "retained_variants": 280,
+      "review_status": {
+        "criteria provided, multiple submitters, no conflicts": 42,
+        "criteria provided, single submitter": 127,
+        "no assertion criteria provided": 14,
+        "reviewed by expert panel": 97
+      },
+      "rows_geneid_all_assemblies": 22844,
+      "rows_grch38": 11401,
+      "single_amino_acid_substitution": 280,
+      "unique_variation_ids_grch38": 11401,
+      "unique_variation_ids_missense": 280,
+      "variant_types": {
+        "Indel": 3,
+        "single nucleotide variant": 277
+      }
+    },
+    "TNNI2": {
+      "clinical_significance_labels": {
+        "Likely pathogenic": 8,
+        "Pathogenic": 3,
+        "Pathogenic/Likely pathogenic": 4
+      },
+      "labels": {
+        "scoliosis_positive": 7,
+        "unlabelled": 2
+      },
+      "pathogenic_or_likely_pathogenic": 15,
+      "reference_residue_check": {
+        "excluded_examples": [],
+        "mane_protein": "ENSP00000371336",
+        "mane_protein_equals_model_sequence": true,
+        "mane_protein_length": 182,
+        "mane_refseq": "NM_003282",
+        "mane_residues_with_identical_model_residue": 182,
+        "mane_transcript": "ENST00000381911",
+        "missense_variants": 9,
+        "model_sequence_length": 182,
+        "no_identical_residue_in_model": 0,
+        "not_named_on_mane_transcript": 0,
+        "reference_absent_from_mane_protein": 0,
+        "reference_matches": 9,
+        "reference_matches_direct_model_numbering": 9,
+        "reference_mismatches": 0,
+        "renumbered_by_alignment": 0
+      },
+      "retained_labels": {
+        "scoliosis_positive": 7,
+        "unlabelled": 2
+      },
+      "retained_plddt_below_70": 7,
+      "retained_unique_positions": 7,
+      "retained_variants": 9,
+      "review_status": {
+        "criteria provided, multiple submitters, no conflicts": 4,
+        "criteria provided, single submitter": 4,
+        "no assertion criteria provided": 1
+      },
+      "rows_geneid_all_assemblies": 254,
+      "rows_grch38": 127,
+      "single_amino_acid_substitution": 9,
+      "unique_variation_ids_grch38": 127,
+      "unique_variation_ids_missense": 9,
+      "variant_types": {
+        "single nucleotide variant": 9
+      }
+    }
+  },
+  "structures": {
+    "FBN2": {
+      "fragments": {
+        "1": {
+          "file": "AF-P35556-F1-model_v6.pdb.gz",
+          "uniprot_end": 1400,
+          "uniprot_start": 1
+        },
+        "2": {
+          "file": "AF-P35556-F2-model_v6.pdb.gz",
+          "uniprot_end": 1600,
+          "uniprot_start": 201
+        },
+        "3": {
+          "file": "AF-P35556-F3-model_v6.pdb.gz",
+          "uniprot_end": 1800,
+          "uniprot_start": 401
+        },
+        "4": {
+          "file": "AF-P35556-F4-model_v6.pdb.gz",
+          "uniprot_end": 2000,
+          "uniprot_start": 601
+        },
+        "5": {
+          "file": "AF-P35556-F5-model_v6.pdb.gz",
+          "uniprot_end": 2200,
+          "uniprot_start": 801
+        },
+        "6": {
+          "file": "AF-P35556-F6-model_v6.pdb.gz",
+          "uniprot_end": 2400,
+          "uniprot_start": 1001
+        },
+        "7": {
+          "file": "AF-P35556-F7-model_v6.pdb.gz",
+          "uniprot_end": 2600,
+          "uniprot_start": 1201
+        },
+        "8": {
+          "file": "AF-P35556-F8-model_v6.pdb.gz",
+          "uniprot_end": 2800,
+          "uniprot_start": 1401
+        },
+        "9": {
+          "file": "AF-P35556-F9-model_v6.pdb.gz",
+          "uniprot_end": 2912,
+          "uniprot_start": 1601
+        }
+      },
+      "model_id": "AF-P35556-F1..F9",
+      "n_fragments": 9,
+      "residues_covered": 2912,
+      "sequence_length": 2912,
+      "uniprot_acc": "P35556",
+      "uniprot_entry_version": 239,
+      "uniprot_last_annotation_update": "2026-11-04",
+      "uniprot_sequence_version": 3,
+      "version": 6
+    },
+    "MYH3": {
+      "file": "AF-P11055-F1-model_v6.pdb",
+      "mean_plddt_api": 74.19,
+      "model_created": "2025-08-01T00:00:00Z",
+      "model_id": "AF-P11055-F1",
+      "sequence_length": 1940,
+      "uniprot_acc": "P11055",
+      "uniprot_end": 1940,
+      "uniprot_entry_version": 223,
+      "uniprot_last_annotation_update": "2026-11-04",
+      "uniprot_sequence_version": 3,
+      "uniprot_start": 1,
+      "version": 6
+    },
+    "PIEZO2": {
+      "fragments": {
+        "1": {
+          "file": "AF-Q9H5I5-F1-model_v6.pdb.gz",
+          "uniprot_end": 1400,
+          "uniprot_start": 1
+        },
+        "2": {
+          "file": "AF-Q9H5I5-F2-model_v6.pdb.gz",
+          "uniprot_end": 1600,
+          "uniprot_start": 201
+        },
+        "3": {
+          "file": "AF-Q9H5I5-F3-model_v6.pdb.gz",
+          "uniprot_end": 1800,
+          "uniprot_start": 401
+        },
+        "4": {
+          "file": "AF-Q9H5I5-F4-model_v6.pdb.gz",
+          "uniprot_end": 2000,
+          "uniprot_start": 601
+        },
+        "5": {
+          "file": "AF-Q9H5I5-F5-model_v6.pdb.gz",
+          "uniprot_end": 2200,
+          "uniprot_start": 801
+        },
+        "6": {
+          "file": "AF-Q9H5I5-F6-model_v6.pdb.gz",
+          "uniprot_end": 2400,
+          "uniprot_start": 1001
+        },
+        "7": {
+          "file": "AF-Q9H5I5-F7-model_v6.pdb.gz",
+          "uniprot_end": 2600,
+          "uniprot_start": 1201
+        },
+        "8": {
+          "file": "AF-Q9H5I5-F8-model_v6.pdb.gz",
+          "uniprot_end": 2752,
+          "uniprot_start": 1401
+        }
+      },
+      "model_id": "AF-Q9H5I5-F1..F8",
+      "n_fragments": 8,
+      "residues_covered": 2752,
+      "sequence_length": 2752,
+      "uniprot_acc": "Q9H5I5",
+      "uniprot_entry_version": 165,
+      "uniprot_last_annotation_update": "2026-11-04",
+      "uniprot_sequence_version": 2,
+      "version": 6
+    },
+    "RYR1": {
+      "fragments": {
+        "1": {
+          "file": "AF-P21817-F1-model_v6.pdb.gz",
+          "uniprot_end": 1400,
+          "uniprot_start": 1
+        },
+        "2": {
+          "file": "AF-P21817-F2-model_v6.pdb.gz",
+          "uniprot_end": 1600,
+          "uniprot_start": 201
+        },
+        "3": {
+          "file": "AF-P21817-F3-model_v6.pdb.gz",
+          "uniprot_end": 1800,
+          "uniprot_start": 401
+        },
+        "4": {
+          "file": "AF-P21817-F4-model_v6.pdb.gz",
+          "uniprot_end": 2000,
+          "uniprot_start": 601
+        },
+        "5": {
+          "file": "AF-P21817-F5-model_v6.pdb.gz",
+          "uniprot_end": 2200,
+          "uniprot_start": 801
+        },
+        "6": {
+          "file": "AF-P21817-F6-model_v6.pdb.gz",
+          "uniprot_end": 2400,
+          "uniprot_start": 1001
+        },
+        "7": {
+          "file": "AF-P21817-F7-model_v6.pdb.gz",
+          "uniprot_end": 2600,
+          "uniprot_start": 1201
+        },
+        "8": {
+          "file": "AF-P21817-F8-model_v6.pdb.gz",
+          "uniprot_end": 2800,
+          "uniprot_start": 1401
+        },
+        "9": {
+          "file": "AF-P21817-F9-model_v6.pdb.gz",
+          "uniprot_end": 3000,
+          "uniprot_start": 1601
+        },
+        "10": {
+          "file": "AF-P21817-F10-model_v6.pdb.gz",
+          "uniprot_end": 3200,
+          "uniprot_start": 1801
+        },
+        "11": {
+          "file": "AF-P21817-F11-model_v6.pdb.gz",
+          "uniprot_end": 3400,
+          "uniprot_start": 2001
+        },
+        "12": {
+          "file": "AF-P21817-F12-model_v6.pdb.gz",
+          "uniprot_end": 3600,
+          "uniprot_start": 2201
+        },
+        "13": {
+          "file": "AF-P21817-F13-model_v6.pdb.gz",
+          "uniprot_end": 3800,
+          "uniprot_start": 2401
+        },
+        "14": {
+          "file": "AF-P21817-F14-model_v6.pdb.gz",
+          "uniprot_end": 4000,
+          "uniprot_start": 2601
+        },
+        "15": {
+          "file": "AF-P21817-F15-model_v6.pdb.gz",
+          "uniprot_end": 4200,
+          "uniprot_start": 2801
+        },
+        "16": {
+          "file": "AF-P21817-F16-model_v6.pdb.gz",
+          "uniprot_end": 4400,
+          "uniprot_start": 3001
+        },
+        "17": {
+          "file": "AF-P21817-F17-model_v6.pdb.gz",
+          "uniprot_end": 4600,
+          "uniprot_start": 3201
+        },
+        "18": {
+          "file": "AF-P21817-F18-model_v6.pdb.gz",
+          "uniprot_end": 4800,
+          "uniprot_start": 3401
+        },
+        "19": {
+          "file": "AF-P21817-F19-model_v6.pdb.gz",
+          "uniprot_end": 5000,
+          "uniprot_start": 3601
+        },
+        "20": {
+          "file": "AF-P21817-F20-model_v6.pdb.gz",
+          "uniprot_end": 5038,
+          "uniprot_start": 3801
+        }
+      },
+      "model_id": "AF-P21817-F1..F20",
+      "n_fragments": 20,
+      "residues_covered": 5038,
+      "sequence_length": 5038,
+      "uniprot_acc": "P21817",
+      "uniprot_entry_version": 257,
+      "uniprot_last_annotation_update": "2026-11-04",
+      "uniprot_sequence_version": 3,
+      "version": 6
+    },
+    "TNNI2": {
+      "file": "AF-P48788-F1-model_v6.pdb",
+      "mean_plddt_api": 80.69,
+      "model_created": "2025-08-01T00:00:00Z",
+      "model_id": "AF-P48788-F1",
+      "sequence_length": 182,
+      "uniprot_acc": "P48788",
+      "uniprot_end": 182,
+      "uniprot_entry_version": 192,
+      "uniprot_last_annotation_update": "2026-11-04",
+      "uniprot_sequence_version": 2,
+      "uniprot_start": 1,
+      "version": 6
+    }
+  }
+}

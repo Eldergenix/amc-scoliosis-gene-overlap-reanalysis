@@ -1,0 +1,94 @@
+{
+  "caveats": [
+    "POST HOC calibration: the identical test on 40 other first-occurrence ICD-10 records of similar size (1,995 to 2,692 cases) gives theta above 0.5 in 37 of 40 (mean 0.516, SD 0.013; 11 with one-sided p < 0.05), so the nominal p-value is not calibrated: AMC genes have a positive pLoF burden estimate more often than matched genes for unrelated diagnoses too. Scoliosis (theta 0.549) is the largest of the 41 records (empirical one-sided p 0.024, the smallest value 40 controls allow; against the control mean p 0.012). The excess is in the sign of the estimates, not in the tail: the unsigned burden p is not smaller in AMC genes, the share of genes with one-sided p < 0.05 is not higher, and no gene is individually significant.",
+    "One biobank (UK Biobank, Genebass; 2,323 M41 cases among 394,841 exomes): ICD-10 M41 in adult hospital and primary-care records is mostly adult degenerative or unspecified scoliosis, not the congenital or syndromic scoliosis of AMC patients; the test addresses population-level scoliosis diagnoses only.",
+    "Carriers of severe AMC alleles are depleted in a volunteer adult cohort; recessive genes contribute almost nothing to a heterozygous-carrier burden test, so a null does not bear on the Mendelian gene-disease relations.",
+    "With about 2,300 cases most genes have few or no case carriers; the per-gene statistic is noisy and partly discrete, which is why the comparison is made within cells of CDS length and LOEUF.",
+    "The roadmap's second mask (pLoF + deleterious missense) is not served by Genebass; missense|LC and a Stouffer composite stand in for it (secondary).",
+    "The AstraZeneca portal (p <= 0.1 subset), FinnGen (p < 0.001 subset, imputed array data) and Open Targets (significant associations only) could not be used for a competitive test; they are look-ups only.",
+    "The matching covers CDS length and LOEUF only (as fixed by the roadmap); other gene properties are not balanced.",
+    "AMC-only genes are 'not annotated with scoliosis in the Latypova catalogue', which is not 'no scoliosis'."
+  ],
+  "cells_dropped": 2,
+  "cells_used": 48,
+  "ci95": [
+    0.5237362405533038,
+    0.5760357696799513
+  ],
+  "ci95_method": "stratified bootstrap percentile, 2000 replicates, seed 42",
+  "covariate_adjusted": true,
+  "covariate_adjustment": "exact stratification on CDS length (deciles) and LOEUF (nested quintiles), gnomAD v2.1.1; the four M0 covariates enter the intersection vs AMC-only contrast",
+  "design_draft_utc": "2026-11-30T17:51:02+00:00",
+  "design_logged_utc": "2026-11-30T18:28:08+00:00",
+  "direction_prestated": "AMC genes higher (theta > 0.5)",
+  "effect": 0.5494327506662295,
+  "effect_name": "stratified probability of superiority (AMC gene has the higher signed burden z than a matched gene; 0.5 = no difference)",
+  "multiplicity": "raw p; the lead applies Benjamini-Hochberg across the Tier 3 family",
+  "n_by_group": {
+    "AMC genes": 407,
+    "matched comparison genes": 15251
+  },
+  "n_cases": 2323,
+  "n_total": 15658,
+  "outcome": "supported",
+  "outcome_note": "'supported' follows the pre-stated rule (raw one-sided p < 0.05, theta > 0.5). POST HOC calibration shows that the same test is shifted upwards for unrelated diagnoses of similar size (see caveat 1), so the raw p-value overstates the evidence for a scoliosis-specific burden signal.",
+  "p_value": 0.00035682371286896805,
+  "p_value_permutation_check": 0.0007999200079992001,
+  "p_value_posthoc_calibrated": {
+    "centre_shifted": 0.012429043547531335,
+    "empirical_40_control_records": 0.024390243902439025,
+    "label": "POST HOC, not the pre-registered p-value"
+  },
+  "p_value_sidedness": "one-sided (AMC genes higher), van Elteren normal approximation",
+  "posthoc_phenotype_calibration": {
+    "all_40_records": {
+      "centre_shifted_p_one_sided": 0.012429043547531335,
+      "centre_shifted_z": 2.2436009654331506,
+      "empirical_p_one_sided": 0.024390243902439025,
+      "mean_ci95_high": 0.520580891268344,
+      "mean_ci95_low": 0.5120647720720822,
+      "n_records": 40,
+      "n_records_one_sided_p_lt_0.05": 11,
+      "n_records_theta_above_0.5": 37,
+      "n_records_theta_ge_primary": 0,
+      "primary_theta_minus_control_mean": 0.03310991899601645,
+      "primary_theta_z_against_controls": 2.4868400975754676,
+      "theta_max": 0.5443580702974921,
+      "theta_mean": 0.5163228316702131,
+      "theta_median": 0.5155324136303716,
+      "theta_min": 0.49342489674608053,
+      "theta_sd": 0.013314052249799577
+    },
+    "definitions": {
+      "centre_shifted_p_one_sided": "normal test of theta(M41) against the MEAN theta of the control records instead of 0.5; standard error = sqrt(null SE of theta(M41)^2 + SD(control)^2 / n)",
+      "empirical_p_one_sided": "(1 + number of control records with theta >= theta(M41)) / (number of control records + 1)"
+    },
+    "excluding_chapters_M_Q_G": {
+      "centre_shifted_p_one_sided": 0.012533144937300482,
+      "centre_shifted_z": 2.24037959442866,
+      "empirical_p_one_sided": 0.02857142857142857,
+      "mean_ci95_high": null,
+      "mean_ci95_low": null,
+      "n_records": 34,
+      "n_records_one_sided_p_lt_0.05": 10,
+      "n_records_theta_above_0.5": 31,
+      "n_records_theta_ge_primary": 0,
+      "primary_theta_minus_control_mean": 0.03314480923945029,
+      "primary_theta_z_against_controls": 2.4196371199516573,
+      "theta_max": 0.5443580702974921,
+      "theta_mean": 0.5162879414267793,
+      "theta_median": 0.5155324136303716,
+      "theta_min": 0.49342489674608053,
+      "theta_sd": 0.013698256224517048
+    },
+    "label": "POST HOC",
+    "note": "control records overlap in participants and in genes, so their thetas are not independent; the interval of the mean (t, 39 df) ignores this",
+    "null_se_theta_primary": 0.014606570913338869,
+    "theta_primary_M41": 0.5494327506662295
+  },
+  "primary_test": "Among genes tested by Genebass (UK Biobank exomes) for ICD-10 M41 scoliosis (first-occurrence field 131906; 2,323 cases) with the pLoF mask, the 441 AMC genes have higher signed burden z-scores (carriers have more scoliosis) than genes of no Latypova list in the same cell of 10 deciles of CDS length x 5 nested quintiles of LOEUF (gnomAD v2.1.1). Van Elteren stratified Wilcoxon test, one-sided (AMC higher); effect = stratified probability of superiority (0.5 = no difference); 'supported' if one-sided p < 0.05 and effect > 0.5.",
+  "question": "Do AMC genes carry more rare-variant burden signal for scoliosis phenotypes in biobank exomes than genes matched on coding length and constraint?",
+  "reason_if_not_assessable": null,
+  "source": "Genebass API (UK Biobank exomes), analysis_id icd_first_occurrence-131906-both_sexes--, burdenSet pLoF",
+  "step": "M26"
+}

@@ -1,0 +1,57 @@
+{
+  "edge_builder_reproduces_m1_v12_edges": true,
+  "genomewide_features_rows": 19299,
+  "hpo": {
+    "baseline_ontology_version": "hp/releases/2022-02-14",
+    "baseline_release": "v2022-02-14",
+    "closure_identical": true,
+    "closure_terms_baseline": 11,
+    "closure_terms_endpoint": 11,
+    "closure_terms_union": 11,
+    "endpoint_ontology_version": "hp/releases/2026-09-01",
+    "endpoint_release": "v2026-09-01",
+    "genes_baseline": 4769,
+    "genes_endpoint": 5283,
+    "genes_scoliosis_at_baseline_not_at_endpoint": 101,
+    "genes_scoliosis_baseline": 1048,
+    "genes_scoliosis_endpoint": 1181,
+    "of_these_absent_from_endpoint_file": 12,
+    "of_these_with_only_absent_frequency_scoliosis_rows_at_endpoint": 1,
+    "rows_baseline": 256738,
+    "rows_dropped_absent_frequency_baseline": 0,
+    "rows_dropped_absent_frequency_endpoint": 3083,
+    "rows_endpoint": 333983
+  },
+  "kernel_string110": {
+    "alpha": 0.7,
+    "min_kernel_value": 2.9463630113141593e-09,
+    "n_amc_in_network": 417,
+    "n_intersection_seeds": 218,
+    "n_nodes": 15573,
+    "n_scoliosis_only_seeds": 626
+  },
+  "kernel_string120": {
+    "alpha": 0.7,
+    "min_kernel_value": 1.2059283256228873e-09,
+    "n_amc_in_network": 422,
+    "n_intersection_seeds": 222,
+    "n_nodes": 16908,
+    "n_scoliosis_only_seeds": 632
+  },
+  "pubmed": {
+    "n_genes_with_count": 113896,
+    "pmid_cutoff": 33849000
+  },
+  "string110": {
+    "gene_edges": 472244,
+    "n_components": 83,
+    "n_edges": 472060,
+    "n_nodes": 15573,
+    "n_nodes_before_lcc": 15774,
+    "proteins_mapped_to_hgnc": 19205,
+    "string_protein_pairs": 5879727,
+    "string_rows": 11759454,
+    "threshold": 0.4
+  },
+  "v12_alias_map_by_value_equals_m1_map": true
+}

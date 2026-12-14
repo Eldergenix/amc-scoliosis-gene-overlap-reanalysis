@@ -1,0 +1,30 @@
+{
+  "addendum_logged_utc": "2026-11-30T18:50:22Z",
+  "caveats": [
+    "no p-value is produced in this step",
+    "rod parameters are dimensionless modelling assumptions of M4, not fitted to data",
+    "every mapping between layers is an assumption fixed before the chain was run",
+    "validation attempt not assessable: 2 pairs (2 with scoliosis reported, 0 explicitly absent); the pre-set minimum is 8 pairs with at least 3 per class. Only three MYH3 substitutions have verified human kinetic measurements.",
+    "a missing statement about the spine is not 'no scoliosis'"
+  ],
+  "ci95": [
+    null,
+    null
+  ],
+  "covariate_adjusted": false,
+  "design_logged_utc": "2026-11-30T18:09:19Z",
+  "effect": null,
+  "effect_name": null,
+  "n_by_group": {
+    "distinct_substitutions": 3,
+    "primary_human_rows": 6,
+    "validation_pairs": 2
+  },
+  "n_total": 6,
+  "outcome": "not assessable",
+  "p_value": null,
+  "primary_test": "none: modelling step (predictions conditional on stated assumptions; verification gates only)",
+  "question": "Which rod force parameter and curve regime follow from measured cross-bridge kinetics of MYH3 variants, and which link of the chain carries the uncertainty?",
+  "reason_if_not_assessable": "modelling step: verification gates only",
+  "step": "M22"
+}

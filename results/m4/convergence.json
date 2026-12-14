@@ -1,0 +1,712 @@
+{
+ "bifurcation_threshold_convergence": {
+  "N_s": [
+   15,
+   30,
+   60,
+   120
+  ],
+  "kbar_0.0": {
+   "analytic": 1.0,
+   "difference_to_planar_eigenvalue": [
+    2.9697500014691514e-10,
+    1.935351878756819e-11,
+    3.079083654711212e-10,
+    1.7035894916972438e-10
+   ],
+   "numeric": [
+    0.9963499318808319,
+    0.9990864817053079,
+    0.9997715581208466,
+    0.9999428857117891
+   ],
+   "order": [
+    1.9984178618766504,
+    1.9996064641555935,
+    1.999903544216929
+   ],
+   "relative_error": [
+    0.003650068119168126,
+    0.0009135182946921061,
+    0.00022844187915338487,
+    5.7114288210868835e-05
+   ]
+  },
+  "kbar_1.0": {
+   "analytic": 2.0,
+   "difference_to_planar_eigenvalue": [
+    1.219246925643347e-10,
+    3.0532554262663325e-10,
+    2.6407764863733973e-10,
+    3.4357583444943884e-10
+   ],
+   "numeric": [
+    2.000013371929526,
+    2.0000008355826138,
+    2.0000000525265933,
+    2.000000003352761
+   ],
+   "order": [
+    4.000281372319534,
+    3.9916625499413074,
+    3.9696263916143186
+   ],
+   "relative_error": [
+    6.685964762942476e-06,
+    4.177913068836858e-07,
+    2.6263296648565415e-08,
+    1.6763805898989403e-09
+   ]
+  },
+  "kbar_9.0": {
+   "analytic": 6.25,
+   "difference_to_planar_eigenvalue": [
+    2.3165469542618666e-10,
+    1.7788526207596078e-10,
+    2.660733855464059e-10,
+    2.785753849821049e-10
+   ],
+   "numeric": [
+    6.225043775921222,
+    6.2436424670158885,
+    6.248403222125489,
+    6.249600343580823
+   ],
+   "order": [
+    1.972860721349975,
+    1.9933034064554531,
+    1.9983314687370823
+   ],
+   "relative_error": [
+    0.003992995852604509,
+    0.0010172052774578334,
+    0.0002554844599217176,
+    6.394502706825733e-05
+   ]
+  },
+  "method": "first sign change of det(Newton matrix) on the straight branch of the 3D rod"
+ },
+ "coupled_model_refinement": {
+  "CHRNA1_loss": {
+   "invariants_at_baseline": {
+    "branch_flags": 0,
+    "director_orthonormality_error": 6.661338147750939e-16,
+    "inextensibility_error": 1.4403367387672006e-11,
+    "max_abs_sagittal_displacement": 5.643548178727281e-17,
+    "max_abs_twist": 2.6645352591003757e-14,
+    "max_newton_residual": 8.868064269029752e-11
+   },
+   "mesh": {
+    "cobb_abs_diff_to_finest": [
+     0.3263523292335293,
+     0.060740924260414886
+    ],
+    "cobb_deg": [
+     92.04484371551803,
+     91.77923231054491,
+     91.7184913862845
+    ],
+    "cobb_order": [
+     2.425689569642518
+    ],
+    "cobb_relative_change_60_to_120": 0.0006622538524385065,
+    "fusion_max": [
+     0.003043175240839635,
+     0.003086109041192553,
+     0.00310217307962779
+    ]
+   },
+   "time": {
+    "Pi_E_abs_diff_to_finest": [
+     2.4677838807080077e-05,
+     6.767085633574421e-06,
+     1.4636857605110354e-06
+    ],
+    "Pi_E_mean": [
+     0.18983204497978776,
+     0.18981413422661425,
+     0.1898088308267412,
+     0.18980736714098068
+    ],
+    "Pi_E_order": [
+     1.8666095039269155,
+     2.2089287912529327
+    ],
+    "cobb_abs_diff_to_finest": [
+     0.012906822117400907,
+     0.0034741675460026045,
+     0.0007444240707314975
+    ],
+    "cobb_change_baseline_to_half_step": 0.0007444240707314975,
+    "cobb_deg": [
+     91.76706991249824,
+     91.77650256706964,
+     91.77923231054491,
+     91.77997673461564
+    ],
+    "cobb_order": [
+     1.8933945913420096,
+     2.2224707210886003
+    ],
+    "fusion_max": [
+     0.0029125497195766625,
+     0.0030455538700785434,
+     0.003086109041192553,
+     0.00309742279494174
+    ]
+   }
+  },
+  "MYH3_gain": {
+   "invariants_at_baseline": {
+    "branch_flags": 0,
+    "director_orthonormality_error": 6.661338147750939e-16,
+    "inextensibility_error": 1.3284706668059698e-11,
+    "max_abs_sagittal_displacement": 3.3965050297519905e-17,
+    "max_abs_twist": 2.6645352591003757e-14,
+    "max_newton_residual": 8.952156724251203e-11
+   },
+   "mesh": {
+    "cobb_abs_diff_to_finest": [
+     0.9378806775055466,
+     0.3435962475963805
+    ],
+    "cobb_deg": [
+     66.6606804359662,
+     67.25496486587537,
+     67.59856111347175
+    ],
+    "cobb_order": [
+     1.4486901056412231
+    ],
+    "cobb_relative_change_60_to_120": 0.0050828929186764165,
+    "fusion_max": [
+     0.9609880652158425,
+     0.966507179649549,
+     0.9689194179539322
+    ]
+   },
+   "time": {
+    "Pi_E_abs_diff_to_finest": [
+     0.00862646605107309,
+     0.0007836433735857185,
+     3.3082904028924887e-05
+    ],
+    "Pi_E_mean": [
+     1.070228059002404,
+     1.0780708816798914,
+     1.078887607957506,
+     1.0788545250534771
+    ],
+    "Pi_E_order": [
+     3.460500504702435,
+     4.566039465549454
+    ],
+    "cobb_abs_diff_to_finest": [
+     1.2651704735350364,
+     0.10405176410965566,
+     0.009051559946058774
+    ],
+    "cobb_change_baseline_to_half_step": 0.009051559946058774,
+    "cobb_deg": [
+     68.52918689935646,
+     67.36806818993108,
+     67.25496486587537,
+     67.26401642582142
+    ],
+    "cobb_order": [
+     3.6039584617717826,
+     3.5229911670083895
+    ],
+    "fusion_max": [
+     0.985719051638772,
+     0.9686240807075301,
+     0.966507179649549,
+     0.966771957232321
+    ]
+   }
+  },
+  "N_s": [
+   30,
+   60,
+   120
+  ],
+  "WT": {
+   "invariants_at_baseline": {
+    "branch_flags": 0,
+    "director_orthonormality_error": 6.661338147750939e-16,
+    "inextensibility_error": 5.662137425588298e-15,
+    "max_abs_sagittal_displacement": 1.647028564299565e-19,
+    "max_abs_twist": 0.0,
+    "max_newton_residual": 8.66677693153739e-11
+   },
+   "mesh": {
+    "cobb_abs_diff_to_finest": [
+     0.0005700697793209475,
+     0.00012611612118318405
+    ],
+    "cobb_deg": [
+     0.6984795189025984,
+     0.6980355652444606,
+     0.6979094491232775
+    ],
+    "cobb_order": [
+     2.176385818585644
+    ],
+    "cobb_relative_change_60_to_120": 0.00018070556480015093,
+    "fusion_max": [
+     2.4019708444456e-10,
+     2.402217313957067e-10,
+     2.402260612655027e-10
+    ]
+   },
+   "time": {
+    "Pi_E_abs_diff_to_finest": [
+     0.000230662145021987,
+     2.7486862515080368e-05,
+     3.4357880313029554e-06
+    ],
+    "Pi_E_mean": [
+     0.9976937135061935,
+     0.9978968887887004,
+     0.9979209398631842,
+     0.9979243756512155
+    ],
+    "Pi_E_order": [
+     3.0689671113322996,
+     3.000029301773908
+    ],
+    "cobb_abs_diff_to_finest": [
+     0.0006470028994997046,
+     8.205322805376891e-05,
+     1.1088507940737458e-05
+    ],
+    "cobb_change_baseline_to_half_step": 1.1088507940737458e-05,
+    "cobb_deg": [
+     0.6986714796360196,
+     0.6981065299645737,
+     0.6980355652444606,
+     0.6980244767365199
+    ],
+    "cobb_order": [
+     2.979140180578773,
+     2.887494841017786
+    ],
+    "fusion_max": [
+     2.4058965930606746e-10,
+     2.402535947965134e-10,
+     2.402217313957067e-10,
+     2.4021673539209587e-10
+    ]
+   }
+  },
+  "dt_weeks": [
+   1.0,
+   0.5,
+   0.25,
+   0.125
+  ],
+  "note": "time-step study at N_s = 60 against the finest step; mesh study at dt = 0.25 against the finest mesh"
+ },
+ "critical_load_convergence": {
+  "N_s": [
+   15,
+   30,
+   60,
+   120,
+   240
+  ],
+  "kbar": 1.0,
+  "mode_1": {
+   "analytic": 2.0,
+   "order": [
+    4.000795481244266,
+    3.9984067353308963,
+    4.118331695520906,
+    -1.5928326419344838
+   ],
+   "relative_error": [
+    6.6859038005961935e-06,
+    4.176386441123725e-07,
+    2.6131257824246745e-08,
+    1.504592672674221e-09,
+    4.5384687119565115e-09
+   ]
+  },
+  "mode_2": {
+   "analytic": 4.25,
+   "order": [
+    1.9926062559099764,
+    1.9981535720256698,
+    1.9995383419947927,
+    1.9998984423183794
+   ],
+   "relative_error": [
+    0.012813610388930134,
+    0.003219862025437441,
+    0.0008059963980709112,
+    0.00020156358893158913,
+    5.039444459577132e-05
+   ]
+  },
+  "mode_3": {
+   "analytic": 9.11111111111111,
+   "order": [
+    1.985313368014823,
+    1.9963288800191907,
+    1.9990822402324278,
+    1.999771737839395
+   ],
+   "relative_error": [
+    0.03166358119043451,
+    0.00799689065917788,
+    0.0020043164177959137,
+    0.0005013979636201427,
+    0.00012536932517940493
+   ]
+  }
+ },
+ "elastica_post_buckling": {
+  "N_s": [
+   30,
+   60,
+   120,
+   240
+  ],
+  "load_ratio_1.2": {
+   "end_slope_exact_rad": 1.1844002470912733,
+   "end_slope_order": [
+    1.9950839690969315,
+    1.9783262155655321,
+    1.9159129701039097
+   ],
+   "end_slope_rel_error": [
+    0.007533854111809624,
+    0.0018898924391456129,
+    0.0004796247164530096,
+    0.00012710255546791508
+   ],
+   "midspan_deflection_exact": 0.32439180681529517,
+   "midspan_deflection_order": [
+    1.9921030273625342,
+    1.9691246713607995,
+    1.882784355926685
+   ],
+   "midspan_deflection_rel_error": [
+    0.003228109313826475,
+    0.0008114569180560455,
+    0.0002072525467313206,
+    5.61985757603489e-05
+   ],
+   "shape_max_difference_to_finest": [
+    0.0010289418553781071,
+    0.0002449996182696257,
+    4.900067056989865e-05
+   ],
+   "shape_order_vs_finest": [
+    2.0703100525757803,
+    2.321906103755992
+   ]
+  },
+  "load_ratio_1.5": {
+   "end_slope_exact_rad": 1.7221418023209454,
+   "end_slope_order": [
+    1.9979391014659966,
+    1.9908004667576151,
+    1.9635503830855325
+   ],
+   "end_slope_rel_error": [
+    0.0056753138514407915,
+    0.0014208567161852115,
+    0.00035748648575546603,
+    9.165835639812238e-05
+   ],
+   "midspan_deflection_exact": 0.39428790284626775,
+   "midspan_deflection_order": [
+    2.0002798350061766,
+    1.994487297962473,
+    1.9765604997799002
+   ],
+   "midspan_deflection_rel_error": [
+    0.0015786519565620953,
+    0.0003945864450292135,
+    9.902427227562122e-05,
+    2.516156563284588e-05
+   ],
+   "shape_max_difference_to_finest": [
+    0.0006125224683313224,
+    0.00014565976095642919,
+    2.9123171700728978e-05
+   ],
+   "shape_order_vs_finest": [
+    2.072160382869565,
+    2.322362994667247
+   ]
+  },
+  "load_ratios": [
+   1.2,
+   1.5
+  ],
+  "note": "pinned-pinned elastica, dead load, no foundation; exact relation P/P_E = (2K(k)/pi)^2, k = sin(alpha/2); midspan deflection k/K(k)"
+ },
+ "follower_load": {
+  "cobb_deg_with_couple_at_Pi_F_0_and_5": [
+   0.572957795793969,
+   0.5729577957939685
+  ],
+  "det_sign_zero_load": -1.0,
+  "det_signs_pure_follower": [
+   -1.0,
+   -1.0,
+   -1.0,
+   -1.0,
+   -1.0,
+   -1.0
+  ],
+  "loads_Pi_F": [
+   0.5,
+   1.0,
+   2.0,
+   5.0,
+   20.0,
+   50.0
+  ],
+  "never_loses_stability": true,
+  "note": "a tangential (follower) compression with its sheath reaction leaves m' = 0: no buckling at any load",
+  "straight_state_residual": [
+   2.220446049250313e-16,
+   2.220446049250313e-16,
+   2.220446049250313e-16,
+   2.220446049250313e-16,
+   2.220446049250313e-16,
+   2.220446049250313e-16
+  ]
+ },
+ "helix_3d": {
+  "director_orthonormality_error": 6.661338147750939e-16,
+  "end_to_end_continuum_helix": 0.9325562705344438,
+  "end_to_end_discrete_helix": 0.9325699989774382,
+  "end_to_end_numeric": 0.9325699989774382,
+  "inextensibility_error": 4.884981308350689e-15,
+  "kappa0": [
+   1.2,
+   0.5,
+   0.8
+  ],
+  "lateral_offset_of_roller": 0.0,
+  "max_elastic_strain": 2.8199664825478976e-14,
+  "max_internal_force": 4.7960866478707255e-24
+ },
+ "hueter_volkmann_growth_rate": [
+  {
+   "Pi_load": 1.6,
+   "euler_threshold": 2.0,
+   "rate_analytic_per_week": -0.3124999999999999,
+   "rate_numeric_per_week": -0.31065836414456083,
+   "threshold_analytic": 1.8
+  },
+  {
+   "Pi_load": 1.7,
+   "euler_threshold": 2.0,
+   "rate_analytic_per_week": -0.20833333333333337,
+   "rate_numeric_per_week": -0.2072885271574198,
+   "threshold_analytic": 1.8
+  },
+  {
+   "Pi_load": 1.85,
+   "euler_threshold": 2.0,
+   "rate_analytic_per_week": 0.20833333333333381,
+   "rate_numeric_per_week": 0.20589582585030547,
+   "threshold_analytic": 1.8
+  },
+  {
+   "Pi_load": 1.9,
+   "euler_threshold": 2.0,
+   "rate_analytic_per_week": 0.6249999999999989,
+   "rate_numeric_per_week": 0.612652099626459,
+   "threshold_analytic": 1.8
+  }
+ ],
+ "imperfect_bifurcation": {
+  "N_s": 60,
+  "couples": [
+   0.004,
+   0.008,
+   0.016,
+   0.032
+  ],
+  "critical_load_discrete": 0.9997715578122864,
+  "fold_loads": [
+   1.0128496245594738,
+   1.0205734028969795,
+   1.0328973529036198,
+   1.0526191930244084
+  ],
+  "fold_minus_critical": [
+   0.013078066747187367,
+   0.02080184508469307,
+   0.0331257950913334,
+   0.05284763521212199
+  ],
+  "imperfect_path_cobb_deg": [
+   0.45836623644418917,
+   0.4782218645782176,
+   0.5002560398755402,
+   0.5248528668284835,
+   0.5524924909465382,
+   0.5837831206303731,
+   0.6195067763284432,
+   0.6606861604893746,
+   0.708684972012367,
+   0.7653629537130089,
+   0.8333239960020292,
+   0.916329692018925,
+   1.0200231463808378,
+   1.1532733250668021,
+   1.3308640125511835,
+   1.5794091723989319,
+   1.9521364754023716,
+   2.573181917734234,
+   3.8139062428702393,
+   7.488344076547411,
+   34.30463178587465,
+   75.04902342955569,
+   101.22618465444424,
+   120.96503302056504,
+   137.00941464746174
+  ],
+  "imperfect_path_det_sign_constant": true,
+  "imperfect_path_loads": [
+   0.0,
+   0.049999999999999996,
+   0.09999999999999999,
+   0.15,
+   0.19999999999999998,
+   0.24999999999999997,
+   0.3,
+   0.35,
+   0.39999999999999997,
+   0.44999999999999996,
+   0.49999999999999994,
+   0.5499999999999999,
+   0.6,
+   0.6499999999999999,
+   0.7,
+   0.7499999999999999,
+   0.7999999999999999,
+   0.85,
+   0.8999999999999999,
+   0.95,
+   0.9999999999999999,
+   1.0499999999999998,
+   1.0999999999999999,
+   1.15,
+   1.2
+  ],
+  "note": "delta > 0 replaces the pitchfork by a smooth connected branch plus a disconnected branch that ends in a fold; (fold load - critical load) ~ couple^(2/3) (cusp unfolding)",
+  "perfect_rod_det_sign_below_and_above": [
+   -1.0,
+   1.0
+  ],
+  "perfect_rod_straight_residual_above_threshold": 2.220446049250313e-16,
+  "scaling_exponents": [
+   0.6695622068182404,
+   0.6712435844169661,
+   0.6738838335683132
+  ],
+  "theoretical_exponent": 0.6666666666666666
+ },
+ "lateral_load_beam": {
+  "N_s": [
+   30,
+   60,
+   120
+  ],
+  "order": [
+   1.999999999959879,
+   1.999999999980573
+  ],
+  "relative_error": [
+   0.0008888888888892477,
+   0.00022222222222849188,
+   5.555555555787107e-05
+  ]
+ },
+ "mirror_symmetry": {
+  "cobb_deg": [
+   58.86024543009525,
+   58.86024543009525
+  ],
+  "max_abs_x": 0.15799070867590398,
+  "max_abs_x_sum": 0.0,
+  "max_abs_z_difference": 0.0
+ },
+ "post_buckling_coefficient": {
+  "N_s": 60,
+  "cases": [
+   {
+    "C_analytic": 0.125,
+    "C_numeric": 0.12462118926541461,
+    "branch": "supercritical (stable)",
+    "critical_load_discrete": 0.9997715578122864,
+    "inv_s0": 0.0,
+    "kbar": 0.0,
+    "n_points": 94
+   },
+   {
+    "C_analytic": 0.04999999999999999,
+    "C_numeric": 0.04976101355419948,
+    "branch": "supercritical (stable)",
+    "critical_load_discrete": 1.1998172566893806,
+    "inv_s0": 0.0,
+    "kbar": 0.2,
+    "n_points": 146
+   },
+   {
+    "C_analytic": -0.25,
+    "C_numeric": -0.24967453357546388,
+    "branch": "subcritical (unstable)",
+    "critical_load_discrete": 2.0000000521977572,
+    "inv_s0": 0.0,
+    "kbar": 1.0,
+    "n_points": 689
+   },
+   {
+    "C_analytic": -0.625,
+    "C_numeric": -0.6239218289460353,
+    "branch": "subcritical (unstable)",
+    "critical_load_discrete": 3.000228546583228,
+    "inv_s0": 0.0,
+    "kbar": 2.0,
+    "n_points": 1380
+   },
+   {
+    "C_analytic": 1.0,
+    "C_numeric": 0.9945241122800228,
+    "branch": "supercritical (stable)",
+    "critical_load_discrete": 2.0000000521977572,
+    "inv_s0": 2.5,
+    "kbar": 1.0,
+    "n_points": 688
+   },
+   {
+    "C_analytic": 1.25,
+    "C_numeric": 1.2436584750630049,
+    "branch": "supercritical (stable)",
+    "critical_load_discrete": 3.000228546583228,
+    "inv_s0": 2.5,
+    "kbar": 2.0,
+    "n_points": 1377
+   }
+  ],
+  "dead_load_supercritical_only_below_kbar": 0.3333333333333333,
+  "note": "Blueprint 5.4 calls the bifurcation supercritical. For a dead (chord-directed) load on a Winkler foundation that holds only for kbar < n^4 / 3 (mode 1: kbar < 1/3); at the wild-type kbar = 1 the dead-load pitchfork is subcritical and the imperfect column snaps at a limit load below the Euler/Winkler threshold. The force-length attenuation (s0 = 0.4, inv_s0 = 2.5) makes it supercritical again."
+ },
+ "pure_twist": {
+  "bending_max": 0.0,
+  "kappa3_numeric_max_error": 2.403632848313464e-14,
+  "reaction_torque": 0.3,
+  "residual": 2.9976021664879227e-14,
+  "torque": 0.3
+ },
+ "statement_type": "verified mathematics (analytical limits and numerical convergence); no biological claim"
+}

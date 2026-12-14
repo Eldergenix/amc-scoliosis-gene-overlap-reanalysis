@@ -1,0 +1,14 @@
+varied,Pi_E,Pi_delta,kbar,exists,Pi_min,Pi_max,contiguous,analytic_growth_Pi_min,analytic_growth_Pi_max,analytic_euler_Pi_min,analytic_euler_Pi_max
+wild_type,1,0.01,1,True,0.369531,1.70605,True,0.3629,2.1236,0.3077,2.4655
+Pi_E,0.5,0.01,1,False,,,False,,,,
+Pi_E,0.75,0.01,1,True,0.689844,0.978906,True,0.6467,1.1968,0.4979,1.5594
+Pi_E,1.25,0.01,1,True,0.258594,2.33887,True,0.255,2.8768,0.2121,3.2779
+Pi_E,1.5,0.01,1,True,0.185156,2.95605,True,0.1815,3.5941,0,4.0632
+Pi_delta,1,0.0025,1,True,0.353906,1.73926,True,0.3629,2.1236,0.3077,2.4655
+Pi_delta,1,0.04,1,True,0.417969,1.60645,True,0.3629,2.1236,0.3077,2.4655
+Pi_delta,1,0.1,1,True,0.544531,1.35254,True,0.3629,2.1236,0.3077,2.4655
+kbar,1,0.01,0,False,,,False,,,,
+kbar,1,0.01,2,True,0.171094,3.12402,True,0.1667,3.7511,0,4.0632
+kbar,1,0.01,6,True,0,5.65527,True,0,6.6688,0,7.8817
+kbar,1,0.01,9,True,0,6.5459,True,0,7.806,0,9.0155
+kbar,1,0.01,16,True,0,8.59473,True,0,10.4489,0,11.6543

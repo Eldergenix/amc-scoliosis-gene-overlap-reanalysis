@@ -1,0 +1,185 @@
+{
+  "contrast_permutation": {
+    "B": 10000,
+    "effect": 0.015049420005468914,
+    "null_mean": 0.008548842692672778,
+    "null_q025": -0.030764655011122626,
+    "null_q975": 0.04782235245159655,
+    "null_sd": 0.01976762238930906,
+    "observed": 0.023598262698141692,
+    "p_lower": 0.7789221077892211,
+    "p_two_sided": 0.4423557644235576,
+    "p_upper": 0.2211778822117788,
+    "z": 0.7613166474491189
+  },
+  "graph": {
+    "components": 7,
+    "edges_largest_component": 211469,
+    "nodes_largest_component": 15858,
+    "nodes_union": 15872,
+    "pairs_per_source": {
+      "bioplex_293t": 117654,
+      "bioplex_hct116": 70601,
+      "huri_intact": 46465
+    },
+    "pairs_union": 211477
+  },
+  "set_sizes_in_component": {
+    "amc_only": 189,
+    "amc_sc_intersection": 207
+  },
+  "set_sizes_per_source": {
+    "bioplex_293t": {
+      "amc_only": 173,
+      "amc_sc_intersection": 186
+    },
+    "bioplex_hct116": {
+      "amc_only": 138,
+      "amc_sc_intersection": 143
+    },
+    "huri_intact": {
+      "amc_only": 79,
+      "amc_sc_intersection": 83
+    }
+  },
+  "sets": {
+    "amc_only": {
+      "B": 10000,
+      "effect": -0.009079608956090779,
+      "median_degree": 18.0,
+      "n": 189,
+      "null_mean": 0.4593667485237762,
+      "null_q025": 0.4313652256811321,
+      "null_q975": 0.486775166366493,
+      "null_sd": 0.014181684119983539,
+      "observed": 0.4502871395676854,
+      "p_lower": 0.2618738126187381,
+      "p_upper": 0.7382261773822618,
+      "z": -0.6402348888378229
+    },
+    "amc_sc_intersection": {
+      "B": 10000,
+      "effect": 0.010295970144061806,
+      "median_degree": 19.0,
+      "n": 207,
+      "null_mean": 0.4635894321217653,
+      "null_q025": 0.436085524813692,
+      "null_q975": 0.4911043992336367,
+      "null_sd": 0.013928489109630165,
+      "observed": 0.4738854022658271,
+      "p_lower": 0.7734226577342266,
+      "p_upper": 0.22667733226677333,
+      "z": 0.7392022252394315
+    }
+  },
+  "source_counts": {
+    "bioplex_293t": {
+      "gene_pairs": 117654,
+      "rows": 118162,
+      "rows_unmapped": 508,
+      "self_pairs": 0
+    },
+    "bioplex_hct116": {
+      "gene_pairs": 70601,
+      "rows": 70966,
+      "rows_unmapped": 365,
+      "self_pairs": 0
+    },
+    "huri_intact": {
+      "detection_methods": {
+        "psi-mi:\"MI:0090\"(protein complementation assay)": 184,
+        "psi-mi:\"MI:0231\"(mammalian protein protein interaction trap)": 254,
+        "psi-mi:\"MI:0397\"(two hybrid array)": 52591,
+        "psi-mi:\"MI:1112\"(two hybrid prey pooling approach)": 52591,
+        "psi-mi:\"MI:1356\"(validated two hybrid)": 50452
+      },
+      "gene_pairs": 46465,
+      "pages": 55,
+      "psicquic_count": 162719,
+      "rows": 162719,
+      "rows_distinct": 162719,
+      "rows_not_human_uniprot_pair": 6647,
+      "rows_unmapped": 8643
+    }
+  },
+  "sources": {
+    "bioplex_293t": "retrieved",
+    "bioplex_hct116": "retrieved",
+    "huri_intact": "retrieved from IntAct (PSICQUIC, publication 32296183); substitution for HuRI.tsv of www.interactome-atlas.org, whose TLS certificate does not match its host name"
+  },
+  "stability": {
+    "modularity_per_run": [
+      0.5039739759217852,
+      0.5059877442121876,
+      0.502824140139064,
+      0.4991963937781775,
+      0.5018560569542371,
+      0.5089431314250463,
+      0.5024617291056909,
+      0.5067753871567078,
+      0.5102560907569369,
+      0.5054333431966398,
+      0.5094607373887432,
+      0.4943055469176959,
+      0.5060773879795496,
+      0.5099751444535676,
+      0.5031437871772619,
+      0.5088083956323918,
+      0.5039482094031862,
+      0.5018211121057616,
+      0.5088923711889706,
+      0.5038165578828654,
+      0.5045902405851164,
+      0.5071220631036708,
+      0.5047952430386071,
+      0.49254071516783465,
+      0.503242193848335
+    ],
+    "n_modules_median": 15.0,
+    "n_modules_per_run": [
+      14,
+      11,
+      18,
+      14,
+      13,
+      16,
+      15,
+      16,
+      15,
+      13,
+      14,
+      17,
+      14,
+      15,
+      14,
+      15,
+      16,
+      14,
+      15,
+      14,
+      15,
+      15,
+      15,
+      15,
+      14
+    ],
+    "n_runs": 25,
+    "pairwise_ari_max": 0.768861521474358,
+    "pairwise_ari_mean": 0.5888483134773413,
+    "pairwise_ari_min": 0.34306556442558483,
+    "reference_run": 8,
+    "resolution": 1.0
+  },
+  "statistic": "as the primary test, on the unweighted union graph",
+  "status": "ok",
+  "within_set_edges": {
+    "amc_only": {
+      "edges": 41,
+      "possible_pairs": 17766
+    },
+    "amc_sc_intersection": {
+      "edges": 65,
+      "possible_pairs": 21321
+    }
+  }
+}

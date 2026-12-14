@@ -1,0 +1,323 @@
+{
+ "answer": "yes",
+ "answer_statement": "Main sweep (3D, postnatal): 5 of 8320 run-delay rows (0.06 %) and 1 of 1664 runs (0.06 %) end as a double curve without fusion; 0 of 1248 runs with the reflex loop closed (G > 0) and 1 of 416 runs without it (G = 0).",
+ "definition": {
+  "design_logged_utc": "2026-11-30T13:49:15+00:00",
+  "double_curve": "at least one coronal curve of each sign with Cobb-like angle >= 10 deg at age 20 y (curves = monotone stretches of the coronal tangent angle, reversal threshold 1 deg)",
+  "fixed_before_sweep": true,
+  "indicator": "run reached age 20 y, reflex loop stable at the delay considered, double curve, no fusion",
+  "without_fusion": "max fusion indicator < 0.05"
+ },
+ "indicator_refinement": [
+  {
+   "G_fb": 0.0,
+   "Pi_F": 0.2,
+   "Pi_G_adult": 1.0,
+   "Pi_delta_WT": 0.04,
+   "age_cobb10": 11.403635780267912,
+   "axial_rot_max_deg": 14.20831953097677,
+   "curve_neg_deg": 25.04032162198757,
+   "curve_pos_deg": 51.64210555670806,
+   "indicator": true,
+   "kbar": 9.0,
+   "phi_max": 0.010706005312361322,
+   "resolution": "N=60, step 0.25 (sweep)",
+   "run_id": 1560,
+   "sag_balanced": 1,
+   "sag_on": 1,
+   "sweep": "main"
+  },
+  {
+   "G_fb": 0.0,
+   "Pi_F": 0.2,
+   "Pi_G_adult": 1.0,
+   "Pi_delta_WT": 0.04,
+   "age_cobb10": 11.403635780267912,
+   "axial_rot_max_deg": 14.123225172079977,
+   "curve_neg_deg": 24.909676896225314,
+   "curve_pos_deg": 51.13018537576775,
+   "indicator": true,
+   "kbar": 9.0,
+   "phi_max": 0.01028093252528306,
+   "resolution": "N=120, step 0.25",
+   "run_id": 1560,
+   "sag_balanced": 1,
+   "sag_on": 1,
+   "sweep": "main"
+  },
+  {
+   "G_fb": 0.0,
+   "Pi_F": 0.2,
+   "Pi_G_adult": 1.0,
+   "Pi_delta_WT": 0.04,
+   "age_cobb10": 11.387751105273093,
+   "axial_rot_max_deg": 14.421202328794507,
+   "curve_neg_deg": 25.348352142573898,
+   "curve_pos_deg": 52.302212337423924,
+   "indicator": true,
+   "kbar": 9.0,
+   "phi_max": 0.01135527790643831,
+   "resolution": "N=60, step 0.125",
+   "run_id": 1560,
+   "sag_balanced": 1,
+   "sag_on": 1,
+   "sweep": "main"
+  },
+  {
+   "G_fb": 0.0,
+   "Pi_F": 0.2,
+   "Pi_G_adult": 1.0,
+   "Pi_delta_WT": 0.01,
+   "age_cobb10": 13.110300519533615,
+   "axial_rot_max_deg": 2.546409901503901e-14,
+   "curve_neg_deg": 16.739010584752894,
+   "curve_pos_deg": 28.860387767007488,
+   "indicator": true,
+   "kbar": 9.0,
+   "phi_max": 3.0877467249723622e-09,
+   "resolution": "N=60, step 0.25 (sweep)",
+   "run_id": 2392,
+   "sag_balanced": 1,
+   "sag_on": 0,
+   "sweep": "planar_control"
+  },
+  {
+   "G_fb": 0.0,
+   "Pi_F": 0.2,
+   "Pi_G_adult": 1.0,
+   "Pi_delta_WT": 0.01,
+   "age_cobb10": 13.110300519533615,
+   "axial_rot_max_deg": 1.3323275044126532e-14,
+   "curve_neg_deg": 16.56688522310088,
+   "curve_pos_deg": 28.492339436660366,
+   "indicator": true,
+   "kbar": 9.0,
+   "phi_max": 2.9013295099744596e-09,
+   "resolution": "N=120, step 0.25",
+   "run_id": 2392,
+   "sag_balanced": 1,
+   "sag_on": 0,
+   "sweep": "planar_control"
+  },
+  {
+   "G_fb": 0.0,
+   "Pi_F": 0.2,
+   "Pi_G_adult": 1.0,
+   "Pi_delta_WT": 0.01,
+   "age_cobb10": 13.100674510419132,
+   "axial_rot_max_deg": 1.3359865622280535e-14,
+   "curve_neg_deg": 17.055761490432207,
+   "curve_pos_deg": 29.411210506472315,
+   "indicator": true,
+   "kbar": 9.0,
+   "phi_max": 3.2608046263149504e-09,
+   "resolution": "N=60, step 0.125",
+   "run_id": 2392,
+   "sag_balanced": 1,
+   "sag_on": 0,
+   "sweep": "planar_control"
+  }
+ ],
+ "m4_reference": "0 of 4,680 sweep points in M4 (planar, prenatal, open loop)",
+ "question": "Does a double curve without fusion appear in the 3D, postnatal, closed-loop rod model?",
+ "statement_type": "parameters are not fitted to data; model prediction conditional on the stated assumptions",
+ "sweeps": {
+  "main": {
+   "double_curve_with_fusion_runs_zero_delay": 6,
+   "fraction_of_rows": 0.0006009615384615385,
+   "fraction_of_runs": 0.0006009615384615385,
+   "indicator_axial_rotation_deg_range": [
+    14.20831953097677,
+    14.20831953097677
+   ],
+   "indicator_curve_angles_deg": {
+    "larger_curve_max": 51.64210555670806,
+    "smaller_curve_max": 25.04032162198757,
+    "smaller_curve_min": 25.04032162198757
+   },
+   "indicator_onset_age_years_range": [
+    11.403635780267912,
+    11.403635780267912
+   ],
+   "indicator_runs_by_axis_at_smallest_delay": {
+    "G_fb": {
+     "0.0": 1
+    },
+    "Pi_F": {
+     "0.2": 1
+    },
+    "Pi_G_adult": {
+     "1.0": 1
+    },
+    "Pi_delta": {
+     "0.04": 1
+    },
+    "kbar": {
+     "9.0": 1
+    }
+   },
+   "indicator_runs_with_prenatal_onset": 0,
+   "max_newton_residual": 9.998484679085706e-11,
+   "n_rows": 8320,
+   "n_runs": 1664,
+   "regime_counts_rows": {
+    "double_curve_no_fusion": 5,
+    "feedback_instability": 796,
+    "fusion": 1959,
+    "homeostatic": 5058,
+    "out_of_range": 369,
+    "single_curve_no_fusion": 133
+   },
+   "regime_counts_runs_zero_delay": {
+    "double_curve_no_fusion": 1,
+    "feedback_instability": 0,
+    "fusion": 455,
+    "homeostatic": 1100,
+    "out_of_range": 79,
+    "single_curve_no_fusion": 29
+   },
+   "regime_fractions_rows": {
+    "double_curve_no_fusion": 0.0006009615384615385,
+    "feedback_instability": 0.09567307692307692,
+    "fusion": 0.23545673076923077,
+    "homeostatic": 0.6079326923076923,
+    "out_of_range": 0.04435096153846154,
+    "single_curve_no_fusion": 0.015985576923076922
+   },
+   "rows_with_indicator": 5,
+   "rows_with_indicator_20deg": 5,
+   "rows_with_indicator_balanced": 0,
+   "rows_with_indicator_hypotonic": 5,
+   "runs_closed_loop_G_gt_0": 1248,
+   "runs_open_loop_G_eq_0": 416,
+   "runs_stopped_before_age_20": 79,
+   "runs_with_branch_flags": 0,
+   "runs_with_indicator_at_any_delay": 1,
+   "runs_with_indicator_at_zero_delay": 1,
+   "runs_with_indicator_closed_loop_G_gt_0": 0,
+   "runs_with_indicator_open_loop_G_eq_0": 1,
+   "stopped_runs_with_double_shape_at_the_stop_not_classified": 8
+  },
+  "planar_control": {
+   "double_curve_with_fusion_runs_zero_delay": 4,
+   "fraction_of_rows": 0.001201923076923077,
+   "fraction_of_runs": 0.001201923076923077,
+   "indicator_axial_rotation_deg_range": [
+    2.546409901503901e-14,
+    2.546409901503901e-14
+   ],
+   "indicator_curve_angles_deg": {
+    "larger_curve_max": 28.860387767007488,
+    "smaller_curve_max": 16.739010584752894,
+    "smaller_curve_min": 16.739010584752894
+   },
+   "indicator_onset_age_years_range": [
+    13.110300519533615,
+    13.110300519533615
+   ],
+   "indicator_runs_by_axis_at_smallest_delay": {
+    "G_fb": {
+     "0.0": 1
+    },
+    "Pi_F": {
+     "0.2": 1
+    },
+    "Pi_G_adult": {
+     "1.0": 1
+    },
+    "Pi_delta": {
+     "0.01": 1
+    },
+    "kbar": {
+     "9.0": 1
+    }
+   },
+   "indicator_runs_with_prenatal_onset": 0,
+   "max_newton_residual": 9.995944350027486e-11,
+   "n_rows": 4160,
+   "n_runs": 832,
+   "regime_counts_rows": {
+    "double_curve_no_fusion": 5,
+    "feedback_instability": 395,
+    "fusion": 664,
+    "homeostatic": 2848,
+    "out_of_range": 172,
+    "single_curve_no_fusion": 76
+   },
+   "regime_counts_runs_zero_delay": {
+    "double_curve_no_fusion": 1,
+    "feedback_instability": 0,
+    "fusion": 155,
+    "homeostatic": 622,
+    "out_of_range": 37,
+    "single_curve_no_fusion": 17
+   },
+   "regime_fractions_rows": {
+    "double_curve_no_fusion": 0.001201923076923077,
+    "feedback_instability": 0.09495192307692307,
+    "fusion": 0.1596153846153846,
+    "homeostatic": 0.6846153846153846,
+    "out_of_range": 0.041346153846153845,
+    "single_curve_no_fusion": 0.01826923076923077
+   },
+   "rows_with_indicator": 5,
+   "rows_with_indicator_20deg": 0,
+   "rows_with_indicator_balanced": 5,
+   "rows_with_indicator_hypotonic": 5,
+   "runs_closed_loop_G_gt_0": 624,
+   "runs_open_loop_G_eq_0": 208,
+   "runs_stopped_before_age_20": 37,
+   "runs_with_branch_flags": 0,
+   "runs_with_indicator_at_any_delay": 1,
+   "runs_with_indicator_at_zero_delay": 1,
+   "runs_with_indicator_closed_loop_G_gt_0": 0,
+   "runs_with_indicator_open_loop_G_eq_0": 1,
+   "stopped_runs_with_double_shape_at_the_stop_not_classified": 4
+  },
+  "unbalanced_variant": {
+   "double_curve_with_fusion_runs_zero_delay": 4,
+   "fraction_of_rows": 0.0,
+   "fraction_of_runs": 0.0,
+   "max_newton_residual": 9.999723661960336e-11,
+   "n_rows": 8320,
+   "n_runs": 1664,
+   "regime_counts_rows": {
+    "double_curve_no_fusion": 0,
+    "feedback_instability": 834,
+    "fusion": 2479,
+    "homeostatic": 4479,
+    "out_of_range": 491,
+    "single_curve_no_fusion": 37
+   },
+   "regime_counts_runs_zero_delay": {
+    "double_curve_no_fusion": 0,
+    "feedback_instability": 0,
+    "fusion": 581,
+    "homeostatic": 969,
+    "out_of_range": 105,
+    "single_curve_no_fusion": 9
+   },
+   "regime_fractions_rows": {
+    "double_curve_no_fusion": 0.0,
+    "feedback_instability": 0.10024038461538462,
+    "fusion": 0.2979567307692308,
+    "homeostatic": 0.5383413461538461,
+    "out_of_range": 0.059014423076923075,
+    "single_curve_no_fusion": 0.004447115384615384
+   },
+   "rows_with_indicator": 0,
+   "rows_with_indicator_20deg": 0,
+   "rows_with_indicator_balanced": 0,
+   "rows_with_indicator_hypotonic": 0,
+   "runs_closed_loop_G_gt_0": 1248,
+   "runs_open_loop_G_eq_0": 416,
+   "runs_stopped_before_age_20": 105,
+   "runs_with_branch_flags": 0,
+   "runs_with_indicator_at_any_delay": 0,
+   "runs_with_indicator_at_zero_delay": 0,
+   "runs_with_indicator_closed_loop_G_gt_0": 0,
+   "runs_with_indicator_open_loop_G_eq_0": 0,
+   "stopped_runs_with_double_shape_at_the_stop_not_classified": 9
+  }
+ }
+}

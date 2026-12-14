@@ -1,0 +1,24 @@
+biotype,fetal_expression,n_genes_grch37_reading,n_genes_grch38_reading
+TEC,below 1 TPM in all prenatal groups,2,2
+TEC,fetal expressed (>= 1 TPM),8,8
+lncRNA,below 1 TPM in all prenatal groups,18,15
+lncRNA,fetal expressed (>= 1 TPM),36,36
+lncRNA,not assessed (no row in Evo-Devo table),58,55
+miRNA,below 1 TPM in all prenatal groups,3,3
+miRNA,fetal expressed (>= 1 TPM),5,5
+misc_RNA,below 1 TPM in all prenatal groups,5,1
+misc_RNA,fetal expressed (>= 1 TPM),5,6
+processed_pseudogene,below 1 TPM in all prenatal groups,15,15
+processed_pseudogene,fetal expressed (>= 1 TPM),22,22
+processed_pseudogene,not assessed (no row in Evo-Devo table),1,1
+rRNA_pseudogene,below 1 TPM in all prenatal groups,1,1
+rRNA_pseudogene,fetal expressed (>= 1 TPM),1,1
+snRNA,below 1 TPM in all prenatal groups,3,3
+snRNA,fetal expressed (>= 1 TPM),5,5
+snoRNA,fetal expressed (>= 1 TPM),1,1
+transcribed_processed_pseudogene,fetal expressed (>= 1 TPM),1,1
+transcribed_unitary_pseudogene,fetal expressed (>= 1 TPM),1,1
+unprocessed_pseudogene,below 1 TPM in all prenatal groups,2,2
+unprocessed_pseudogene,fetal expressed (>= 1 TPM),1,1
+unprocessed_pseudogene,not assessed (no row in Evo-Devo table),1,1
+vault_RNA,below 1 TPM in all prenatal groups,1,1

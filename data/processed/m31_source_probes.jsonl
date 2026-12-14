@@ -1,0 +1,27 @@
+{"bytes": 673, "note": "GSE139088 suppl listing", "status": 200, "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE139nnn/GSE139088/suppl/", "utc": "2026-12-01T03:45:44.071161+00:00"}
+{"bytes": 655, "note": "GSE249746 suppl listing", "status": 200, "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE249nnn/GSE249746/suppl/", "utc": "2026-12-01T03:45:50.547698+00:00"}
+{"bytes": 673, "note": "GSE147127 suppl listing", "status": 200, "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE147nnn/GSE147127/suppl/", "utc": "2026-12-01T03:45:50.759302+00:00"}
+{"bytes": 603, "note": "GSE208147 suppl listing", "status": 200, "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE208nnn/GSE208147/suppl/", "utc": "2026-12-01T03:45:50.907711+00:00"}
+{"bytes": 584, "note": "GSE59739 suppl listing", "status": 200, "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE59nnn/GSE59739/suppl/", "utc": "2026-12-01T03:45:51.112110+00:00"}
+{"bytes": 905, "note": "GSE131230 suppl listing", "status": 200, "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE131nnn/GSE131230/suppl/", "utc": "2026-12-01T03:45:51.450122+00:00"}
+{"bytes": 154, "note": "filelist", "status": 200, "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE139nnn/GSE139088/suppl/filelist.txt", "utc": "2026-12-01T03:46:12.572137+00:00"}
+{"bytes": 636, "note": "filelist", "status": 200, "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE147nnn/GSE147127/suppl/filelist.txt", "utc": "2026-12-01T03:46:14.336006+00:00"}
+{"bytes": 1318, "note": "Zheng 2019 sample summary", "status": 200, "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE131nnn/GSE131230/suppl/GSE131230_project-summary.csv.gz", "utc": "2026-12-01T03:46:14.799629+00:00"}
+{"bytes": 2861, "note": "GSE139088 SOFT self", "status": 200, "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE139088&targ=self&form=text&view=brief", "utc": "2026-12-01T03:47:43.318734+00:00"}
+{"bytes": 39815, "note": "GSE249746 SOFT self", "status": 200, "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE249746&targ=self&form=text&view=brief", "utc": "2026-12-01T03:47:43.901354+00:00"}
+{"bytes": 1889, "note": "GSM4130750 SOFT self", "status": 200, "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM4130750&targ=self&form=text&view=brief", "utc": "2026-12-01T03:48:53.460100+00:00"}
+{"bytes": 4509, "note": "GSM7962467 SOFT self", "status": 200, "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM7962467&targ=self&form=text&view=brief", "utc": "2026-12-01T03:48:54.695118+00:00"}
+{"bytes": 4515, "note": "GSM7962900 SOFT self", "status": 200, "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM7962900&targ=self&form=text&view=brief", "utc": "2026-12-01T03:48:54.900339+00:00"}
+{"note": "m31/GSE131230_rpkm.csv.gz", "status": "cached", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE131nnn/GSE131230/suppl/GSE131230_rpkm.csv.gz", "utc": "2026-12-01T03:50:12.951108+00:00"}
+{"note": "m31/GSE131230_counts_official.csv.gz", "status": "cached", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE131nnn/GSE131230/suppl/GSE131230_counts_official.csv.gz", "utc": "2026-12-01T03:50:14.540568+00:00"}
+{"note": "m31/GSE131230_project-summary.csv.gz", "status": "cached", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE131nnn/GSE131230/suppl/GSE131230_project-summary.csv.gz", "utc": "2026-12-01T03:50:14.822437+00:00"}
+{"note": "m31/GSE249746_Expression_matrix_raw_counts.csv.gz", "status": "cached", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE249nnn/GSE249746/suppl/GSE249746_Expression_matrix_raw_counts.csv.gz", "utc": "2026-12-01T03:52:31.691590+00:00"}
+{"note": "m31/GSE249746_series_matrix.txt.gz", "status": "cached", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE249nnn/GSE249746/matrix/GSE249746_series_matrix.txt.gz", "utc": "2026-12-01T03:52:33.447180+00:00"}
+{"note": "m31/GSE208147_Deseq_all_results.xlsx", "status": "cached", "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE208nnn/GSE208147/suppl/GSE208147_Deseq_all_results.xlsx", "utc": "2026-12-01T03:58:26.725582+00:00"}
+{"note": "m31/GSM4130750_WT_1.csv.gz", "status": "cached", "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4130nnn/GSM4130750/suppl/GSM4130750_WT_1.csv.gz", "utc": "2026-12-01T04:02:28.276737+00:00"}
+{"note": "HEAD size 88452868", "status": 200, "url": "https://www.informatics.jax.org/downloads/reports/MGI_EntrezGene.rpt", "utc": "2026-12-01T04:11:07.694164+00:00"}
+{"note": "HEAD size 86330993", "status": 200, "url": "https://www.informatics.jax.org/downloads/reports/MRK_List1.rpt", "utc": "2026-12-01T04:11:07.978958+00:00"}
+{"note": "crossref citation check", "status": 200, "url": "https://api.crossref.org/works?query.bibliographic=proprioceptive+system+masterminds+spinal+alignment+scoliosis+Blecher&rows=2", "utc": "2026-12-01T04:11:44.395715+00:00"}
+{"note": "crossref citation check", "status": 200, "url": "https://api.crossref.org/works?query.bibliographic=Piezo2+proprioceptive+neurons+spinal+alignment+hip+joint+Assaraf&rows=2", "utc": "2026-12-01T04:11:44.683593+00:00"}
+{"note": "MGI synonyms", "status": "cached (ranged retry after broken pipe)", "url": "https://www.informatics.jax.org/downloads/reports/MGI_EntrezGene.rpt", "utc": "2026-12-01T04:19:30.490773+00:00"}
+{"note": "E-MTAB-8623 Files listing: only E-MTAB-8623.idf.txt and E-MTAB-8623.sdrf.txt (no processed data, no labels); probed with curl, UTC approximate", "status": 200, "url": "https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/623/E-MTAB-8623/Files/", "utc": "2026-12-01T04:17:00+00:00"}

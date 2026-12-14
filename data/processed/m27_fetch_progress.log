@@ -1,0 +1,79 @@
+2026-11-30T18:25:11+00:00 run start: requested ['grip_r', 'alm', 'ebmd', 'height', 'bmi', 'grip_l'], to do ['grip_r', 'alm', 'ebmd', 'height', 'bmi', 'grip_l'], workers 32
+2026-11-30T18:25:11+00:00 ais_eur: download start (https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90179001-GCST90180000/GCST90179478/GCST90179478_buildGRCh37.tsv.gz), free disk 23.65 GB
+2026-11-30T18:26:10+00:00 ais_eur: 122 of 122 MB, 2.12 MB/s
+2026-11-30T18:26:11+00:00 ais_eur: complete, 122437859 bytes, md5 ff19b75efae12c582e87c5054643b073 (publisher check: True), sha256 4fbcde429a98ed02443510af800c4ec1b6f1a49f169118cdd6d279f9adb6ac16, 59 s
+2026-11-30T18:26:11+00:00 grip_r: download start (https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90691001-GCST90692000/GCST90691861/GCST90691861.tsv.gz), free disk 23.63 GB
+2026-11-30T18:28:02+00:00 grip_r: 134 of 465 MB, 1.21 MB/s
+2026-11-30T18:29:38+00:00 grip_r: 268 of 465 MB, 1.30 MB/s
+2026-11-30T18:31:08+00:00 grip_r: 403 of 465 MB, 1.36 MB/s
+2026-11-30T18:31:56+00:00 grip_r: 465 of 465 MB, 1.35 MB/s
+2026-11-30T18:31:57+00:00 grip_r: complete, 465032247 bytes, md5 4d7e808075fde522a1ebf2dd66b6bbd8 (publisher check: True), sha256 20e5b14e3c79d6504d6421e00498d35f5f21a5b9426e52d10bf0e99bb39d1a42, 346 s
+2026-11-30T18:31:57+00:00 ais_jp: download start (https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST008001-GCST009000/GCST008789/AIS_ImputationMETA.RSQR03_MAF005.txt.gz), free disk 21.74 GB
+2026-11-30T18:33:30+00:00 ais_jp: 134 of 218 MB, 1.45 MB/s
+2026-11-30T18:34:32+00:00 ais_jp: 218 of 218 MB, 1.41 MB/s
+2026-11-30T18:34:32+00:00 ais_jp: complete, 217991744 bytes, md5 31c702165df7e29ba49923f8a30febeb (publisher check: True), sha256 684519c2af37f297d0a5ede4f5f995e3c22f13256d66a452d2854bd9090f4a83, 155 s
+2026-11-30T18:34:44+00:00 ais_eur: extract written, 1318 bytes (exposures covered: [])
+2026-11-30T18:35:01+00:00 ais_jp: extract written, 24890 bytes (exposures covered: [])
+2026-11-30T18:35:23+00:00 AIS position keys (p < 5e-8 in either AIS file): 1145
+2026-11-30T18:36:06+00:00 grip_r: extract written, 386260 bytes
+2026-11-30T18:36:18+00:00 ais_eur: extract written, 320301 bytes (exposures covered: ['grip_r'])
+2026-11-30T18:36:36+00:00 ais_jp: extract written, 437740 bytes (exposures covered: ['grip_r'])
+2026-11-30T18:36:36+00:00 alm: download start (https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90000001-GCST90001000/GCST90000025/harmonised/33097823-GCST90000025-EFO_0004980-Build37.f.tsv.gz), free disk 16.74 GB
+2026-11-30T18:38:06+00:00 alm: 134 of 420 MB, 1.50 MB/s
+2026-11-30T18:39:25+00:00 alm: 268 of 420 MB, 1.60 MB/s
+2026-11-30T18:41:10+00:00 alm: 403 of 420 MB, 1.48 MB/s
+2026-11-30T18:41:31+00:00 alm: 420 of 420 MB, 1.43 MB/s
+2026-11-30T18:41:33+00:00 alm: complete, 419909069 bytes, md5 1dcc733e167e3b1dac5841ad50d3fc0b (publisher check: True), sha256 6f9acef032690bcb4d89c9f8e6e1e7b279e28ea7749987fec51f04f06292bf11, 296 s
+2026-11-30T18:42:10+00:00 alm: extract written, 4596102 bytes
+2026-11-30T18:42:25+00:00 ais_eur: extract written, 2715543 bytes (exposures covered: ['grip_r', 'alm'])
+2026-11-30T18:42:45+00:00 ais_jp: extract written, 3632922 bytes (exposures covered: ['grip_r', 'alm'])
+2026-11-30T18:42:45+00:00 ebmd: download start (https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST006001-GCST007000/GCST006979/Biobank2-British-Bmd-As-C-Gwas-SumStats.txt.gz), free disk 20.53 GB
+2026-11-30T18:44:06+00:00 ebmd: 134 of 477 MB, 1.68 MB/s
+2026-11-30T18:45:22+00:00 ebmd: 268 of 477 MB, 1.72 MB/s
+2026-11-30T18:46:43+00:00 ebmd: 403 of 477 MB, 1.70 MB/s
+2026-11-30T18:47:53+00:00 ebmd: 477 of 477 MB, 1.56 MB/s
+2026-11-30T18:47:54+00:00 ebmd: complete, 477256721 bytes, md5 1dc1ed023b57779515f76e95ea06d7c7 (publisher check: False), sha256 bb5fa6e079a06f9129ae37f94f11f1feb90bb04f995f3c4544a4e6ac3f8fc4ac, 309 s
+2026-11-30T18:48:33+00:00 ebmd: extract written, 4480316 bytes
+2026-11-30T18:48:47+00:00 ais_eur: extract written, 4135375 bytes (exposures covered: ['grip_r', 'alm', 'ebmd'])
+2026-11-30T18:49:07+00:00 ais_jp: extract written, 5510554 bytes (exposures covered: ['grip_r', 'alm', 'ebmd'])
+2026-11-30T18:49:07+00:00 height: download start (https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90691001-GCST90692000/GCST90691864/GCST90691864.tsv.gz), free disk 19.28 GB
+2026-11-30T18:50:17+00:00 height: 134 of 464 MB, 1.94 MB/s
+2026-11-30T18:51:37+00:00 height: 268 of 464 MB, 1.80 MB/s
+2026-11-30T18:52:40+00:00 height: 403 of 464 MB, 1.89 MB/s
+2026-11-30T18:53:09+00:00 height: 464 of 464 MB, 1.93 MB/s
+2026-11-30T18:53:10+00:00 height: complete, 464248667 bytes, md5 fa496e6cec31aa2f63dfc3eb8e23e9f1 (publisher check: True), sha256 a2550e032809e8029f9f9bf1533ec1ea8f0e4610acdaa38e51810d9cbc68060f, 243 s
+2026-11-30T18:53:41+00:00 height: extract written, 382617 bytes
+2026-11-30T18:53:41+00:00 bmi: download start (https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90691001-GCST90692000/GCST90691769/GCST90691769.tsv.gz), free disk 19.24 GB
+2026-11-30T18:55:03+00:00 bmi: 134 of 464 MB, 1.65 MB/s
+2026-11-30T18:56:32+00:00 bmi: 268 of 464 MB, 1.58 MB/s
+2026-11-30T18:57:43+00:00 bmi: 403 of 464 MB, 1.67 MB/s
+2026-11-30T18:58:15+00:00 bmi: 464 of 464 MB, 1.70 MB/s
+2026-11-30T18:58:16+00:00 bmi: complete, 464118296 bytes, md5 27d63e97431eb62640b0b68ec49f90d9 (publisher check: True), sha256 f55bb2f9ecd5efba9c655c597eb56b228085d6736e2c8e040a9d81f296174ca5, 275 s
+2026-11-30T18:58:47+00:00 bmi: extract written, 399526 bytes
+2026-11-30T18:58:47+00:00 grip_l: download start (https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90691001-GCST90692000/GCST90691860/GCST90691860.tsv.gz), free disk 20.26 GB
+2026-11-30T19:03:38+00:00 grip_l: 134 of 465 MB, 0.46 MB/s
+2026-11-30T19:24:49+00:00 grip_l: FAILED FetchError('https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90691001-GCST90692000/GCST90691860/GCST90691860.tsv.gz bytes 136314880-137363455: no progress in 25 attempts (ReadTimeout(ReadTimeoutError("HTTPSConnectionPool(host=\'ftp.ebi.ac.uk\', port=443): Read timed out. (read timeout=15.0)")))')
+2026-11-30T19:24:49+00:00 run finished
+2026-11-30T19:25:18+00:00 run start: final outcome extracts
+2026-11-30T19:25:18+00:00 ais_eur: download start (https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90179001-GCST90180000/GCST90179478/GCST90179478_buildGRCh37.tsv.gz), free disk 21.35 GB
+2026-11-30T19:59:10+00:00 run start: requested ['grip_l'], to do ['grip_l'], workers 32
+2026-11-30T19:59:10+00:00 ais_eur: download start (https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90179001-GCST90180000/GCST90179478/GCST90179478_buildGRCh37.tsv.gz), free disk 21.40 GB
+2026-11-30T20:00:38+00:00 ais_eur: 122 of 122 MB, 1.40 MB/s
+2026-11-30T20:00:38+00:00 ais_eur: complete, 122437859 bytes, md5 ff19b75efae12c582e87c5054643b073 (publisher check: True), sha256 4fbcde429a98ed02443510af800c4ec1b6f1a49f169118cdd6d279f9adb6ac16, 88 s
+2026-11-30T20:00:38+00:00 ais_jp: download start (https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST008001-GCST009000/GCST008789/AIS_ImputationMETA.RSQR03_MAF005.txt.gz), free disk 23.53 GB
+2026-11-30T20:02:03+00:00 ais_jp: 134 of 218 MB, 1.60 MB/s
+2026-11-30T20:03:08+00:00 ais_jp: 218 of 218 MB, 1.46 MB/s
+2026-11-30T20:03:09+00:00 ais_jp: complete, 217991744 bytes, md5 31c702165df7e29ba49923f8a30febeb (publisher check: True), sha256 684519c2af37f297d0a5ede4f5f995e3c22f13256d66a452d2854bd9090f4a83, 151 s
+2026-11-30T20:04:33+00:00 ais_eur: extract written, 4142056 bytes (exposures covered: ['grip_r', 'alm', 'ebmd'])
+2026-11-30T20:05:12+00:00 ais_jp: extract written, 5511215 bytes (exposures covered: ['grip_r', 'alm', 'ebmd'])
+2026-11-30T20:05:12+00:00 AIS position keys (p < 5e-8 in either AIS file): 1145
+2026-11-30T20:05:12+00:00 grip_l: download start (https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90691001-GCST90692000/GCST90691860/GCST90691860.tsv.gz), free disk 21.16 GB
+2026-11-30T20:07:00+00:00 grip_l: 134 of 465 MB, 1.25 MB/s
+2026-11-30T20:09:14+00:00 grip_l: 268 of 465 MB, 1.11 MB/s
+2026-11-30T20:10:32+00:00 grip_l: 403 of 465 MB, 1.26 MB/s
+2026-11-30T20:11:10+00:00 grip_l: 465 of 465 MB, 1.31 MB/s
+2026-11-30T20:11:12+00:00 grip_l: complete, 465050247 bytes, md5 dfc9cf07fae1a84032daf95cbf433458 (publisher check: True), sha256 accc30ffc6075bbd3d7f31a1732adc355fc60ccd2f11f18d4f81b047963e51a0, 360 s
+2026-11-30T20:12:16+00:00 grip_l: extract written, 376508 bytes
+2026-11-30T20:12:40+00:00 ais_eur: extract written, 4179584 bytes (exposures covered: ['grip_r', 'alm', 'ebmd', 'grip_l'])
+2026-11-30T20:13:20+00:00 ais_jp: extract written, 5564687 bytes (exposures covered: ['grip_r', 'alm', 'ebmd', 'grip_l'])
+2026-11-30T20:13:20+00:00 run finished

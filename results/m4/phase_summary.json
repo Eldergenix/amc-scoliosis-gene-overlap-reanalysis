@@ -1,0 +1,144 @@
+{
+ "corridor_combinations_on_grid": 120,
+ "corridor_exists_on_grid": 92,
+ "corridor_not_contiguous_on_grid": 2,
+ "curve_pattern_by_kbar": {
+  "0.0": {
+   "C": 780
+  },
+  "1.0": {
+   "C": 632,
+   "none": 148
+  },
+  "16.0": {
+   "S": 179,
+   "multi": 8,
+   "none": 593
+  },
+  "2.0": {
+   "C": 497,
+   "none": 283
+  },
+  "6.0": {
+   "C": 53,
+   "S": 268,
+   "none": 459
+  },
+  "9.0": {
+   "S": 278,
+   "none": 502
+  }
+ },
+ "half_waves_by_kbar_among_buckled": {
+  "0.0": {
+   "1": 780
+  },
+  "1.0": {
+   "1": 632
+  },
+  "16.0": {
+   "2": 188,
+   "3": 9
+  },
+  "2.0": {
+   "1": 499
+  },
+  "6.0": {
+   "1": 53,
+   "2": 271
+  },
+  "9.0": {
+   "1": 1,
+   "2": 282
+  }
+ },
+ "max_newton_residual": 9.999848171737824e-11,
+ "n_points": 4680,
+ "points_with_branch_flags": 0,
+ "points_with_supercritical_straight_steps": 0,
+ "regime_by_curve_pattern": {
+  "C": {
+   "hypercontractile_fusion": 1597,
+   "hypotonic_collapse": 262,
+   "out_of_range": 79,
+   "single_curve": 24
+  },
+  "S": {
+   "hypercontractile_fusion": 670,
+   "hypotonic_collapse": 21,
+   "out_of_range": 34
+  },
+  "multi": {
+   "hypercontractile_fusion": 7,
+   "hypotonic_collapse": 1
+  },
+  "none": {
+   "homeostatic": 1965,
+   "hypercontractile_fusion": 20
+  }
+ },
+ "regime_counts": {
+  "homeostatic": 1965,
+  "hypercontractile_fusion": 2294,
+  "hypotonic_collapse": 284,
+  "out_of_range": 113,
+  "single_curve": 24
+ },
+ "regime_counts_by_kbar": {
+  "0.0": {
+   "hypercontractile_fusion": 660,
+   "hypotonic_collapse": 120
+  },
+  "1.0": {
+   "homeostatic": 148,
+   "hypercontractile_fusion": 530,
+   "hypotonic_collapse": 90,
+   "out_of_range": 3,
+   "single_curve": 9
+  },
+  "16.0": {
+   "homeostatic": 583,
+   "hypercontractile_fusion": 192,
+   "hypotonic_collapse": 1,
+   "out_of_range": 4
+  },
+  "2.0": {
+   "homeostatic": 281,
+   "hypercontractile_fusion": 409,
+   "hypotonic_collapse": 52,
+   "out_of_range": 23,
+   "single_curve": 15
+  },
+  "6.0": {
+   "homeostatic": 456,
+   "hypercontractile_fusion": 236,
+   "hypotonic_collapse": 12,
+   "out_of_range": 76
+  },
+  "9.0": {
+   "homeostatic": 497,
+   "hypercontractile_fusion": 267,
+   "hypotonic_collapse": 9,
+   "out_of_range": 7
+  }
+ },
+ "statement_type": "model predictions of an uncalibrated-to-data dimensionless model; regime rules fixed beforehand",
+ "terminated_early": 113,
+ "termination_reasons": {
+  "Cobb angle above cobb_cap_deg": 110,
+  "equilibrium path lost (predictor)": 3
+ },
+ "wild_type_corridor": {
+  "Pi_max": 1.7060546875,
+  "Pi_min": 0.36953125000000003,
+  "analytic_euler": [
+   0.30770000000000003,
+   2.4655
+  ],
+  "analytic_growth_instability": [
+   0.3629,
+   2.1236
+  ],
+  "note": "numerical corridor: Cobb(T) < 10 deg and max fusion < 0.05 along Pi_F at wild-type Pi_E, Pi_delta, kbar; analytic values are steady-state thresholds of the perfect column (Pi_delta -> 0)"
+ }
+}

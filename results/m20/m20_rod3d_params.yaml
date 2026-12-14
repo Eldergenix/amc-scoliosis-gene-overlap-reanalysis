@@ -1,0 +1,141 @@
+# M20 - three-dimensional, postnatal and closed-loop rod: every parameter of the model.
+#
+# PARAMETERS ARE NOT FITTED TO DATA.  All quantities are dimensionless as in M4 (length / L, stiffness / EI_WT,
+# force / (pi^2 EI_WT / L^2)); rates are per developmental week (= gestational week before birth).
+#
+# `flag` of each parameter is one of
+#   assumption     chosen a priori (includes values that M4 took from the blueprint or set by calibration to a
+#                  blueprint behaviour; `m4_source` keeps the M4 label)
+#   cited          taken from a source that was retrieved (citation given)
+#   normalization  fixed by the choice of units / reference state
+#   numerical      discretization / solver setting
+# Regime rules, definitions, grids and tolerances below were fixed in CHANGELOG_m20.md section 1 before any run.
+
+meta:
+  step: M20
+  seed: 42
+  parameters_fitted_to_data: false
+  design_logged_utc: "2026-11-30T13:49:15+00:00"
+
+# ---- inherited from configs/m4_rod_params.yaml (values must stay identical; tested) -------------------------
+inherited_m4:
+  N_s: {value: 60, flag: assumption, m4_source: blueprint}
+  dt_weeks: {value: 0.25, flag: assumption, m4_source: blueprint}
+  T_gest_weeks: {value: 40.0, flag: assumption, m4_source: blueprint}
+  t_start_weeks: {value: 8.0, flag: assumption, m4_source: modelling_assumption}
+  newton_tol: {value: 1.0e-10, flag: numerical, m4_source: numerical}
+  max_turn: {value: 0.25, flag: numerical, m4_source: numerical}
+  cobb_cap_deg: {value: 150.0, flag: assumption, m4_source: modelling_assumption}
+  rho2: {value: 2.0, flag: assumption, m4_source: modelling_assumption}
+  rho3: {value: 0.75, flag: assumption, m4_source: modelling_assumption}
+  chi: {value: 0.0, flag: assumption, m4_source: modelling_assumption}
+  kbar: {value: 1.0, flag: assumption, m4_source: modelling_assumption}
+  foundation_tracks_stiffness: {value: 1, flag: assumption, m4_source: blueprint}
+  h_arm: {value: 0.05, flag: assumption, m4_source: modelling_assumption}
+  h_gradient: {value: 0.5, flag: assumption, m4_source: modelling_assumption}
+  s0_shortening: {value: 0.4, flag: assumption, m4_source: modelling_assumption}
+  Pi_F_WT: {value: 1.0, flag: assumption, m4_source: calibration}
+  Pi_pass: {value: 0.3, flag: assumption, m4_source: calibration}
+  Pi_delta_WT: {value: 0.01, flag: assumption, m4_source: modelling_assumption}
+  Pi_M_WT: {value: 2.0, flag: assumption, m4_source: modelling_assumption}
+  n_P: {value: 2.0, flag: assumption, m4_source: modelling_assumption}
+  tau_kick_weeks: {value: 1.0, flag: assumption, m4_source: modelling_assumption}
+  E_max: {value: 1.5, flag: assumption, m4_source: modelling_assumption}
+  E_min: {value: 0.1, flag: assumption, m4_source: modelling_assumption}
+  gamma_deg: {value: 0.25, flag: assumption, m4_source: modelling_assumption}
+  K_V_oss: {value: 0.5, flag: assumption, m4_source: modelling_assumption}
+  k_ecm: {value: derived, flag: normalization, m4_source: normalization}
+  tau_HV_weeks: {value: 4.0, flag: assumption, m4_source: modelling_assumption}
+  eta_HV: {value: 0.5, flag: assumption, m4_source: modelling_assumption}
+  gamma_0: {value: 2.0, flag: assumption, m4_source: modelling_assumption}
+  slenderness: {value: 0.03, flag: assumption, m4_source: modelling_assumption}
+  K_sigma: {value: 7.0, flag: assumption, m4_source: modelling_assumption}
+  m_H: {value: 4.0, flag: assumption, m4_source: modelling_assumption}
+  gamma_H: {value: 1.0, flag: assumption, m4_source: modelling_assumption}
+  ell_H: {value: 0.05, flag: assumption, m4_source: modelling_assumption}
+  H_basal: {value: 0.0, flag: assumption, m4_source: modelling_assumption}
+  gamma_V: {value: 0.5, flag: assumption, m4_source: modelling_assumption}
+  K_H: {value: 0.3, flag: assumption, m4_source: modelling_assumption}
+  m_V: {value: 2.0, flag: assumption, m4_source: modelling_assumption}
+  ell_V: {value: 0.05, flag: assumption, m4_source: modelling_assumption}
+  k_fuse: {value: 0.5, flag: assumption, m4_source: modelling_assumption}
+  kappa_kink: {value: 2.0, flag: assumption, m4_source: modelling_assumption}
+  V_crit: {value: 0.4, flag: assumption, m4_source: modelling_assumption}
+  beta_sig: {value: 10.0, flag: assumption, m4_source: modelling_assumption}
+  length_ratio: {value: 10.0, flag: assumption, m4_source: modelling_assumption}
+  t_switch_weeks: {value: 33.0, flag: cited, m4_source: cited_measurement, citation: "Latypova et al. 2021, Genes 12:1052, Discussion; OMIM *100730 (see configs/m4_rod_params.yaml)"}
+
+# ---- new in M20 ---------------------------------------------------------------------------------------------
+parameters:
+  # growth and developmental clock
+  growth_sex_code:  {value: 2,     flag: cited, rationale: "Sex code of the CDC table used as primary growth curve (the table with the lower adult median stature); code 1 is a secondary variant.", citation: "CDC 2000 growth charts, LMS data files lenageinf.csv and statage.csv, median (M) column, https://www.cdc.gov/growthcharts/data/zscore/ (retrieved 2026-11-30; SHA-256 in data/raw/MANIFEST.json)."}
+  age_end_years:    {value: 20.0,  flag: cited, rationale: "End of the run = last age of the CDC stature table (240 months).", citation: "same CDC files"}
+  growth_curve:     {value: "data/processed/m20_growth_curve.parquet", flag: cited, rationale: "L(age)/L(0) from the CDC median length (0-24 months) joined to median stature (24-240 months) through the fractional growth rate; stature stands in for spine length (assumption).", citation: "same CDC files"}
+  clock_growth_coupled: {value: 1, flag: assumption, rationale: "Assumption A-clock: after birth every kinetic rate runs on developmental time, d theta / d age = g(age) / g_fetal with g = d ln L / d age and g_fetal = ln(length_ratio) / 32 weeks (M4). Progression per year is then proportional to growth velocity BY CONSTRUCTION."}
+  dtheta_post:      {value: 0.25,  flag: numerical, rationale: "Postnatal step in developmental weeks (equal steps, count = ceil(Theta_post / dtheta_post))."}
+  # gravity
+  Pi_G_adult:       {value: 1.0,   flag: assumption, rationale: "Supra-pelvic weight at age 20 y in Euler-load units, W = pi^2 Pi_G. Central value of the sweep grid, chosen a priori."}
+  f_top:            {value: 0.3,   flag: assumption, rationale: "Top-weighted fraction of the weight (head, neck, shoulder girdle): density W [(1 - f_top) + f_top 3 s^2] per unit length."}
+  a_up_years:       {value: 1.0,   flag: assumption, rationale: "Centre of the upright-loading ramp u(age) = 1 / (1 + exp(-(age - a_up) / w_up)): gravity, reflex loop and secondary sagittal curves are engaged with upright posture."}
+  w_up_years:       {value: 0.15,  flag: assumption, rationale: "Width of the upright ramp."}
+  # sagittal profile (three-dimensionality)
+  sag_on:           {value: 1,     flag: assumption, rationale: "1 = programmed sagittal curvature present; 0 = planar control (M4 geometry)."}
+  sag_pre_deg:      {value: 30.0,  flag: assumption, rationale: "Total angle of the prenatal C curve (primary kyphosis): kappa_prog,2 = radians(sag_pre_deg) (pi/2) sin(pi s)."}
+  sag_post_deg:     {value: 30.0,  flag: assumption, rationale: "Angle of each of the three postnatal sagittal curves: kappa_prog,2 = -radians(sag_post_deg) (3 pi/2) sin(3 pi s) (kyphosis in the middle third, lordoses in the end thirds); blended with the prenatal profile by the upright ramp."}
+  sag_balanced:     {value: 1,     flag: assumption, rationale: "1 = the muscle and passive axial resultant passes through the programmed centreline (a couple P y_prog(s) about d_2 cancels the lever arm of the chord-directed load about the programmed sagittal curve), so that the programmed shape is an equilibrium of the loaded column; 0 = structural variant without this balance. Added after the first wild-type run (CHANGELOG_m20.md, deviations). The Winkler foundation is anchored to the programmed centreline in both cases."}
+  fusion_locks:     {value: 0,     flag: assumption, rationale: "0 = the fusion indicator has no mechanical effect (M4, primary). 1 = structural variant added after the first genotype runs: the growth-modulation rate of the intrinsic strain is multiplied by (1 - phi), so fused levels keep their shape."}
+  # proprioceptive feedback
+  G_fb:             {value: 1.0,   flag: assumption, rationale: "Reflex gain relative to the local passive stiffness, m_fb = -G B (kappa(t - tau) - kappa_set), equal on bending and twist. Central grid value, chosen a priori."}
+  D_delay:          {value: 0.5,   flag: assumption, rationale: "Loop delay in units of the tissue relaxation time, D = tau / t_v; used only where a single delay is needed (examples); the sweep evaluates the grid below."}
+  kmin_shift:       {value: 0.05,  flag: numerical, rationale: "Shift below -G of the shift-invert Arnoldi iteration for the smallest generalized eigenvalue k_min."}
+  # numerics of the delay-differential verification
+  dde_substeps_per_delay: {value: 20, flag: numerical, rationale: "BDF2 steps per delay in the nonlinear delay-differential integration."}
+  dde_newton_tol:   {value: 1.0e-12, flag: numerical, rationale: "Newton tolerance of the fast-time integration."}
+
+# New genotype modifier (default 1): multiplies the reflex gain.
+genotype_variants:
+  PIEZO2_loss_no_feedback: {base: PIEZO2_loss, mods: {fb_factor: 0.0}, flag: assumption, rationale: "Loss of the proprioceptor mechanotransducer removes the reflex loop as well as the tissue mechanotransduction of M4 (assumed)."}
+
+definitions:
+  cobb_threshold_deg: 10.0
+  cobb_threshold_secondary_deg: 20.0
+  fusion_threshold: 0.05
+  reversal_threshold_deg: 1.0
+  balance_ratio_threshold: 0.5
+  regime_order: [out_of_range, feedback_instability, homeostatic, fusion, double_curve_no_fusion, single_curve_no_fusion]
+
+sweep:
+  Pi_F:       [0.2, 0.4, 0.6, 0.8, 1.0, 1.25, 1.5, 1.75, 2.0, 2.5, 3.0, 4.0, 6.0]
+  kbar:       [1.0, 2.0, 6.0, 9.0]
+  Pi_G_adult: [0.0, 0.5, 1.0, 2.0]
+  G_fb:       [0.0, 0.5, 1.0, 2.0]
+  Pi_delta:   [0.01, 0.04]
+  D_delay:    [0.0, 0.25, 0.5, 1.0, 2.0]
+  planar_control: {sag_on: 0, Pi_delta: [0.01]}
+  budget_rule: "if the wild-type run takes more than 20 s wall time: drop the planar control first, Pi_delta = 0.04 second"
+
+chrng:
+  rescue_start_weeks: [8, 12, 14, 16, 18, 20, 24, 28, 32]
+  variants: [m4_as_delivered, prenatal_3d, extended_default, extended_no_feedback]
+
+tolerances:
+  helix_strain: 1.0e-10
+  helix_end_to_end: 1.0e-10
+  twist: 1.0e-10
+  elastica_end_slope_rel: 5.0e-3
+  order_min: 1.8
+  m4_regression_deg: 1.0e-6
+  gravity_axial_force: 1.0e-9
+  greenhill_rel: 1.0e-6
+  selfweight_rel_N60: 5.0e-3
+  bvp_position_N60: 2.0e-3
+  twist_bend_identity_rel_N120: 1.0e-2
+  coupled_refinement_rel: 0.02
+  coupled_refinement_abs_deg: 0.2
+  lambert_root: 1.0e-8
+  kmin_dense: 1.0e-5
+  kmin_closed_form: 1.0e-6
+  static_margin_rel: 5.0e-3
+  onset_delay_rel: 0.02
+  root_rel: 0.05
+  onset_order_min: 1.5

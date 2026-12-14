@@ -1,0 +1,67 @@
+{
+  "eutils/m15_esummary_coarse.json": {
+    "bytes": 133499,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T08:07:18.013733+00:00",
+    "sha256": "cacf3d42aa1bd6e4a113e603889012c02de5993a4c9906ec7939492e91b790d1",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi"
+  },
+  "eutils/m15_esummary_fine.json": {
+    "bytes": 80136,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T08:07:18.477872+00:00",
+    "sha256": "fee729ba5a9e8e76a1e13561f6afc0fa371c62ac31fc0c1243894f4985347b5e",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi"
+  },
+  "eutils/m15_esummary_random_0.json": {
+    "bytes": 393021,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T08:07:20.129580+00:00",
+    "sha256": "c158b5f081b96f9cbbb8f5583ddb18dacfaad7b5848dbbbb0886e903646e7599",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi"
+  },
+  "eutils/m15_esummary_random_1.json": {
+    "bytes": 393316,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T08:07:23.222410+00:00",
+    "sha256": "80d65bef1492664e85b5effdcf7f6848f9a05a59ec32f11376a2cfcabd2dffb3",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi"
+  },
+  "hpo/v2022-02-14/genes_to_phenotype.txt": {
+    "bytes": 19482239,
+    "http_status": 200,
+    "requested_url": "https://github.com/obophenotype/human-phenotype-ontology/releases/download/v2022-02-14/genes_to_phenotype.txt",
+    "retrieved_utc": "2026-11-30T07:58:12.309006+00:00",
+    "sha256": "3bbf42b5a39f44bfe47991b9cc783ed73e603ee6117770e98cfd7d337f56358c",
+    "url": "https://release-assets.githubusercontent.com/github-production-release-asset/41063438/7ede8c07-1d87-4097-832c-83a2c6d4b036"
+  },
+  "hpo/v2022-02-14/hp.obo": {
+    "bytes": 7755369,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T07:58:16.633893+00:00",
+    "sha256": "142a967826e4252b11524b5b4dccccba55ec31d3754cfd1a9298536e89111ed6",
+    "url": "https://raw.githubusercontent.com/obophenotype/human-phenotype-ontology/v2022-02-14/hp.obo"
+  },
+  "hpo/v2026-09-01/genes_to_phenotype.txt": {
+    "bytes": 20821704,
+    "http_status": 200,
+    "requested_url": "https://github.com/obophenotype/human-phenotype-ontology/releases/download/v2026-09-01/genes_to_phenotype.txt",
+    "retrieved_utc": "2026-11-30T07:59:57.174478+00:00",
+    "sha256": "507a17bff9c49e6329fbd88b1f91734fa7e9fdea5c06304044c0892eb6ab248c",
+    "url": "https://release-assets.githubusercontent.com/github-production-release-asset/41063438/ba097af0-1912-439e-86ed-81ef2303a1e3"
+  },
+  "string/9606.protein.aliases.v11.0.txt.gz": {
+    "bytes": 13253303,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T08:07:17.328546+00:00",
+    "sha256": "933f9be94487bbcea46d81dcb190edad7c43072541b79e96f4209967b43dcf02",
+    "url": "https://stringdb-downloads.org/download/protein.aliases.v11.0/9606.protein.aliases.v11.0.txt.gz"
+  },
+  "string/9606.protein.links.detailed.v11.0.txt.gz": {
+    "bytes": 110085813,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T08:05:58.747665+00:00",
+    "sha256": "13fd0e6d9b256fe2eee7122d0202dd46d9bf28b1d4331c18b2860b57f0dc8584",
+    "url": "https://stringdb-downloads.org/download/protein.links.detailed.v11.0/9606.protein.links.detailed.v11.0.txt.gz"
+  }
+}

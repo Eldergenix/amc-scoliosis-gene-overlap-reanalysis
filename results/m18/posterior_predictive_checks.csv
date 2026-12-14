@@ -1,0 +1,28 @@
+check,group,n_genes,observed_intersection,replicated_mean,replicated_q025,replicated_q975,ppp_ge_observed,observed_inside_95pct
+total number of intersection genes,all,437,228,228.12425,202,254,0.524,True
+decile of posterior mean probability,decile 1,44,3,5.119,1,11,0.84125,True
+decile of posterior mean probability,decile 2,44,14,14.8365,8,22,0.638,True
+decile of posterior mean probability,decile 3,43,12,18.13,12,25,0.976,True
+decile of posterior mean probability,decile 4,44,23,20.45025,14,27,0.2895,True
+decile of posterior mean probability,decile 5,44,26,22.42975,16,29,0.19675,True
+decile of posterior mean probability,decile 6,43,23,23.58775,17,30,0.63175,True
+decile of posterior mean probability,decile 7,44,24,26.054,19,33,0.77025,True
+decile of posterior mean probability,decile 8,43,29,28.1385,21,34,0.4645,True
+decile of posterior mean probability,decile 9,44,35,31.52275,25,38,0.1885,True
+decile of posterior mean probability,decile 10,44,39,37.85575,32,42,0.44275,True
+carriers of a binary feature,mechanism_unknown,92,32,32.59725,22,43,0.57725,True
+carriers of a binary feature,inheritance_unknown,29,1,2.43375,0,7,0.8355,True
+carriers of a binary feature,not_in_network,17,6,6.20275,2,11,0.59475,True
+carriers of a binary feature,no_proteome_row,135,67,67.01225,53,81.025,0.5215,True
+carriers of a binary feature,no_truncating_share,41,7,8.268,3,15,0.69775,True
+carriers of a binary feature,any_gof_or_dn,49,33,32.91725,25,40,0.554,True
+carriers of a binary feature,has_lof_evidence,328,183,184.609,162,207,0.58,True
+carriers of a binary feature,inh_AD,74,43,42.57025,33,52,0.50925,True
+carriers of a binary feature,inh_AD_AR,97,61,58.7905,48,70,0.38,True
+carriers of a binary feature,inh_XL,36,24,22.33525,16,29,0.36,True
+carriers of a binary feature,fetal_restricted_any,91,41,42.345,31,54,0.6205,True
+carriers of a binary feature,chromatin_regulator,24,12,13.07625,7,19,0.71425,True
+publication-count quartile,quartile 1,111,48,46.948,36,59,0.465,True
+publication-count quartile,quartile 2,109,52,54.281,44,65,0.7005,True
+publication-count quartile,quartile 3,108,64,61.639,51,72,0.361,True
+publication-count quartile,quartile 4,109,64,65.25625,53,77,0.619,True

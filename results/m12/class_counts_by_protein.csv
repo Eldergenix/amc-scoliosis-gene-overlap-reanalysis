@@ -1,0 +1,38 @@
+gene,scheme,class,n_alleles,n_unique_positions
+FBN2,phenotype_term_class,no_terms,88,59
+FBN2,phenotype_term_class,scoliosis_recorded,2,2
+FBN2,m3_label,scoliosis_positive,76,54
+FBN2,m3_label,unlabelled,14,13
+FBN2,vertebral_fusion_term_recorded (HP:0002948 or descendant),yes,0,0
+MYH3,entity_class_myh3_primary,both,5,4
+MYH3,entity_class_myh3_primary,distal_arthrogryposis,11,11
+MYH3,entity_class_myh3_primary,unlabelled,20,20
+MYH3,entity_class_myh3_primary,vertebral_fusion,7,7
+MYH3,phenotype_term_class,contracture_without_scoliosis,4,3
+MYH3,phenotype_term_class,no_terms,38,36
+MYH3,phenotype_term_class,scoliosis_recorded,1,1
+MYH3,m3_label,scoliosis_positive,23,22
+MYH3,m3_label,unlabelled,20,20
+MYH3,vertebral_fusion_term_recorded (HP:0002948 or descendant),yes,0,0
+PIEZO2,entity_class_piezo2,both,2,1
+PIEZO2,entity_class_piezo2,dominant_da,13,10
+PIEZO2,entity_class_piezo2,recessive_daipt,3,3
+PIEZO2,entity_class_piezo2,unlabelled,8,8
+PIEZO2,phenotype_term_class,contracture_without_scoliosis,1,1
+PIEZO2,phenotype_term_class,no_terms,24,21
+PIEZO2,phenotype_term_class,scoliosis_recorded,1,1
+PIEZO2,m3_label,scoliosis_positive,18,13
+PIEZO2,m3_label,unlabelled,8,8
+PIEZO2,vertebral_fusion_term_recorded (HP:0002948 or descendant),yes,0,0
+RYR1,phenotype_term_class,contracture_without_scoliosis,6,6
+RYR1,phenotype_term_class,no_terms,272,193
+RYR1,phenotype_term_class,scoliosis_recorded,2,2
+RYR1,m3_label,mixed,1,1
+RYR1,m3_label,scoliosis_positive,113,96
+RYR1,m3_label,unlabelled,166,130
+RYR1,vertebral_fusion_term_recorded (HP:0002948 or descendant),yes,0,0
+TNNI2,phenotype_term_class,contracture_without_scoliosis,1,1
+TNNI2,phenotype_term_class,no_terms,8,6
+TNNI2,m3_label,scoliosis_positive,7,5
+TNNI2,m3_label,unlabelled,2,2
+TNNI2,vertebral_fusion_term_recorded (HP:0002948 or descendant),yes,0,0

@@ -1,0 +1,32 @@
+{
+  "bootstrap": "2,000 resamples of genes with scores held fixed (no refit); seed 42",
+  "c_ci95": [
+    0.5350010739483059,
+    0.5764559009853526
+  ],
+  "c_label_frequency": 0.556019538395895,
+  "implied_share_scoliosis_genes_among_amc_only": 0.7033736618548081,
+  "limits": [
+    "SCAR (labelled positives are a random sample of positives) is violated: publication count is associated with the label (M0)",
+    "e1 underestimates c when classes overlap, which inflates the probabilities",
+    "probabilities are model output under these assumptions, not observed frequencies",
+    "observed later annotation is a lower bound: 'not annotated by 2026' is not 'no scoliosis'"
+  ],
+  "method": "Elkan & Noto 2008 non-traditional classifier (L2 logistic regression, C = 1.0), out-of-fold scores, 20 x stratified 5-fold; class prior by estimator e1",
+  "n_labelled": 229,
+  "n_probability_capped_at_1": 68,
+  "n_unlabelled": 212,
+  "observed_share_annotated_later_among_at_risk": 0.08695652173913043,
+  "posthoc_diagnostic_labelled_vs_unlabelled_oof_auroc": {
+    "log_pub_cut_alone": 0.5789939853341023,
+    "model_P": 0.634485457691357,
+    "note": "out-of-fold separation of intersection from AMC-only genes; added after results were seen, to interpret the class-prior estimate; not a test"
+  },
+  "share_ci95": [
+    0.653416116542419,
+    0.7542143493629718
+  ],
+  "top_decile_n_annotated_at_baseline": 1,
+  "top_decile_n_annotated_later": 2,
+  "top_decile_size": 22
+}

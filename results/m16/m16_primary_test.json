@@ -1,0 +1,60 @@
+{
+  "caveats": [
+    "Expression steepness in bulk organ samples is a proxy for the rate of force onset in the M4 rod model, not a measurement of it.",
+    "Bulk steepness also reflects changes in cell-type composition during organ development.",
+    "Evo-Devo has no skeletal muscle, bone, cartilage, tendon, spinal cord or nerve; the seven organs are forebrain, hindbrain, heart, kidney, liver, ovary and testis, and many onset organs are gonads.",
+    "Only 4 to 19 weeks post conception are sampled prenatally (weekly to 13 wpc, then 16, 18, 19); steepness is capped by the sampling interval and is partly confounded with onset timing.",
+    "AMC-only genes are 'not annotated with scoliosis', which is not 'no scoliosis': a missing HPO scoliosis annotation is predictable from a gene's earlier phenotype profile.",
+    "Genes whose rise the monotone model does not describe (category 'unresolved') are excluded from the primary test by the pre-stated fit-quality filter; sensitivity 7a sets them to 0.",
+    "The steepness definition was developed on the predictor alone (outcome-blind) and is one of several defensible definitions; the sensitivity table reports the others.",
+    "The primary p-value is raw; the Benjamini-Hochberg correction over the Tier 3 family is applied by the lead."
+  ],
+  "ci95": [
+    0.6789565028484777,
+    1.0506707406059597
+  ],
+  "covariate_adjusted": true,
+  "covariates": [
+    "z_log_cds",
+    "z_log_pubmed",
+    "z_tau",
+    "z_loeuf"
+  ],
+  "design_logged_utc": "2026-11-30T08:07:02+00:00",
+  "effect": 0.8517577740861457,
+  "effect_name": "odds ratio per SD of onset steepness (intersection vs AMC-only), covariate-adjusted",
+  "interval_method": "profile penalized likelihood",
+  "log_odds_ratio": -0.1604530952902913,
+  "n_amc_genes": 441,
+  "n_amc_genes_in_evodevo": 441,
+  "n_by_group": {
+    "amc_only": 196,
+    "amc_sc_intersection": 208
+  },
+  "n_excluded_incomplete_covariates": 3,
+  "n_excluded_unresolved": 34,
+  "n_genes_with_positive_steepness": 179,
+  "n_total": 404,
+  "odds_ratio_detectable_with_80pct_power": 1.3689145809703862,
+  "outcome": "not supported",
+  "p_method": "1-df penalized likelihood ratio (Firth)",
+  "p_value": 0.1360271564330452,
+  "p_value_is_raw_uncorrected": true,
+  "pre_stated_direction": "odds ratio > 1",
+  "primary_test": "Firth-penalized logistic regression of intersection membership (1) vs AMC-only (0) on onset steepness S (fraction of the prenatal rise per week, from a monotone fit of log2(1 + TPM) against post-conception week in the Evo-Devo organ with the largest rise; 0 if there is no sustained onset), adjusted for the M0 covariates (CDS length, publication count, GTEx tau, LOEUF). Effect: odds ratio per SD of S, 95% profile-penalized-likelihood interval, 1-df penalized likelihood-ratio p, two-sided. 'Supported' requires raw p < 0.05 and an odds ratio above 1.",
+  "question": "Are genes whose fetal expression switches on abruptly over-represented among scoliosis-associated AMC genes (intersection) compared with AMC-only genes?",
+  "reason_if_not_assessable": "",
+  "sd_of_steepness_per_week": 0.16658574888864838,
+  "se_wald": 0.11214933898537709,
+  "sidedness": "two-sided",
+  "step": "M16",
+  "unadjusted": {
+    "ci95": [
+      0.6936299970100259,
+      1.037721553727163
+    ],
+    "effect": 0.8542491728482254,
+    "n_total": 404,
+    "p_value": 0.11350339705248244
+  }
+}

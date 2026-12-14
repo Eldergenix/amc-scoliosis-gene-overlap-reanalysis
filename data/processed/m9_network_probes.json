@@ -1,0 +1,74 @@
+[
+  {
+    "host": "www.encodeproject.org",
+    "url": "https://www.encodeproject.org/search/?type=Annotation&annotation_type=element+gene+regulatory+interaction+predictions&limit=1&format=json",
+    "utc": "2026-11-29T22:44:33+00:00",
+    "status": 200
+  },
+  {
+    "host": "encode-public.s3.amazonaws.com",
+    "url": "https://encode-public.s3.amazonaws.com/",
+    "utc": "2026-11-29T22:44:34+00:00",
+    "error": "ProxyError(MaxRetryError(\"HTTPSConnectionPool(host='encode-public.s3.amazonaws.com', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (host encode-public."
+  },
+  {
+    "host": "downloads.wenglab.org",
+    "url": "https://downloads.wenglab.org/",
+    "utc": "2026-11-29T22:44:34+00:00",
+    "error": "ProxyError(MaxRetryError(\"HTTPSConnectionPool(host='downloads.wenglab.org', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (host downloads.wenglab.org n"
+  },
+  {
+    "host": "hgdownload.soe.ucsc.edu",
+    "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg19/liftOver/md5sum.txt",
+    "utc": "2026-11-29T22:44:34+00:00",
+    "error": "ProxyError(MaxRetryError(\"HTTPSConnectionPool(host='hgdownload.soe.ucsc.edu', port=443): Max retries exceeded with url: /goldenPath/hg19/liftOver/md5sum.txt (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Fo"
+  },
+  {
+    "host": "ftp.broadinstitute.org",
+    "url": "https://ftp.broadinstitute.org/outgoing/lincRNA/ABC/",
+    "utc": "2026-11-29T22:44:34+00:00",
+    "error": "ProxyError(MaxRetryError(\"HTTPSConnectionPool(host='ftp.broadinstitute.org', port=443): Max retries exceeded with url: /outgoing/lincRNA/ABC/ (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (host f"
+  },
+  {
+    "host": "descartes.brotherslab.org",
+    "url": "https://descartes.brotherslab.org/",
+    "utc": "2026-11-29T22:44:34+00:00",
+    "error": "ProxyError(MaxRetryError(\"HTTPSConnectionPool(host='descartes.brotherslab.org', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (host descartes.brothersl"
+  },
+  {
+    "host": "atlas.fredhutch.org",
+    "url": "https://atlas.fredhutch.org/",
+    "utc": "2026-11-29T22:44:34+00:00",
+    "error": "ProxyError(MaxRetryError(\"HTTPSConnectionPool(host='atlas.fredhutch.org', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (host atlas.fredhutch.org not o"
+  },
+  {
+    "host": "ftp.ncbi.nlm.nih.gov",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE149nnn/GSE149683/suppl/",
+    "utc": "2026-11-29T22:44:34+00:00",
+    "status": 200
+  },
+  {
+    "host": "screen.wenglab.org",
+    "url": "https://screen.wenglab.org/",
+    "utc": "2026-11-29T22:44:34+00:00",
+    "error": "ProxyError(MaxRetryError(\"HTTPSConnectionPool(host='screen.wenglab.org', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (host screen.wenglab.org not on "
+  },
+  {
+    "host": "ftp.ebi.ac.uk",
+    "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST008001-GCST009000/GCST008789/md5sum.txt",
+    "utc": "2026-11-29T22:44:34+00:00",
+    "status": 200
+  },
+  {
+    "host": "ftp.ensembl.org",
+    "url": "https://ftp.ensembl.org/pub/assembly_mapping/homo_sapiens/",
+    "utc": "2026-11-29T22:44:35+00:00",
+    "status": 200
+  },
+  {
+    "host": "encode-public.s3.amazonaws.com",
+    "action": "request_network_access",
+    "result": "granted by the user",
+    "utc": "2026-11-29T22:46:00+00:00 (approximate, between the probe and the first file download)"
+  }
+]

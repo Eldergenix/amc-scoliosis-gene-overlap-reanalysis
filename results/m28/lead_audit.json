@@ -1,0 +1,44 @@
+{
+ "what": "independent recomputation by the lead; not part of any step's code path",
+ "m17": {
+  "n": 420,
+  "n_mouse_characterised": 420,
+  "n_mouse_spine": 69,
+  "mouse_label_identical_to_step_table": true,
+  "label_by_group": {
+   "amc_only": [
+    22,
+    195
+   ],
+   "intersection": [
+    56,
+    225
+   ]
+  },
+  "odds_ratio": 2.4486438040075402,
+  "penalized_lr": 11.121713123976292,
+  "p_two_sided": 0.0008532294321155653,
+  "p_one_sided": 0.00042661471605778264
+ },
+ "m21": {
+  "n": 95,
+  "by_protein_loss_gain": {
+   "MYH3": [
+    3,
+    14
+   ],
+   "PIEZO2": [
+    3,
+    11
+   ],
+   "RYR1": [
+    12,
+    52
+   ]
+  },
+  "beta": 0.7713519887591872,
+  "p_permutation_one_sided": 0.0008049959750201249,
+  "n_permutations": 200000,
+  "seed": 12345
+ }
+}

@@ -1,0 +1,195 @@
+{
+  "loci": [
+    {
+      "patient": "260667",
+      "chrom": "5",
+      "reading": "GRCh37",
+      "given_start": 125286403,
+      "given_end": 136102246,
+      "bp37_left": 125286403,
+      "bp37_right": 136102246,
+      "del38_start": 125950710,
+      "del38_end": 136766557
+    },
+    {
+      "patient": "260667",
+      "chrom": "5",
+      "reading": "GRCh38",
+      "given_start": 125286403,
+      "given_end": 136102246,
+      "bp37_left": 124622096,
+      "bp37_right": 135437935,
+      "del38_start": 125286403,
+      "del38_end": 136102246
+    },
+    {
+      "patient": "262492",
+      "chrom": "X",
+      "reading": "GRCh37",
+      "given_start": 64954439,
+      "given_end": 65187584,
+      "bp37_left": 64954439,
+      "bp37_right": 65187584,
+      "del38_start": 65734577,
+      "del38_end": 65967742
+    },
+    {
+      "patient": "262492",
+      "chrom": "X",
+      "reading": "GRCh38",
+      "given_start": 64954439,
+      "given_end": 65187584,
+      "bp37_left": 64174319,
+      "bp37_right": 64407464,
+      "del38_start": 64954439,
+      "del38_end": 65187584
+    }
+  ],
+  "domain_source": {
+    "dataset": "Rao et al. 2014, GEO GSE63525, Arrowhead contact domains (b37)",
+    "cell_types": [
+      "GM12878",
+      "HMEC",
+      "HUVEC",
+      "IMR90",
+      "K562",
+      "KBM7",
+      "NHEK"
+    ],
+    "primary_cell_type": "IMR90 (fetal lung fibroblast; not fetal muscle, cartilage or bone)",
+    "n_domains": {
+      "GM12878": 9274,
+      "HMEC": 4096,
+      "HUVEC": 4173,
+      "IMR90": 7680,
+      "K562": 5975,
+      "KBM7": 4949,
+      "NHEK": 6014
+    },
+    "gap_neighbour_cap_bp": 1000000
+  },
+  "build_of_patient_262492": {
+    "listed_gene": "ZC4H2 (ENSG00000126970)",
+    "zc4h2_in_deletion_grch37_reading": false,
+    "zc4h2_in_deletion_grch38_reading": true,
+    "protein_coding_genes_grch37_reading": [
+      "MSN"
+    ],
+    "protein_coding_genes_grch38_reading": [
+      "ZC3H12B",
+      "ZC4H2"
+    ]
+  },
+  "chr5_grch38_reading_right_breakpoint_vs_TGFBI": {
+    "breakpoint_grch38": 136102246,
+    "ensembl_span_grch38": [
+      136028854,
+      136103902
+    ],
+    "inside_current_ensembl_span": true,
+    "breakpoint_grch37": 135437935,
+    "gnomad_v2_span_grch37": [
+      135364584,
+      135399507
+    ],
+    "inside_gnomad_v2_span": false
+  },
+  "chr5_noncoding_genes": {
+    "grch37_reading": 196,
+    "grch38_reading": 187,
+    "fetal_expression_grch37_reading": {
+      "below 1 TPM in all prenatal groups": 50,
+      "fetal expressed (>= 1 TPM)": 86,
+      "not assessed (no row in Evo-Devo table)": 60
+    }
+  },
+  "chr5_protein_coding_not_scored_in_m1": {
+    "below 1 TPM in all prenatal groups": 5,
+    "fetal expressed (>= 1 TPM)": 13,
+    "not assessed (no row in Evo-Devo table)": 1
+  },
+  "evodevo": {
+    "assay_groups": 119,
+    "prenatal_assay_groups": 87,
+    "organs": [
+      "forebrain",
+      "heart",
+      "hindbrain",
+      "kidney",
+      "liver",
+      "ovary",
+      "testis"
+    ],
+    "genes_requested": 366,
+    "genes_with_row": 284,
+    "expressed_threshold_tpm": 1.0,
+    "note": "no skeletal muscle, bone, cartilage or spinal tissue in this series"
+  },
+  "clingen": {
+    "file_header": [
+      "#ClinGen Gene Curation Results",
+      "#29 Nov,2026",
+      "#Genomic Locations are reported on GRCh37 (hg19): GCF_000001405.13"
+    ],
+    "by_status": {
+      "curated": 5,
+      "not assessed (no HGNC / Entrez ID)": 163,
+      "not curated by ClinGen": 198
+    }
+  },
+  "scoring": {
+    "method": "amc_sc.m1.diffusion_scores, network notm040_tissue",
+    "params": {
+      "heat_t": 2.0,
+      "rwr_alpha": 0.7,
+      "signed_rwr_alpha": 0.9,
+      "B_perm": 10000,
+      "primary_network": "notm040_tissue",
+      "seed": 42
+    },
+    "B_perm": 10000,
+    "chrX": {
+      "positive_seeds_removed": [
+        "ZC4H2"
+      ],
+      "negative_seeds_removed": [],
+      "n_positive_seeds": 221,
+      "n_negative_seeds": 200,
+      "n_locus_network_genes": 6,
+      "rng": "default_rng(SEED + 10)"
+    },
+    "chr5_flank": {
+      "positive_seeds_removed": [
+        "MEGF10",
+        "FBN2"
+      ],
+      "negative_seeds_removed": [
+        "PITX1"
+      ],
+      "n_positive_seeds": 220,
+      "n_negative_seeds": 199,
+      "n_locus_network_genes": 66,
+      "rng": "default_rng(SEED + 11)"
+    }
+  },
+  "literature": {
+    "queries": {
+      "q1_fbn2": "(FBN2 OR \"fibrillin-2\" OR \"fibrillin 2\") AND (microdeletion OR \"whole gene deletion\" OR \"contiguous gene\" OR \"interstitial deletion\") AND HAS_ABSTRACT:y",
+      "q2_5q23": "(\"5q23\" OR \"5q23.2\" OR \"5q23.3\" OR \"5q22\" OR \"5q31.1\") AND (\"interstitial deletion\" OR microdeletion) AND (\"chromosome 5\" OR 5q) AND HAS_ABSTRACT:y"
+    },
+    "hits_per_query": {
+      "q1_fbn2": 69,
+      "q2_5q23": 87
+    },
+    "unique_records": 145,
+    "decisions": {
+      "excluded": 144,
+      "included": 1
+    },
+    "full_text": {
+      "not requested": 137,
+      "not retrievable (HTTP 500)": 5,
+      "retrieved": 3
+    }
+  }
+}

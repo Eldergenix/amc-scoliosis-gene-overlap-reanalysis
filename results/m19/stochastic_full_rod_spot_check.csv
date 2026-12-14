@@ -1,0 +1,5 @@
+Pi_F,sigma_F,n_paths,penetrance_full_rod_L0,penetrance_lumped_L1p,pathwise_agreement,n_full_only,n_lumped_only,n_full_runs_stopped_early,quantity_type
+1.5,0.1,200,0,0,1,0,0,0,dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data
+1.6,0.1,200,0.025,0.025,1,0,0,0,dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data
+1.7,0.1,200,0.44,0.415,0.975,5,0,0,dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data
+1.8,0.1,200,0.98,0.98,1,0,0,0,dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data

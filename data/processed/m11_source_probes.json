@@ -1,0 +1,250 @@
+[
+ {
+  "label": "CORUM current download (fastapi)",
+  "url": "https://mips.helmholtz-muenchen.de/fastapi-corum/public/file/download_current_file?file_id=human&file_format=txt",
+  "utc": "2026-11-30T01:24:02+00:00",
+  "status": null,
+  "error": "ProxyError(MaxRetryError(\"HTTPSConnectionPool(host='mips.helmholtz-muenchen.de', port=443): Max retries exceeded with url: /fastapi-corum/public/file/download_current_file?file_id=human&file_format=txt (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidd"
+ },
+ {
+  "label": "Complex Portal human complextab",
+  "url": "https://ftp.ebi.ac.uk/pub/databases/intact/complex/current/complextab/9606.tsv",
+  "utc": "2026-11-30T01:24:02+00:00",
+  "status": 206,
+  "content_type": "text/tab-separated-values",
+  "content_length": "2048",
+  "content_range": "bytes 0-2047/5362905",
+  "final_url": "https://ftp.ebi.ac.uk/pub/databases/intact/complex/current/complextab/9606.tsv",
+  "first_bytes": "#Complex ac\tRecommended name\tAliases for complex\tTaxonomy identifier\tIdentifiers (and stoichiometry) of molecules in complex\tEvidence Code\tExperimental evidence\tGo Annotations\tCross references\tDescription\tComplex properties\tComplex assembly\tLigand\tDisease\tAgonist\tAntagonist\tComment\tSource\tExpanded p"
+ },
+ {
+  "label": "BioPlex 3.0 293T",
+  "url": "https://bioplex.hms.harvard.edu/data/BioPlex_293T_Network_10K_Dec_2019.tsv",
+  "utc": "2026-11-30T01:24:02+00:00",
+  "status": null,
+  "error": "ProxyError(MaxRetryError(\"HTTPSConnectionPool(host='bioplex.hms.harvard.edu', port=443): Max retries exceeded with url: /data/BioPlex_293T_Network_10K_Dec_2019.tsv (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (host bioplex.hms.harvard.edu not o"
+ },
+ {
+  "label": "BioPlex 3.0 HCT116",
+  "url": "https://bioplex.hms.harvard.edu/data/BioPlex_HCT116_Network_5.5K_Dec_2019.tsv",
+  "utc": "2026-11-30T01:24:02+00:00",
+  "status": null,
+  "error": "ProxyError(MaxRetryError(\"HTTPSConnectionPool(host='bioplex.hms.harvard.edu', port=443): Max retries exceeded with url: /data/BioPlex_HCT116_Network_5.5K_Dec_2019.tsv (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (host bioplex.hms.harvard.edu no"
+ },
+ {
+  "label": "HuRI",
+  "url": "http://www.interactome-atlas.org/data/HuRI.tsv",
+  "utc": "2026-11-30T01:24:02+00:00",
+  "status": 403,
+  "content_type": "text/plain; charset=utf-8",
+  "content_length": "140",
+  "content_range": null,
+  "final_url": "http://www.interactome-atlas.org/data/HuRI.tsv",
+  "first_bytes": "Connection blocked by sandbox network policy \u2014 blocked host: www.interactome-atlas.org (not on the allowlist; ask for access to this host)"
+ },
+ {
+  "label": "Human Proteome Map (Expression Atlas E-PROT-1)",
+  "url": "https://ftp.ebi.ac.uk/pub/databases/microarray/data/atlas/experiments/E-PROT-1/E-PROT-1.tsv",
+  "utc": "2026-11-30T01:24:02+00:00",
+  "status": 206,
+  "content_type": "text/tab-separated-values",
+  "content_length": "2048",
+  "content_range": "bytes 0-2047/3532336",
+  "final_url": "https://ftp.ebi.ac.uk/pub/databases/microarray/data/atlas/experiments/E-PROT-1/E-PROT-1.tsv",
+  "first_bytes": "Gene ID\tGene Name\tg1.SpectralCount\tg2.SpectralCount\tg3.SpectralCount\tg4.SpectralCount\tg5.SpectralCount\tg6.SpectralCount\tg7.SpectralCount\tg8.SpectralCount\tg9.SpectralCount\tg10.SpectralCount\tg11.SpectralCount\tg12.SpectralCount\tg13.SpectralCount\tg14.SpectralCount\tg15.SpectralCount\tg16.SpectralCount\tg17"
+ },
+ {
+  "label": "Human Proteome Map (original site)",
+  "url": "https://www.humanproteomemap.org/Download_HPM/HPM_gene_level_epxression_matrix_Kim_et_al_052914.csv",
+  "utc": "2026-11-30T01:24:03+00:00",
+  "status": null,
+  "error": "ProxyError(MaxRetryError(\"HTTPSConnectionPool(host='www.humanproteomemap.org', port=443): Max retries exceeded with url: /Download_HPM/HPM_gene_level_epxression_matrix_Kim_et_al_052914.csv (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (host www."
+ },
+ {
+  "label": "AlphaMissense per protein (AlphaFold DB) P11055",
+  "url": "https://alphafold.ebi.ac.uk/files/AF-P11055-F1-aa-substitutions.csv",
+  "utc": "2026-11-30T01:24:03+00:00",
+  "status": 206,
+  "content_type": "text/csv",
+  "content_length": "2048",
+  "content_range": "bytes 0-2047/729357",
+  "final_url": "https://alphafold.ebi.ac.uk/files/AF-P11055-F1-aa-substitutions.csv",
+  "first_bytes": "protein_variant,am_pathogenicity,am_class\r\nM1A,0.5067,Amb\r\nM1C,0.4573,Amb\r\nM1D,0.9373,LPath\r\nM1E,0.8048,LPath\r\nM1F,0.3144,LBen\r\nM1G,0.6823,LPath\r\nM1H,0.7368,LPath\r\nM1I,0.4548,Amb\r\nM1K,0.569,LPath\r\nM1L,0.1676,LBen\r\nM1N,0.7522,LPath\r\nM1P,0.7056,LPath\r\nM1Q,0.4089,Amb\r\nM1R,0.5294,Amb\r\nM1S,0.553,Amb\r\nM1T"
+ },
+ {
+  "label": "ProtVar API (AlphaMissense score) P48788 pos 174",
+  "url": "https://www.ebi.ac.uk/ProtVar/api/score/P48788/174?name=AM",
+  "utc": "2026-11-30T01:24:03+00:00",
+  "status": 200,
+  "content_type": "application/json;charset=UTF-8",
+  "content_length": null,
+  "content_range": null,
+  "final_url": "https://www.ebi.ac.uk/ProtVar/api/score/P48788/174?name=AM",
+  "first_bytes": "[{\"type\":\"CONSERV\",\"score\":0.992},{\"type\":\"ESM\",\"score\":-14.646},{\"type\":\"ESM\",\"score\":-12.938},{\"type\":\"ESM\",\"score\":-17.75},{\"type\":\"ESM\",\"score\":-16.171},{\"type\":\"ESM\",\"score\":-16.372},{\"type\":\"ESM\",\"score\":-12.327},{\"type\":\"ESM\",\"score\":-12.957},{\"type\":\"ESM\",\"score\":-14.941},{\"type\":\"ESM\",\"scor"
+ },
+ {
+  "label": "PDBe-KB interface residues P48788",
+  "url": "https://www.ebi.ac.uk/pdbe/graph-api/uniprot/interface_residues/P48788",
+  "utc": "2026-11-30T01:24:04+00:00",
+  "status": 200,
+  "content_type": "application/json",
+  "content_length": "660",
+  "content_range": null,
+  "final_url": "https://www.ebi.ac.uk/pdbe/graph-api/uniprot/interface_residues/P48788",
+  "first_bytes": "{\"P48788\":{\"sequence\":\"MGDEEKRNRAITARRQHLKSVMLQIAATELEKEESRREAEKQNYLAEHCPPLHIPGSMSEVQELCKQLHAKIDAAEEEKYDMEVRVQKTSKELEDMNQKLFDLRGKFKRPPLRRVRMSADAMLKALLGSKHKVCMDLRANLKQVKKEDTEKERDLRDVGDWRKNIEEKSGMEGRKKMFESES\",\"length\":182,\"dataType\":\"INTERACTION INTERFACES\",\"data\":[{\"name\":\"Troponin C, slow skeletal a"
+ },
+ {
+  "label": "Europe PMC REST",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33016623%20AND%20SRC:MED&format=json",
+  "utc": "2026-11-30T01:24:05+00:00",
+  "status": 200,
+  "content_type": "application/json;charset=UTF-8",
+  "content_length": null,
+  "content_range": null,
+  "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33016623%20AND%20SRC:MED&format=json",
+  "first_bytes": "{\"version\":\"6.9\",\"hitCount\":1,\"request\":{\"queryString\":\"EXT_ID:33016623 AND SRC:MED\",\"internalQuery\":\"EXT_ID:33016623 AND SRC:MED\",\"resultType\":\"LITE\",\"cursorMark\":\"*\",\"pageSize\":25,\"sort\":\"\",\"synonym\":false},\"resultList\":{\"result\":[{\"id\":\"33016623\",\"source\":\"MED\",\"pmid\":\"33016623\",\"pmcid\":\"PMC76453"
+ },
+ {
+  "label": "CORUM current download (fastapi), after access was granted",
+  "url": "https://mips.helmholtz-muenchen.de/fastapi-corum/public/file/download_current_file?file_id=human&file_format=txt",
+  "utc": "2026-11-30T01:25:01+00:00",
+  "status": null,
+  "error": "SSLError(MaxRetryError(\"HTTPSConnectionPool(host='mips.helmholtz-muenchen.de', port=443): Max retries exceeded with url: /fastapi-corum/public/file/download_current_file?file_id=human&file_format=txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify"
+ },
+ {
+  "label": "CORUM download page",
+  "url": "https://mips.helmholtz-muenchen.de/corum/download",
+  "utc": "2026-11-30T01:25:02+00:00",
+  "status": null,
+  "error": "SSLError(MaxRetryError(\"HTTPSConnectionPool(host='mips.helmholtz-muenchen.de', port=443): Max retries exceeded with url: /corum/download (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')"
+ },
+ {
+  "label": "BioPlex 3.0 293T, after access was granted",
+  "url": "https://bioplex.hms.harvard.edu/data/BioPlex_293T_Network_10K_Dec_2019.tsv",
+  "utc": "2026-11-30T01:25:02+00:00",
+  "status": 206,
+  "content_type": "text/tab-separated-values",
+  "content_length": null,
+  "content_range": "bytes 0-2047/12866060",
+  "final_url": "https://bioplex.hms.harvard.edu/data/BioPlex_293T_Network_10K_Dec_2019.tsv",
+  "first_bytes": "\"GeneA\"\t\"GeneB\"\t\"UniprotA\"\t\"UniprotB\"\t\"SymbolA\"\t\"SymbolB\"\t\"pW\"\t\"pNI\"\t\"pInt\"\n\"100\"\t\"728378\"\t\"P00813\"\t\"A5A3E0\"\t\"ADA\"\t\"POTEF\"\t6.88184379952655e-10\t0.000117635665707004\t0.999882363646109\n\"222389\"\t\"6137\"\t\"Q8N7W2-2\"\t\"P26373\"\t\"BEND7\"\t\"RPL13\"\t1.3403803669592e-18\t0.22566447410874\t0.77433552589126\n\"222389\"\t\"5"
+ },
+ {
+  "label": "BioPlex 3.0 HCT116, after access was granted",
+  "url": "https://bioplex.hms.harvard.edu/data/BioPlex_HCT116_Network_5.5K_Dec_2019.tsv",
+  "utc": "2026-11-30T01:25:02+00:00",
+  "status": 206,
+  "content_type": "text/tab-separated-values",
+  "content_length": null,
+  "content_range": "bytes 0-2047/7714364",
+  "final_url": "https://bioplex.hms.harvard.edu/data/BioPlex_HCT116_Network_5.5K_Dec_2019.tsv",
+  "first_bytes": "\"GeneA\"\t\"GeneB\"\t\"UniprotA\"\t\"UniprotB\"\t\"SymbolA\"\t\"SymbolB\"\t\"pW\"\t\"pNI\"\t\"pInt\"\n\"88455\"\t\"50649\"\t\"Q8IZ07\"\t\"Q9NR80-4\"\t\"ANKRD13A\"\t\"ARHGEF4\"\t0.000395921514129705\t0.0000329800299052099\t0.999571098455965\n\"88455\"\t\"115106\"\t\"Q8IZ07\"\t\"Q96CS2\"\t\"ANKRD13A\"\t\"HAUS1\"\t0.044884728331024\t0.00193473076077523\t0.953180540908"
+ },
+ {
+  "label": "HuRI, after access was granted",
+  "url": "http://www.interactome-atlas.org/data/HuRI.tsv",
+  "utc": "2026-11-30T01:25:03+00:00",
+  "status": null,
+  "error": "SSLError(MaxRetryError('HTTPSConnectionPool(host=\\'www.interactome-atlas.org\\', port=443): Max retries exceeded with url: /data/HuRI.tsv (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for \\'www."
+ },
+ {
+  "label": "IntAct PSICQUIC count for HuRI publication (PMID 32296183)",
+  "url": "https://www.ebi.ac.uk/Tools/webservices/psicquic/intact/webservices/current/search/query/pubid:32296183?format=count",
+  "utc": "2026-11-30T01:26:58+00:00",
+  "status": 200,
+  "content_type": "text/plain",
+  "content_length": "6",
+  "content_range": null,
+  "final_url": "https://www.ebi.ac.uk/Tools/webservices/psicquic/intact/webservices/current/search/query/pubid:32296183?format=count",
+  "first_bytes": "162719"
+ },
+ {
+  "label": "PDBe-KB interface residues P11055",
+  "url": "https://www.ebi.ac.uk/pdbe/graph-api/uniprot/interface_residues/P11055",
+  "utc": "2026-11-30T01:26:59+00:00",
+  "status": 404,
+  "content_type": "application/json",
+  "content_length": "58",
+  "content_range": null,
+  "final_url": "https://www.ebi.ac.uk/pdbe/graph-api/uniprot/interface_residues/P11055",
+  "first_bytes": "{\"message\":\"Requested endpoint does not contain any data\"}"
+ },
+ {
+  "label": "ProtVar API (AlphaMissense score) P21817 pos 614",
+  "url": "https://www.ebi.ac.uk/ProtVar/api/score/P21817/614?name=AM",
+  "utc": "2026-11-30T01:26:59+00:00",
+  "status": 200,
+  "content_type": "application/json;charset=UTF-8",
+  "content_length": null,
+  "content_range": null,
+  "final_url": "https://www.ebi.ac.uk/ProtVar/api/score/P21817/614?name=AM",
+  "first_bytes": "[{\"type\":\"CONSERV\",\"score\":1.0},{\"type\":\"ESM\",\"score\":-16.268},{\"type\":\"ESM\",\"score\":-10.946},{\"type\":\"ESM\",\"score\":-18.64},{\"type\":\"ESM\",\"score\":-17.224},{\"type\":\"ESM\",\"score\":-17.118},{\"type\":\"ESM\",\"score\":-15.044},{\"type\":\"ESM\",\"score\":-10.789},{\"type\":\"ESM\",\"score\":-15.321},{\"type\":\"ESM\",\"score\""
+ },
+ {
+  "label": "Expression Atlas E-PROT-1 configuration",
+  "url": "https://ftp.ebi.ac.uk/pub/databases/microarray/data/atlas/experiments/E-PROT-1/E-PROT-1-configuration.xml",
+  "utc": "2026-11-30T01:27:00+00:00",
+  "status": 206,
+  "content_type": "text/xml",
+  "content_length": "2048",
+  "content_range": "bytes 0-2047/4144",
+  "final_url": "https://ftp.ebi.ac.uk/pub/databases/microarray/data/atlas/experiments/E-PROT-1/E-PROT-1-configuration.xml",
+  "first_bytes": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n\n<configuration experimentType=\"proteomics_baseline\" r_data=\"0\">\n    <analytics>\n        <assay_groups>\n            <assay_group id=\"g1\" label=\"adult; adrenal gland\">\n                <assay>Adult_Adrenalgland</assay>\n            </assay_group>\n            <assa"
+ },
+ {
+  "label": "IntAct PSICQUIC page test (tab25, 3000 rows requested)",
+  "url": "https://www.ebi.ac.uk/Tools/webservices/psicquic/intact/webservices/current/search/query/pubid:32296183?format=tab25&firstResult=0&maxResults=3000",
+  "utc": "2026-11-30T01:27:40+00:00",
+  "status": 200,
+  "bytes": 3533259,
+  "rows": 3000,
+  "seconds": 1.7
+ },
+ {
+  "label": "Expression Atlas experiment list",
+  "url": "https://www.ebi.ac.uk/gxa/json/experiments",
+  "utc": "2026-11-30T01:27:41+00:00",
+  "status": null,
+  "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+ },
+ {
+  "label": "ProtVar score with mt and name filters",
+  "url": "https://www.ebi.ac.uk/ProtVar/api/score/P48788/174?mt=Q&name=AM",
+  "utc": "2026-11-30T01:46:24+00:00",
+  "status": 200,
+  "bytes": 379,
+  "first_bytes": "[{\"type\":\"CONSERV\",\"score\":0.992},{\"type\":\"ESM\",\"score\":-11.782},{\"type\":\"AM\",\"amPathogenicity\":0.9603,\"amClass\":\"PATHOGENIC\"},{\"type\":\"POPEVE\",\"mt\":\"Q\",\"gapFreq\":0.399,\"popeve\":-3.644,\"poppedEve\":-3.891,\"poppedEsm1v\":-3.398,\"eve\":9.432,\"esm1v\":-1.168},{\"type\":\"POPEVE\",\"mt\":\"Q\",\"gapFreq\":0.399,\"pope"
+ },
+ {
+  "label": "ProtVar score position only, count AM rows",
+  "url": "https://www.ebi.ac.uk/ProtVar/api/score/P48788/174?name=AM",
+  "utc": "2026-11-30T01:46:25+00:00",
+  "status": 200,
+  "bytes": 6629,
+  "first_bytes": "[{\"type\":\"CONSERV\",\"score\":0.992},{\"type\":\"ESM\",\"score\":-14.646},{\"type\":\"ESM\",\"score\":-12.938},{\"type\":\"ESM\",\"score\":-17.75},{\"type\":\"ESM\",\"score\":-16.171},{\"type\":\"ESM\",\"score\":-16.372},{\"type\":\"ESM\",\"score\":-12.327},{\"type\":\"ESM\",\"score\":-12.957},{\"type\":\"ESM\",\"score\":-14.941},{\"type\":\"ESM\",\"scor"
+ },
+ {
+  "label": "PDBe-KB interface residues Q9H5I5",
+  "url": "https://www.ebi.ac.uk/pdbe/graph-api/uniprot/interface_residues/Q9H5I5",
+  "utc": "2026-11-30T01:46:25+00:00",
+  "status": 200,
+  "bytes": 74858,
+  "first_bytes": "{\"Q9H5I5\":{\"sequence\":\"MASEVVCGLIFRLLLPICLAVACAFRYNGLSFVYLIYLLLIPLFSEPTKTTMQGHTGRLLKSLCFISLSFLLLHIIFHITLVSLEAQHRIAPGYNCSTWEKTFRQIGFESLKGADAGNGIRVFVPDIGMFIASLTIWLLCRNIVQKPVTDEAAQSNPEFENEELAEGEKIDSEEALIYEEDFNGGDGVEGELEESTKLKMFRRLASVASKLKEFIGNMITTAGKVVVTILLGSSGMMLPSLTSSVYFFVFLGLCTWWSWCRTFDPLLFSCLCVLLAI"
+ },
+ {
+  "label": "PDBe-KB interface residues P21817",
+  "url": "https://www.ebi.ac.uk/pdbe/graph-api/uniprot/interface_residues/P21817",
+  "utc": "2026-11-30T01:46:26+00:00",
+  "status": 404,
+  "bytes": 58,
+  "first_bytes": "{\"message\":\"Requested endpoint does not contain any data\"}"
+ },
+ {
+  "label": "PDBe-KB interface residues P35556",
+  "url": "https://www.ebi.ac.uk/pdbe/graph-api/uniprot/interface_residues/P35556",
+  "utc": "2026-11-30T01:46:27+00:00",
+  "status": 404,
+  "bytes": 58,
+  "first_bytes": "{\"message\":\"Requested endpoint does not contain any data\"}"
+ }
+]

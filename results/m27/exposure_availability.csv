@@ -1,0 +1,13 @@
+source,listing,entries,entries_matching_grip_strength,with_full_summary_statistics,east_asian_with_full_summary_statistics,note
+BioBank Japan PheWeb,pheweb_jp_phenotypes.json,345,0,,,ATC_M05B (n=178726)
+KoGES PheWeb,koges_phenotypes.json,136,0,,,
+China Kadoorie Biobank PheWeb,ckb_phenotypes.json,3149,0,,,"phenocode HGS has n=3974, shared by 1463 phenocodes that are gene symbols (read as the HGS protein, not hand-grip strength)"
+Taiwan Biobank PheWeb,twb_phenotypes.json,242,0,,,T_SCORE (n=137477); STIFFNESS_INDEX (n=137477); SOS (n=58702); BUA (n=58680); SPINE_TSCORE (n=24725); L3_TSCORE (n=24228); L4_TSCORE (n=23707); L2_TSCORE (n=24565); L1_TSCORE (n=24658); LH_TSCORE (n=24646); RH_TSCORE (n=24674); RHN_TSCORE (n=24673); LHN_TSCORE (n=24646); BONEM (n=5193); FFM (n=5193); PMM (n=5193)
+"GWAS Catalog, trait grip strength",gwas_catalog_grip_strength_studies.csv,63,63,36,0,
+"GWAS Catalog, trait appendicular lean mass",gwas_catalog_appendicular_lean_mass_studies.csv,8,,4,0,
+"GWAS Catalog, trait lean body mass",gwas_catalog_lean_body_mass_studies.csv,142,,75,0,
+"GWAS Catalog, trait heel bone mineral density",gwas_catalog_heel_bone_mineral_density_studies.csv,66,,59,0,
+"GWAS Catalog, trait femoral neck bone mineral density",gwas_catalog_femoral_neck_bone_mineral_density_studies.csv,50,,15,0,mixed-ancestry studies including East Asian samples: GCST007691
+"GWAS Catalog, trait spine bone mineral density",gwas_catalog_spine_bone_mineral_density_studies.csv,39,,7,0,
+Taiwan Biobank download note,twb_download_note.html,,,,,states 'PheWeb data is not available for download': True
+eQTL Catalogue release 7 dataset table,eqtl_catalogue_dataset_metadata_r7.tsv,758,,,,fetal-derived or gestational entries: Aygun_2021 / neural progenitor; Jerber_2021 / floor plate progenitor; Peng_2018 / placenta

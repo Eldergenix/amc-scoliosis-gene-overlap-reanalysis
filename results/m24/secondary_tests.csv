@@ -1,0 +1,25 @@
+analysis,kind,n_passing,n_rejected,auroc,ci95_lo,ci95_hi,p_one_sided,assessable,note
+S1 relevant genes = all AMC genes,secondary,7,67,0.40085287846481876,,,,False,primary not assessable; outcome = mean over all scored AIS-versus-reference signatures
+S2 drugs in both classes counted as passing,secondary,17,44,0.3449197860962567,0.2018716577540107,0.49869652406417064,0.9696601516992415,True,primary not assessable; outcome = mean over all scored AIS-versus-reference signatures
+S2 drugs in both classes counted as rejected,secondary,7,54,0.41798941798941797,,,,False,primary not assessable; outcome = mean over all scored AIS-versus-reference signatures
+S3 single signature: GSE110359|AIS_vs_healthy,secondary,7,44,0.18506493506493507,,,,False,role P
+S3 single signature: GSE254300|congenital_concave_vs_convex,exploratory (no disease direction),7,44,0.2305194805194805,,,,False,role C
+S3 single signature: GSE254300|idiopathic_concave_vs_convex,exploratory (no disease direction),7,44,0.3409090909090909,,,,False,role A
+S3 single signature: GSE311180|AIS_vs_control,secondary,7,44,0.6688311688311688,,,,False,role P
+S3 single signature: GSE324067|apex_vs_noncurve,secondary,7,44,0.6233766233766234,,,,False,role P
+S3 single signature: GSE324067|concave_vs_convex,exploratory (no disease direction),7,44,0.5064935064935064,,,,False,role A
+S4 score variant: cosine_max_dose,secondary,7,44,0.35714285714285715,,,,False,primary not assessable; outcome = mean over all scored AIS-versus-reference signatures
+S4 score variant: spearman_all_doses,secondary,7,44,0.35714285714285715,,,,False,primary not assessable; outcome = mean over all scored AIS-versus-reference signatures
+S4 score variant: spearman_max_dose_gold,secondary,4,17,0.36764705882352944,,,,False,primary not assessable; outcome = mean over all scored AIS-versus-reference signatures
+S6 passing drugs versus all other compounds of the extract (descriptive),descriptive,8,1788,0.4139401565995526,,,,False,"n_passing = compounds of the class, n_rejected = all other compounds"
+S6 rejected drugs versus all other compounds of the extract (descriptive),descriptive,43,1753,0.46864511336048503,,,,False,"n_passing = compounds of the class, n_rejected = all other compounds"
+"S7 consensus gene sets: passing vs rejected, intersection genes, mean over AIS-versus-reference signatures",secondary,9,66,0.5185185185185185,,,,False,"consensus gene sets, drugs matched by name (not by structure); set-based score"
+S7 consensus gene sets: relevant genes = all AMC genes,secondary,13,93,0.52191894127378,0.36889991728701405,0.6716294458229942,0.4034579827100864,True,"consensus gene sets, drugs matched by name (not by structure); set-based score"
+S7 consensus gene sets: drugs in both classes counted as passing,secondary,18,66,0.5294612794612794,0.3872053872053872,0.6691919191919192,0.3537832310838446,True,"consensus gene sets, drugs matched by name (not by structure); set-based score"
+S7 consensus gene sets: drugs in both classes counted as rejected,secondary,9,75,0.5096296296296297,,,,False,"consensus gene sets, drugs matched by name (not by structure); set-based score"
+"S7 consensus gene sets, single signature: GSE110359|AIS_vs_healthy",secondary,9,66,0.2053872053872054,,,,False,"consensus gene sets, drugs matched by name (not by structure); set-based score"
+"S7 consensus gene sets, single signature: GSE254300|congenital_concave_vs_convex",exploratory (no disease direction),9,66,0.4158249158249158,,,,False,"consensus gene sets, drugs matched by name (not by structure); set-based score"
+"S7 consensus gene sets, single signature: GSE254300|idiopathic_concave_vs_convex",exploratory (no disease direction),9,66,0.39057239057239057,,,,False,"consensus gene sets, drugs matched by name (not by structure); set-based score"
+"S7 consensus gene sets, single signature: GSE311180|AIS_vs_control",secondary,9,66,0.7575757575757576,,,,False,"consensus gene sets, drugs matched by name (not by structure); set-based score"
+"S7 consensus gene sets, single signature: GSE324067|apex_vs_noncurve",secondary,9,66,0.6296296296296297,,,,False,"consensus gene sets, drugs matched by name (not by structure); set-based score"
+"S7 consensus gene sets, single signature: GSE324067|concave_vs_convex",exploratory (no disease direction),9,66,0.4713804713804714,,,,False,"consensus gene sets, drugs matched by name (not by structure); set-based score"

@@ -1,0 +1,94 @@
+{
+  "n_safe": 70,
+  "n_safe_genes": 11,
+  "n_sign_rejected": 292,
+  "n_sign_rejected_genes": 38,
+  "reversal_score": {
+    "auroc_safe_vs_rejected": 0.9959083469721768,
+    "gene_level_auroc": 0.9849624060150376,
+    "gene_level_mannwhitney_p": 1.2161751292186075e-05,
+    "gene_level_n_rejected": 19,
+    "gene_level_n_safe": 7,
+    "median_rejected": -0.03176889277141744,
+    "median_safe": 0.4871398403818614,
+    "n_rejected_defined": 94,
+    "n_safe_defined": 52
+  },
+  "reversal_score_gene": {
+    "auroc_safe_vs_rejected": 1.0,
+    "gene_level_auroc": 1.0,
+    "gene_level_mannwhitney_p": 0.001959637031263244,
+    "gene_level_n_rejected": 18,
+    "gene_level_n_safe": 4,
+    "median_rejected": -0.7422917330932706,
+    "median_safe": 0.6739310916244142,
+    "n_rejected_defined": 92,
+    "n_safe_defined": 42
+  },
+  "reversal_score_gene_k0": {
+    "auroc_safe_vs_rejected": 1.0,
+    "gene_level_auroc": 1.0,
+    "gene_level_mannwhitney_p": 4.4213867732149483e-07,
+    "gene_level_n_rejected": 39,
+    "gene_level_n_safe": 11,
+    "median_rejected": -0.4472135954999579,
+    "median_safe": 0.385696655996086,
+    "n_rejected_defined": 292,
+    "n_safe_defined": 70
+  },
+  "reversal_score_k0": {
+    "auroc_safe_vs_rejected": 1.0,
+    "gene_level_auroc": 1.0,
+    "gene_level_mannwhitney_p": 5.286282919940583e-07,
+    "gene_level_n_rejected": 39,
+    "gene_level_n_safe": 11,
+    "median_rejected": -0.06114936402803478,
+    "median_safe": 0.23531458042518594,
+    "n_rejected_defined": 292,
+    "n_safe_defined": 70
+  },
+  "reversal_score_leave_target_out": {
+    "auroc_safe_vs_rejected": 0.9859154929577465,
+    "gene_level_auroc": 0.9583333333333334,
+    "gene_level_mannwhitney_p": 0.0007541478129713423,
+    "gene_level_n_rejected": 12,
+    "gene_level_n_safe": 6,
+    "median_rejected": -0.0069701481420586225,
+    "median_safe": 0.2914869023281028,
+    "n_rejected_defined": 71,
+    "n_safe_defined": 48
+  },
+  "reversal_score_leave_target_out_k0": {
+    "auroc_safe_vs_rejected": 0.9451044776119403,
+    "gene_level_auroc": 0.8986013986013986,
+    "gene_level_mannwhitney_p": 0.00014418396802663748,
+    "gene_level_n_rejected": 26,
+    "gene_level_n_safe": 11,
+    "median_rejected": -0.00011429252445313472,
+    "median_safe": 0.002030074709615716,
+    "n_rejected_defined": 250,
+    "n_safe_defined": 67
+  },
+  "reversal_score_off_disease_targets": {
+    "auroc_safe_vs_rejected": 0.98989898989899,
+    "gene_level_auroc": 1.0,
+    "gene_level_mannwhitney_p": 0.00024975024975024975,
+    "gene_level_n_rejected": 10,
+    "gene_level_n_safe": 6,
+    "median_rejected": -0.008770461698314155,
+    "median_safe": 0.26859791802249167,
+    "n_rejected_defined": 63,
+    "n_safe_defined": 44
+  },
+  "reversal_score_off_disease_targets_k0": {
+    "auroc_safe_vs_rejected": 0.8887809091890725,
+    "gene_level_auroc": 0.8522727272727273,
+    "gene_level_mannwhitney_p": 0.002201916675276827,
+    "gene_level_n_rejected": 16,
+    "gene_level_n_safe": 11,
+    "median_rejected": 0.0,
+    "median_safe": 0.0008840070317631077,
+    "n_rejected_defined": 147,
+    "n_safe_defined": 63
+  }
+}

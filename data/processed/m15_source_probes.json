@@ -1,0 +1,43 @@
+{
+  "note": "reachability probes made before the design was logged; one probe per source",
+  "probes": [
+    {
+      "utc": "2026-11-30T07:52:22+00:00",
+      "url": "https://api.github.com/repos/obophenotype/human-phenotype-ontology/releases?per_page=100&page=1",
+      "status": 200
+    },
+    {
+      "utc": "2026-11-30T07:52:23+00:00",
+      "url": "https://stringdb-downloads.org/download/protein.links.detailed.v11.0b/9606.protein.links.detailed.v11.0b.txt.gz",
+      "status": 404,
+      "length": "162",
+      "last_modified": null
+    },
+    {
+      "utc": "2026-11-30T07:52:23+00:00",
+      "url": "https://stringdb-downloads.org/download/protein.links.detailed.v11.0/9606.protein.links.detailed.v11.0.txt.gz",
+      "status": 200,
+      "length": "110085813",
+      "last_modified": "Tue, 18 Dec 2018 15:08:47 GMT"
+    },
+    {
+      "utc": "2026-11-30T07:52:24+00:00",
+      "url": "https://stringdb-downloads.org/download/protein.aliases.v11.0b/9606.protein.aliases.v11.0b.txt.gz",
+      "status": 404,
+      "length": "162",
+      "last_modified": null
+    },
+    {
+      "utc": "2026-11-30T07:52:25+00:00",
+      "url": "https://stringdb-downloads.org/download/protein.aliases.v11.0/9606.protein.aliases.v11.0.txt.gz",
+      "status": 200,
+      "length": "13253303",
+      "last_modified": "Thu, 17 Jan 2019 16:20:08 GMT"
+    },
+    {
+      "utc": "2026-11-30T07:52:25+00:00",
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=33800000&retmode=json",
+      "status": 200
+    }
+  ]
+}

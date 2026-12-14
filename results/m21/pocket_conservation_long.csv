@@ -1,0 +1,267 @@
+pocket_label_seq,pocket_auth_seq,structure_residue,target,target_position,target_residue,aligned,identical_to_structure,identical_to_MYH3,target_class
+238,238,R,MYH1,246,R,True,True,True,sarcomeric
+238,238,R,MYH2,246,R,True,True,True,sarcomeric
+238,238,R,MYH3,244,R,True,True,True,sarcomeric
+238,238,R,MYH4,246,R,True,True,True,sarcomeric
+238,238,R,MYH6,244,R,True,True,True,sarcomeric
+238,238,R,MYH7,243,R,True,True,True,sarcomeric
+238,238,R,MYH7B,288,R,True,True,True,sarcomeric
+238,238,R,MYH8,246,R,True,True,True,sarcomeric
+238,238,R,MYH13,245,R,True,True,True,sarcomeric
+238,238,R,MYH15,236,R,True,True,True,sarcomeric
+238,238,R,MYH9,234,R,True,True,True,smooth or non-muscle
+238,238,R,MYH10,241,R,True,True,True,smooth or non-muscle
+238,238,R,MYH11,241,R,True,True,True,smooth or non-muscle
+238,238,R,MYH14,261,R,True,True,True,smooth or non-muscle
+239,239,F,MYH1,247,F,True,True,True,sarcomeric
+239,239,F,MYH2,247,F,True,True,True,sarcomeric
+239,239,F,MYH3,245,F,True,True,True,sarcomeric
+239,239,F,MYH4,247,F,True,True,True,sarcomeric
+239,239,F,MYH6,245,F,True,True,True,sarcomeric
+239,239,F,MYH7,244,F,True,True,True,sarcomeric
+239,239,F,MYH7B,289,F,True,True,True,sarcomeric
+239,239,F,MYH8,247,F,True,True,True,sarcomeric
+239,239,F,MYH13,246,F,True,True,True,sarcomeric
+239,239,F,MYH15,237,F,True,True,True,sarcomeric
+239,239,F,MYH9,235,F,True,True,True,smooth or non-muscle
+239,239,F,MYH10,242,F,True,True,True,smooth or non-muscle
+239,239,F,MYH11,242,F,True,True,True,smooth or non-muscle
+239,239,F,MYH14,262,F,True,True,True,smooth or non-muscle
+240,240,G,MYH1,248,G,True,True,True,sarcomeric
+240,240,G,MYH2,248,G,True,True,True,sarcomeric
+240,240,G,MYH3,246,G,True,True,True,sarcomeric
+240,240,G,MYH4,248,G,True,True,True,sarcomeric
+240,240,G,MYH6,246,G,True,True,True,sarcomeric
+240,240,G,MYH7,245,G,True,True,True,sarcomeric
+240,240,G,MYH7B,290,G,True,True,True,sarcomeric
+240,240,G,MYH8,248,G,True,True,True,sarcomeric
+240,240,G,MYH13,247,G,True,True,True,sarcomeric
+240,240,G,MYH15,238,G,True,True,True,sarcomeric
+240,240,G,MYH9,236,G,True,True,True,smooth or non-muscle
+240,240,G,MYH10,243,G,True,True,True,smooth or non-muscle
+240,240,G,MYH11,243,G,True,True,True,smooth or non-muscle
+240,240,G,MYH14,263,G,True,True,True,smooth or non-muscle
+261,261,Y,MYH1,269,Y,True,True,True,sarcomeric
+261,261,Y,MYH2,269,Y,True,True,True,sarcomeric
+261,261,Y,MYH3,267,Y,True,True,True,sarcomeric
+261,261,Y,MYH4,269,Y,True,True,True,sarcomeric
+261,261,Y,MYH6,267,Y,True,True,True,sarcomeric
+261,261,Y,MYH7,266,Y,True,True,True,sarcomeric
+261,261,Y,MYH7B,311,Y,True,True,True,sarcomeric
+261,261,Y,MYH8,269,Y,True,True,True,sarcomeric
+261,261,Y,MYH13,268,Y,True,True,True,sarcomeric
+261,261,Y,MYH15,259,Y,True,True,True,sarcomeric
+261,261,Y,MYH9,257,Y,True,True,True,smooth or non-muscle
+261,261,Y,MYH10,264,Y,True,True,True,smooth or non-muscle
+261,261,Y,MYH11,264,Y,True,True,True,smooth or non-muscle
+261,261,Y,MYH14,284,Y,True,True,True,smooth or non-muscle
+262,262,L,MYH1,270,L,True,True,True,sarcomeric
+262,262,L,MYH2,270,L,True,True,True,sarcomeric
+262,262,L,MYH3,268,L,True,True,True,sarcomeric
+262,262,L,MYH4,270,L,True,True,True,sarcomeric
+262,262,L,MYH6,268,L,True,True,True,sarcomeric
+262,262,L,MYH7,267,L,True,True,True,sarcomeric
+262,262,L,MYH7B,312,L,True,True,True,sarcomeric
+262,262,L,MYH8,270,L,True,True,True,sarcomeric
+262,262,L,MYH13,269,L,True,True,True,sarcomeric
+262,262,L,MYH15,260,L,True,True,True,sarcomeric
+262,262,L,MYH9,258,L,True,True,True,smooth or non-muscle
+262,262,L,MYH10,265,L,True,True,True,smooth or non-muscle
+262,262,L,MYH11,265,L,True,True,True,smooth or non-muscle
+262,262,L,MYH14,285,L,True,True,True,smooth or non-muscle
+263,263,L,MYH1,271,L,True,True,True,sarcomeric
+263,263,L,MYH2,271,L,True,True,True,sarcomeric
+263,263,L,MYH3,269,L,True,True,True,sarcomeric
+263,263,L,MYH4,271,L,True,True,True,sarcomeric
+263,263,L,MYH6,269,L,True,True,True,sarcomeric
+263,263,L,MYH7,268,L,True,True,True,sarcomeric
+263,263,L,MYH7B,313,L,True,True,True,sarcomeric
+263,263,L,MYH8,271,L,True,True,True,sarcomeric
+263,263,L,MYH13,270,L,True,True,True,sarcomeric
+263,263,L,MYH15,261,L,True,True,True,sarcomeric
+263,263,L,MYH9,259,L,True,True,True,smooth or non-muscle
+263,263,L,MYH10,266,L,True,True,True,smooth or non-muscle
+263,263,L,MYH11,266,L,True,True,True,smooth or non-muscle
+263,263,L,MYH14,286,L,True,True,True,smooth or non-muscle
+264,264,E,MYH1,272,E,True,True,True,sarcomeric
+264,264,E,MYH2,272,E,True,True,True,sarcomeric
+264,264,E,MYH3,270,E,True,True,True,sarcomeric
+264,264,E,MYH4,272,E,True,True,True,sarcomeric
+264,264,E,MYH6,270,E,True,True,True,sarcomeric
+264,264,E,MYH7,269,E,True,True,True,sarcomeric
+264,264,E,MYH7B,314,E,True,True,True,sarcomeric
+264,264,E,MYH8,272,E,True,True,True,sarcomeric
+264,264,E,MYH13,271,E,True,True,True,sarcomeric
+264,264,E,MYH15,262,E,True,True,True,sarcomeric
+264,264,E,MYH9,260,E,True,True,True,smooth or non-muscle
+264,264,E,MYH10,267,E,True,True,True,smooth or non-muscle
+264,264,E,MYH11,267,E,True,True,True,smooth or non-muscle
+264,264,E,MYH14,287,E,True,True,True,smooth or non-muscle
+455,455,I,MYH1,465,I,True,True,True,sarcomeric
+455,455,I,MYH2,465,I,True,True,True,sarcomeric
+455,455,I,MYH3,463,I,True,True,True,sarcomeric
+455,455,I,MYH4,465,I,True,True,True,sarcomeric
+455,455,I,MYH6,463,I,True,True,True,sarcomeric
+455,455,I,MYH7,462,I,True,True,True,sarcomeric
+455,455,I,MYH7B,507,I,True,True,True,sarcomeric
+455,455,I,MYH8,465,I,True,True,True,sarcomeric
+455,455,I,MYH13,464,I,True,True,True,sarcomeric
+455,455,I,MYH15,454,I,True,True,True,sarcomeric
+455,455,I,MYH9,453,I,True,True,True,smooth or non-muscle
+455,455,I,MYH10,460,I,True,True,True,smooth or non-muscle
+455,455,I,MYH11,460,I,True,True,True,smooth or non-muscle
+455,455,I,MYH14,479,I,True,True,True,smooth or non-muscle
+456,456,S,MYH1,466,A,True,False,True,sarcomeric
+456,456,S,MYH2,466,A,True,False,True,sarcomeric
+456,456,S,MYH3,464,A,True,False,True,sarcomeric
+456,456,S,MYH4,466,A,True,False,True,sarcomeric
+456,456,S,MYH6,464,A,True,False,True,sarcomeric
+456,456,S,MYH7,463,A,True,False,True,sarcomeric
+456,456,S,MYH7B,508,A,True,False,True,sarcomeric
+456,456,S,MYH8,466,A,True,False,True,sarcomeric
+456,456,S,MYH13,465,A,True,False,True,sarcomeric
+456,456,S,MYH15,455,T,True,False,False,sarcomeric
+456,456,S,MYH9,454,A,True,False,True,smooth or non-muscle
+456,456,S,MYH10,461,A,True,False,True,smooth or non-muscle
+456,456,S,MYH11,461,A,True,False,True,smooth or non-muscle
+456,456,S,MYH14,480,A,True,False,True,smooth or non-muscle
+466,466,F,MYH1,476,L,True,False,True,sarcomeric
+466,466,F,MYH2,476,L,True,False,True,sarcomeric
+466,466,F,MYH3,474,L,True,False,True,sarcomeric
+466,466,F,MYH4,476,L,True,False,True,sarcomeric
+466,466,F,MYH6,474,F,True,True,False,sarcomeric
+466,466,F,MYH7,473,F,True,True,False,sarcomeric
+466,466,F,MYH7B,518,F,True,True,False,sarcomeric
+466,466,F,MYH8,476,L,True,False,True,sarcomeric
+466,466,F,MYH13,475,L,True,False,True,sarcomeric
+466,466,F,MYH15,465,L,True,False,True,sarcomeric
+466,466,F,MYH9,464,F,True,True,False,smooth or non-muscle
+466,466,F,MYH10,471,F,True,True,False,smooth or non-muscle
+466,466,F,MYH11,471,F,True,True,False,smooth or non-muscle
+466,466,F,MYH14,490,F,True,True,False,smooth or non-muscle
+467,467,E,MYH1,477,E,True,True,True,sarcomeric
+467,467,E,MYH2,477,E,True,True,True,sarcomeric
+467,467,E,MYH3,475,E,True,True,True,sarcomeric
+467,467,E,MYH4,477,E,True,True,True,sarcomeric
+467,467,E,MYH6,475,E,True,True,True,sarcomeric
+467,467,E,MYH7,474,E,True,True,True,sarcomeric
+467,467,E,MYH7B,519,E,True,True,True,sarcomeric
+467,467,E,MYH8,477,E,True,True,True,sarcomeric
+467,467,E,MYH13,476,E,True,True,True,sarcomeric
+467,467,E,MYH15,466,E,True,True,True,sarcomeric
+467,467,E,MYH9,465,E,True,True,True,smooth or non-muscle
+467,467,E,MYH10,472,E,True,True,True,smooth or non-muscle
+467,467,E,MYH11,472,E,True,True,True,smooth or non-muscle
+467,467,E,MYH14,491,E,True,True,True,smooth or non-muscle
+470,470,C,MYH1,480,C,True,True,True,sarcomeric
+470,470,C,MYH2,480,C,True,True,True,sarcomeric
+470,470,C,MYH3,478,C,True,True,True,sarcomeric
+470,470,C,MYH4,480,C,True,True,True,sarcomeric
+470,470,C,MYH6,478,C,True,True,True,sarcomeric
+470,470,C,MYH7,477,C,True,True,True,sarcomeric
+470,470,C,MYH7B,522,C,True,True,True,sarcomeric
+470,470,C,MYH8,480,C,True,True,True,sarcomeric
+470,470,C,MYH13,479,C,True,True,True,sarcomeric
+470,470,C,MYH15,469,C,True,True,True,sarcomeric
+470,470,C,MYH9,468,C,True,True,True,smooth or non-muscle
+470,470,C,MYH10,475,C,True,True,True,smooth or non-muscle
+470,470,C,MYH11,475,C,True,True,True,smooth or non-muscle
+470,470,C,MYH14,494,C,True,True,True,smooth or non-muscle
+471,471,I,MYH1,481,I,True,True,True,sarcomeric
+471,471,I,MYH2,481,I,True,True,True,sarcomeric
+471,471,I,MYH3,479,I,True,True,True,sarcomeric
+471,471,I,MYH4,481,I,True,True,True,sarcomeric
+471,471,I,MYH6,479,I,True,True,True,sarcomeric
+471,471,I,MYH7,478,I,True,True,True,sarcomeric
+471,471,I,MYH7B,523,I,True,True,True,sarcomeric
+471,471,I,MYH8,481,I,True,True,True,sarcomeric
+471,471,I,MYH13,480,I,True,True,True,sarcomeric
+471,471,I,MYH15,470,I,True,True,True,sarcomeric
+471,471,I,MYH9,469,I,True,True,True,smooth or non-muscle
+471,471,I,MYH10,476,I,True,True,True,smooth or non-muscle
+471,471,I,MYH11,476,I,True,True,True,smooth or non-muscle
+471,471,I,MYH14,495,I,True,True,True,smooth or non-muscle
+474,474,T,MYH1,484,T,True,True,True,sarcomeric
+474,474,T,MYH2,484,T,True,True,True,sarcomeric
+474,474,T,MYH3,482,T,True,True,True,sarcomeric
+474,474,T,MYH4,484,T,True,True,True,sarcomeric
+474,474,T,MYH6,482,T,True,True,True,sarcomeric
+474,474,T,MYH7,481,T,True,True,True,sarcomeric
+474,474,T,MYH7B,526,T,True,True,True,sarcomeric
+474,474,T,MYH8,484,T,True,True,True,sarcomeric
+474,474,T,MYH13,483,T,True,True,True,sarcomeric
+474,474,T,MYH15,473,T,True,True,True,sarcomeric
+474,474,T,MYH9,472,T,True,True,True,smooth or non-muscle
+474,474,T,MYH10,479,T,True,True,True,smooth or non-muscle
+474,474,T,MYH11,479,T,True,True,True,smooth or non-muscle
+474,474,T,MYH14,498,T,True,True,True,smooth or non-muscle
+630,630,V,MYH1,651,V,True,True,True,sarcomeric
+630,630,V,MYH2,653,V,True,True,True,sarcomeric
+630,630,V,MYH3,648,V,True,True,True,sarcomeric
+630,630,V,MYH4,651,V,True,True,True,sarcomeric
+630,630,V,MYH6,649,V,True,True,True,sarcomeric
+630,630,V,MYH7,647,V,True,True,True,sarcomeric
+630,630,V,MYH7B,696,V,True,True,True,sarcomeric
+630,630,V,MYH8,650,V,True,True,True,sarcomeric
+630,630,V,MYH13,651,V,True,True,True,sarcomeric
+630,630,V,MYH15,639,V,True,True,True,sarcomeric
+630,630,V,MYH9,646,V,True,True,True,smooth or non-muscle
+630,630,V,MYH10,653,V,True,True,True,smooth or non-muscle
+630,630,V,MYH11,653,V,True,True,True,smooth or non-muscle
+630,630,V,MYH14,670,V,True,True,True,smooth or non-muscle
+634,634,Y,MYH1,655,F,True,False,True,sarcomeric
+634,634,Y,MYH2,657,F,True,False,True,sarcomeric
+634,634,Y,MYH3,652,F,True,False,True,sarcomeric
+634,634,Y,MYH4,655,F,True,False,True,sarcomeric
+634,634,Y,MYH6,653,H,True,False,False,sarcomeric
+634,634,Y,MYH7,651,H,True,False,False,sarcomeric
+634,634,Y,MYH7B,700,H,True,False,False,sarcomeric
+634,634,Y,MYH8,654,F,True,False,True,sarcomeric
+634,634,Y,MYH13,655,F,True,False,True,sarcomeric
+634,634,Y,MYH15,643,H,True,False,False,sarcomeric
+634,634,Y,MYH9,650,Y,True,True,False,smooth or non-muscle
+634,634,Y,MYH10,657,Y,True,True,False,smooth or non-muscle
+634,634,Y,MYH11,657,Y,True,True,False,smooth or non-muscle
+634,634,Y,MYH14,674,Y,True,True,False,smooth or non-muscle
+637,637,Q,MYH1,658,N,True,False,True,sarcomeric
+637,637,Q,MYH2,660,N,True,False,True,sarcomeric
+637,637,Q,MYH3,655,N,True,False,True,sarcomeric
+637,637,Q,MYH4,658,N,True,False,True,sarcomeric
+637,637,Q,MYH6,656,N,True,False,True,sarcomeric
+637,637,Q,MYH7,654,N,True,False,True,sarcomeric
+637,637,Q,MYH7B,703,N,True,False,True,sarcomeric
+637,637,Q,MYH8,657,N,True,False,True,sarcomeric
+637,637,Q,MYH13,658,N,True,False,True,sarcomeric
+637,637,Q,MYH15,646,N,True,False,True,sarcomeric
+637,637,Q,MYH9,653,Q,True,True,False,smooth or non-muscle
+637,637,Q,MYH10,660,S,True,False,False,smooth or non-muscle
+637,637,Q,MYH11,660,Q,True,True,False,smooth or non-muscle
+637,637,Q,MYH14,677,S,True,False,False,smooth or non-muscle
+638,638,L,MYH1,659,L,True,True,True,sarcomeric
+638,638,L,MYH2,661,L,True,True,True,sarcomeric
+638,638,L,MYH3,656,L,True,True,True,sarcomeric
+638,638,L,MYH4,659,L,True,True,True,sarcomeric
+638,638,L,MYH6,657,L,True,True,True,sarcomeric
+638,638,L,MYH7,655,L,True,True,True,sarcomeric
+638,638,L,MYH7B,704,L,True,True,True,sarcomeric
+638,638,L,MYH8,658,L,True,True,True,sarcomeric
+638,638,L,MYH13,659,L,True,True,True,sarcomeric
+638,638,L,MYH15,647,L,True,True,True,sarcomeric
+638,638,L,MYH9,654,L,True,True,True,smooth or non-muscle
+638,638,L,MYH10,661,L,True,True,True,smooth or non-muscle
+638,638,L,MYH11,661,L,True,True,True,smooth or non-muscle
+638,638,L,MYH14,678,L,True,True,True,smooth or non-muscle
+641,641,L,MYH1,662,L,True,True,True,sarcomeric
+641,641,L,MYH2,664,L,True,True,True,sarcomeric
+641,641,L,MYH3,659,L,True,True,True,sarcomeric
+641,641,L,MYH4,662,L,True,True,True,sarcomeric
+641,641,L,MYH6,660,L,True,True,True,sarcomeric
+641,641,L,MYH7,658,L,True,True,True,sarcomeric
+641,641,L,MYH7B,707,L,True,True,True,sarcomeric
+641,641,L,MYH8,661,L,True,True,True,sarcomeric
+641,641,L,MYH13,662,L,True,True,True,sarcomeric
+641,641,L,MYH15,650,L,True,True,True,sarcomeric
+641,641,L,MYH9,657,L,True,True,True,smooth or non-muscle
+641,641,L,MYH10,664,L,True,True,True,smooth or non-muscle
+641,641,L,MYH11,664,L,True,True,True,smooth or non-muscle
+641,641,L,MYH14,681,L,True,True,True,smooth or non-muscle

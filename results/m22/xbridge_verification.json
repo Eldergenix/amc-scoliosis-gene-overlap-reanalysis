@@ -1,0 +1,295 @@
+{
+  "X1_isometric": {
+    "cases": [
+      {
+        "F1w": 0.25,
+        "cells_per_h": 100000,
+        "observed_order_relaxation": 1.999999935,
+        "rel_error_relaxation": 3.749999644e-09,
+        "rel_error_relaxation_20000_cells": 9.374998133e-08,
+        "rel_error_rise": 2.280509115e-11,
+        "rel_error_steady_state": 0.0
+      },
+      {
+        "F1w": 0.5,
+        "cells_per_h": 100000,
+        "observed_order_relaxation": 1.999999944,
+        "rel_error_relaxation": 1.666666805e-09,
+        "rel_error_relaxation_20000_cells": 4.166666634e-08,
+        "rel_error_rise": 2.280509115e-11,
+        "rel_error_steady_state": 0.0
+      },
+      {
+        "F1w": 0.8,
+        "cells_per_h": 100000,
+        "observed_order_relaxation": 1.999999712,
+        "rel_error_relaxation": 2.681024291e-10,
+        "rel_error_relaxation_20000_cells": 6.70255762e-09,
+        "rel_error_rise": 2.280509115e-11,
+        "rel_error_steady_state": 2.220446049e-16
+      }
+    ],
+    "max_error": 3.749999644e-09,
+    "note": "time integration is exact; the remaining error is the midpoint quadrature of the force integral over strain (second order in the cell width), largest where the force has decayed to 0.2 % of F0",
+    "tolerance": 1e-08
+  },
+  "X2_force_velocity": {
+    "P_at_v_to_0": 0.999999998,
+    "P_at_vmax": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "cases": [
+      {
+        "F1w": 0.25,
+        "P_exact": 0.6223628978,
+        "abs_error_nx1000": 1.801853454e-07,
+        "abs_error_nx2000": 4.519990937e-08,
+        "abs_error_nx400": 1.125157819e-06,
+        "observed_order": 1.997333033,
+        "v_over_vmax": 0.1
+      },
+      {
+        "F1w": 0.25,
+        "P_exact": 0.3422962086,
+        "abs_error_nx1000": 8.05236855e-09,
+        "abs_error_nx2000": 2.673494148e-09,
+        "abs_error_nx400": 4.572493328e-08,
+        "observed_order": 1.764129841,
+        "v_over_vmax": 0.25
+      },
+      {
+        "F1w": 0.25,
+        "P_exact": 0.1590730737,
+        "abs_error_nx1000": 1.299370883e-08,
+        "abs_error_nx2000": 1.612219525e-09,
+        "abs_error_nx400": 9.267531442e-08,
+        "observed_order": 2.517332476,
+        "v_over_vmax": 0.5
+      },
+      {
+        "F1w": 0.25,
+        "P_exact": 0.0653482032,
+        "abs_error_nx1000": 1.169850979e-08,
+        "abs_error_nx2000": 2.750363964e-10,
+        "abs_error_nx400": 9.163613933e-08,
+        "observed_order": 3.609134296,
+        "v_over_vmax": 0.75
+      },
+      {
+        "F1w": 0.25,
+        "P_exact": 0.02410693655,
+        "abs_error_nx1000": 9.86288682e-09,
+        "abs_error_nx2000": 7.944098469e-10,
+        "abs_error_nx400": 8.446826258e-08,
+        "observed_order": 2.899479134,
+        "v_over_vmax": 0.9
+      },
+      {
+        "F1w": 0.5,
+        "P_exact": 0.6223628978,
+        "abs_error_nx1000": 1.801853456e-07,
+        "abs_error_nx2000": 4.519990882e-08,
+        "abs_error_nx400": 1.125157819e-06,
+        "observed_order": 1.99733304,
+        "v_over_vmax": 0.1
+      },
+      {
+        "F1w": 0.5,
+        "P_exact": 0.3422962086,
+        "abs_error_nx1000": 8.05236855e-09,
+        "abs_error_nx2000": 2.673494426e-09,
+        "abs_error_nx400": 4.57249334e-08,
+        "observed_order": 1.764129778,
+        "v_over_vmax": 0.25
+      },
+      {
+        "F1w": 0.5,
+        "P_exact": 0.1590730737,
+        "abs_error_nx1000": 1.2993709e-08,
+        "abs_error_nx2000": 1.612219386e-09,
+        "abs_error_nx400": 9.267531434e-08,
+        "observed_order": 2.517332529,
+        "v_over_vmax": 0.5
+      },
+      {
+        "F1w": 0.5,
+        "P_exact": 0.0653482032,
+        "abs_error_nx1000": 1.169850974e-08,
+        "abs_error_nx2000": 2.750363826e-10,
+        "abs_error_nx400": 9.163613933e-08,
+        "observed_order": 3.609134328,
+        "v_over_vmax": 0.75
+      },
+      {
+        "F1w": 0.5,
+        "P_exact": 0.02410693655,
+        "abs_error_nx1000": 9.86288682e-09,
+        "abs_error_nx2000": 7.944099371e-10,
+        "abs_error_nx400": 8.446826261e-08,
+        "observed_order": 2.899479063,
+        "v_over_vmax": 0.9
+      },
+      {
+        "F1w": 0.8,
+        "P_exact": 0.6223628978,
+        "abs_error_nx1000": 1.801853446e-07,
+        "abs_error_nx2000": 4.519990848e-08,
+        "abs_error_nx400": 1.125157819e-06,
+        "observed_order": 1.997333045,
+        "v_over_vmax": 0.1
+      },
+      {
+        "F1w": 0.8,
+        "P_exact": 0.3422962086,
+        "abs_error_nx1000": 8.052368383e-09,
+        "abs_error_nx2000": 2.673493815e-09,
+        "abs_error_nx400": 4.572493317e-08,
+        "observed_order": 1.764129917,
+        "v_over_vmax": 0.25
+      },
+      {
+        "F1w": 0.8,
+        "P_exact": 0.1590730737,
+        "abs_error_nx1000": 1.299370994e-08,
+        "abs_error_nx2000": 1.612220996e-09,
+        "abs_error_nx400": 9.267531381e-08,
+        "observed_order": 2.517331905,
+        "v_over_vmax": 0.5
+      },
+      {
+        "F1w": 0.8,
+        "P_exact": 0.0653482032,
+        "abs_error_nx1000": 1.169850881e-08,
+        "abs_error_nx2000": 2.750354944e-10,
+        "abs_error_nx400": 9.163613808e-08,
+        "observed_order": 3.609136326,
+        "v_over_vmax": 0.75
+      },
+      {
+        "F1w": 0.8,
+        "P_exact": 0.02410693655,
+        "abs_error_nx1000": 9.862886986e-09,
+        "abs_error_nx2000": 7.944096561e-10,
+        "abs_error_nx400": 8.446826249e-08,
+        "observed_order": 2.899479282,
+        "v_over_vmax": 0.9
+      }
+    ],
+    "max_error_nx2000": 4.519990937e-08,
+    "min_observed_order": 1.764129778,
+    "min_order_required": 0.9,
+    "tolerance_nx2000": 0.002,
+    "v_max_in_units_of_h_lambda": {
+      "0.25": 2.040393086,
+      "0.5": 2.040393086,
+      "0.8": 2.040393086
+    }
+  },
+  "X3_conservation": {
+    "max_abs_attached_plus_detached_minus_1": 1.287858709e-14,
+    "max_attached": 0.8,
+    "min_attached": 0.0,
+    "tolerance": 1e-12
+  },
+  "X4_periodic": {
+    "cases": [
+      {
+        "F1w": 0.25,
+        "brute_force": 0.07049667919,
+        "closed_form": 0.07049667919,
+        "pattern": "int_2_2",
+        "rel_error": 0.0
+      },
+      {
+        "F1w": 0.25,
+        "brute_force": 0.01350638871,
+        "closed_form": 0.01350638871,
+        "pattern": "int_2_20",
+        "rel_error": 3.330669074e-16
+      },
+      {
+        "F1w": 0.25,
+        "brute_force": 0.1154603795,
+        "closed_form": 0.1154603795,
+        "pattern": "int_20_2",
+        "rel_error": 1.110223025e-16
+      },
+      {
+        "F1w": 0.25,
+        "brute_force": 0.06441308587,
+        "closed_form": 0.06441308587,
+        "pattern": "int_20_20",
+        "rel_error": 0.0
+      },
+      {
+        "F1w": 0.5,
+        "brute_force": 0.1636242095,
+        "closed_form": 0.1636242095,
+        "pattern": "int_2_2",
+        "rel_error": 2.220446049e-16
+      },
+      {
+        "F1w": 0.5,
+        "brute_force": 0.03549929738,
+        "closed_form": 0.03549929738,
+        "pattern": "int_2_20",
+        "rel_error": 5.551115123e-16
+      },
+      {
+        "F1w": 0.5,
+        "brute_force": 0.2356277122,
+        "closed_form": 0.2356277122,
+        "pattern": "int_20_2",
+        "rel_error": 1.110223025e-16
+      },
+      {
+        "F1w": 0.5,
+        "brute_force": 0.1361267914,
+        "closed_form": 0.1361267914,
+        "pattern": "int_20_20",
+        "rel_error": 0.0
+      },
+      {
+        "F1w": 0.8,
+        "brute_force": 0.3292180592,
+        "closed_form": 0.3292180592,
+        "pattern": "int_2_2",
+        "rel_error": 1.221245327e-15
+      },
+      {
+        "F1w": 0.8,
+        "brute_force": 0.1123141338,
+        "closed_form": 0.1123141338,
+        "pattern": "int_2_20",
+        "rel_error": 8.881784197e-16
+      },
+      {
+        "F1w": 0.8,
+        "brute_force": 0.3892006969,
+        "closed_form": 0.3892006969,
+        "pattern": "int_20_2",
+        "rel_error": 4.440892099e-16
+      },
+      {
+        "F1w": 0.8,
+        "brute_force": 0.2601382275,
+        "closed_form": 0.2601382275,
+        "pattern": "int_20_20",
+        "rel_error": 4.440892099e-16
+      }
+    ],
+    "limit_T_off_infinite": 4.339397206e-13,
+    "limit_T_on_infinite_over_F0": 0.9999999994,
+    "max_error": 1.221245327e-15,
+    "tolerance": 1e-08
+  },
+  "X5_round_trip": {
+    "max_rel_error": 2.220446049e-16,
+    "tolerance": 1e-12
+  },
+  "half_time_constant_c": 1.091578874,
+  "note": "verification of mathematics; no biology",
+  "scheme": "Huxley 1957 two-state, strain-dependent (see src/amc_sc/xbridge.py)"
+}

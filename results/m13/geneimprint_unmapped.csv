@@ -1,0 +1,9 @@
+gene,aliases,location,status,expressed_allele,mapping_note
+SLC22A2*,"OCT2, MGC32628",6q26 AS,Imprinted,Maternal,"no approved, previous or alias symbol in HGNC"
+SLC22A3*,"EMT, EMTH, OCT3",6q26-q27,Imprinted,Maternal,"no approved, previous or alias symbol in HGNC"
+ZNF127AS,"MKRN3AS, Znp127as",15q11-q13,Unknown,Unknown,"no approved, previous or alias symbol in HGNC"
+SNORD115@,HBII-52,15q11.2,Imprinted,Paternal,"no approved, previous or alias symbol in HGNC"
+SNORD116,"PET1, PWCR1, HBII-85",15q11.2,Imprinted,Paternal,"no approved, previous or alias symbol in HGNC"
+PWCR1,"PET1, non-coding RNA in the Prader-Willi critical region",15q11.2,Imprinted,Paternal,"no approved, previous or alias symbol in HGNC"
+LOC100131170,LOC100131170,17q25.3 AS,Predicted,Paternal,"no approved, previous or alias symbol in HGNC"
+FLJ20464,FLJ20464,22q12.2,Predicted,Paternal,"no approved, previous or alias symbol in HGNC"

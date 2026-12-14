@@ -1,0 +1,13 @@
+Pi_F,sigma_F,tau_c_weeks,simulated_n_escaped,n_paths,simulated_rate_per_week,straight_state_exists,kramers_rate_per_week,kramers_defined,averaged_E_straight,averaged_E_separatrix,barrier_over_noise,quantity_type
+1.6,0.1,1,5,4000,3.908693443e-05,True,,False,,,,dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data
+1.6,0.2,1,815,4000,0.007120064753,True,,False,,,,dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data
+1.6,0.3,1,2252,4000,0.02586944012,True,,False,,,,dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data
+1.8,0.1,1,289,4000,0.002343530595,True,,False,,,,dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data
+1.8,0.2,1,2363,4000,0.02791965821,True,,False,,,,dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data
+1.8,0.3,1,3064,4000,0.04538856761,True,0.1488092904,True,1.113599552,1.099132906,0.003614303943,dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data
+1.9,0.1,1,1589,4000,0.01582039881,True,,False,,,,dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data
+1.9,0.2,1,3080,4000,0.04592737406,True,,False,,,,dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data
+1.9,0.3,1,3352,4000,0.05687996699,True,,False,,,,dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data
+2,0.1,1,3581,4000,0.07050558501,True,,False,,,,dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data
+2,0.2,1,3593,4000,0.07141363921,True,,False,,,,dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data
+2,0.3,1,3502,4000,0.06510779885,True,,False,,,,dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data

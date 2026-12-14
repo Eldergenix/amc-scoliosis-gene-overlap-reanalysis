@@ -1,0 +1,13 @@
+dataset,gene,label,score,value,expected,passes
+d1,Pvalb,Proprioceptors,z_specificity,3.703744849,> 0,True
+d1,Runx3,Proprioceptors,z_specificity,3.738231942,> 0,True
+d1,Etv1,Proprioceptors,z_specificity,2.295521641,> 0,True
+d1,Mrgprd,Nonpeptidergic nociceptors,z_specificity,3.740345567,> 0,True
+d2,Pvalb,Proprioceptor,z_specificity,1.927790777,> 0,True
+d2,Runx3,Proprioceptor,z_specificity,1.591245287,> 0,True
+d2,Etv1,Proprioceptor,z_specificity,1.998388932,> 0,True
+d2,Mrgprd,Nonpeptidergic Nociceptor,z_specificity,2.267684585,> 0,True
+d3,PVALB,hPropr,z_specificity,2.765547646,> 0,True
+d4,Egr3,spindle_vs_muscle,s_spindle,3.646423608,> 0,True
+d4,Myh7b,spindle_vs_muscle,s_spindle,8.809754595,> 0,True
+d4,Piezo2,spindle_vs_muscle,s_spindle,3.853604015,> 0,True

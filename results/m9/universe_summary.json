@@ -1,0 +1,288 @@
+{
+  "ccre": {
+    "annotation": "ENCSR800VNX",
+    "elements": 2348854,
+    "file": "ENCFF420VPZ"
+  },
+  "fetal_atlas": {
+    "cell_types": [
+      "Acinar cells",
+      "Adrenocortical cells",
+      "Antigen presenting cells",
+      "Astrocytes",
+      "Bronchiolar and alveolar epithelial cells",
+      "Cardiomyocytes",
+      "Chromaffin cells",
+      "Ciliated epithelial cells",
+      "Ductal cells",
+      "ENS glia",
+      "ENS neurons",
+      "Endocardial cells",
+      "Epicardial fat cells",
+      "Erythroblasts",
+      "Excitatory neurons",
+      "Extravillous trophoblasts",
+      "Ganglion cells",
+      "Goblet cells",
+      "Granule neurons",
+      "Hematopoietic stem cells",
+      "Hepatoblasts",
+      "IGFBP1_DKK1 positive cells",
+      "Inhibitory neurons",
+      "Intestinal epithelial cells",
+      "Islet endocrine cells",
+      "Limbic system neurons",
+      "Lymphatic endothelial cells",
+      "Lymphoid cells",
+      "Megakaryocytes",
+      "Mesangial cells",
+      "Mesothelial cells",
+      "Metanephric cells",
+      "Myeloid cells",
+      "Neuroendocrine cells",
+      "PAEP_MECOM positive cells",
+      "Parietal and chief cells",
+      "Photoreceptor cells",
+      "Purkinje neurons",
+      "Retinal pigment cells",
+      "Retinal progenitors and Muller glia",
+      "SKOR2_NPSR1 positive cells",
+      "Satellite cells",
+      "Schwann cells",
+      "Skeletal muscle cells",
+      "Smooth muscle cells",
+      "Stellate cells",
+      "Stromal cells",
+      "Sympathoblasts",
+      "Syncytiotrophoblasts and villous cytotrophoblasts",
+      "Thymic epithelial cells",
+      "Thymocytes",
+      "Trophoblast giant cells",
+      "Ureteric bud cells",
+      "Vascular endothelial cells"
+    ],
+    "master_sites": 1048564,
+    "muscle_lineage_cell_types": [
+      "Satellite cells",
+      "Skeletal muscle cells"
+    ]
+  },
+  "gene_model": {
+    "autosomal": 17590,
+    "excluded_extended_mhc": 230,
+    "gene_universe": 17360,
+    "gnomad_rows": 19704,
+    "mapped_to_hgnc_protein_coding": 18333
+  },
+  "gwas": {
+    "GCST006902": {
+      "duplicate_positions_collapsed": 0,
+      "lambda_gc": 1.0659177914999074,
+      "min_p": 2.327e-55,
+      "n_p_below_1e-5_outside_mhc": 716,
+      "n_p_below_5e-8": 411,
+      "n_p_below_5e-8_outside_mhc": 411,
+      "p_column": "column p_value",
+      "pmid": 30395268,
+      "role": "secondary",
+      "rows_after_read_sumstats": 3414850,
+      "source": {
+        "bytes": 55486840,
+        "md5": "9b2aa55d3b00e27cc4f9f02ce744579d",
+        "md5_verified_against_publisher": true,
+        "sha256": "216afc1f2b8fe034f32761f274155a1eb091b2f903adafd31296dd863e6bb4e9",
+        "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST006001-GCST007000/GCST006902/Genomewide_Summmary_Stats_TSRH.tsv.valid.gz"
+      },
+      "variants": 3414850,
+      "variants_in_extended_mhc": 15715
+    },
+    "GCST008789": {
+      "duplicate_positions_collapsed": 0,
+      "lambda_gc": 1.1608567679692101,
+      "min_p": 2.009e-82,
+      "n_p_below_1e-5_outside_mhc": 4062,
+      "n_p_below_5e-8": 1112,
+      "n_p_below_5e-8_outside_mhc": 1112,
+      "p_column": "fixed-effect meta-analysis p (column P); the random-effects column P(R) is not used",
+      "pmid": 31417091,
+      "role": "primary",
+      "rows_after_read_sumstats": 9291511,
+      "source": {
+        "bytes": 217991744,
+        "md5": "31c702165df7e29ba49923f8a30febeb",
+        "md5_verified_against_publisher": true,
+        "sha256": "684519c2af37f297d0a5ede4f5f995e3c22f13256d66a452d2854bd9090f4a83",
+        "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST008001-GCST009000/GCST008789/AIS_ImputationMETA.RSQR03_MAF005.txt.gz"
+      },
+      "variants": 9291511,
+      "variants_in_extended_mhc": 68000
+    },
+    "GCST90179478": {
+      "duplicate_positions_collapsed": 0,
+      "lambda_gc": 1.0426382528348657,
+      "min_p": 2.387e-204,
+      "n_p_below_1e-5_outside_mhc": 374,
+      "n_p_below_5e-8": 62,
+      "n_p_below_5e-8_outside_mhc": 62,
+      "p_column": "column p_value",
+      "pmid": 38277211,
+      "role": "secondary",
+      "rows_after_read_sumstats": 7908664,
+      "source": {
+        "bytes": 122437859,
+        "md5": "ff19b75efae12c582e87c5054643b073",
+        "md5_verified_against_publisher": true,
+        "sha256": "4fbcde429a98ed02443510af800c4ec1b6f1a49f169118cdd6d279f9adb6ac16",
+        "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90179001-GCST90180000/GCST90179478/GCST90179478_buildGRCh37.tsv.gz"
+      },
+      "variants": 7908664,
+      "variants_in_extended_mhc": 57330
+    }
+  },
+  "label": "not LD-aware (fixed 500 kb distance windows; no clumping, no fine-mapping)",
+  "links": {
+    "ABC": {
+      "distinct_elements": 3293183,
+      "distinct_elements_overlapping_ccre": 3280253,
+      "distinct_target_genes": 19776,
+      "ensembl_ids_with_repeated_pairs": 38,
+      "rows_in_files": 7758138,
+      "rows_kept": 7425640,
+      "rows_not_on_autosomes": 332498,
+      "rows_with_repeated_element_gene_pair": 15866,
+      "rows_without_gene_id": 0
+    },
+    "rE2G": {
+      "distinct_elements": 3706040,
+      "distinct_elements_overlapping_ccre": 3692963,
+      "distinct_target_genes": 17269,
+      "ensembl_ids_with_repeated_pairs": 19,
+      "rows_in_files": 6038894,
+      "rows_kept": 5801081,
+      "rows_not_on_autosomes": 237813,
+      "rows_with_repeated_element_gene_pair": 7572,
+      "rows_without_gene_id": 0
+    }
+  },
+  "list_genes": {
+    "amc_in_gene_model": 399,
+    "amc_in_primary_universe": 393,
+    "amc_not_in_gene_model": [
+      "HGNC:10031",
+      "HGNC:10853",
+      "HGNC:11079",
+      "HGNC:11600",
+      "HGNC:11854",
+      "HGNC:11957",
+      "HGNC:12469",
+      "HGNC:12874",
+      "HGNC:1497",
+      "HGNC:155",
+      "HGNC:1645",
+      "HGNC:18060",
+      "HGNC:18704",
+      "HGNC:2187",
+      "HGNC:22082",
+      "HGNC:24931",
+      "HGNC:2567",
+      "HGNC:2714",
+      "HGNC:28909",
+      "HGNC:30892",
+      "HGNC:3133",
+      "HGNC:3267",
+      "HGNC:3331",
+      "HGNC:3663",
+      "HGNC:3702",
+      "HGNC:3754",
+      "HGNC:4451",
+      "HGNC:4948",
+      "HGNC:5389",
+      "HGNC:560",
+      "HGNC:6106",
+      "HGNC:6470",
+      "HGNC:7448",
+      "HGNC:7758",
+      "HGNC:8108",
+      "HGNC:816",
+      "HGNC:869",
+      "HGNC:8806",
+      "HGNC:886",
+      "HGNC:9086",
+      "HGNC:9330",
+      "HGNC:9896"
+    ],
+    "amc_total": 441,
+    "harmonized": 1116,
+    "in_gene_model": 1004
+  },
+  "loci_gws": {
+    "GCST006902": 5,
+    "GCST008789": 22,
+    "GCST90179478": 4
+  },
+  "reusable_link_table_rows": 24749,
+  "tissue_set": {
+    "annotations": 81,
+    "by_life_stage": {
+      "adult": 10,
+      "child": 2,
+      "embryonic": 65,
+      "unknown": 4
+    },
+    "by_tissue_group": {
+      "bone": 3,
+      "cartilage": 1,
+      "embryonic limb": 6,
+      "skeletal muscle, cultured cells": 4,
+      "skeletal muscle, tissue": 61,
+      "spinal cord": 6
+    }
+  },
+  "universes": {
+    "ABC|all": {
+      "amc_in_universe": 396,
+      "gene_model_genes": 17360,
+      "link_target_genes": 19776,
+      "link_target_genes_in_gene_model": 17209,
+      "linked_without_expression": 29,
+      "universe": 17180
+    },
+    "rE2G|all": {
+      "amc_in_universe": 393,
+      "gene_model_genes": 17360,
+      "link_target_genes": 17269,
+      "link_target_genes_in_gene_model": 15467,
+      "linked_without_expression": 29,
+      "universe": 15438
+    },
+    "rE2G|ccre": {
+      "amc_in_universe": 393,
+      "gene_model_genes": 17360,
+      "link_target_genes": 17267,
+      "link_target_genes_in_gene_model": 15465,
+      "linked_without_expression": 29,
+      "universe": 15436
+    },
+    "rE2G|distal": {
+      "amc_in_universe": 386,
+      "gene_model_genes": 17360,
+      "link_target_genes": 16954,
+      "link_target_genes_in_gene_model": 15185,
+      "linked_without_expression": 29,
+      "universe": 15156
+    },
+    "rE2G|embryonic": {
+      "amc_in_universe": 392,
+      "gene_model_genes": 17360,
+      "link_target_genes": 16696,
+      "link_target_genes_in_gene_model": 15046,
+      "linked_without_expression": 27,
+      "universe": 15019
+    }
+  },
+  "variants_p_below_5e-8_in_rE2G_element": {
+    "GCST006902": 64,
+    "GCST008789": 136,
+    "GCST90179478": 21
+  }
+}

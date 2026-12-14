@@ -1,0 +1,41 @@
+{
+  "P": {
+    "n_intersection": 225,
+    "n_amc_only": 195,
+    "pooled_label_share_used_as_amc_only_rate": 0.18571428571428572,
+    "min_detectable_or_80pct_power": 2.0,
+    "power_at_or_2": 0.8579401730564001,
+    "grid": [
+      1.1,
+      10.0,
+      0.1
+    ],
+    "alpha_two_sided": 0.05
+  },
+  "S1": {
+    "n_intersection": 222,
+    "n_amc_only": 195,
+    "pooled_label_share_used_as_amc_only_rate": 0.16546762589928057,
+    "min_detectable_or_80pct_power": 2.0,
+    "power_at_or_2": 0.8268704001454754,
+    "grid": [
+      1.1,
+      10.0,
+      0.1
+    ],
+    "alpha_two_sided": 0.05
+  },
+  "S2": {
+    "n_intersection": 97,
+    "n_amc_only": 61,
+    "pooled_label_share_used_as_amc_only_rate": 0.10126582278481013,
+    "min_detectable_or_80pct_power": 3.5,
+    "power_at_or_2": 0.2785678462595013,
+    "grid": [
+      1.1,
+      10.0,
+      0.1
+    ],
+    "alpha_two_sided": 0.05
+  }
+}

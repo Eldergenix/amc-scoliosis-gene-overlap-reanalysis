@@ -1,0 +1,1541 @@
+{
+  "encode/abc_thresholded/ENCFF025NGA.bed.gz": {
+    "bytes": 5973599,
+    "http_status": 200,
+    "md5": "472853d4e93e1e09ec445a4baeea2d9e",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:07:34+00:00",
+    "sha256": "9b3fb6ee291a3d91f657ccc0bf3e0d57c13f99b9e75c8474d641b32f09a776c6",
+    "url": "https://www.encodeproject.org/files/ENCFF025NGA/@@download/ENCFF025NGA.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF026GUB.bed.gz": {
+    "bytes": 6068022,
+    "http_status": 200,
+    "md5": "d414c7614d52e8a8f2c12a5cc8b0855d",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:03:57+00:00",
+    "sha256": "2a37cb83aa40cbc738e16a40a823d52d21c7a5998d65e1705485b6f6607cae66",
+    "url": "https://www.encodeproject.org/files/ENCFF026GUB/@@download/ENCFF026GUB.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF032HRY.bed.gz": {
+    "bytes": 6013045,
+    "http_status": 200,
+    "md5": "185de52907fe6c067ef9915a25ba4e44",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:08:27+00:00",
+    "sha256": "1e043b6d05939111de3ba0e9b827862f6e0fdfc805e78748c05bea65b262c865",
+    "url": "https://www.encodeproject.org/files/ENCFF032HRY/@@download/ENCFF032HRY.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF047MCE.bed.gz": {
+    "bytes": 5831527,
+    "http_status": 200,
+    "md5": "36f04e28f1b5edeee7d98a84d9c324d3",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:07:33+00:00",
+    "sha256": "2aac13263894bcec722b51089671dc5f3ba47c29f9115a25e4c4a597dcc9d730",
+    "url": "https://www.encodeproject.org/files/ENCFF047MCE/@@download/ENCFF047MCE.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF064SDP.bed.gz": {
+    "bytes": 5735780,
+    "http_status": 200,
+    "md5": "335c6ba4d5d9ecd5bcc99bcc0c11a65a",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:04:38+00:00",
+    "sha256": "1b4d922fa1cd2ceb6b6f3f2eb1878b73e4af1663d65ed6e109f3755572038904",
+    "url": "https://www.encodeproject.org/files/ENCFF064SDP/@@download/ENCFF064SDP.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF069XYI.bed.gz": {
+    "bytes": 5828571,
+    "http_status": 200,
+    "md5": "39daf43ab71fe9bead520e6b64c12cb7",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:05:34+00:00",
+    "sha256": "c0c75981597c3ae480d1be8faf2affe5e5b9fdbe44be7c8199bf8e02331afbaf",
+    "url": "https://www.encodeproject.org/files/ENCFF069XYI/@@download/ENCFF069XYI.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF074BPE.bed.gz": {
+    "bytes": 5820334,
+    "http_status": 200,
+    "md5": "28eed10ae2b6d73ee842736b6cc7c6c1",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:05:54+00:00",
+    "sha256": "7b349e7854f294b37dd818c83c9556bbfe681eedc077e3b43f49a0d9b2b6fb56",
+    "url": "https://www.encodeproject.org/files/ENCFF074BPE/@@download/ENCFF074BPE.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF090WOH.bed.gz": {
+    "bytes": 5584744,
+    "http_status": 200,
+    "md5": "089af8d64f96222d58f8e8d38c7e3e86",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:05:23+00:00",
+    "sha256": "3cb783856432e85db28d1e1e44efbdb818d2bc2ff96cb7319b57c36f8c3fc7d2",
+    "url": "https://www.encodeproject.org/files/ENCFF090WOH/@@download/ENCFF090WOH.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF101PNY.bed.gz": {
+    "bytes": 6030374,
+    "http_status": 200,
+    "md5": "372d58e95ebd168f68d02120a8374eca",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:08:28+00:00",
+    "sha256": "ee6818972ef0f20cf2c6542ad9ef1055d3011d6dc7351fc103570abc0bbec045",
+    "url": "https://www.encodeproject.org/files/ENCFF101PNY/@@download/ENCFF101PNY.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF102MHW.bed.gz": {
+    "bytes": 6184905,
+    "http_status": 200,
+    "md5": "b16cd61a3c25b26963623c1546ed0d29",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:07:39+00:00",
+    "sha256": "2d8627f9c9b595f7b0d96a88be59f1637077e1078d5489c106cdb04eebbb8674",
+    "url": "https://www.encodeproject.org/files/ENCFF102MHW/@@download/ENCFF102MHW.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF114NDH.bed.gz": {
+    "bytes": 5693153,
+    "http_status": 200,
+    "md5": "b36fc32a2a1ace8d28df80c1b1fb9afd",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:06:56+00:00",
+    "sha256": "731fa883f576c95d7580e3a6c2b672777a9c1e12f5ab5609b2d525d924adfa5b",
+    "url": "https://www.encodeproject.org/files/ENCFF114NDH/@@download/ENCFF114NDH.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF133QTJ.bed.gz": {
+    "bytes": 5619008,
+    "http_status": 200,
+    "md5": "1d8aebb41d5d47526e684f90a2af1561",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:06:20+00:00",
+    "sha256": "f4accb8444420e82d2b21c378322a5a3280f13fb808f3484294f3600911509fb",
+    "url": "https://www.encodeproject.org/files/ENCFF133QTJ/@@download/ENCFF133QTJ.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF141VDZ.bed.gz": {
+    "bytes": 5993511,
+    "http_status": 200,
+    "md5": "166d2660187dc238c8a7c03c3364de1d",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:06:20+00:00",
+    "sha256": "9b99a3b88de2953cd615b71dd81c2f8524a8a06a9aa8adde645e3cca723e3751",
+    "url": "https://www.encodeproject.org/files/ENCFF141VDZ/@@download/ENCFF141VDZ.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF143QDE.bed.gz": {
+    "bytes": 5864492,
+    "http_status": 200,
+    "md5": "7b84d6cf48c23653774d14188a98a439",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:07:21+00:00",
+    "sha256": "800f59266f1bda450779d04b67775f692537bd386798c06c9b20f732b6549a5b",
+    "url": "https://www.encodeproject.org/files/ENCFF143QDE/@@download/ENCFF143QDE.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF159DBG.bed.gz": {
+    "bytes": 5863373,
+    "http_status": 200,
+    "md5": "fe7c6dc9a6005458186a9d9e9c58340e",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:05:53+00:00",
+    "sha256": "7df8c2233777479d2b629f77c9605c10aea26feed1794ec9747fd768593e1d9f",
+    "url": "https://www.encodeproject.org/files/ENCFF159DBG/@@download/ENCFF159DBG.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF161XCB.bed.gz": {
+    "bytes": 6296735,
+    "http_status": 200,
+    "md5": "f14df03bc66c55a383d492fdceafced6",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:08:03+00:00",
+    "sha256": "00fe2d57de96d5c845956fda18803c9e1e69ad378de5dce86ac31fd4b26af169",
+    "url": "https://www.encodeproject.org/files/ENCFF161XCB/@@download/ENCFF161XCB.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF164ZIC.bed.gz": {
+    "bytes": 6202531,
+    "http_status": 200,
+    "md5": "602c8cc121b8f439619a0cb1b3ee4218",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:07:40+00:00",
+    "sha256": "01f13dff9f9ab79bf84541637ac2b14e2db4932d294ebce6f9f9c410f357c1a9",
+    "url": "https://www.encodeproject.org/files/ENCFF164ZIC/@@download/ENCFF164ZIC.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF173VWS.bed.gz": {
+    "bytes": 5982736,
+    "http_status": 200,
+    "md5": "dae2dcbeace192a8f95055ebc3306c90",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:06:10+00:00",
+    "sha256": "1788f32e24f1c74fb03a46a1f74fd067b817b7e0ba7097e0007812cc5ed69cfb",
+    "url": "https://www.encodeproject.org/files/ENCFF173VWS/@@download/ENCFF173VWS.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF209KFX.bed.gz": {
+    "bytes": 5902890,
+    "http_status": 200,
+    "md5": "2c62782be26984ae6c6ade2fc8753a94",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:07:41+00:00",
+    "sha256": "446a9b3eee72b89edc3d3affe16478e4770b2496bc2cb961291f18a33a4b3cc5",
+    "url": "https://www.encodeproject.org/files/ENCFF209KFX/@@download/ENCFF209KFX.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF220OPF.bed.gz": {
+    "bytes": 5494054,
+    "http_status": 200,
+    "md5": "a43295560703bb2285c0c0c8ace0356e",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:03:45+00:00",
+    "sha256": "f6b808515e6b4eeefb901cf4e4221d1336d1304be4eaf5c614d0f17ff3ddfb25",
+    "url": "https://www.encodeproject.org/files/ENCFF220OPF/@@download/ENCFF220OPF.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF234JIL.bed.gz": {
+    "bytes": 5792988,
+    "http_status": 200,
+    "md5": "5ca5bcec42e01fc6eb7259db3ff1301d",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:07:05+00:00",
+    "sha256": "29c8aabab8dbf01d0126a3abd0f91dfefe4b4de6db01fd0adf6b3c402a9aa8b9",
+    "url": "https://www.encodeproject.org/files/ENCFF234JIL/@@download/ENCFF234JIL.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF240EYJ.bed.gz": {
+    "bytes": 5870007,
+    "http_status": 200,
+    "md5": "2672642af6f1094859f70a673313b9ad",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:06:39+00:00",
+    "sha256": "9f734f4e8db2dd2abab918dc1c29e95bb72506379d205a763bbc202d92580647",
+    "url": "https://www.encodeproject.org/files/ENCFF240EYJ/@@download/ENCFF240EYJ.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF254UTV.bed.gz": {
+    "bytes": 5848798,
+    "http_status": 200,
+    "md5": "708bd11532c198fbeebeb0863e7b4734",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:06:46+00:00",
+    "sha256": "02c43cfc501f778e3709d146a0c1abd3134d267e2dd1ada749595ae68915cf81",
+    "url": "https://www.encodeproject.org/files/ENCFF254UTV/@@download/ENCFF254UTV.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF277LZQ.bed.gz": {
+    "bytes": 5932770,
+    "http_status": 200,
+    "md5": "71624bc1025d31d48adbb61b936c0a65",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:07:49+00:00",
+    "sha256": "c79b4c633fa302e87569a3d5835258f8ca94e17ebbbb74f73435263de6a464d9",
+    "url": "https://www.encodeproject.org/files/ENCFF277LZQ/@@download/ENCFF277LZQ.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF277WVZ.bed.gz": {
+    "bytes": 5874476,
+    "http_status": 200,
+    "md5": "65f42af103a73aa43de4f1244765ed09",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:05:45+00:00",
+    "sha256": "6b1a5543d587075000bc7658bbc77952bcd852f63b1dde8f629139cf409742b6",
+    "url": "https://www.encodeproject.org/files/ENCFF277WVZ/@@download/ENCFF277WVZ.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF286JUW.bed.gz": {
+    "bytes": 5837906,
+    "http_status": 200,
+    "md5": "d89936053298f376652c4297e521bf0e",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:07:14+00:00",
+    "sha256": "28ecc6327a6619e7dcdf5e40f6ec5febba95e95c60ecf0f42d72c3ae6a45c139",
+    "url": "https://www.encodeproject.org/files/ENCFF286JUW/@@download/ENCFF286JUW.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF286LIY.bed.gz": {
+    "bytes": 6004761,
+    "http_status": 200,
+    "md5": "7e50fd54fc319b60dbc5a594370ea63f",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:07:52+00:00",
+    "sha256": "67e557b61fa47a9097d6d3614dbdf3fd2b87f6a6600570488f67ca833cf2ae1b",
+    "url": "https://www.encodeproject.org/files/ENCFF286LIY/@@download/ENCFF286LIY.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF297HLX.bed.gz": {
+    "bytes": 5603250,
+    "http_status": 200,
+    "md5": "578c14503df393d3a4ca68b0660795bd",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:05:20+00:00",
+    "sha256": "66ace72050fafc47a80406ad87f0e3cdeb749772cff5aa1a5be40865315507b5",
+    "url": "https://www.encodeproject.org/files/ENCFF297HLX/@@download/ENCFF297HLX.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF347PUO.bed.gz": {
+    "bytes": 6076675,
+    "http_status": 200,
+    "md5": "a69996315f419322cc1b1ca4d4ecbc23",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:04:59+00:00",
+    "sha256": "667b0d36cca85165dd801148a2e1243acd64561ce2a3c9aac225053bcd8c4856",
+    "url": "https://www.encodeproject.org/files/ENCFF347PUO/@@download/ENCFF347PUO.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF374TXP.bed.gz": {
+    "bytes": 6100290,
+    "http_status": 200,
+    "md5": "adbe3d3affdf0ea9f2722c21c733eb63",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:07:46+00:00",
+    "sha256": "1b4f162c0032e938fffd25204b25734996dc3ce6b4b501d3ea4b713c363b0950",
+    "url": "https://www.encodeproject.org/files/ENCFF374TXP/@@download/ENCFF374TXP.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF376GVM.bed.gz": {
+    "bytes": 5853354,
+    "http_status": 200,
+    "md5": "563f5829824f347f0d9fa032468af67e",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:06:28+00:00",
+    "sha256": "0d9c6050ce08d8a2244f41d9f7b2c458946682157256ffb7f972d2fe01682af6",
+    "url": "https://www.encodeproject.org/files/ENCFF376GVM/@@download/ENCFF376GVM.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF397NVY.bed.gz": {
+    "bytes": 5652934,
+    "http_status": 200,
+    "md5": "4812e128089f2182fba82e8978926262",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:05:17+00:00",
+    "sha256": "797574fdffb9d0ae2a7434b9b59335894982884cb0a9212180305a0e2aa59d80",
+    "url": "https://www.encodeproject.org/files/ENCFF397NVY/@@download/ENCFF397NVY.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF424PPK.bed.gz": {
+    "bytes": 6032633,
+    "http_status": 200,
+    "md5": "d8d12ffa212b93c2d6237ebc8074136a",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:05:06+00:00",
+    "sha256": "a77a48f9dd4e82f023bc63a8ce80d74a7dbc6be9779dc9ef0afc97948758586f",
+    "url": "https://www.encodeproject.org/files/ENCFF424PPK/@@download/ENCFF424PPK.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF433RIG.bed.gz": {
+    "bytes": 5981489,
+    "http_status": 200,
+    "md5": "1f457b7279b569cb6e9aa1a552c8e1b5",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:08:11+00:00",
+    "sha256": "aa5b77145a272e36d891289207da9278c853b42e04bee19c1f6a740811a8c489",
+    "url": "https://www.encodeproject.org/files/ENCFF433RIG/@@download/ENCFF433RIG.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF442GEZ.bed.gz": {
+    "bytes": 5871558,
+    "http_status": 200,
+    "md5": "479e6bde463722418aedf8422171dd52",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:06:01+00:00",
+    "sha256": "f43e45cc4b1698db67ecf119ee81ce176a9610e6ee5d32a3f1f396a2850f8f52",
+    "url": "https://www.encodeproject.org/files/ENCFF442GEZ/@@download/ENCFF442GEZ.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF459VQD.bed.gz": {
+    "bytes": 5757007,
+    "http_status": 200,
+    "md5": "5f706141f48eb35bfb7ae5a7c0d7ac42",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:07:02+00:00",
+    "sha256": "329e830ee64d49e2842c6c779a2f6a782779d138fe1b79aefdcd4377e0d42d2f",
+    "url": "https://www.encodeproject.org/files/ENCFF459VQD/@@download/ENCFF459VQD.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF472RVE.bed.gz": {
+    "bytes": 5507513,
+    "http_status": 200,
+    "md5": "92704214c1f1b710d557633f075c3777",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:07:33+00:00",
+    "sha256": "e9ad08545de95465f345e37c5dc0c93df8f424d89825e733188dbcd5144b3bb3",
+    "url": "https://www.encodeproject.org/files/ENCFF472RVE/@@download/ENCFF472RVE.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF481RRI.bed.gz": {
+    "bytes": 6049026,
+    "http_status": 200,
+    "md5": "5845ac5c6030e0aea201e51da6a26712",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:05:08+00:00",
+    "sha256": "da9eb5078df463a85946ad959544b0cc86595c579894030dbc5a138e99f18dbf",
+    "url": "https://www.encodeproject.org/files/ENCFF481RRI/@@download/ENCFF481RRI.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF482PJD.bed.gz": {
+    "bytes": 5805517,
+    "http_status": 200,
+    "md5": "261b41ec8da22315000f43c05fab5d8e",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:05:49+00:00",
+    "sha256": "a24b11a9b08c62b38d41c4caeada5a47a448dc738451437552dd8b728a189ad5",
+    "url": "https://www.encodeproject.org/files/ENCFF482PJD/@@download/ENCFF482PJD.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF486XNR.bed.gz": {
+    "bytes": 5886828,
+    "http_status": 200,
+    "md5": "2a6917d2ed654b408cb192cf150b31f8",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:06:35+00:00",
+    "sha256": "12a8ff668dbdd570cb46fec656db12bce77011bdba090626823e48ea40f67b34",
+    "url": "https://www.encodeproject.org/files/ENCFF486XNR/@@download/ENCFF486XNR.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF504OGH.bed.gz": {
+    "bytes": 5586112,
+    "http_status": 200,
+    "md5": "b0afd5f23ad73b1429c61d554bbb17be",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:07:23+00:00",
+    "sha256": "a0ceca697624f5e64df1bc82035100e03beb8e34743f44259671d89e93c5d553",
+    "url": "https://www.encodeproject.org/files/ENCFF504OGH/@@download/ENCFF504OGH.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF519URU.bed.gz": {
+    "bytes": 5971088,
+    "http_status": 200,
+    "md5": "3853c801e4785fce7af6f7b8e21acbce",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:04:55+00:00",
+    "sha256": "f7aaa5025ea576f2586c4875dcd0b05c97f19cdbf26cc50d1e93a9b63ed06ba4",
+    "url": "https://www.encodeproject.org/files/ENCFF519URU/@@download/ENCFF519URU.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF525ZOU.bed.gz": {
+    "bytes": 6254252,
+    "http_status": 200,
+    "md5": "9076f30d3fffeab1938374dff1a5da6e",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:04:08+00:00",
+    "sha256": "389091a5a095a0580b6495bd6806781fe331d72aca31ca5d6fb89ac5f9f2381a",
+    "url": "https://www.encodeproject.org/files/ENCFF525ZOU/@@download/ENCFF525ZOU.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF557LXI.bed.gz": {
+    "bytes": 5989779,
+    "http_status": 200,
+    "md5": "7551271b360ba38dc9b38bf85bdab826",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:07:53+00:00",
+    "sha256": "cfd181101ae679be7fb4b693d09a9c1e3e435615609b24a0cf62d66f4a7862e6",
+    "url": "https://www.encodeproject.org/files/ENCFF557LXI/@@download/ENCFF557LXI.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF559WCB.bed.gz": {
+    "bytes": 5953878,
+    "http_status": 200,
+    "md5": "17d2b76f03a1713b6163cf14b64e30a7",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:04:49+00:00",
+    "sha256": "e4e66a92fd4ea7c039e29f80e27e20994d8e520ec587546d5fd107a20dc932e3",
+    "url": "https://www.encodeproject.org/files/ENCFF559WCB/@@download/ENCFF559WCB.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF562NIP.bed.gz": {
+    "bytes": 5682708,
+    "http_status": 200,
+    "md5": "38d07f769169bef470d07d5fd951a0cb",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:05:18+00:00",
+    "sha256": "6aba6f3635b4e1c08f8b4e329bed320ba39501014b70f8dab9df2cc3b2ee6dba",
+    "url": "https://www.encodeproject.org/files/ENCFF562NIP/@@download/ENCFF562NIP.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF597XNF.bed.gz": {
+    "bytes": 5748003,
+    "http_status": 200,
+    "md5": "36d4b4d18a41f3340e3c0ff9da6b7c81",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:06:25+00:00",
+    "sha256": "3755093a6bb7c24dc18cc53888be244516fb3ece6dd3e1f5844da52be9db3761",
+    "url": "https://www.encodeproject.org/files/ENCFF597XNF/@@download/ENCFF597XNF.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF606XHC.bed.gz": {
+    "bytes": 6050273,
+    "http_status": 200,
+    "md5": "3d77dbb44c417dfb1b1e546eca7fe1ba",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:08:28+00:00",
+    "sha256": "6bbdb850ce9a4eb3c66dc9e629e127f4c13846824aa76c8741b6f44998ff5496",
+    "url": "https://www.encodeproject.org/files/ENCFF606XHC/@@download/ENCFF606XHC.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF632EAF.bed.gz": {
+    "bytes": 5669458,
+    "http_status": 200,
+    "md5": "12712c8162b20e1fa0b34aeb62815d17",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:06:07+00:00",
+    "sha256": "2b11ddcecb1a2b5e93904ef6199e33a7d13ebb3eef1dfd0db07c8a5fa228bb18",
+    "url": "https://www.encodeproject.org/files/ENCFF632EAF/@@download/ENCFF632EAF.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF647AZN.bed.gz": {
+    "bytes": 6131450,
+    "http_status": 200,
+    "md5": "1db4cc4368177be736d8edec46518ae8",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:03:54+00:00",
+    "sha256": "d3e0754d08183777baf25cf0051dfaab86449757c4a8b379260c5a0840eeb5c9",
+    "url": "https://www.encodeproject.org/files/ENCFF647AZN/@@download/ENCFF647AZN.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF662DVD.bed.gz": {
+    "bytes": 6154598,
+    "http_status": 200,
+    "md5": "caf9fb0191dea267313676106e093f7e",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:07:44+00:00",
+    "sha256": "3054c3ef13e64ff5fc2248ad122a6633e94356ce78c210d88e5ddf5a2321789d",
+    "url": "https://www.encodeproject.org/files/ENCFF662DVD/@@download/ENCFF662DVD.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF666DBS.bed.gz": {
+    "bytes": 5663347,
+    "http_status": 200,
+    "md5": "7883e801d24b9b41fa3636db2df23d42",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:04:25+00:00",
+    "sha256": "820c2c501ff9105e2ea845e9cb50dd5da0c9e58e1614a824d4097e6bed82fdd4",
+    "url": "https://www.encodeproject.org/files/ENCFF666DBS/@@download/ENCFF666DBS.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF683ELD.bed.gz": {
+    "bytes": 5565829,
+    "http_status": 200,
+    "md5": "68a16e8b728ddd50371617525a145137",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:06:28+00:00",
+    "sha256": "9dbad2b29ea9f0854a94848b2e9b072cf64707d9e96461da9841aff3592e209d",
+    "url": "https://www.encodeproject.org/files/ENCFF683ELD/@@download/ENCFF683ELD.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF685GTN.bed.gz": {
+    "bytes": 6154554,
+    "http_status": 200,
+    "md5": "39fd4b68eff9a5f3319366195bc61ed1",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:03:56+00:00",
+    "sha256": "f0b509ffb4de12a16dcd8e7982d241dd56fd88667878f351b83dbc1d8528cf09",
+    "url": "https://www.encodeproject.org/files/ENCFF685GTN/@@download/ENCFF685GTN.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF691RNW.bed.gz": {
+    "bytes": 5748053,
+    "http_status": 200,
+    "md5": "0453f87d922ec2d7860585e061b690f2",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:08:11+00:00",
+    "sha256": "c1a342f52c17326d9ca5adc96f6442cbf657c933864358b68d7a13638f02fc29",
+    "url": "https://www.encodeproject.org/files/ENCFF691RNW/@@download/ENCFF691RNW.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF706VBU.bed.gz": {
+    "bytes": 5885546,
+    "http_status": 200,
+    "md5": "581dcadade704c469c5422249e7a7e24",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:06:59+00:00",
+    "sha256": "d331cb128798dff95f637da0ab8b4e720080e2f4932ca1b868d822961033330e",
+    "url": "https://www.encodeproject.org/files/ENCFF706VBU/@@download/ENCFF706VBU.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF708YCK.bed.gz": {
+    "bytes": 5938680,
+    "http_status": 200,
+    "md5": "5e74a1ffdaf90d0a5be0b8ab2e70d1f9",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:03:43+00:00",
+    "sha256": "dc9b079caad3f64ae2f3001e295fb404500a3759d4d2707edff06f657977746a",
+    "url": "https://www.encodeproject.org/files/ENCFF708YCK/@@download/ENCFF708YCK.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF720TDF.bed.gz": {
+    "bytes": 5767143,
+    "http_status": 200,
+    "md5": "dea6c2fc094430a4cf6ceb3574a11872",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:06:31+00:00",
+    "sha256": "e379647d215935cfa075c4b73b0a9bef9b875294512fae3e609446792af5a7ff",
+    "url": "https://www.encodeproject.org/files/ENCFF720TDF/@@download/ENCFF720TDF.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF721KCN.bed.gz": {
+    "bytes": 5887460,
+    "http_status": 200,
+    "md5": "34ceafedf7d8e478a55332e0a8be150b",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:06:40+00:00",
+    "sha256": "8d630d8f2343d4991db152a4004af56c64ccabde09679dd497743fd34d6243ec",
+    "url": "https://www.encodeproject.org/files/ENCFF721KCN/@@download/ENCFF721KCN.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF722ZAV.bed.gz": {
+    "bytes": 5838870,
+    "http_status": 200,
+    "md5": "36cef1437d6c5ee667b12a053c00086b",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:07:07+00:00",
+    "sha256": "9f61ba1fc4f22f7172d5d44b2736895eb902ab89749482f12d7854f11ae817bb",
+    "url": "https://www.encodeproject.org/files/ENCFF722ZAV/@@download/ENCFF722ZAV.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF726CAW.bed.gz": {
+    "bytes": 5975813,
+    "http_status": 200,
+    "md5": "30d2a5cff845a52352cfaacc514b659a",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:06:02+00:00",
+    "sha256": "2c47d29485054e0dc7e9daca117e7cec6887ad74cd67edd87b8d485855596e34",
+    "url": "https://www.encodeproject.org/files/ENCFF726CAW/@@download/ENCFF726CAW.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF729BHQ.bed.gz": {
+    "bytes": 5949759,
+    "http_status": 200,
+    "md5": "48842256dbeef3bfabf704a657021499",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:05:14+00:00",
+    "sha256": "0b99f161ff66a5765cf95bad0526a29dc3dc3dbceffb91dc18ac071d14ac9573",
+    "url": "https://www.encodeproject.org/files/ENCFF729BHQ/@@download/ENCFF729BHQ.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF741WAX.bed.gz": {
+    "bytes": 5829023,
+    "http_status": 200,
+    "md5": "fafa6b480dbc1ed8f3eaff5dc19c6971",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:05:46+00:00",
+    "sha256": "1b61371e87a63b09c3ea9e91966c86f0ed545e4012c5a37b85dda4861c9fc9fd",
+    "url": "https://www.encodeproject.org/files/ENCFF741WAX/@@download/ENCFF741WAX.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF753SPR.bed.gz": {
+    "bytes": 5731752,
+    "http_status": 200,
+    "md5": "cc8b1ffc5439182ba52c214835e658a9",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:07:18+00:00",
+    "sha256": "6723a545c50f36186089d34e210d469d6199cc3f513480b51cb44883c60f295c",
+    "url": "https://www.encodeproject.org/files/ENCFF753SPR/@@download/ENCFF753SPR.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF763GBN.bed.gz": {
+    "bytes": 6077325,
+    "http_status": 200,
+    "md5": "8ae4d61f0b96eac29d3b715e15ca8557",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:04:37+00:00",
+    "sha256": "64bc2483454209d825de693088fc06fd30dd11904033ca93e88b1b4acedb9068",
+    "url": "https://www.encodeproject.org/files/ENCFF763GBN/@@download/ENCFF763GBN.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF767UGV.bed.gz": {
+    "bytes": 5806934,
+    "http_status": 200,
+    "md5": "b7a6da83d48ace114739ab9678472b4b",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:06:17+00:00",
+    "sha256": "f9c02273a8e7508b8e1b5c2a7ab8f4dbc3d90186e85592e7e5f244a9b9eb2a10",
+    "url": "https://www.encodeproject.org/files/ENCFF767UGV/@@download/ENCFF767UGV.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF767UKR.bed.gz": {
+    "bytes": 5821409,
+    "http_status": 200,
+    "md5": "cc1708b69587de886124a54f9d1ce522",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:03:39+00:00",
+    "sha256": "8ce5fe05fdeec95c5ad910d2255be42e6f32ec7e877ce5877a522cf5ed906059",
+    "url": "https://www.encodeproject.org/files/ENCFF767UKR/@@download/ENCFF767UKR.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF778RBD.bed.gz": {
+    "bytes": 5696691,
+    "http_status": 200,
+    "md5": "88289894eda0cefc398f89f08014ba36",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:06:41+00:00",
+    "sha256": "3bdd8f38acd362768c7b7805ce324d17f8018db2046e6246929c0201fe979f70",
+    "url": "https://www.encodeproject.org/files/ENCFF778RBD/@@download/ENCFF778RBD.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF796SQR.bed.gz": {
+    "bytes": 5666711,
+    "http_status": 200,
+    "md5": "e0220dac20b94a9fd5ab4209f436a3b7",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:05:30+00:00",
+    "sha256": "c9a5df30333831a25a2fd9ec27c0eb68d18b60834a02f682726bdc15257d832e",
+    "url": "https://www.encodeproject.org/files/ENCFF796SQR/@@download/ENCFF796SQR.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF800SDH.bed.gz": {
+    "bytes": 5258429,
+    "http_status": 200,
+    "md5": "b0a09e046765e53c5ed4acc69f49cc0a",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:06:59+00:00",
+    "sha256": "953a30f17ced7a762df79d9a5a66ea8b1f214b256eda21b81c33aac4889df812",
+    "url": "https://www.encodeproject.org/files/ENCFF800SDH/@@download/ENCFF800SDH.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF825RTR.bed.gz": {
+    "bytes": 6026424,
+    "http_status": 200,
+    "md5": "1d4424ff141a8bf19df71654786c2b34",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:04:31+00:00",
+    "sha256": "bede5f73a1281c58687981d260d172ffdb80583f0424b66b8d633cbb55bbc13b",
+    "url": "https://www.encodeproject.org/files/ENCFF825RTR/@@download/ENCFF825RTR.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF836KDL.bed.gz": {
+    "bytes": 6038677,
+    "http_status": 200,
+    "md5": "cbac52a9024d267d67a40a3e36bb9618",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:06:54+00:00",
+    "sha256": "a2b948c27139275a6bbd27ea9058a226949613c507a07b0384ca98584bbe894c",
+    "url": "https://www.encodeproject.org/files/ENCFF836KDL/@@download/ENCFF836KDL.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF846INP.bed.gz": {
+    "bytes": 5814443,
+    "http_status": 200,
+    "md5": "91b244bb585036ace8f850d8cc24d1ec",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:05:31+00:00",
+    "sha256": "020c81fd66ba5f1101e1d86382173cc2f42532392bde2949daf79d9d7cff5f44",
+    "url": "https://www.encodeproject.org/files/ENCFF846INP/@@download/ENCFF846INP.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF854EGW.bed.gz": {
+    "bytes": 5839976,
+    "http_status": 200,
+    "md5": "ed0bc8219dc0abd22b8d22f722b5674e",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:05:43+00:00",
+    "sha256": "fbff70f1abff58b41d9e054d6a71a3d05ad50b0c6820ad47c95f5f351149052b",
+    "url": "https://www.encodeproject.org/files/ENCFF854EGW/@@download/ENCFF854EGW.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF869QZY.bed.gz": {
+    "bytes": 6015081,
+    "http_status": 200,
+    "md5": "425a941bb5810f7d2bcd4f5754156e05",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:06:41+00:00",
+    "sha256": "63a6751a301904c2234245001cea4f0035e8e6ffbb56c84f3d01cf39871afc7b",
+    "url": "https://www.encodeproject.org/files/ENCFF869QZY/@@download/ENCFF869QZY.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF876SOE.bed.gz": {
+    "bytes": 5959702,
+    "http_status": 200,
+    "md5": "48fa1088a4c5b28495f461735f2dedc2",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:04:04+00:00",
+    "sha256": "65f599d597e83f337b878893aa311a6df0f3aab3b81a90a1cd836e5e2aee7fc1",
+    "url": "https://www.encodeproject.org/files/ENCFF876SOE/@@download/ENCFF876SOE.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF879DWK.bed.gz": {
+    "bytes": 6017321,
+    "http_status": 200,
+    "md5": "b69fcf9aedd4388d6b01af8ffaeeecc8",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:03:57+00:00",
+    "sha256": "ae7378436c2f1324fd22e555c38cba0dcaccedbab007dcfe0d9ff05086ef2028",
+    "url": "https://www.encodeproject.org/files/ENCFF879DWK/@@download/ENCFF879DWK.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF958BQI.bed.gz": {
+    "bytes": 5510745,
+    "http_status": 200,
+    "md5": "9bb1879e8762d9616dc9799438671f08",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:04:24+00:00",
+    "sha256": "ab1cf6df4b4e5cb4c7e61a883b745c11ef15e54a0cc55db6cf1739f7d457e573",
+    "url": "https://www.encodeproject.org/files/ENCFF958BQI/@@download/ENCFF958BQI.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF960ISY.bed.gz": {
+    "bytes": 6033700,
+    "http_status": 200,
+    "md5": "2b0ad988e586c78c3db4fcc4e4788aa4",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:04:00+00:00",
+    "sha256": "21cf14422b848b60ae2b66de446cbb162fc891e22ea4dd5685d22182db2e7d4f",
+    "url": "https://www.encodeproject.org/files/ENCFF960ISY/@@download/ENCFF960ISY.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF967TLM.bed.gz": {
+    "bytes": 6011425,
+    "http_status": 200,
+    "md5": "a65dfd273e6441ddbc7aadbd239f6a25",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:04:17+00:00",
+    "sha256": "0734823c49ec1a94793fecef5e83d428046cc5408529337dff93590cac8a3f5a",
+    "url": "https://www.encodeproject.org/files/ENCFF967TLM/@@download/ENCFF967TLM.bed.gz"
+  },
+  "encode/abc_thresholded/ENCFF997PNZ.bed.gz": {
+    "bytes": 6167449,
+    "http_status": 200,
+    "md5": "e2c9638921b7e07f730c878e8ef964b3",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:04:46+00:00",
+    "sha256": "b04ca819b74d50ba6a3f5dae94ee4e69622f327d56f76430850bf0f636a252b2",
+    "url": "https://www.encodeproject.org/files/ENCFF997PNZ/@@download/ENCFF997PNZ.bed.gz"
+  },
+  "encode/ccre/ENCFF420VPZ.bed.gz": {
+    "bytes": 32795453,
+    "http_status": 200,
+    "md5": "ea1820bd71581ba01c94fc600fbf794d",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:12:04+00:00",
+    "sha256": "39d75c8e034d4c81b32020b14a9a616b6204215dccde18934450d02440e8f850",
+    "url": "https://www.encodeproject.org/files/ENCFF420VPZ/@@download/ENCFF420VPZ.bed.gz"
+  },
+  "encode/meta/re2g_annotation_search.json": {
+    "bytes": 5779873,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-29T23:00:42.346382+00:00",
+    "sha256": "8b7d2bda9427d672f753ab33475b4239443ce33412f40bd08d56db8cae0d6ca9",
+    "url": "https://www.encodeproject.org/search/?type=Annotation&annotation_type=element+gene+regulatory+interaction+predictions&status=released&software_used.software.name=distal-regulation-encode_re2g&limit=all&format=json&field=accession&field=status&field=date_released&field=assembly&field=description&field=donor&field=experimental_input&field=biosample_ontology.term_name&field=biosample_ontology.term_id&field=biosample_ontology.classification&field=software_used.software.name&field=files.accession&field=files.file_type&field=files.output_type&field=files.file_size&field=files.md5sum&field=files.status&field=files.aliases"
+  },
+  "encode/meta/tissue_set_experiments.json": {
+    "bytes": 220085,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-29T23:00:43.098482+00:00",
+    "sha256": "67fd9dfbdea5893666d10f9b03e36b1007153383ac05ea5c67793ea8a2ae05e5",
+    "url": "https://www.encodeproject.org/search/?type=Experiment&limit=all&format=json&field=accession&field=status&field=assay_term_name&field=biosample_summary&field=replicates.library.biosample.life_stage&field=replicates.library.biosample.age&field=replicates.library.biosample.age_units&accession=ENCSR000ELJ&accession=ENCSR000ELO&accession=ENCSR000EOO&accession=ENCSR000EOP&accession=ENCSR000EPD&accession=ENCSR000EQA&accession=ENCSR010ZMK&accession=ENCSR033DQS&accession=ENCSR033STL&accession=ENCSR059LXL&accession=ENCSR062DXC&accession=ENCSR072NBR&accession=ENCSR082PDJ&accession=ENCSR106RBR&accession=ENCSR108SYM&accession=ENCSR141NSQ&accession=ENCSR148MFM&accession=ENCSR166TEE&accession=ENCSR167XSQ&accession=ENCSR171ADO&accession=ENCSR171ETY&accession=ENCSR174GXG&accession=ENCSR193LYA&accession=ENCSR198JXW&accession=ENCSR217YRJ&accession=ENCSR270LZE&accession=ENCSR272RQX&accession=ENCSR274SDO&accession=ENCSR286WIA&accession=ENCSR294QCR&accession=ENCSR295ELC&accession=ENCSR297ORG&accession=ENCSR303YII&accession=ENCSR309YDN&accession=ENCSR317SIH&accession=ENCSR356QCD&accession=ENCSR357PMV&accession=ENCSR357RED&accession=ENCSR385AMY&accession=ENCSR388DHS&accession=ENCSR411MGY&accession=ENCSR426TPQ&accession=ENCSR431UEM&accession=ENCSR438TWI&accession=ENCSR440FZS&accession=ENCSR449HOQ&accession=ENCSR452EGE&accession=ENCSR476SDZ&accession=ENCSR514QHN&accession=ENCSR517NHP&accession=ENCSR520BAD&accession=ENCSR532CRI&accession=ENCSR585CGU&accession=ENCSR615WIN&accession=ENCSR619BNL&accession=ENCSR622CAH&accession=ENCSR649PJN&accession=ENCSR678PDD&accession=ENCSR686WJL&accession=ENCSR698CUE&accession=ENCSR753QKD&accession=ENCSR786FWF&accession=ENCSR788SOI&accession=ENCSR791BHE&accession=ENCSR805XIF&accession=ENCSR818HHN&accession=ENCSR818JGZ&accession=ENCSR826ERZ&accession=ENCSR856XLJ&accession=ENCSR861NUH&accession=ENCSR868XPR&accession=ENCSR888GBS&accession=ENCSR910OQF&accession=ENCSR937RVN&accession=ENCSR938UOR&accession=ENCSR949JYS&accession=ENCSR951XEN&accession=ENCSR956NOL&accession=ENCSR970DQR&accession=ENCSR973MKT&accession=ENCSR976XOY"
+  },
+  "encode/re2g_thresholded/ENCFF021FEJ.bed.gz": {
+    "bytes": 3052339,
+    "http_status": 200,
+    "md5": "26fd6b72d0b40d316b234b0c6209a1bb",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:02:28+00:00",
+    "sha256": "aed67c104a5b4f580edf30bbe03d162947a2b3a3a61b2398265022713ca2bb47",
+    "url": "https://www.encodeproject.org/files/ENCFF021FEJ/@@download/ENCFF021FEJ.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF028AXX.bed.gz": {
+    "bytes": 3818567,
+    "http_status": 200,
+    "md5": "511df5050df380b2533e76eae5e2fa43",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:03:22+00:00",
+    "sha256": "7132b490862ca5fb9ce0e6a554aaeaa4ec599b3ddeb65ab86235bf68f48da4fc",
+    "url": "https://www.encodeproject.org/files/ENCFF028AXX/@@download/ENCFF028AXX.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF067TAU.bed.gz": {
+    "bytes": 3804517,
+    "http_status": 200,
+    "md5": "72f62f2557084d7224dbe2908eb96de5",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:03:33+00:00",
+    "sha256": "e68900acdbe1939db8ccb9cd0eb6ae828c25db5e5c2274f72919ac0cf63d8114",
+    "url": "https://www.encodeproject.org/files/ENCFF067TAU/@@download/ENCFF067TAU.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF078OWI.bed.gz": {
+    "bytes": 3140246,
+    "http_status": 200,
+    "md5": "ccae879d2de531202388e5d08de6f2b6",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:03:04+00:00",
+    "sha256": "8eb37d5cf9616c87bb2b25c50c928b71be8194aae23979f1e3dda81aed9be560",
+    "url": "https://www.encodeproject.org/files/ENCFF078OWI/@@download/ENCFF078OWI.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF078SXD.bed.gz": {
+    "bytes": 3161818,
+    "http_status": 200,
+    "md5": "bdf4b7c9584cfed0c037d41edaab645a",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:03:12+00:00",
+    "sha256": "bda3be17e5cca6dac6716b73676ddcdfc0db108601959517bd214388c4dbf100",
+    "url": "https://www.encodeproject.org/files/ENCFF078SXD/@@download/ENCFF078SXD.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF093KMS.bed.gz": {
+    "bytes": 3108311,
+    "http_status": 200,
+    "md5": "b53e0ae4df0c545f3a7e4197e0e649a8",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:02:59+00:00",
+    "sha256": "41f70d666f95860da8bcf4291622f50c61ff921757d0f12d8ae5933ce5c70d03",
+    "url": "https://www.encodeproject.org/files/ENCFF093KMS/@@download/ENCFF093KMS.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF101UEA.bed.gz": {
+    "bytes": 3055676,
+    "http_status": 200,
+    "md5": "23ca6bafa600f79733b7e080381be116",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:02:33+00:00",
+    "sha256": "528578b95a38987fbb3f966d2ff17a507b8c3e3c8d340dddc4589046ec863770",
+    "url": "https://www.encodeproject.org/files/ENCFF101UEA/@@download/ENCFF101UEA.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF142VLD.bed.gz": {
+    "bytes": 3089373,
+    "http_status": 200,
+    "md5": "d1062f85e888f113a769e38a33f98e28",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:02:14+00:00",
+    "sha256": "030cb47bc897c1cdf89002c1aad375df6ed4004f24b397ea79fcc8c8a9200728",
+    "url": "https://www.encodeproject.org/files/ENCFF142VLD/@@download/ENCFF142VLD.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF153UVA.bed.gz": {
+    "bytes": 2949312,
+    "http_status": 200,
+    "md5": "33224a8bff243ba1cbb78c76050f2cca",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:03:26+00:00",
+    "sha256": "36a2358a320b2079602b0233187e79fa2f5069f3e8e251c42f1bfb0c13498ab5",
+    "url": "https://www.encodeproject.org/files/ENCFF153UVA/@@download/ENCFF153UVA.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF182YPS.bed.gz": {
+    "bytes": 3052074,
+    "http_status": 200,
+    "md5": "7535c5415f952298349e0c924e8384f2",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:03:08+00:00",
+    "sha256": "5ad1089b7318d9effbdd7e4325e9d03abfe690d18787be05c6339ef1da73c5fa",
+    "url": "https://www.encodeproject.org/files/ENCFF182YPS/@@download/ENCFF182YPS.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF182ZXS.bed.gz": {
+    "bytes": 3789684,
+    "http_status": 200,
+    "md5": "e7097c62ba73429c4df1a6ab24009c1a",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:01:58+00:00",
+    "sha256": "f545d9176874749459f46660e70809476edc07f571837a1afdc93495cd6040de",
+    "url": "https://www.encodeproject.org/files/ENCFF182ZXS/@@download/ENCFF182ZXS.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF187KWV.bed.gz": {
+    "bytes": 3241658,
+    "http_status": 200,
+    "md5": "8f3f5953d6f8bbcc4ecc1429ea0eee8a",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:02:49+00:00",
+    "sha256": "4f7f830f6ea80dd40cda716ba1c39628fb34011f1d808170c5a12e2b0264378c",
+    "url": "https://www.encodeproject.org/files/ENCFF187KWV/@@download/ENCFF187KWV.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF198TYF.bed.gz": {
+    "bytes": 2980567,
+    "http_status": 200,
+    "md5": "cd3989aed8b11f4df1d0286445d29616",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:03:31+00:00",
+    "sha256": "665e8ee9791fe10784e0edeee3ee56b1a833b29491c344e15248849d7bddb9cb",
+    "url": "https://www.encodeproject.org/files/ENCFF198TYF/@@download/ENCFF198TYF.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF203BXM.bed.gz": {
+    "bytes": 3275780,
+    "http_status": 200,
+    "md5": "a727151ce057afcdb1dd29a255ce5128",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:02:56+00:00",
+    "sha256": "37d9da26bb42149f23f01a3c1b4c5a23a29b393566942aa72594be2f458e8d60",
+    "url": "https://www.encodeproject.org/files/ENCFF203BXM/@@download/ENCFF203BXM.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF215QVH.bed.gz": {
+    "bytes": 3574962,
+    "http_status": 200,
+    "md5": "980913932e4513029a92f42dc25de5f7",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:01:23+00:00",
+    "sha256": "2521fb4b7b9030173825c128c35c9dfbf22957daac83c4f660a52e3ecadd3c99",
+    "url": "https://www.encodeproject.org/files/ENCFF215QVH/@@download/ENCFF215QVH.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF226MJG.bed.gz": {
+    "bytes": 3557459,
+    "http_status": 200,
+    "md5": "efe90991a3ba6746121c55044dfd1e54",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:03:16+00:00",
+    "sha256": "3fc2ddf7c35706c33120dad7d2493fb6445c424d6e2bb0caf94265f6a8a34374",
+    "url": "https://www.encodeproject.org/files/ENCFF226MJG/@@download/ENCFF226MJG.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF232DTY.bed.gz": {
+    "bytes": 3172662,
+    "http_status": 200,
+    "md5": "213dfbad7ed97101ff219118324b877a",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:03:05+00:00",
+    "sha256": "4a1bc5ac3f8a7672057fb1f03ea2b70cf13b319d881a7ed23c4e07d350edec4f",
+    "url": "https://www.encodeproject.org/files/ENCFF232DTY/@@download/ENCFF232DTY.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF252EQR.bed.gz": {
+    "bytes": 3753114,
+    "http_status": 200,
+    "md5": "3963da87143323a92f12a5152dadf3c9",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:02:01+00:00",
+    "sha256": "771670abe264eeeac3aa64ce8b799d5653836a69db044774da5f56a83af4e1b7",
+    "url": "https://www.encodeproject.org/files/ENCFF252EQR/@@download/ENCFF252EQR.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF252KRD.bed.gz": {
+    "bytes": 3178557,
+    "http_status": 200,
+    "md5": "e2eb920d435defda0a43203171c6c51b",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:03:28+00:00",
+    "sha256": "b0ea7683fa042993ae973de7f10928553bbf4c81902e3628f90fbd03c933f345",
+    "url": "https://www.encodeproject.org/files/ENCFF252KRD/@@download/ENCFF252KRD.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF256BVI.bed.gz": {
+    "bytes": 3043672,
+    "http_status": 200,
+    "md5": "dc833d71d12ffb7a4b54185c5e7a71f5",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:02:05+00:00",
+    "sha256": "990eb64294d4eda7892a9c18793c8f6d88b51ac9cc1e5f3d39abe77d5b92ee7d",
+    "url": "https://www.encodeproject.org/files/ENCFF256BVI/@@download/ENCFF256BVI.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF271MIS.bed.gz": {
+    "bytes": 3158017,
+    "http_status": 200,
+    "md5": "46203661c28f9c2fb201c58e2bce31a7",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:02:55+00:00",
+    "sha256": "4ff17d27e36f623a46b8e4bc9a91f15c7dfa5eb8201459c8df1887625e39a39a",
+    "url": "https://www.encodeproject.org/files/ENCFF271MIS/@@download/ENCFF271MIS.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF279PBB.bed.gz": {
+    "bytes": 3144658,
+    "http_status": 200,
+    "md5": "bde8daf16308a9d419e84eec502b88d7",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:02:32+00:00",
+    "sha256": "5e3a05f64c396ac4f2623f5daeb8630d266fb321a882b07424a701f2b6817a36",
+    "url": "https://www.encodeproject.org/files/ENCFF279PBB/@@download/ENCFF279PBB.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF285BNU.bed.gz": {
+    "bytes": 3185835,
+    "http_status": 200,
+    "md5": "3997ca8284ce360550240244b4c9429b",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:02:51+00:00",
+    "sha256": "65b5d2a9baab0458b28a3e820d5278d1c4443ed68a3cf0b5a6ce390be18dac6e",
+    "url": "https://www.encodeproject.org/files/ENCFF285BNU/@@download/ENCFF285BNU.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF288NJT.bed.gz": {
+    "bytes": 3955238,
+    "http_status": 200,
+    "md5": "8b133f30cd5e399dd3b3a4b9a89c3625",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:01:42+00:00",
+    "sha256": "39800d308dac0c13f61b3c72b029125bf41436a7f10c2a262997dfc87ed06bd1",
+    "url": "https://www.encodeproject.org/files/ENCFF288NJT/@@download/ENCFF288NJT.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF293FEJ.bed.gz": {
+    "bytes": 3083634,
+    "http_status": 200,
+    "md5": "52e6758b8c5ceebf08e9e0d03e1a99d9",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:02:43+00:00",
+    "sha256": "7aee52f2028dcbc7e3cec6bdabb88109b689a3a462f188e615a1a70483ab5451",
+    "url": "https://www.encodeproject.org/files/ENCFF293FEJ/@@download/ENCFF293FEJ.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF302FKT.bed.gz": {
+    "bytes": 3089581,
+    "http_status": 200,
+    "md5": "cd5beb251c5f4b79d057ce3eb283ae30",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:03:08+00:00",
+    "sha256": "8f5a67927b495c003f55865530b41f1de8057ef4513c7728a84d5c2edfe1cac3",
+    "url": "https://www.encodeproject.org/files/ENCFF302FKT/@@download/ENCFF302FKT.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF317BZA.bed.gz": {
+    "bytes": 3198295,
+    "http_status": 200,
+    "md5": "8971800450703c782f5f58dd9a77113a",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:03:20+00:00",
+    "sha256": "a8e136415eebda8af755e1512ab247bd1484abf697f62aba624611aed06f979e",
+    "url": "https://www.encodeproject.org/files/ENCFF317BZA/@@download/ENCFF317BZA.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF354YPF.bed.gz": {
+    "bytes": 3361670,
+    "http_status": 200,
+    "md5": "f2401a371a893c8a4f3e56a8310b1c5b",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:01:53+00:00",
+    "sha256": "c015ea5efe2330b4a17499abaac15e5e7ce507fc05533310d910167fde8d9205",
+    "url": "https://www.encodeproject.org/files/ENCFF354YPF/@@download/ENCFF354YPF.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF361IPH.bed.gz": {
+    "bytes": 3679334,
+    "http_status": 200,
+    "md5": "f48228bdc90613c969b98e0073989ff9",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:03:29+00:00",
+    "sha256": "6af60a439b1aaab4eaeee7dc9055ce1bd264c2c24a3ea09189e41e8a3b722a65",
+    "url": "https://www.encodeproject.org/files/ENCFF361IPH/@@download/ENCFF361IPH.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF363AFQ.bed.gz": {
+    "bytes": 3251384,
+    "http_status": 200,
+    "md5": "4c68c828ca866cc3dff9bc8ce91aba22",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:01:59+00:00",
+    "sha256": "3e7281381a7ae1e4ac33c2e95c0ff916338e1262ea8c9e3114061eba36f753ce",
+    "url": "https://www.encodeproject.org/files/ENCFF363AFQ/@@download/ENCFF363AFQ.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF368DND.bed.gz": {
+    "bytes": 3307253,
+    "http_status": 200,
+    "md5": "13c35983d0eb4cb0b9e100ac4c2eb002",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:03:25+00:00",
+    "sha256": "9b98778c6d8e8160e98b12f13bc894e8e696bde424c027ad5fb9855e53e2927a",
+    "url": "https://www.encodeproject.org/files/ENCFF368DND/@@download/ENCFF368DND.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF376VGB.bed.gz": {
+    "bytes": 3290405,
+    "http_status": 200,
+    "md5": "6bfa74ea9014ffdb855e20bbd9ee5d98",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:03:13+00:00",
+    "sha256": "9bad6c3837e04fd50ce1c6b1254ad06283d97c2b87c4bc63815b067cd392e3e6",
+    "url": "https://www.encodeproject.org/files/ENCFF376VGB/@@download/ENCFF376VGB.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF380IGU.bed.gz": {
+    "bytes": 3201075,
+    "http_status": 200,
+    "md5": "d62ca51bf2dc28b74aa3cbf0b82fc315",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:02:18+00:00",
+    "sha256": "39b3b2121d3ad19b4e4a3b0e0274ee99f954ea99ab32041d667a946d95b855a9",
+    "url": "https://www.encodeproject.org/files/ENCFF380IGU/@@download/ENCFF380IGU.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF391IKQ.bed.gz": {
+    "bytes": 3086471,
+    "http_status": 200,
+    "md5": "3c6bad4f2a3876836ca026d73cf2f1d8",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:02:27+00:00",
+    "sha256": "0530938cf73ebab0657a8539e3433b7123162431387dad6c914ade3bd4d050e0",
+    "url": "https://www.encodeproject.org/files/ENCFF391IKQ/@@download/ENCFF391IKQ.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF397QQQ.bed.gz": {
+    "bytes": 3406753,
+    "http_status": 200,
+    "md5": "ad251a4e66fb448ec70040f8ba8b7289",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:01:43+00:00",
+    "sha256": "a46a0738de30967c5d99da73b5b19b1d3fb510fb7f73743c8a65fc825caed62e",
+    "url": "https://www.encodeproject.org/files/ENCFF397QQQ/@@download/ENCFF397QQQ.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF418CES.bed.gz": {
+    "bytes": 3009243,
+    "http_status": 200,
+    "md5": "8f31db02e3c59c3a6b95457cf5dd9627",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:03:10+00:00",
+    "sha256": "c79de70b6b03b2de38e2dbad327523bac81fce1ebdb2663bd571fca64c45a7ff",
+    "url": "https://www.encodeproject.org/files/ENCFF418CES/@@download/ENCFF418CES.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF431AHB.bed.gz": {
+    "bytes": 3216138,
+    "http_status": 200,
+    "md5": "bf394d6f655eb8e61aee4c4137b9f853",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:03:00+00:00",
+    "sha256": "cba626b14480b3665871291f211798ded3681449546de6fcf0d774f12ec2b593",
+    "url": "https://www.encodeproject.org/files/ENCFF431AHB/@@download/ENCFF431AHB.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF446FFB.bed.gz": {
+    "bytes": 3141439,
+    "http_status": 200,
+    "md5": "a2ef5443149cbf5769cb7d89969f4d07",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:02:03+00:00",
+    "sha256": "033442ad219c19e098866117d087c2708010d5ae1a4524baf5b7b4f25d8e7382",
+    "url": "https://www.encodeproject.org/files/ENCFF446FFB/@@download/ENCFF446FFB.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF448WTH.bed.gz": {
+    "bytes": 3291811,
+    "http_status": 200,
+    "md5": "bf855366e207f3936ec593a04d545a13",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:03:21+00:00",
+    "sha256": "905caea7c9ab6867261f4c7db24868699040b9bfb3b28d5c832605de688c4d00",
+    "url": "https://www.encodeproject.org/files/ENCFF448WTH/@@download/ENCFF448WTH.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF495YYD.bed.gz": {
+    "bytes": 3116354,
+    "http_status": 200,
+    "md5": "a8cef891d8784e36fcc6aec43e76a000",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:01:50+00:00",
+    "sha256": "d0e1ab0fa5c256b0bcbd5f94bf0d0a102c48cc6db67bbe872ee104ca083dd81d",
+    "url": "https://www.encodeproject.org/files/ENCFF495YYD/@@download/ENCFF495YYD.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF498OWD.bed.gz": {
+    "bytes": 3078770,
+    "http_status": 200,
+    "md5": "69d9252e71e4ae02a53fb5acbdb51ef8",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:02:16+00:00",
+    "sha256": "41bb2c17ed052e062badaae4f2a5c7fe8ffada3ef8eb644765922bfd97218ef6",
+    "url": "https://www.encodeproject.org/files/ENCFF498OWD/@@download/ENCFF498OWD.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF500YLF.bed.gz": {
+    "bytes": 3125711,
+    "http_status": 200,
+    "md5": "b5da726f16f6ab9817acbd352b42f865",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:02:31+00:00",
+    "sha256": "6a4360780b3e5ecab1f7f1b4ac584dabb607f4884c10777f1001628b67eb9964",
+    "url": "https://www.encodeproject.org/files/ENCFF500YLF/@@download/ENCFF500YLF.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF512LZF.bed.gz": {
+    "bytes": 3554672,
+    "http_status": 200,
+    "md5": "2c7dfd3d49cc336c77f77e92ef8402bf",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:02:01+00:00",
+    "sha256": "ac4b6f4fd5989383c1cf01ade09419955ba26f58e1c47309049a39d0583e1ebd",
+    "url": "https://www.encodeproject.org/files/ENCFF512LZF/@@download/ENCFF512LZF.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF516EIO.bed.gz": {
+    "bytes": 3062868,
+    "http_status": 200,
+    "md5": "83f3a58a17819dde99e35e7d24808a6f",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:02:19+00:00",
+    "sha256": "a4d454d06d7c5b4340fa08960c20244f3de6120cff45b72d7170b566184253d7",
+    "url": "https://www.encodeproject.org/files/ENCFF516EIO/@@download/ENCFF516EIO.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF525LDP.bed.gz": {
+    "bytes": 3054429,
+    "http_status": 200,
+    "md5": "6e73fee25282c839379358a665571329",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:01:37+00:00",
+    "sha256": "ff5c95e2686dadc581cc91458487a9c1faec7116b831189d1941d13840c0d721",
+    "url": "https://www.encodeproject.org/files/ENCFF525LDP/@@download/ENCFF525LDP.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF532VAU.bed.gz": {
+    "bytes": 3046271,
+    "http_status": 200,
+    "md5": "56cb18a2c12349c71811289654a361e7",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:03:36+00:00",
+    "sha256": "51d0a9ba4ff1b63c253dddb116ee46e86edfe899f445d59372ff3cd7fd3af304",
+    "url": "https://www.encodeproject.org/files/ENCFF532VAU/@@download/ENCFF532VAU.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF547PNX.bed.gz": {
+    "bytes": 3042252,
+    "http_status": 200,
+    "md5": "e909652348a39ddbf4bd8f4a3fc2a606",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:02:18+00:00",
+    "sha256": "49fb9b6bd0938d3891ae1c13161d0a9289535fb4f343c9883a76e9ca70c47c29",
+    "url": "https://www.encodeproject.org/files/ENCFF547PNX/@@download/ENCFF547PNX.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF554GET.bed.gz": {
+    "bytes": 3152568,
+    "http_status": 200,
+    "md5": "297a117b49323c048ae9ead868e3d267",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:02:31+00:00",
+    "sha256": "a726d68fda5337cadc407c330a5aea93f5abad6570ad2cfe3ac4a378deed8c3d",
+    "url": "https://www.encodeproject.org/files/ENCFF554GET/@@download/ENCFF554GET.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF595GSZ.bed.gz": {
+    "bytes": 3161755,
+    "http_status": 200,
+    "md5": "c89e95b26d702c0cf17e3e611c19631c",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:03:18+00:00",
+    "sha256": "3be05710b636c937f2fd9b0ac602a738cb153c84778e21a6a75afcb1f1187e98",
+    "url": "https://www.encodeproject.org/files/ENCFF595GSZ/@@download/ENCFF595GSZ.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF595XDB.bed.gz": {
+    "bytes": 3355284,
+    "http_status": 200,
+    "md5": "14fb3d20ea6e7adc9fad0ea14c2364f4",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:01:35+00:00",
+    "sha256": "b5588360041a1acdef7df87a4a3139c30869b5371d74a77298b3265a75d86962",
+    "url": "https://www.encodeproject.org/files/ENCFF595XDB/@@download/ENCFF595XDB.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF602ERP.bed.gz": {
+    "bytes": 3184820,
+    "http_status": 200,
+    "md5": "746fc5ea754c60f0e15a14af255c5693",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:02:45+00:00",
+    "sha256": "ec8f63bb759fafe543fd8954f60f4fab56d27b810da5fe80248b439052d78bf7",
+    "url": "https://www.encodeproject.org/files/ENCFF602ERP/@@download/ENCFF602ERP.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF609UDZ.bed.gz": {
+    "bytes": 3245434,
+    "http_status": 200,
+    "md5": "568ebf1c9c0c499971ac1ebbd3852d39",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:02:53+00:00",
+    "sha256": "98281250d5c255ca5b5449f972a05d91bb1773bdc13f151caf8ed95694f20a79",
+    "url": "https://www.encodeproject.org/files/ENCFF609UDZ/@@download/ENCFF609UDZ.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF617UFT.bed.gz": {
+    "bytes": 3272652,
+    "http_status": 200,
+    "md5": "b79a12bdb9384c56c0773cdadb9bc98e",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:02:31+00:00",
+    "sha256": "68000130d2378edf5de5cf40430f007025a9cfa59e66f1cf94402c17c5df3876",
+    "url": "https://www.encodeproject.org/files/ENCFF617UFT/@@download/ENCFF617UFT.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF639DCY.bed.gz": {
+    "bytes": 3111287,
+    "http_status": 200,
+    "md5": "11df77e735edfa882a2bfbc3a97284e7",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:02:48+00:00",
+    "sha256": "87bd84821cb052634489007c5e8a994ef3964ed8c47dcc17f8b95d0cd05d447c",
+    "url": "https://www.encodeproject.org/files/ENCFF639DCY/@@download/ENCFF639DCY.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF697MHH.bed.gz": {
+    "bytes": 3051916,
+    "http_status": 200,
+    "md5": "7f3257ab5107181967dad6e80838f85e",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:02:47+00:00",
+    "sha256": "57bbfbd12a8fac85be23d20f69445de08b910a5ff6c67ef8ee5da8d4e4eb1b1a",
+    "url": "https://www.encodeproject.org/files/ENCFF697MHH/@@download/ENCFF697MHH.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF705ZKP.bed.gz": {
+    "bytes": 3391089,
+    "http_status": 200,
+    "md5": "e3a45a0004dd857f518aefe0c7997728",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:01:31+00:00",
+    "sha256": "1588d8c3dd99c48e30351e0b3dab90d7deb07fe66754df733451504bb96f80f2",
+    "url": "https://www.encodeproject.org/files/ENCFF705ZKP/@@download/ENCFF705ZKP.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF715KJO.bed.gz": {
+    "bytes": 3132422,
+    "http_status": 200,
+    "md5": "9badf0ff2d3063793c7549483aac9125",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:03:15+00:00",
+    "sha256": "16af3e3ca68545c7aa3eb56f392b70c3c9a2b8f7895f0246da62643a4ac18aa2",
+    "url": "https://www.encodeproject.org/files/ENCFF715KJO/@@download/ENCFF715KJO.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF721EVC.bed.gz": {
+    "bytes": 3413903,
+    "http_status": 200,
+    "md5": "9d900894adae93e8e96b6a9381cf31c4",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:01:41+00:00",
+    "sha256": "b5c6fea449d100eb9ccd360d596c590bd656d078a8f160b8498d535d3a1ed795",
+    "url": "https://www.encodeproject.org/files/ENCFF721EVC/@@download/ENCFF721EVC.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF723DJV.bed.gz": {
+    "bytes": 3223254,
+    "http_status": 200,
+    "md5": "fd4b5a4013392df3a00fb66ead02ed8c",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:02:23+00:00",
+    "sha256": "7e26c29789e0a92dc816d9f387dab94f2d0f69af38c00c57ca880acdcdcb9f12",
+    "url": "https://www.encodeproject.org/files/ENCFF723DJV/@@download/ENCFF723DJV.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF726IEE.bed.gz": {
+    "bytes": 3407915,
+    "http_status": 200,
+    "md5": "135206ec3b3a509bd7faaaf5a20d82d6",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:01:24+00:00",
+    "sha256": "b4eac9e9893f5cbb44f2221120d24c5dbefd3629bdde7adca62f8c949e55da07",
+    "url": "https://www.encodeproject.org/files/ENCFF726IEE/@@download/ENCFF726IEE.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF730GXP.bed.gz": {
+    "bytes": 3342256,
+    "http_status": 200,
+    "md5": "174329573ba42798c3f9257fd24e77b4",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:01:38+00:00",
+    "sha256": "e13943a93c2c3e266c2bf57e4f3d038a4c3c2ed79f7eb34d72d8e52cc759a464",
+    "url": "https://www.encodeproject.org/files/ENCFF730GXP/@@download/ENCFF730GXP.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF759FHY.bed.gz": {
+    "bytes": 3360138,
+    "http_status": 200,
+    "md5": "89119f450dfb87ca9a95b180a3d11722",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:01:25+00:00",
+    "sha256": "ba87b556f370722a5d1291c36df94152cd19d41a3f0bd195c0239323af83f540",
+    "url": "https://www.encodeproject.org/files/ENCFF759FHY/@@download/ENCFF759FHY.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF763KKM.bed.gz": {
+    "bytes": 3005620,
+    "http_status": 200,
+    "md5": "1de6bc391b82760ff6e13d24d2456dd9",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:02:54+00:00",
+    "sha256": "f93b3fbacb5c5f9fd57dbf7e137a5c173326e1c70dc094f274c22bc90daf8504",
+    "url": "https://www.encodeproject.org/files/ENCFF763KKM/@@download/ENCFF763KKM.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF778NZU.bed.gz": {
+    "bytes": 3510661,
+    "http_status": 200,
+    "md5": "89b64e1486a785596026e55b6408efbd",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:03:39+00:00",
+    "sha256": "791ae2041ceaff50b4457020f64cfed39118a6cc2bebb05ccfc1e71bb6b0df4e",
+    "url": "https://www.encodeproject.org/files/ENCFF778NZU/@@download/ENCFF778NZU.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF814SWJ.bed.gz": {
+    "bytes": 3028870,
+    "http_status": 200,
+    "md5": "1e4c7dac3cfed2ed606a4173c028d456",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:03:08+00:00",
+    "sha256": "5b5e4cd8931398deab542167728b95329c269754564689a8e380708aaca7195c",
+    "url": "https://www.encodeproject.org/files/ENCFF814SWJ/@@download/ENCFF814SWJ.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF828GDK.bed.gz": {
+    "bytes": 3287845,
+    "http_status": 200,
+    "md5": "4267ba4248a26be8be2da6b425495473",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:01:57+00:00",
+    "sha256": "276b38f21edb2574dcc3fabd00afe24552fb47a29d4ed71acce4277c4b88f8fb",
+    "url": "https://www.encodeproject.org/files/ENCFF828GDK/@@download/ENCFF828GDK.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF836CNE.bed.gz": {
+    "bytes": 3181435,
+    "http_status": 200,
+    "md5": "5fb7f9591b2d0ca136739d9bb0d9ab02",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:03:00+00:00",
+    "sha256": "0d56212782219e35c691ec03574c37f12d3f264251c82b210800016e16e06738",
+    "url": "https://www.encodeproject.org/files/ENCFF836CNE/@@download/ENCFF836CNE.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF850FNC.bed.gz": {
+    "bytes": 3551552,
+    "http_status": 200,
+    "md5": "0db29cb1dc930cadfd5f08257b631e56",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:01:28+00:00",
+    "sha256": "35b2f4dd244660058ac7fd67daf44e6873f25548872be69e4f54602bee540964",
+    "url": "https://www.encodeproject.org/files/ENCFF850FNC/@@download/ENCFF850FNC.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF865UGB.bed.gz": {
+    "bytes": 3157183,
+    "http_status": 200,
+    "md5": "a860df3059f0541d7ac17b0a133aece2",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:02:30+00:00",
+    "sha256": "9a5bc016500085e5243c837b8d098de1d248bdb7680259710bf442a1d1037862",
+    "url": "https://www.encodeproject.org/files/ENCFF865UGB/@@download/ENCFF865UGB.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF902UNK.bed.gz": {
+    "bytes": 3752120,
+    "http_status": 200,
+    "md5": "5cf27d785d2e2f549b780f18d2f6c763",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:01:45+00:00",
+    "sha256": "edb91b5a849cba563a797960411efe7a8550b99d4381e7d81d4bab59520e38a2",
+    "url": "https://www.encodeproject.org/files/ENCFF902UNK/@@download/ENCFF902UNK.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF915HSV.bed.gz": {
+    "bytes": 3026288,
+    "http_status": 200,
+    "md5": "2c050125bf2a174cd358f4cdcecca269",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:03:11+00:00",
+    "sha256": "e9c4569310599020eddf0f86b1ace7010a90f205cac781eb794b18958272469c",
+    "url": "https://www.encodeproject.org/files/ENCFF915HSV/@@download/ENCFF915HSV.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF926DVM.bed.gz": {
+    "bytes": 2991197,
+    "http_status": 200,
+    "md5": "39156b8d6b9340099d197dc4f9553bfd",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:03:41+00:00",
+    "sha256": "af8e65ac48f4b01f131d8827bad18933e57a07bea7289b3fcf3b8934edf11d88",
+    "url": "https://www.encodeproject.org/files/ENCFF926DVM/@@download/ENCFF926DVM.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF932BCP.bed.gz": {
+    "bytes": 3158089,
+    "http_status": 200,
+    "md5": "792d8a275bfa01ae5c022f13ab9500d9",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:01:39+00:00",
+    "sha256": "eac9ba46ad66773004654294b62d32413796d3caf4327fd59abb447917c09fbf",
+    "url": "https://www.encodeproject.org/files/ENCFF932BCP/@@download/ENCFF932BCP.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF943NBZ.bed.gz": {
+    "bytes": 3107639,
+    "http_status": 200,
+    "md5": "dc7f1c2cc66809b79604ac5bd01ff804",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:02:10+00:00",
+    "sha256": "1496738bf9e25298d12c275a4c85c422327d5a898e13e5a2c9b9d7ab3e3e01c0",
+    "url": "https://www.encodeproject.org/files/ENCFF943NBZ/@@download/ENCFF943NBZ.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF951VUI.bed.gz": {
+    "bytes": 3503466,
+    "http_status": 200,
+    "md5": "4d50001fbe7de5faba3d9c3fa3cdf15c",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:01:56+00:00",
+    "sha256": "a612a10d43885b0173d29f010eee2f464a16f119e717ddb7dc2150d93e9f7217",
+    "url": "https://www.encodeproject.org/files/ENCFF951VUI/@@download/ENCFF951VUI.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF952IWT.bed.gz": {
+    "bytes": 3123317,
+    "http_status": 200,
+    "md5": "bada41005300dc832cd462568fe485a8",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:03:05+00:00",
+    "sha256": "e7348e3fe42a958b31b9133a67e88f7f5195b55ec6d94de3ae031f8cbf7fb62b",
+    "url": "https://www.encodeproject.org/files/ENCFF952IWT/@@download/ENCFF952IWT.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF960VZX.bed.gz": {
+    "bytes": 3155569,
+    "http_status": 200,
+    "md5": "603f2186f33d6051e74ebf2ab8b4860e",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:02:19+00:00",
+    "sha256": "7e1467142a45f11dd3ad2df28132e17eb945e3e7039a3db2e9ed01f591e81e04",
+    "url": "https://www.encodeproject.org/files/ENCFF960VZX/@@download/ENCFF960VZX.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF964ETU.bed.gz": {
+    "bytes": 3256645,
+    "http_status": 200,
+    "md5": "13bb56aad81905c66f60a44a39e98457",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:02:13+00:00",
+    "sha256": "1583df0d87e676e8f7c5589c964ef730fac687ee9bde95b4f0d61194c1cb397f",
+    "url": "https://www.encodeproject.org/files/ENCFF964ETU/@@download/ENCFF964ETU.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF987UQY.bed.gz": {
+    "bytes": 3750355,
+    "http_status": 200,
+    "md5": "4dbb96eef426c10584b60a70a4a428d3",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:01:37+00:00",
+    "sha256": "2a9c7a8811c49b7f670ada440ec25b6f8ab50e9c3cee9f6c0fc556e5c14167f0",
+    "url": "https://www.encodeproject.org/files/ENCFF987UQY/@@download/ENCFF987UQY.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF992UQC.bed.gz": {
+    "bytes": 3012726,
+    "http_status": 200,
+    "md5": "ed9bb054ac0521365482b5e84e2eb04b",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:03:41+00:00",
+    "sha256": "88cc2dbbb1c8d5fff2fd0f83ee9b165a10547b4f6454565d067a6bade76893bd",
+    "url": "https://www.encodeproject.org/files/ENCFF992UQC/@@download/ENCFF992UQC.bed.gz"
+  },
+  "encode/re2g_thresholded/ENCFF994ISP.bed.gz": {
+    "bytes": 3130140,
+    "http_status": 200,
+    "md5": "16accb3c24a47fa5b9e314a613df9623",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T23:02:16+00:00",
+    "sha256": "968c5c3034e4ca60a3715b92dbacdeb8cdd2ab08114fd2de657bac99c4678797",
+    "url": "https://www.encodeproject.org/files/ENCFF994ISP/@@download/ENCFF994ISP.bed.gz"
+  },
+  "ensembl/GRCh37_to_GRCh38.chain.gz": {
+    "bytes": 285250,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-29T23:12:06.520312+00:00",
+    "sha256": "351de3cd4a01d9fcffd38881981767b697090d2eba876740891b96d5c546b100",
+    "url": "https://ftp.ensembl.org/pub/assembly_mapping/homo_sapiens/GRCh37_to_GRCh38.chain.gz"
+  },
+  "ensembl/assembly_mapping_CHECKSUMS.txt": {
+    "bytes": 840,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-29T23:12:08.026956+00:00",
+    "sha256": "55d11e2a6d8f7df6e0c0887e2ef5e7d096b743dfabf47b2b2e45fdb45b3d894d",
+    "url": "https://ftp.ensembl.org/pub/assembly_mapping/homo_sapiens/CHECKSUMS"
+  },
+  "geo/GSE149683/GSE149683_File_S1.Master_list_of_sites.txt.gz": {
+    "bytes": 14295709,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-29T23:12:18.507945+00:00",
+    "sha256": "c77d4f0077411168654cbfce4129287f7d468d562d2269e01306691f92ebca92",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE149nnn/GSE149683/suppl/GSE149683_File_S1.Master_list_of_sites.txt.gz"
+  },
+  "geo/GSE149683/GSE149683_File_S4.Specificity_scores_for_top_10000_sites_per_cell_type.txt.gz": {
+    "bytes": 15355898,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-29T23:24:26.816213+00:00",
+    "sha256": "6532a51e5a97568fe36628495bae9f9603c09cba1914fa625aa787af2a72ccf5",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE149nnn/GSE149683/suppl/GSE149683_File_S4.Specificity_scores_for_top_10000_sites_per_cell_type.txt.gz"
+  },
+  "gwas/GCST006902/Genomewide_Summmary_Stats_TSRH.tsv.valid.gz": {
+    "bytes": 55486840,
+    "http_status": 206,
+    "last_modified": "Tue, 21 Apr 2020 23:01:22 GMT",
+    "md5": "9b2aa55d3b00e27cc4f9f02ce744579d",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T22:58:16.965776+00:00",
+    "sha256": "216afc1f2b8fe034f32761f274155a1eb091b2f903adafd31296dd863e6bb4e9",
+    "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST006001-GCST007000/GCST006902/Genomewide_Summmary_Stats_TSRH.tsv.valid.gz"
+  },
+  "gwas/GCST008789/AIS_ImputationMETA.RSQR03_MAF005.txt.gz": {
+    "bytes": 217991744,
+    "http_status": 206,
+    "last_modified": "Tue, 01 Oct 2019 23:02:24 GMT",
+    "md5": "31c702165df7e29ba49923f8a30febeb",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T22:53:20.461221+00:00",
+    "sha256": "684519c2af37f297d0a5ede4f5f995e3c22f13256d66a452d2854bd9090f4a83",
+    "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST008001-GCST009000/GCST008789/AIS_ImputationMETA.RSQR03_MAF005.txt.gz"
+  },
+  "gwas/GCST90179478/GCST90179478_buildGRCh37.tsv.gz": {
+    "bytes": 122437859,
+    "http_status": 206,
+    "last_modified": "Wed, 17 Jun 2026 04:58:51 GMT",
+    "md5": "ff19b75efae12c582e87c5054643b073",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T22:56:34.582160+00:00",
+    "sha256": "4fbcde429a98ed02443510af800c4ec1b6f1a49f169118cdd6d279f9adb6ac16",
+    "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90179001-GCST90180000/GCST90179478/GCST90179478_buildGRCh37.tsv.gz"
+  }
+}

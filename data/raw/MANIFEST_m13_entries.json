@@ -1,0 +1,65 @@
+{
+  "epifactors/description.html": {
+    "bytes": 8672,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T01:23:47.500466+00:00",
+    "sha256": "8006abd5e01ef10635e2d19d7c216b8c732899826300d8918e5ce5283a8be06d",
+    "url": "https://epifactors.autosome.org/description"
+  },
+  "epifactors/genes.html": {
+    "bytes": 607365,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T01:26:58.681068+00:00",
+    "sha256": "7ea38a699217c20ec62388e95bb9e8af2ba3671ea414a3205dfa0171601ec20f",
+    "url": "https://epifactors.autosome.org/genes"
+  },
+  "epifactors/index.html": {
+    "bytes": 6655,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T01:23:30.094895+00:00",
+    "sha256": "5931d8e13f8088041aaeef8a311c21c89de2ba3c67b2063ae9ce813f9634e2ba",
+    "url": "https://epifactors.autosome.org/"
+  },
+  "epifactors/v2.1_EpiGenes_histones.csv": {
+    "bytes": 24323,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T01:25:08.769690+00:00",
+    "sha256": "5d31782c36812a5fc68aa8ed453bf8e7d4d4c71d81e14d1ce2a1ad4ec6fc17b0",
+    "url": "https://epifactors.autosome.org/public_data/v2.1/EpiGenes_histones.csv"
+  },
+  "epifactors/v2.1_EpiGenes_lncrnas.csv": {
+    "bytes": 38929,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T01:25:07.422100+00:00",
+    "sha256": "e36df63ba2f5ec08d48d002694545f954645f0e341de7c011fa286d8bcbcb5e1",
+    "url": "https://epifactors.autosome.org/public_data/v2.1/EpiGenes_lncrnas.csv"
+  },
+  "epifactors/v2.1_EpiGenes_main.csv": {
+    "bytes": 378810,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T01:25:06.537883+00:00",
+    "sha256": "4997647dccc97e067ff1a59408f7b3482746a1bdc00b7c37a32627899d2cbd63",
+    "url": "https://epifactors.autosome.org/public_data/v2.1/EpiGenes_main.csv"
+  },
+  "europepmc/PMC8756545_levy2022_fulltext.xml": {
+    "bytes": 216848,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T01:25:25.881926+00:00",
+    "sha256": "19226a7c1823d4484442426ce0f6ca3ef7932de27492c1b293c906b4e25c22a6",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8756545/fullTextXML"
+  },
+  "europepmc/PMC8756545_levy2022_meta.json": {
+    "bytes": 33936,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T01:25:26.748214+00:00",
+    "sha256": "4a0db3a4013e21bc53560e55b976c2b8f8517a8febc2f6229ea3feae59788be1",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC8756545&format=json&resultType=core"
+  },
+  "geneimprint/genes_by_species_Homo_sapiens.html": {
+    "bytes": 100523,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T01:23:29.150833+00:00",
+    "sha256": "0a818ddabc54130f0a7d12c1a1184284d08307c91575f016b6d7f1045bbf84b4",
+    "url": "https://www.geneimprint.com/site/genes-by-species.Homo+sapiens"
+  }
+}

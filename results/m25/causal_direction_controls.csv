@@ -1,0 +1,15 @@
+start_symbol,signature,graph,declared_direction,scored,n_predicted,score,p_perm_two_sided,result
+PIEZO2,GSE256369|Piezo2_cKO_vs_control_soleus,G_db,score < 0,False,0,,,not assessable (start node not scorable)
+PIEZO2,GSE256369|Piezo2_cKO_vs_control_soleus,G_aug,score < 0,True,39,-2.243583076,0.4730526947,as declared
+PIEZO2,GSE256369|Piezo2_cKO_vs_control_gastrocnemius,G_db,score < 0,False,0,,,not assessable (start node not scorable)
+PIEZO2,GSE256369|Piezo2_cKO_vs_control_gastrocnemius,G_aug,score < 0,True,39,-4.513751121,0.002899710029,as declared
+MYH3,GSE100331|Myh3_KO_vs_WT_quadriceps,G_db,score < 0,False,0,,,not assessable (start node not scorable)
+MYH3,GSE100331|Myh3_KO_vs_WT_quadriceps,G_aug,score < 0,True,68,5.335251607,0.1389861014,opposite to declared
+MYH3,GSE100331|Myh3_KO_vs_WT_tibialis_anterior,G_db,score < 0,False,0,,,not assessable (start node not scorable)
+MYH3,GSE100331|Myh3_KO_vs_WT_tibialis_anterior,G_aug,score < 0,True,68,1.205850908,0.4462553745,opposite to declared
+MYH3,GSE100331|Myh3_KO_vs_WT_gastrocnemius,G_db,score < 0,False,0,,,not assessable (start node not scorable)
+MYH3,GSE100331|Myh3_KO_vs_WT_gastrocnemius,G_aug,score < 0,True,69,2.187908902,0.5665433457,opposite to declared
+MYH3,GSE100331|Myh3_KO_vs_WT_diaphragm,G_db,score < 0,False,0,,,not assessable (start node not scorable)
+MYH3,GSE100331|Myh3_KO_vs_WT_diaphragm,G_aug,score < 0,True,72,4.448962952,0.5160483952,opposite to declared
+ZC4H2,GSE208171|ZC4H2_knockdown_vs_control,G_db,score < 0,False,0,,,not assessable (start node not scorable)
+ZC4H2,GSE208171|ZC4H2_knockdown_vs_control,G_aug,score < 0,False,0,,,not assessable (start node not scorable)

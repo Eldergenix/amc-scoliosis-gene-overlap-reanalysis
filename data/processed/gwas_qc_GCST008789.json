@@ -1,0 +1,50 @@
+{
+  "build_verification": {
+    "position_overlap_with": {
+      "GCST006902": {
+        "fraction_positions_shared": 0.3485028430790213,
+        "fraction_shared_after_1kb_shift": 0.00168045864660764
+      },
+      "GCST90179478": {
+        "fraction_positions_shared": 0.5836273561964249,
+        "fraction_shared_after_1kb_shift": 0.0036736758962024585
+      }
+    },
+    "top_association": {
+      "chr": 10,
+      "genes_within_250kb_in_grch37_model": [
+        "BTRC",
+        "KAZALD1",
+        "LBX1",
+        "LZTS2",
+        "MRPL43",
+        "PDZD7",
+        "SEMA4G",
+        "SFXN3",
+        "TLX1",
+        "TWNK"
+      ],
+      "p": 2.009e-82,
+      "pos": 102979207
+    }
+  },
+  "duplicated_chr_pos": 0,
+  "invalid_p_or_position": 0,
+  "lambda_gc": 1.1608567679692101,
+  "mean_chi2": 1.2051422087524304,
+  "min_p": 2.009e-82,
+  "n_p_below_5e-8": 1112,
+  "non_autosomal_or_unparsed_chr": 278943,
+  "p_below_floor": 0,
+  "rows": 9570454,
+  "snps_used": 9291511,
+  "source": {
+    "bytes": 217991744,
+    "last_modified": "Tue, 01 Oct 2019 23:02:24 GMT",
+    "md5": "31c702165df7e29ba49923f8a30febeb",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T07:39:43.687604+00:00",
+    "sha256": "684519c2af37f297d0a5ede4f5f995e3c22f13256d66a452d2854bd9090f4a83",
+    "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST008001-GCST009000/GCST008789/AIS_ImputationMETA.RSQR03_MAF005.txt.gz"
+  }
+}

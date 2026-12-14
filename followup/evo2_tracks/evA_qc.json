@@ -1,0 +1,19 @@
+{
+ "n_scored": 307,
+ "n_case_scored": 96,
+ "n_control_scored": 211,
+ "strand_spearman_delta": 0.7776663522975077,
+ "strand_spearman_llr": 0.6741408828173826,
+ "strand_spearman_local": 0.8901594988010012,
+ "llr_lp4_vs_perbase_maxabs_fwd": 0.2069500982761383,
+ "llr_lp4_vs_perbase_maxabs_rev": 0.14882516860961914,
+ "abs_prefix_mean_median": 0.26743144635111094,
+ "abs_prefix_mean_q95": 1.0682061841995163,
+ "abs_suffix_mean_median": 1.3491755114519037,
+ "frac_abs_suffix_above_prefix_q95_all": 0.5765472312703583,
+ "frac_abs_suffix_above_prefix_q95_case": 0.5104166666666666,
+ "frac_abs_suffix_above_prefix_q95_control": 0.6066350710900474,
+ "median_abs_prefix_over_abs_suffix": 0.1995638064371624,
+ "spearman_abs_s_vs_abs_llr": 0.716010510226621,
+ "spearman_abs_s_vs_abs_local": 0.8179014572959773
+}

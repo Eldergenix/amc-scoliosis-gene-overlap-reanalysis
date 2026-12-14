@@ -1,0 +1,6 @@
+{
+  "file_expected": "data/external/followup/gp_forward_predictions_2026.csv",
+  "file_present": false,
+  "reason": "the follow-up session's files could not be copied into data/external/followup/ in this track (the copy was held by a platform safety check awaiting the user's approval)",
+  "status": "not assessed"
+}

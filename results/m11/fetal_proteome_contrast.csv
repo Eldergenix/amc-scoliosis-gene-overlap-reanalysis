@@ -1,0 +1,5 @@
+outcome_definition,predictor,n,n_intersection,n_amc_only,n_exposed,n_exposed_intersection,n_exposed_amc_only,model,covariate_adjusted,status,reason,odds_ratio,ci_low,ci_high,log_or,se,p_plrt
+"SpectralCount > 0 (Human Proteome Map, Expression Atlas E-PROT-1)",protein detected in fetal heart,437,228,209,152,95,57,unadjusted,False,ok,,1.897248005,1.268760126,2.837061095,0.6404044179,0.2052878943,0.001584214036
+"SpectralCount > 0 (Human Proteome Map, Expression Atlas E-PROT-1)",protein detected in fetal heart,437,228,209,152,95,57,adjusted_m0_covariates,True,ok,,1.855568815,1.204272927,2.859099088,0.6181912878,0.2205690221,0.004471904703
+"SpectralCount > 0 (Human Proteome Map, Expression Atlas E-PROT-1)",protein detected in any fetal tissue,437,228,209,220,124,96,unadjusted,False,ok,,1.401269306,0.9614189801,2.042351679,0.3373784731,0.1922058442,0.07799720173
+"SpectralCount > 0 (Human Proteome Map, Expression Atlas E-PROT-1)",protein detected in any fetal tissue,437,228,209,220,124,96,adjusted_m0_covariates,True,ok,,1.368085809,0.9107926323,2.054977955,0.3134125431,0.2075778455,0.1278285632

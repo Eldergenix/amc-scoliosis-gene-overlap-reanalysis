@@ -1,0 +1,5 @@
+record,role,analysis_id,definition,genebass_description,coding_description,trait_type,n_cases,n_controls,saige_version
+M41_scoliosis,primary,icd_first_occurrence-131906-both_sexes--,"ICD-10 M41 scoliosis, UK Biobank first-occurrence field 131906",Date M41 first reported (scoliosis),,icd_first_occurrence,2323,392518,SAIGE_0.44.5
+M40_kyphosis_lordosis,secondary,icd_first_occurrence-131904-both_sexes--,"ICD-10 M40 kyphosis and lordosis, UK Biobank first-occurrence field 131904",Date M40 first reported (kyphosis and lordosis),,icd_first_occurrence,451,394390,SAIGE_0.44.5
+Q76_congenital_spine,secondary,icd_first_occurrence-132562-both_sexes--,"ICD-10 Q76 congenital malformations of spine and bony thorax, UK Biobank first-occurrence field 132562",Date Q76 first reported (congenital malformations of spine and bony thorax),,icd_first_occurrence,582,394259,SAIGE_0.44.5
+selfreport_scoliosis,secondary,categorical-20002-both_sexes-1535-,"self-reported non-cancer illness, UK Biobank field 20002 code 1535 scoliosis","Non-cancer illness code, self-reported",scoliosis,categorical,260,394523,SAIGE_0.44.5

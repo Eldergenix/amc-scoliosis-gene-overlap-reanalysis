@@ -1,0 +1,97 @@
+{
+  "CORUM": {
+    "amc_genes_in_a_complex": {
+      "amc_only": 87,
+      "amc_sc_intersection": 106
+    },
+    "cocomplex_pair_density": {
+      "B": 10000,
+      "density_amc_only": 0.0012519002056693195,
+      "density_intersection": 0.0007661074082586379,
+      "difference": -0.0004857927974106816,
+      "n_amc_only": 212,
+      "n_intersection": 229,
+      "null_mean": -5.225862309104124e-07,
+      "null_sd": 0.0003081349800373234,
+      "p_lower": 0.057694230576942306,
+      "p_two_sided": 0.11538846115388461,
+      "p_upper": 0.9424057594240576,
+      "pairs_amc_only": 28,
+      "pairs_intersection": 20
+    },
+    "complexes_containing_an_amc_gene": 581,
+    "complexes_tested_in_scan": 10,
+    "complexes_with_two_or_more_mapped_subunits": 5298,
+    "file": {
+      "bytes": 1387188,
+      "retrieved_utc": "2026-11-30T01:35:45.171813+00:00",
+      "sha256": "78840dfede206f1a0333181b2f71f0863eb86aa437213afb53260a5cac2ba5e8",
+      "upstream_bytes": 6268940,
+      "upstream_sha256": "5e40556eb59bb767f3396ba8c080f64c777903ffca9102345fdc35662a2e0282",
+      "url": "https://mips.helmholtz-muenchen.de/fastapi-corum/public/file/download_current_file?file_id=human&file_format=txt"
+    },
+    "n_catalogue": {
+      "amc_only": 212,
+      "amc_sc_intersection": 229
+    },
+    "parse_counts": {
+      "complexes_in_file": 5628,
+      "complexes_with_mapped_subunit": 5628,
+      "genes": 5134,
+      "human_complexes": 5628,
+      "organisms": {
+        "Human": 5628
+      },
+      "subunit_accessions_unmapped": 65
+    },
+    "role": "primary source for S6",
+    "scan_min_q": 0.2488243274570499,
+    "scan_n_p_lt_0_05": 0
+  },
+  "ComplexPortal": {
+    "amc_genes_in_a_complex": {
+      "amc_only": 61,
+      "amc_sc_intersection": 74
+    },
+    "cocomplex_pair_density": {
+      "B": 10000,
+      "density_amc_only": 0.0010283465975140839,
+      "density_intersection": 0.0009959396307362292,
+      "difference": -3.240696677785462e-05,
+      "n_amc_only": 212,
+      "n_intersection": 229,
+      "null_mean": 2.6727146609426016e-06,
+      "null_sd": 0.0002771783414012786,
+      "p_lower": 0.44245575442455753,
+      "p_two_sided": 0.8849115088491151,
+      "p_upper": 0.5576442355764424,
+      "pairs_amc_only": 23,
+      "pairs_intersection": 26
+    },
+    "complexes_containing_an_amc_gene": 266,
+    "complexes_tested_in_scan": 10,
+    "complexes_with_two_or_more_mapped_subunits": 2238,
+    "file": {
+      "bytes": 927085,
+      "retrieved_utc": "2026-11-30T01:35:55.183237+00:00",
+      "sha256": "b575af18194abb749b06b121390735a2f2036e24ef315d931b5ed9a1084da113",
+      "upstream_bytes": 5362905,
+      "upstream_sha256": "f9e977e0cce4f518de066eb267c70cabc2f8c1e659cfc1c164fbee41d4380d53",
+      "url": "https://ftp.ebi.ac.uk/pub/databases/intact/complex/current/complextab/9606.tsv"
+    },
+    "n_catalogue": {
+      "amc_only": 212,
+      "amc_sc_intersection": 229
+    },
+    "parse_counts": {
+      "complexes_in_file": 2533,
+      "complexes_with_mapped_subunit": 2533,
+      "genes": 3687,
+      "participant_accessions_unmapped": 53,
+      "participants_not_uniprot_protein": 52
+    },
+    "role": "sensitivity source",
+    "scan_min_q": 0.20735360621420826,
+    "scan_n_p_lt_0_05": 0
+  }
+}

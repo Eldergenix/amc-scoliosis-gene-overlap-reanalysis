@@ -1,0 +1,4 @@
+analysis,study,alpha,n_amc_in_universe,n_amc_linked,n_intersection_linked,n_amc_only_linked,n_complete_cases,n_linked_complete_cases,linked_genes,status,ld_label
+S1,GCST008789,5e-08,393,1,1,0,393,1,ADGRG6,not assessable: 1 linked AMC genes with complete covariates (minimum 5),"not LD-aware (fixed 500 kb distance windows; no clumping, no fine-mapping)"
+S1,GCST90179478,5e-08,393,0,0,0,393,0,,not assessable: 0 linked AMC genes with complete covariates (minimum 5),"not LD-aware (fixed 500 kb distance windows; no clumping, no fine-mapping)"
+S1,GCST006902,5e-08,393,1,1,0,393,1,ADGRG6,not assessable: 1 linked AMC genes with complete covariates (minimum 5),"not LD-aware (fixed 500 kb distance windows; no clumping, no fine-mapping)"

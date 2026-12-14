@@ -1,0 +1,7 @@
+test,covariate_adjusted,n,n_intersection,n_amc_only,df,statistic,or,or_ci_low,or_ci_high,p_uncorrected,label,n_carriers,status
+"fetal-restricted FR-A (Evo-Devo, any organ) vs partition, odds ratio",False,437,228,209,1,,0.7489113038,0.4352225902,1.288692622,0.2920887415,"secondary, uncorrected",61,assessed
+"fetal-restricted FR-A (Evo-Devo, any organ) vs partition, odds ratio",True,437,228,209,1,,0.7561369489,0.4004490823,1.427754765,0.3830911007,"secondary, uncorrected",61,assessed
+"fetal-restricted FR-B (skeletal muscle) vs partition, odds ratio",False,437,228,209,1,,0.7174812457,0.3904905643,1.318288801,0.2787301175,"secondary, uncorrected",47,assessed
+"fetal-restricted FR-B (skeletal muscle) vs partition, odds ratio",True,437,228,209,1,,0.681752579,0.3569709686,1.302029072,0.2383389,"secondary, uncorrected",47,assessed
+"fetal-restricted (FR-A or FR-B) vs partition, odds ratio",False,437,228,209,1,,0.6990627063,0.4395926319,1.111685301,0.1276307002,"secondary, uncorrected",91,assessed
+"fetal-restricted (FR-A or FR-B) vs partition, odds ratio",True,437,228,209,1,,0.6574290226,0.3775092465,1.144906843,0.1335680135,"secondary, uncorrected",91,assessed

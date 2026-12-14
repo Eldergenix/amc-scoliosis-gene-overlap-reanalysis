@@ -1,0 +1,3 @@
+analysis,label,population,model,n,n_amc,n_other,n_y1,n_amc_y1,n_other_y1,assessable,reason_not_assessable,odds_ratio,ci95_low,ci95_high,beta,se_wald,p_two_sided
+S5a AMC membership vs being a ligand or receptor (in U),"secondary, uncorrected",protein-coding genes with a row in atlas L,2x2,19209,439,18770,1156,34,1122,True,,1.337672153,0.9236159531,1.874402061,0.2909309038,0.1801966241,0.1198134209
+"S5b AMC membership vs active myocyte-chondrocyte pair, no matching","secondary, uncorrected",protein-coding genes with a row in atlas L,2x2,19209,439,18770,11,2,9,True,,11.28511278,2.154068405,39.9120125,2.423484404,0.713108794,0.007916232949

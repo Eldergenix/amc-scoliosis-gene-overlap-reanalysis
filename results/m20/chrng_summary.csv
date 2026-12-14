@@ -1,0 +1,6 @@
+variant,C1_collapse_by_week_20,cobb_week20_deg,Pi_M_week20,C2_overload_at_week_33,cobb_week32_deg,cobb_week33_deg,cobb_term_deg,phi_term,cobb_end_deg,phi_end,untreated_terminated,C3_latest_rescue_start_cobb_term_lt_10,C3_latest_rescue_start_end_state_ok,latest_rescue_start_incl_added_weeks,note
+m4_as_delivered,True,49.233694,0.39999754,True,89.847978,131.77255,79.265828,0.89234218,79.265828,0.89234218,False,16,,16,parameters are not fitted to data; model prediction conditional on the stated assumptions
+prenatal_3d,True,54.22846,0.39999754,True,88.543528,130.44963,81.299388,0.91127068,81.299388,0.91127068,False,8,,11,parameters are not fitted to data; model prediction conditional on the stated assumptions
+extended_default,True,54.22846,0.39999754,True,88.543528,130.44963,81.299388,0.91127068,1.0668515,0.99176444,False,8,8,11,parameters are not fitted to data; model prediction conditional on the stated assumptions
+extended_no_feedback,True,54.22846,0.39999754,True,88.543528,130.44963,81.299388,0.91127068,136.19593,0.99997511,False,8,8,11,parameters are not fitted to data; model prediction conditional on the stated assumptions
+extended_fusion_locks,True,54.22846,0.39999754,True,88.543489,130.4497,81.981899,0.91161131,55.208716,0.99677365,False,8,8,11,parameters are not fitted to data; model prediction conditional on the stated assumptions

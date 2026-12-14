@@ -1,0 +1,12 @@
+gene_id,external_name,biotype,start,end,strand,in_grch37_reading,in_grch38_reading,hgnc_id,approved_symbol,prenatal_max_tpm,prenatal_max_organ,prenatal_max_stage,fetal_expression
+ENSG00000126970,ZC4H2,protein_coding,64915802,65034713,-1,False,True,HGNC:24931,ZC4H2,71.0,hindbrain,8 week post conception,fetal expressed (>= 1 TPM)
+ENSG00000102053,ZC3H12B,protein_coding,65034788,65507887,1,False,True,HGNC:17407,ZC3H12B,13.0,hindbrain,10 week post conception,fetal expressed (>= 1 TPM)
+ENSG00000237971,,processed_pseudogene,65185018,65187265,-1,False,True,,,1.0,hindbrain,10 week post conception,fetal expressed (>= 1 TPM)
+ENSG00000147065,MSN,protein_coding,65588377,65766886,1,True,False,HGNC:7373,MSN,265.0,testis,19 week post conception,fetal expressed (>= 1 TPM)
+ENSG00000231809,NANOGP9,processed_pseudogene,65772741,65773632,-1,True,False,HGNC:23107,NANOGP9,0.0,forebrain,10 week post conception,below 1 TPM in all prenatal groups
+ENSG00000299699,,lncRNA,65772916,65840904,1,True,False,,,,,,not assessed (no row in Evo-Devo table)
+ENSG00000276689,,processed_pseudogene,65786763,65787169,1,True,False,,,0.0,forebrain,10 week post conception,below 1 TPM in all prenatal groups
+ENSG00000233833,ETF1P3,processed_pseudogene,65794345,65795835,1,True,False,HGNC:3480,ETF1P3,0.3,kidney,4 week post conception,below 1 TPM in all prenatal groups
+ENSG00000230039,CCNYL5,processed_pseudogene,65821255,65822249,-1,True,False,HGNC:54656,CCNYL5,0.3,testis,4 week post conception,below 1 TPM in all prenatal groups
+ENSG00000237311,,lncRNA,65925836,66001436,1,True,False,,,0.3,liver,18 week post conception,below 1 TPM in all prenatal groups
+ENSG00000217835,RBMXP5,processed_pseudogene,65956289,65957196,-1,True,False,HGNC:54979,RBMXP5,2.0,hindbrain,4 week post conception,fetal expressed (>= 1 TPM)

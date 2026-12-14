@@ -1,0 +1,42 @@
+universe,step,n
+ontology,MP terms in MP:0004174 branch (spine curvature),6
+ontology,MP terms in MP:0000163 branch (cartilage morphology),95
+mouse,MGI markers with a characterised single-marker mutant,16546
+mouse,one-to-one human-mouse pairs (HMD),17091
+impc,IMPC genes with X-ray successful,5846
+impc,IMPC genes with a significant MP:0004174-branch call,66
+hpo,Entrez IDs with >= 1 row in genes_to_phenotype,5283
+U1,"protein-coding, >= 1 HPO row",5210
+U1,outside both Latypova lists,4134
+U1,in limb atlas,4130
+U1,complete M0 covariates,4047
+U1,with a one-to-one mouse orthologue,3826
+U1,with a characterised MGI mutant (PRIMARY UNIVERSE),3572
+UA,protein-coding AMC genes,439
+UA,in limb atlas,439
+UA,complete M0 covariates,437
+UA,one-to-one orthologue with a characterised MGI mutant,411
+UP,pooled AMC + outside-lists genes,3983
+UI,"outside lists, in atlas, complete covariates, one-to-one orthologue",14776
+UI,with IMPC X-ray successful (S5 universe),4884
+UI-b,UI restricted to HPO-annotated genes,1466
+HU1,M8-C1 universe: HPO disease genes outside lists (previously seen),4039
+HUA,M8-C1 PH2 universe: AMC genes with HPO depth > 0 (previously seen),414
+UG GCST008789,genes in M3 gene-level table,17360
+UG GCST008789,scored (>= 5 SNPs),17289
+UG GCST008789,joined to HGNC gene table by hgnc_id,17289
+UG GCST008789,Ensembl ID agrees,17289
+UG GCST008789,with limb-atlas scores (UG),17286
+UG-b GCST008789,UG without Latypova genes,16282
+UG GCST006902,genes in M3 gene-level table,17360
+UG GCST006902,scored (>= 5 SNPs),15304
+UG GCST006902,joined to HGNC gene table by hgnc_id,15304
+UG GCST006902,Ensembl ID agrees,15304
+UG GCST006902,with limb-atlas scores (UG),15301
+UG-b GCST006902,UG without Latypova genes,14405
+UG GCST90179478,genes in M3 gene-level table,17360
+UG GCST90179478,scored (>= 5 SNPs),16793
+UG GCST90179478,joined to HGNC gene table by hgnc_id,16793
+UG GCST90179478,Ensembl ID agrees,16793
+UG GCST90179478,with limb-atlas scores (UG),16791
+UG-b GCST90179478,UG without Latypova genes,15824

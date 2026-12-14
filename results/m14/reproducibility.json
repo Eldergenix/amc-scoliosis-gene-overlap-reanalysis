@@ -1,0 +1,34 @@
+{
+ "description": "Re-run of the runners M7-M13 after moving results/m7 ... results/m13 away. SHA-256 of every file compared with the merged state before the re-run.",
+ "steps": [
+  "m7",
+  "m8",
+  "m9",
+  "m10",
+  "m11",
+  "m12",
+  "m13"
+ ],
+ "runner_failures": 0,
+ "runner_seconds": {
+  "m7": 3,
+  "m8": 32,
+  "m9": 20,
+  "m10": 482,
+  "m11": 76,
+  "m12": 5,
+  "m13": 4
+ },
+ "identical_all_hashed_files": 219,
+ "changed": [],
+ "changed_explained": {},
+ "missing_after": [],
+ "new_after": [],
+ "regenerated": 102,
+ "regenerated_identical": 102,
+ "not_regenerated_by_runners": {
+  "count": 30,
+  "what": "intermediates data/processed/m<k>_* are built by each step's build stage from raw downloads (some of which are too large for the cache, see the step logs) and are read, not rewritten, by the runners",
+  "also": "data/processed/m10_epmc_screening_decisions.csv and m10_literature_cases_curated.csv are hand-curated inputs of M10"
+ }
+}

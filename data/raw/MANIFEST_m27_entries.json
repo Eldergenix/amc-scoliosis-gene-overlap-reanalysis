@@ -1,0 +1,390 @@
+{
+  "m27/GCST006979.ebmd.extract.tsv.gz": {
+    "bytes": 4480316,
+    "extract_written_utc": "2026-11-30T18:48:33+00:00",
+    "filter": "rows with Wald chi-square (beta/se)^2 >= 29.7168, plus rows at positions with p < 5e-8 in GCST90179478 or GCST008789",
+    "http_status": 206,
+    "retrieved_utc": "2026-11-30T18:47:54+00:00",
+    "rows_kept": 133542,
+    "rows_read": 13753401,
+    "sha256": "5059a13ee8191ff04ae5c794783a8a6b279243c0e81cd77c0e140b67c9950659",
+    "stored_as": "header plus a verbatim subset of the data rows",
+    "upstream_bytes": 477256721,
+    "upstream_last_modified": "Thu, 14 Feb 2019 16:03:44 GMT",
+    "upstream_md5": "1dc1ed023b57779515f76e95ea06d7c7",
+    "upstream_md5_verified_against_publisher": false,
+    "upstream_sha256": "bb5fa6e079a06f9129ae37f94f11f1feb90bb04f995f3c4544a4e6ac3f8fc4ac",
+    "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST006001-GCST007000/GCST006979/Biobank2-British-Bmd-As-C-Gwas-SumStats.txt.gz"
+  },
+  "m27/GCST008789.ais_jp.extract.tsv.gz": {
+    "bytes": 5564687,
+    "extract_written_utc": "2026-11-30T20:13:20+00:00",
+    "filter": "rows with p < 5e-8, plus rows at positions of exposure candidates (Wald chi-square >= 29.7168) in: GCST90691861, GCST90000025, GCST006979, GCST90691860, plus rows at positions with p < 5e-8 in GCST90179478 or GCST008789",
+    "http_status": 206,
+    "retrieved_utc": "2026-11-30T20:03:09+00:00",
+    "rows_kept": 255873,
+    "rows_read": 9570454,
+    "sha256": "1b66519b5ad95c273b567d08ab2c37b370e9b0b968104f2c549eee92b2bedf49",
+    "stored_as": "header plus a verbatim subset of the data rows",
+    "upstream_bytes": 217991744,
+    "upstream_last_modified": "Tue, 01 Oct 2019 23:02:24 GMT",
+    "upstream_md5": "31c702165df7e29ba49923f8a30febeb",
+    "upstream_md5_verified_against_publisher": true,
+    "upstream_sha256": "684519c2af37f297d0a5ede4f5f995e3c22f13256d66a452d2854bd9090f4a83",
+    "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST008001-GCST009000/GCST008789/AIS_ImputationMETA.RSQR03_MAF005.txt.gz"
+  },
+  "m27/GCST90000025.alm.extract.tsv.gz": {
+    "bytes": 4596102,
+    "extract_written_utc": "2026-11-30T18:42:10+00:00",
+    "filter": "rows with Wald chi-square (beta/se)^2 >= 29.7168, plus rows at positions with p < 5e-8 in GCST90179478 or GCST008789",
+    "http_status": 206,
+    "retrieved_utc": "2026-11-30T18:41:33+00:00",
+    "rows_kept": 202956,
+    "rows_read": 18391926,
+    "sha256": "0e8288b57e2214f245fd244eb306e54be4c56dffe26466b53891a88b92f42be4",
+    "stored_as": "header plus a verbatim subset of the data rows",
+    "upstream_bytes": 419909069,
+    "upstream_last_modified": "Wed, 08 Dec 2021 16:13:36 GMT",
+    "upstream_md5": "1dcc733e167e3b1dac5841ad50d3fc0b",
+    "upstream_md5_verified_against_publisher": true,
+    "upstream_sha256": "6f9acef032690bcb4d89c9f8e6e1e7b279e28ea7749987fec51f04f06292bf11",
+    "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90000001-GCST90001000/GCST90000025/harmonised/33097823-GCST90000025-EFO_0004980-Build37.f.tsv.gz"
+  },
+  "m27/GCST90179478.ais_eur.extract.tsv.gz": {
+    "bytes": 4179584,
+    "extract_written_utc": "2026-11-30T20:12:40+00:00",
+    "filter": "rows with p < 5e-8, plus rows at positions of exposure candidates (Wald chi-square >= 29.7168) in: GCST90691861, GCST90000025, GCST006979, GCST90691860, plus rows at positions with p < 5e-8 in GCST90179478 or GCST008789",
+    "http_status": 206,
+    "retrieved_utc": "2026-11-30T20:00:38+00:00",
+    "rows_kept": 290194,
+    "rows_read": 8110512,
+    "sha256": "af1ea58e20bc997e20bd9701dc7615e32f5649f7b7d19e83f0c65c72a4f4f303",
+    "stored_as": "header plus a verbatim subset of the data rows",
+    "upstream_bytes": 122437859,
+    "upstream_last_modified": "Wed, 17 Jun 2026 04:58:51 GMT",
+    "upstream_md5": "ff19b75efae12c582e87c5054643b073",
+    "upstream_md5_verified_against_publisher": true,
+    "upstream_sha256": "4fbcde429a98ed02443510af800c4ec1b6f1a49f169118cdd6d279f9adb6ac16",
+    "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90179001-GCST90180000/GCST90179478/GCST90179478_buildGRCh37.tsv.gz"
+  },
+  "m27/GCST90691769.bmi.extract.tsv.gz": {
+    "bytes": 399526,
+    "extract_written_utc": "2026-11-30T18:58:47+00:00",
+    "filter": "rows at positions that are grip-strength (GCST90691861) candidates (Wald chi-square >= 29.7168) or have p < 5e-8 in GCST90179478 or GCST008789",
+    "http_status": 206,
+    "retrieved_utc": "2026-11-30T18:58:16+00:00",
+    "rows_kept": 28146,
+    "rows_read": 23861813,
+    "sha256": "144a9b600c2ace6b4630ef503b30c9fe1e115a2ce8a699ad915004e29d34eefc",
+    "stored_as": "header plus a verbatim subset of the data rows",
+    "upstream_bytes": 464118296,
+    "upstream_last_modified": "Thu, 09 Oct 2025 01:52:48 GMT",
+    "upstream_md5": "27d63e97431eb62640b0b68ec49f90d9",
+    "upstream_md5_verified_against_publisher": true,
+    "upstream_sha256": "f55bb2f9ecd5efba9c655c597eb56b228085d6736e2c8e040a9d81f296174ca5",
+    "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90691001-GCST90692000/GCST90691769/GCST90691769.tsv.gz"
+  },
+  "m27/GCST90691860.grip_l.extract.tsv.gz": {
+    "bytes": 376508,
+    "extract_written_utc": "2026-11-30T20:12:15+00:00",
+    "filter": "rows with Wald chi-square (beta/se)^2 >= 29.7168, plus rows at positions with p < 5e-8 in GCST90179478 or GCST008789",
+    "http_status": 206,
+    "retrieved_utc": "2026-11-30T20:11:12+00:00",
+    "rows_kept": 29174,
+    "rows_read": 23861812,
+    "sha256": "54a31596dd122a83b98786dc92e3a356e9fc65e5314b10cff4f37edfd320d831",
+    "stored_as": "header plus a verbatim subset of the data rows",
+    "upstream_bytes": 465050247,
+    "upstream_last_modified": "Thu, 09 Oct 2025 00:33:56 GMT",
+    "upstream_md5": "dfc9cf07fae1a84032daf95cbf433458",
+    "upstream_md5_verified_against_publisher": true,
+    "upstream_sha256": "accc30ffc6075bbd3d7f31a1732adc355fc60ccd2f11f18d4f81b047963e51a0",
+    "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90691001-GCST90692000/GCST90691860/GCST90691860.tsv.gz"
+  },
+  "m27/GCST90691861.grip_r.extract.tsv.gz": {
+    "bytes": 386260,
+    "extract_written_utc": "2026-11-30T18:36:06+00:00",
+    "filter": "rows with Wald chi-square (beta/se)^2 >= 29.7168, plus rows at positions with p < 5e-8 in GCST90179478 or GCST008789",
+    "http_status": 206,
+    "retrieved_utc": "2026-11-30T18:31:57+00:00",
+    "rows_kept": 29773,
+    "rows_read": 23861808,
+    "sha256": "306d3767ed4d15c893e2d24eff968b997ac42f678e11d3c0a29716710ccada4b",
+    "stored_as": "header plus a verbatim subset of the data rows",
+    "upstream_bytes": 465032247,
+    "upstream_last_modified": "Thu, 09 Oct 2025 01:51:23 GMT",
+    "upstream_md5": "4d7e808075fde522a1ebf2dd66b6bbd8",
+    "upstream_md5_verified_against_publisher": true,
+    "upstream_sha256": "20e5b14e3c79d6504d6421e00498d35f5f21a5b9426e52d10bf0e99bb39d1a42",
+    "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90691001-GCST90692000/GCST90691861/GCST90691861.tsv.gz"
+  },
+  "m27/GCST90691864.height.extract.tsv.gz": {
+    "bytes": 382617,
+    "extract_written_utc": "2026-11-30T18:53:41+00:00",
+    "filter": "rows at positions that are grip-strength (GCST90691861) candidates (Wald chi-square >= 29.7168) or have p < 5e-8 in GCST90179478 or GCST008789",
+    "http_status": 206,
+    "retrieved_utc": "2026-11-30T18:53:09+00:00",
+    "rows_kept": 28146,
+    "rows_read": 23861809,
+    "sha256": "add2ebd878f7568269a51c5b59521e43bbf8c63c46d37ad6c716a9dc46c050af",
+    "stored_as": "header plus a verbatim subset of the data rows",
+    "upstream_bytes": 464248667,
+    "upstream_last_modified": "Wed, 08 Oct 2025 23:41:58 GMT",
+    "upstream_md5": "fa496e6cec31aa2f63dfc3eb8e23e9f1",
+    "upstream_md5_verified_against_publisher": true,
+    "upstream_sha256": "a2550e032809e8029f9f9bf1533ec1ea8f0e4610acdaa38e51810d9cbc68060f",
+    "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90691001-GCST90692000/GCST90691864/GCST90691864.tsv.gz"
+  },
+  "m27/ensembl_ld/pairs.json": {
+    "bytes": 1264,
+    "http_status": null,
+    "retrieved_utc": "2026-11-30T18:58:47.226278+00:00",
+    "sha256": "96ea1d183a062847671d3cfb6b52edd312c6dcdda4aad0ac7b982c4723bd1bed",
+    "url": "variant pairs chosen by scripts/m27_ld_crosscheck.py"
+  },
+  "m27/ensembl_ld/rs12466016_rs72925057.json": {
+    "bytes": 2,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:58:53.794068+00:00",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "url": "https://grch37.rest.ensembl.org/ld/human/pairwise/rs12466016/rs72925057?population_name=1000GENOMES%3Aphase_3%3AEUR&r2=0&d_prime=0&content-type=application%2Fjson"
+  },
+  "m27/ensembl_ld/rs142803549_rs35538052.json": {
+    "bytes": 137,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:58:55.673397+00:00",
+    "sha256": "98045d0ff36ca20a8788e3e1d712bd8fcbf09ca5782c341a9448465a1cbdc99d",
+    "url": "https://grch37.rest.ensembl.org/ld/human/pairwise/rs142803549/rs35538052?population_name=1000GENOMES%3Aphase_3%3AEUR&r2=0&d_prime=0&content-type=application%2Fjson"
+  },
+  "m27/ensembl_ld/rs17580366_rs1404360.json": {
+    "bytes": 135,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:58:51.785279+00:00",
+    "sha256": "cb47fa853fbbb7155050c9d1e2acd1eb4ece305195cc77aeff5c3bc4e59df160",
+    "url": "https://grch37.rest.ensembl.org/ld/human/pairwise/rs17580366/rs1404360?population_name=1000GENOMES%3Aphase_3%3AEUR&r2=0&d_prime=0&content-type=application%2Fjson"
+  },
+  "m27/ensembl_ld/rs17764730_rs1012851.json": {
+    "bytes": 135,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:59:00.229704+00:00",
+    "sha256": "68f7662cc71777e366235b7fdbca913fa2694be4d62333431ced99eb8bf8eeed",
+    "url": "https://grch37.rest.ensembl.org/ld/human/pairwise/rs17764730/rs1012851?population_name=1000GENOMES%3Aphase_3%3AEUR&r2=0&d_prime=0&content-type=application%2Fjson"
+  },
+  "m27/ensembl_ld/rs236523_rs236526.json": {
+    "bytes": 132,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:59:12.452053+00:00",
+    "sha256": "525a21d28002f49537c58f873eea268f4b773dc0080e37f3000b14be3f149fdb",
+    "url": "https://grch37.rest.ensembl.org/ld/human/pairwise/rs236523/rs236526?population_name=1000GENOMES%3Aphase_3%3AEUR&r2=0&d_prime=0&content-type=application%2Fjson"
+  },
+  "m27/ensembl_ld/rs2479552_rs772019.json": {
+    "bytes": 133,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:59:07.711683+00:00",
+    "sha256": "d8ddd2f3094e01fbf5796ad6b5929d3bb4fff1dabe3296e17bb5b2486f7302bb",
+    "url": "https://grch37.rest.ensembl.org/ld/human/pairwise/rs2479552/rs772019?population_name=1000GENOMES%3Aphase_3%3AEUR&r2=0&d_prime=0&content-type=application%2Fjson"
+  },
+  "m27/ensembl_ld/rs28721372_rs62515412.json": {
+    "bytes": 2,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:59:04.075185+00:00",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "url": "https://grch37.rest.ensembl.org/ld/human/pairwise/rs28721372/rs62515412?population_name=1000GENOMES%3Aphase_3%3AEUR&r2=0&d_prime=0&content-type=application%2Fjson"
+  },
+  "m27/ensembl_ld/rs4946976_rs1546980.json": {
+    "bytes": 134,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:59:01.139441+00:00",
+    "sha256": "f36a39eaab5d993e5b8d2d0010ace535b9b6ae697fd5c3ed57d0fbb3aa582564",
+    "url": "https://grch37.rest.ensembl.org/ld/human/pairwise/rs4946976/rs1546980?population_name=1000GENOMES%3Aphase_3%3AEUR&r2=0&d_prime=0&content-type=application%2Fjson"
+  },
+  "m27/ensembl_ld/rs538382_rs795032.json": {
+    "bytes": 132,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:59:11.337853+00:00",
+    "sha256": "5f592eb8a18789de350b5098d95efee736bf709703ba957a1bcd7c530ec2ef1a",
+    "url": "https://grch37.rest.ensembl.org/ld/human/pairwise/rs538382/rs795032?population_name=1000GENOMES%3Aphase_3%3AEUR&r2=0&d_prime=0&content-type=application%2Fjson"
+  },
+  "m27/ensembl_ld/rs6006989_rs3788649.json": {
+    "bytes": 134,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:59:14.302684+00:00",
+    "sha256": "52bf5ae7c803434060f53fa078510ce0434ca1cf14bc0eeee87d15adb7fddd66",
+    "url": "https://grch37.rest.ensembl.org/ld/human/pairwise/rs6006989/rs3788649?population_name=1000GENOMES%3Aphase_3%3AEUR&r2=0&d_prime=0&content-type=application%2Fjson"
+  },
+  "m27/ensembl_ld/rs703816_rs324012.json": {
+    "bytes": 132,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:59:09.781072+00:00",
+    "sha256": "7e60459d4ba08d0e61453f499f84cb6ce75df8fe6184266acd3362fab8863078",
+    "url": "https://grch37.rest.ensembl.org/ld/human/pairwise/rs703816/rs324012?population_name=1000GENOMES%3Aphase_3%3AEUR&r2=0&d_prime=0&content-type=application%2Fjson"
+  },
+  "m27/ensembl_ld/rs75816936_rs34306661.json": {
+    "bytes": 2,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:58:49.848669+00:00",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "url": "https://grch37.rest.ensembl.org/ld/human/pairwise/rs75816936/rs34306661?population_name=1000GENOMES%3Aphase_3%3AEUR&r2=0&d_prime=0&content-type=application%2Fjson"
+  },
+  "m27/ensembl_variation_GCST008789_GRCh37.json": {
+    "bytes": 14021,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:47:03.954258+00:00",
+    "sha256": "4c212f4bdcc3e70a59a3e70ac587a8a2971d62c4225f54a2821ab8094e79d77e",
+    "url": "https://grch37.rest.ensembl.org/variation/homo_sapiens"
+  },
+  "m27/gwas_catalog_associations_GCST008789.json": {
+    "bytes": 25023,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:34:12.739006+00:00",
+    "sha256": "5487d75724a1458c41866925d456e65a67e61fae102afacd1b3a09f782094fa7",
+    "url": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations?accession_id=GCST008789&size=200"
+  },
+  "m27/gwas_catalog_associations_GCST90179478.json": {
+    "bytes": 2047,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:34:14.267145+00:00",
+    "sha256": "95ea91dcdf841d23f5d54741a9e3960d53fcc16bdb85bdce4f2e187316055cc2",
+    "url": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations?accession_id=GCST90179478&size=200"
+  },
+  "m27/ldpanel/EAS_m27_subset.bed": {
+    "bytes": 30479277,
+    "http_status": null,
+    "retrieved_utc": "2026-11-30T20:15:25.780540+00:00",
+    "sha256": "343db21f72fa6723927ef685f638bb019f0ea443859038058714ca1ed915359e",
+    "url": "subset (variants at M27 candidate positions) of project artifact LD panel EAS, archive sha256 f9d0a92294fbee6da12397c1edefbb3f91bf141f461dcd8617be6823976ba4f8"
+  },
+  "m27/ldpanel/EAS_m27_subset.bim": {
+    "bytes": 8027496,
+    "http_status": null,
+    "retrieved_utc": "2026-11-30T20:15:25.808650+00:00",
+    "sha256": "6f02d4f8f4ff00968699a7856c029f0a6e942898eed4defb44d0845550c10d5a",
+    "url": "subset (variants at M27 candidate positions) of project artifact LD panel EAS, archive sha256 f9d0a92294fbee6da12397c1edefbb3f91bf141f461dcd8617be6823976ba4f8"
+  },
+  "m27/ldpanel/EAS_m27_subset.fam": {
+    "bytes": 9576,
+    "http_status": null,
+    "retrieved_utc": "2026-11-30T20:15:25.833926+00:00",
+    "sha256": "cdfd2b07dbc1f4b867b3f2f04cd2a3e94860f9b1eb6dcec5b948c8a6d645498e",
+    "url": "subset (variants at M27 candidate positions) of project artifact LD panel EAS, archive sha256 f9d0a92294fbee6da12397c1edefbb3f91bf141f461dcd8617be6823976ba4f8"
+  },
+  "m27/ldpanel/EAS_panel_verification.json": {
+    "bytes": 5195,
+    "http_status": null,
+    "retrieved_utc": "2026-11-30T20:15:25.872779+00:00",
+    "sha256": "ab85c4803b5bcc131d9865403470f0dbc960798a69444d45117cb7dbccef9bb7",
+    "url": "verification record written while reading project artifact LD panel EAS, archive sha256 f9d0a92294fbee6da12397c1edefbb3f91bf141f461dcd8617be6823976ba4f8"
+  },
+  "m27/ldpanel/EUR_m27_subset.bed": {
+    "bytes": 37044633,
+    "http_status": null,
+    "retrieved_utc": "2026-11-30T20:15:01.716580+00:00",
+    "sha256": "d3dc9d66d4a5d8a26984d8c68e2f46755868b8a7f8b08c1ce40021735ed3145c",
+    "url": "subset (variants at M27 candidate positions) of project artifact LD panel EUR, archive sha256 579e9c9aa8c567211bf73fa93671186afc08d1b8de71ae7307a589c81126bf5a"
+  },
+  "m27/ldpanel/EUR_m27_subset.bim": {
+    "bytes": 9756086,
+    "http_status": null,
+    "retrieved_utc": "2026-11-30T20:15:01.761869+00:00",
+    "sha256": "899473ae22ce191f00b52d6ab284f7c0acf52e6f2e39ce2577e0adeeab92608b",
+    "url": "subset (variants at M27 candidate positions) of project artifact LD panel EUR, archive sha256 579e9c9aa8c567211bf73fa93671186afc08d1b8de71ae7307a589c81126bf5a"
+  },
+  "m27/ldpanel/EUR_m27_subset.fam": {
+    "bytes": 9557,
+    "http_status": null,
+    "retrieved_utc": "2026-11-30T20:15:01.779774+00:00",
+    "sha256": "61ec4062b4516e492db9e4641a738e255ba5f64fb0f0830fd628101c8e6fe429",
+    "url": "subset (variants at M27 candidate positions) of project artifact LD panel EUR, archive sha256 579e9c9aa8c567211bf73fa93671186afc08d1b8de71ae7307a589c81126bf5a"
+  },
+  "m27/ldpanel/EUR_panel_verification.json": {
+    "bytes": 5196,
+    "http_status": null,
+    "retrieved_utc": "2026-11-30T20:15:01.807085+00:00",
+    "sha256": "231f02ccee1315a20115eef415688fdf3ed5e423fc09fe1321f69f0117048b3d",
+    "url": "verification record written while reading project artifact LD panel EUR, archive sha256 579e9c9aa8c567211bf73fa93671186afc08d1b8de71ae7307a589c81126bf5a"
+  },
+  "m27/probes/ckb_phenotypes.json": {
+    "bytes": 668847,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T20:02:18.079709+00:00",
+    "sha256": "b3ad31e24fad2b40664f35be079acf8bb258f9fbfab0a421648cb6edea4b10fd",
+    "url": "https://pheweb.ckbiobank.org/api/phenotypes.json"
+  },
+  "m27/probes/eqtl_catalogue_dataset_metadata_r7.tsv": {
+    "bytes": 75969,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T20:02:23.112740+00:00",
+    "sha256": "70b0b6eac8a607568d11b3f2d8ad6cf6e9bb430ffafa4883627797d8967785ea",
+    "url": "https://raw.githubusercontent.com/eQTL-Catalogue/eQTL-Catalogue-resources/master/data_tables/dataset_metadata_r7.tsv"
+  },
+  "m27/probes/gwas_catalog_appendicular_lean_mass_studies.csv": {
+    "bytes": 1270,
+    "http_status": null,
+    "retrieved_utc": "2026-11-30T20:02:23.230098+00:00",
+    "sha256": "ac4d364c61265f60da333cd135f42bf2e997203a0a63cb7c9a0c1230ee5cf002",
+    "url": "table of https://www.ebi.ac.uk/gwas/rest/api/v2/studies?efo_trait=<trait> (all pages), built during the M27 probes on 2026-11-30"
+  },
+  "m27/probes/gwas_catalog_femoral_neck_bone_mineral_density_studies.csv": {
+    "bytes": 10555,
+    "http_status": null,
+    "retrieved_utc": "2026-11-30T20:02:23.553463+00:00",
+    "sha256": "a2dd880caad12c0ca3a05d57d5d5bd19dd939291eaabc260d7b5506b3a5727a0",
+    "url": "table of https://www.ebi.ac.uk/gwas/rest/api/v2/studies?efo_trait=<trait> (all pages), built during the M27 probes on 2026-11-30"
+  },
+  "m27/probes/gwas_catalog_grip_strength_studies.csv": {
+    "bytes": 13284,
+    "http_status": null,
+    "retrieved_utc": "2026-11-30T20:02:23.183541+00:00",
+    "sha256": "8a45adeae7cec7e3fd8ac946c10d60355ad7efde2eb30f0ad3495c6e24aa7932",
+    "url": "table of https://www.ebi.ac.uk/gwas/rest/api/v2/studies?efo_trait=<trait> (all pages), built during the M27 probes on 2026-11-30"
+  },
+  "m27/probes/gwas_catalog_heel_bone_mineral_density_studies.csv": {
+    "bytes": 11913,
+    "http_status": null,
+    "retrieved_utc": "2026-11-30T20:02:23.502669+00:00",
+    "sha256": "7f805230360d1a8b9f22083633898feca913af749ee4b7ba37c04d7a1e3b7b12",
+    "url": "table of https://www.ebi.ac.uk/gwas/rest/api/v2/studies?efo_trait=<trait> (all pages), built during the M27 probes on 2026-11-30"
+  },
+  "m27/probes/gwas_catalog_lean_body_mass_studies.csv": {
+    "bytes": 25645,
+    "http_status": null,
+    "retrieved_utc": "2026-11-30T20:02:23.378978+00:00",
+    "sha256": "e30486a99777adf0142467a61b45aa48c5371c799e921416f9f36d477ade12a6",
+    "url": "table of https://www.ebi.ac.uk/gwas/rest/api/v2/studies?efo_trait=<trait> (all pages), built during the M27 probes on 2026-11-30"
+  },
+  "m27/probes/gwas_catalog_spine_bone_mineral_density_studies.csv": {
+    "bytes": 7726,
+    "http_status": null,
+    "retrieved_utc": "2026-11-30T20:02:23.606981+00:00",
+    "sha256": "7290be3ee7b9df7b55055eb348197d2a70ca36a6bd5e53ccd6ca8ef690eaf811",
+    "url": "table of https://www.ebi.ac.uk/gwas/rest/api/v2/studies?efo_trait=<trait> (all pages), built during the M27 probes on 2026-11-30"
+  },
+  "m27/probes/koges_phenotypes.json": {
+    "bytes": 41307,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T20:02:16.172111+00:00",
+    "sha256": "2500b0b4426647f2d52ea872e59a894bf85add3f7cc7bb5119c6758c50abae2d",
+    "url": "https://koges.leelabsg.org/api/phenotypes.json"
+  },
+  "m27/probes/pheweb_jp_phenotypes.json": {
+    "bytes": 110433,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T20:02:14.282757+00:00",
+    "sha256": "0a952200015dac1ddfb71992fb19d7eba8b3e261848c4f1aa0d695eb6c3ff921",
+    "url": "https://pheweb.jp/api/phenotypes.json"
+  },
+  "m27/probes/twb_download_note.html": {
+    "bytes": 6047,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T20:02:22.526281+00:00",
+    "sha256": "e5000b7647d185aea07b45dfc62607404d78a065a7a312943ae5fdd21d67218a",
+    "url": "https://taiwanview.twbiobank.org.tw/downloadNote.php"
+  },
+  "m27/probes/twb_phenotypes.json": {
+    "bytes": 75411,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T20:02:20.167711+00:00",
+    "sha256": "2213d2d3220ea74720803e80f57ae6d62617243cf8ac5f69c17c3d964d8e18ce",
+    "url": "https://pheweb.twbiobank.org.tw/api/phenotypes.json"
+  }
+}

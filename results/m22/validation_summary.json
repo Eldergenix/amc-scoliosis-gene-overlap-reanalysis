@@ -1,0 +1,36 @@
+{
+  "V1": {
+    "assessable": false,
+    "descriptive": "see validation_pairs.csv; counts below the minimum are a description, not a validation",
+    "minimum_pairs": 8,
+    "minimum_per_class": 3,
+    "n_explicitly_absent": 0,
+    "n_pairs": 2,
+    "n_scoliosis_reported": 2,
+    "outcome": "not assessable",
+    "reason": "2 pairs (2 with scoliosis reported, 0 explicitly absent); the pre-set minimum is 8 pairs with at least 3 per class. Only three MYH3 substitutions have verified human kinetic measurements.",
+    "statement": "concordance of the predicted class (central L0 prediction not homeostatic = curve) with the reported spine status of the same substitution"
+  },
+  "V1s": {
+    "assessable": false,
+    "minimum_variants": 6,
+    "reason": "no retrieved source gives per-variant numbers of examined carriers and of carriers with scoliosis (the genotype-phenotype study of Freeman-Sheldon syndrome, PMID 25256237, is closed access)"
+  },
+  "V2": {
+    "assessable": true,
+    "auroc": 0.5441176471,
+    "auroc_boot95": [
+      0.3235294118,
+      0.7647058824
+    ],
+    "flag": "NOT an unseen test: under M-A the predicted beta is a monotone function of the M21 ddG, whose contrast with these labels was seen in M21; description only, no p-value",
+    "median_beta_distal_arthrogryposis": 0.9973681947,
+    "median_beta_vertebral_fusion": 0.994896822,
+    "minimum_per_class": 5,
+    "n_positions_distal_arthrogryposis": 17,
+    "n_positions_vertebral_fusion": 8,
+    "positions_with_both_classes_excluded": 0,
+    "statistic": "AUROC = P(predicted beta of a vertebral-fusion position < that of a distal-arthrogryposis position) + 0.5 P(tie)"
+  },
+  "caveat": "a missing statement about the spine is not 'no scoliosis'; AMC-only genes are not used as negatives"
+}

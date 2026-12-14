@@ -1,0 +1,6 @@
+candidate,pmid,reason
+sarcomere force -> PIEZO2 (proprioceptors),26551544,"the abstract states that stretch-induced firing of proprioceptors depends on Piezo2; it names muscle stretch, not contraction by a sarcomeric myosin, so admission rule (iv) is not met"
+MYH3 -> FGF signalling,32094117,the abstract states that the effect of MyHC-emb is mediated by the FGF pathway but names no FGF gene and no sign (rule iii); full text not openly retrievable (HTTP 500)
+PIEZO1/PIEZO2 -> PPP3CA (calcineurin),32186512,"'Piezo1/2 act through Ppp3ca' states a route, not a sign for Ppp3ca itself (rule iii)"
+PIEZO1 + PIEZO2 in chondrocyte Ca2+ signalling,25385580,no named downstream gene; full text not openly retrievable (HTTP 500)
+"muscle-less embryo Wnt gene changes (Wnt4, Sfrp2, Cd44)",24443808,considered; not added because the direction for individual genes differs between genes and the process-level MYH3 -> CTNNB1 edge already represents this axis

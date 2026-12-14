@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper."
+title: "amc-scoliosis-gene-overlap-reanalysis"
+version: "1.0.0"
+date-released: "2026-12-14"
+license: MIT
+repository-code: "https://github.com/Eldergenix/amc-scoliosis-gene-overlap-reanalysis"
+authors:
+  - family-names: Creadore
+    given-names: Stefan Giovanni
+    orcid: "https://orcid.org/0000-0003-2268-053X"
+    email: stefan@praxa.io
+preferred-citation:
+  type: article
+  title: "Most of the Reported Gene Overlap between Arthrogryposis Multiplex Congenita and Scoliosis Reflects Disease-Gene Ascertainment: A Pre-Specified Re-Analysis"
+  authors:
+    - family-names: Creadore
+      given-names: Stefan Giovanni
+      orcid: "https://orcid.org/0000-0003-2268-053X"
+  year: 2026
+  notes: "Preprint, arXiv"

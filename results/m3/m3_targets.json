@@ -1,0 +1,63 @@
+{
+  "ais_enriched_intersection_vs_amc_only_p<0.05": {
+    "met": false,
+    "observed": {
+      "mannwhitney_p_one_sided": 0.3735049965199755,
+      "n_ref": 196,
+      "n_set": 203,
+      "perm_p_one_sided": 0.4026597340265973,
+      "regression_beta": 0.0015637346969252482,
+      "regression_p_one_sided": 0.4939048476833617
+    },
+    "status": "unmet"
+  },
+  "ais_enriched_top200_candidates_vs_background_p<0.05": {
+    "met": false,
+    "observed": {
+      "mannwhitney_p_one_sided": 0.30277030955869355,
+      "n_ref": 14188,
+      "n_set": 182,
+      "perm_p_one_sided": 0.2642735726427357,
+      "regression_beta": 0.04980256554655338,
+      "regression_p_one_sided": 0.24892009664392112
+    },
+    "status": "unmet"
+  },
+  "heritability_enrichment_s_ldsc": {
+    "met": false,
+    "observed": null,
+    "status": "not assessed"
+  },
+  "spatial_separation_in_at_least_one_hub_holm_p<0.05": {
+    "met": false,
+    "n_proteins_assessable": 0,
+    "observed": {
+      "FBN2": {
+        "n_contracture_only_positions": 0,
+        "n_scoliosis_positive_positions": 54,
+        "status": "not assessable"
+      },
+      "MYH3": {
+        "n_contracture_only_positions": 0,
+        "n_scoliosis_positive_positions": 22,
+        "status": "not assessable"
+      },
+      "PIEZO2": {
+        "n_contracture_only_positions": 0,
+        "n_scoliosis_positive_positions": 13,
+        "status": "not assessable"
+      },
+      "RYR1": {
+        "n_contracture_only_positions": 0,
+        "n_scoliosis_positive_positions": 96,
+        "status": "not assessable"
+      },
+      "TNNI2": {
+        "n_contracture_only_positions": 0,
+        "n_scoliosis_positive_positions": 5,
+        "status": "not assessable"
+      }
+    },
+    "status": "not assessable"
+  }
+}

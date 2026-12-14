@@ -1,0 +1,138 @@
+{
+ "lambda_gc": {
+  "primary": 1.042049146141491,
+  "tsrh": 1.0541803212441474,
+  "japanese": 1.1613782716307446
+ },
+ "gate_q1_original": {
+  "n_variants": 373,
+  "concordance": 0.002680965147453083,
+  "z_correlation": -0.9593429237929498,
+  "verdict": "pass_reversed"
+ },
+ "amendment_a1": {
+  "primary": {
+   "n_loci": 3,
+   "agreement": 1.0,
+   "verdict": "as_read"
+  },
+  "tsrh": {
+   "n_loci": 7,
+   "agreement": 0.14285714285714285,
+   "verdict": "reversed"
+  },
+  "japanese": {
+   "n_loci": 20,
+   "agreement": 1.0,
+   "verdict": "as_read"
+  }
+ },
+ "primary": {
+  "K": 1544,
+  "alpha": 3.238341968911917e-05,
+  "n_bonferroni": 0,
+  "n_fdr05": 0,
+  "n_p05": 72,
+  "min_p": 0.0002264680936450141,
+  "top": "F2",
+  "steps": {
+   "eligible_sets": 6741,
+   "eligible_genes": 1691,
+   "matched_sets": 5241,
+   "matched_genes": 1544,
+   "ambiguous_dup_dropped": 0,
+   "instruments": 2712,
+   "proteins": 1544,
+   "harm_status": {
+    "match": 2647,
+    "flip": 2594
+   }
+  }
+ },
+ "exploratory": {
+  "jpn": {
+   "K": 1249,
+   "n_bonferroni": 1,
+   "n_fdr05": 3,
+   "n_p05": 122,
+   "top": "BOC",
+   "min_p": 7.744576313989354e-07
+  },
+  "jpn_gc_posthoc": {
+   "K": 1249,
+   "n_bonferroni": 1,
+   "n_fdr05": 1,
+   "n_p05": 91,
+   "top": "BOC",
+   "min_p": 4.528438050621579e-06
+  },
+  "tsrh_signfixed": {
+   "K": 905,
+   "n_bonferroni": 0,
+   "n_fdr05": 0,
+   "n_p05": 61,
+   "top": "CEP112",
+   "min_p": 0.0005012011491175251
+  },
+  "mvp": {
+   "K": 1506,
+   "n_bonferroni": 0,
+   "n_fdr05": 0,
+   "n_p05": 69,
+   "top": "LTBP2",
+   "min_p": 0.0003689065906121142
+  }
+ },
+ "proteomics": {
+  "n_quantified": 228,
+  "n_mapped": 226,
+  "paper_uniprot_agrees": 17,
+  "paper_uniprot_checked": 222,
+  "n_DEP": 59,
+  "n_mr_tested": 106,
+  "n_mr_tested_DEP": 32,
+  "n_DEP_with_mr_p05": 3,
+  "n_DEP_direction_agree": 14
+ },
+ "sensitivity_steps": {
+  "S3_p5e-6": {
+   "eligible_sets": 7014,
+   "eligible_genes": 1702,
+   "matched_sets": 5440,
+   "matched_genes": 1559,
+   "ambiguous_dup_dropped": 0,
+   "instruments": 2812,
+   "proteins": 1559,
+   "harm_status": {
+    "match": 2758,
+    "flip": 2682
+   }
+  },
+  "S3_p1e-10": {
+   "eligible_sets": 6366,
+   "eligible_genes": 1657,
+   "matched_sets": 4982,
+   "matched_genes": 1507,
+   "ambiguous_dup_dropped": 0,
+   "instruments": 2571,
+   "proteins": 1507,
+   "harm_status": {
+    "match": 2513,
+    "flip": 2469
+   }
+  }
+ },
+ "sun2018_steps": {
+  "eligible_sets": 9,
+  "eligible_genes": 5,
+  "matched_sets": 8,
+  "matched_genes": 4,
+  "ambiguous_dup_dropped": 0,
+  "instruments": 6,
+  "proteins": 4,
+  "harm_status": {
+   "match": 6,
+   "flip": 2
+  }
+ }
+}

@@ -1,0 +1,5 @@
+analysis,role,record,statistic,term,model,beta,se_hc3,ci_low,ci_high,z,p_one_sided,p_two_sided,n
+regression,secondary,M41_scoliosis,"signed burden z, pLoF",AMC membership,adjusted: log10 CDS length + LOEUF (z-scored),0.09329915612,0.04275637416,0.009498202655,0.1771001096,2.182111041,0.01455066928,0.02910133856,16310
+regression,secondary,M41_scoliosis,"signed burden z, pLoF",AMC membership,unadjusted,0.09016741203,0.04258442894,0.006703464999,0.1736313591,2.117379856,0.0171138112,0.0342276224,16310
+regression,secondary,M41_scoliosis,"signed burden z, missense|LC",AMC membership,adjusted: log10 CDS length + LOEUF (z-scored),0.0363582452,0.04902131323,-0.05972176321,0.1324382536,0.7416823989,0.2291398932,0.4582797864,17208
+regression,secondary,M41_scoliosis,"signed burden z, missense|LC",AMC membership,unadjusted,0.04211144105,0.04871154382,-0.05336143047,0.1375843126,0.864506393,0.193654885,0.3873097699,17208

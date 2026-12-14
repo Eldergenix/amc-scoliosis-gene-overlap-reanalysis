@@ -1,0 +1,44 @@
+dataset,label,n,unit,included
+d1,Abeta-Field,257,cells,True
+d1,Abeta-RA-LTMR,273,cells,True
+d1,Adelta-LTMR,182,cells,True
+d1,C-LTMR,1554,cells,True
+d1,CGRP-Alpha,1440,cells,True
+d1,CGRP-Beta,135,cells,True
+d1,CGRP-Epsilion,850,cells,True
+d1,CGRP-Eta,270,cells,True
+d1,CGRP-Gamma,705,cells,True
+d1,CGRP-Theta,758,cells,True
+d1,CGRP-Zeta,333,cells,True
+d1,Nonpeptidergic nociceptors,2817,cells,True
+d1,Proprioceptors,234,cells,True
+d1,Sst,761,cells,True
+d1,TrpM8,488,cells,True
+d1,Unknown,82,cells,False
+d2,Aβ Field-LTMR,3,replicates,True
+d2,Aβ RA-LTMR,5,replicates,True
+d2,Aβ SA1-LTMR,3,replicates,True
+d2,Aδ-LTMR,3,replicates,True
+d2,C-LTMR,3,replicates,True
+d2,Nonpeptidergic Nociceptor,3,replicates,True
+d2,Peptidergic Nociceptor,3,replicates,True
+d2,Proprioceptor,3,replicates,True
+d3,Glia.cont,70,cells,False
+d3,hATF3,23,cells,True
+d3,hAb.LTMR,150,cells,True
+d3,hAd.LTMR,94,cells,True
+d3,hC.LTMR,9,cells,False
+d3,hNP1,154,cells,True
+d3,hNP2,20,cells,True
+d3,hPEP.0,146,cells,True
+d3,hPEP.CHRNA7,72,cells,True
+d3,hPEP.KIT,25,cells,True
+d3,hPEP.NTRK3,72,cells,True
+d3,hPEP.PIEZOh,59,cells,True
+d3,hPEP.SST,43,cells,True
+d3,hPEP.TRPV1/A1.1,57,cells,True
+d3,hPEP.TRPV1/A1.2,22,cells,True
+d3,hPropr,112,cells,True
+d3,hTRPM8,8,cells,False
+d4,extrafusal_muscle,6,samples,True
+d4,spindle,5,samples,True

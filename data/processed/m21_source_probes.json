@@ -1,0 +1,83 @@
+[
+ {
+  "utc": "2026-11-30T11:08:15Z",
+  "url": "https://raw.githubusercontent.com/Kuhlman-Lab/ThermoMPNN/main/README.md",
+  "note": "ThermoMPNN repository",
+  "status": 200,
+  "content_type": "text/plain; charset=utf-8",
+  "length": "2609",
+  "head": "# ThermoMPNN\nThermoMPNN is a graph neural network (GNN) trained using transfer learning to predict changes in stability "
+ },
+ {
+  "utc": "2026-11-30T11:08:15Z",
+  "url": "https://raw.githubusercontent.com/tommyhuangthu/EvoEF2/master/README.md",
+  "note": "EvoEF2 repository",
+  "status": 200,
+  "content_type": "text/plain; charset=utf-8",
+  "length": "3463",
+  "head": "# INTRODUCTION to EvoEF2 and EvoEF\nEvoEF (**Evo**Design physcical **E**nergy **F**unction) is the physical energy functi"
+ },
+ {
+  "utc": "2026-11-30T11:08:15Z",
+  "url": "https://raw.githubusercontent.com/biofold/ddgun/master/README.md",
+  "note": "DDGun repository",
+  "status": 200,
+  "content_type": "text/plain; charset=utf-8",
+  "length": "1741",
+  "head": "# DDGun\n\n\n#### INTRODUCTION\n  \n  DDGun is an untrained method for predicting the stability change upon mutation\n\n\n#### L"
+ },
+ {
+  "utc": "2026-11-30T11:08:15Z",
+  "url": "https://files.rcsb.org/download/1YV3.cif",
+  "note": "RCSB file server, entry 1YV3",
+  "status": 200,
+  "content_type": "chemical/x-cif",
+  "length": "175685",
+  "head": "data_1YV3\n# \n_entry.id   1YV3 \n# \n_audit_conform.dict_name       mmcif_pdbx.dic \n_audit_conform.dict_version    5.416 \n_"
+ },
+ {
+  "utc": "2026-11-30T11:08:16Z",
+  "url": "https://data.rcsb.org/rest/v1/core/entry/1YV3",
+  "note": "RCSB data API, entry 1YV3",
+  "status": null,
+  "error": "SSLError(MaxRetryError(\"HTTPSConnectionPool(host='data.rcsb.org', port=443): Max retries exceeded with url: /rest/v1/core/entry/1YV3 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')))\")"
+ },
+ {
+  "utc": "2026-11-30T11:08:16Z",
+  "url": "https://rest.uniprot.org/uniprotkb/P08799.fasta",
+  "note": "UniProt REST, Dictyostelium myosin II heavy chain",
+  "status": 200,
+  "content_type": "text/plain;format=fasta",
+  "length": null,
+  "head": ">sp|P08799|MYS2_DICDI Myosin-2 heavy chain OS=Dictyostelium discoideum OX=44689 GN=mhcA PE=1 SV=3\nMNPIHDRTSDYHKYLKVKQGDS"
+ },
+ {
+  "utc": "2026-11-30T11:08:17Z",
+  "url": "https://www.ebi.ac.uk/pdbe/api/pdb/entry/summary/1yv3",
+  "note": "PDBe API",
+  "status": 200,
+  "content_type": "application/json",
+  "length": "417",
+  "head": "{\"1yv3\":[{\"title\":\"The structural basis of blebbistatin inhibition and specificity for myosin II\",\"processing_site\":\"RCS"
+ },
+ {
+  "utc": "2026-11-30T11:08:18Z",
+  "url": "https://ddgemb.biocomp.unibo.it/datasets/",
+  "note": "S669 benchmark (DDGemb site)",
+  "status": null,
+  "error": "ProxyError(MaxRetryError(\"HTTPSConnectionPool(host='ddgemb.biocomp.unibo.it', port=443): Max retries exceeded with url: /datasets/ (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (host ddgemb.biocomp.unibo.it not on the allowlist)')))\"))"
+ },
+ {
+  "utc": "2026-11-30T11:08:18Z",
+  "url": "https://zenodo.org/api/records?q=ThermoMPNN&size=3",
+  "note": "Zenodo API",
+  "status": null,
+  "error": "ProxyError(MaxRetryError(\"HTTPSConnectionPool(host='zenodo.org', port=443): Max retries exceeded with url: /api/records?q=ThermoMPNN&size=3 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (host zenodo.org not on the allowlist)')))\"))"
+ },
+ {
+  "utc": "2026-11-30T11:16:14Z",
+  "url": "https://codeload.github.com/tommyhuangthu/EvoEF2/tar.gz/38df01d305ed728ef067c3e0d22072058f33e255",
+  "note": "EvoEF2 source tarball",
+  "status": 200
+ }
+]

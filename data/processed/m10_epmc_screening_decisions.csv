@@ -1,0 +1,146 @@
+epmc_id,pmid,decision,reason,full_text
+MED:38791509,38791509,excluded,"no deletion involving FBN2: other region, other gene, or a duplication",not requested
+MED:38324186,38324186,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:39226896,39226896,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:39482004,39482004,excluded,"deletion longer than 30 Mb (47.3 Mb; GRCh37 chr5:83,557,042-130,841,093 stated in the abstract)",not requested
+MED:35154713,35154713,included,"full text read: GRCh38 chr5:128,310,832-128,319,664 (8,833 bp, FBN2 exons 35-39); proband phenotype described",PMC8826123: retrieved
+MED:33649036,33649036,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:40577202,40577202,excluded,"not an individual case report with phenotype (mapping, workshop, cohort or review)",not requested
+MED:39077344,39077344,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:34356068,34356068,excluded,"index paper (Latypova et al. 2021), excluded by design",not requested
+MED:41640696,41640696,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:34189436,34189436,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:32113484,32113484,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:35903967,35903967,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:40653509,40653509,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:26719771,26719771,excluded,"no deletion involving FBN2: other region, other gene, or a duplication",not requested
+MED:39650934,39650934,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:32306189,32306189,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:40426790,40426790,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:40432674,40432674,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:9605585,9605585,excluded,"fails rule (ii) for the three cluster genes: FBN2 deletion is stated, SMAD5/TGFBI/P4HA2 status is not; full text not in Europe PMC (21-week fetus)",not requested
+MED:16571647,16571647,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:26634009,26634009,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:36539599,36539599,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:34342101,34342101,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:31697852,31697852,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:38534782,38534782,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:33282382,33282382,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:11470817,11470817,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:39596866,39596866,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:35321803,35321803,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:29611406,29611406,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:32682435,32682435,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:23326250,23326250,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:22865506,22865506,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:39801805,39801805,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:35281846,35281846,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:29907982,29907982,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:30286810,30286810,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:33086603,33086603,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:30219046,30219046,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:10633129,10633129,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:34916231,34916231,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:24991439,24991439,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:18452001,18452001,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:34155898,34155898,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:11836357,11836357,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:36282544,36282544,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:15742475,15742475,excluded,"fails rule (ii): cytobands or size only, no coordinates with a stated build and no explicit statement on FBN2/SMAD5/TGFBI/P4HA2 in the retrievable text",not requested
+MED:26875674,26875674,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+PPR:PPR636433,,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:8391580,8391580,excluded,"fails rule (ii): cytobands or size only, no coordinates with a stated build and no explicit statement on FBN2/SMAD5/TGFBI/P4HA2 in the retrievable text",PMC1016370: not retrievable (HTTP 500)
+MED:24682816,24682816,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:25160065,25160065,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:36779427,36779427,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:37217505,37217505,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:32032630,32032630,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:18950739,18950739,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:33125070,33125070,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:21438135,21438135,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:25325900,25325900,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:23088642,23088642,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:36720500,36720500,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:9862579,9862579,excluded,"acquired (somatic) 5q loss in leukaemia, myelodysplasia or tumour; not a constitutional deletion",not requested
+MED:28529438,28529438,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:11536080,11536080,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:24793338,24793338,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:12016585,12016585,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:15591273,15591273,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:8423603,8423603,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:42660970,42660970,excluded,"fails rule (ii): cytobands or size only, no coordinates with a stated build and no explicit statement on FBN2/SMAD5/TGFBI/P4HA2 in the retrievable text",not requested
+MED:42938371,42938371,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:38548799,38548799,excluded,full text read: deletion at chr5:111.1-112.2 Mb (GRCh37) does not overlap FBN2,PMC10978947: retrieved
+MED:39774131,39774131,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:42551945,42551945,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:37510409,37510409,excluded,"full text read: deletion chr5:104,643,990-124,493,846 (GRCh37) does not overlap FBN2",PMC10379344: retrieved
+MED:30733657,30733657,excluded,"fails rule (ii): cytobands or size only, no coordinates with a stated build and no explicit statement on FBN2/SMAD5/TGFBI/P4HA2 in the retrievable text",PMC6362852: not retrievable (HTTP 500)
+MED:41972535,41972535,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:38672993,38672993,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:24554300,24554300,excluded,"fails rule (ii): cytobands or size only, no coordinates with a stated build and no explicit statement on FBN2/SMAD5/TGFBI/P4HA2 in the retrievable text",not requested
+MED:35327952,35327952,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:35056413,35056413,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:24446873,24446873,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:28031539,28031539,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:36246626,36246626,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:35974102,35974102,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:33233642,33233642,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:27358895,27358895,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:23419067,23419067,excluded,"no deletion involving FBN2: other region, other gene, or a duplication",not requested
+MED:25279000,25279000,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:28977983,28977983,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:28878823,28878823,excluded,complex chromosomal rearrangement (not eligible by design),not requested
+MED:22370328,22370328,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:32642732,32642732,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:1313112,1313112,excluded,"fails rule (ii): cytobands or size only, no coordinates with a stated build and no explicit statement on FBN2/SMAD5/TGFBI/P4HA2 in the retrievable text",PMC1015892: not retrievable (HTTP 500)
+MED:21251322,21251322,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:21080181,21080181,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:19594915,19594915,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:22058117,22058117,excluded,"acquired (somatic) 5q loss in leukaemia, myelodysplasia or tumour; not a constitutional deletion",not requested
+MED:16470790,16470790,excluded,"fails rule (ii): cytobands or size only, no coordinates with a stated build and no explicit statement on FBN2/SMAD5/TGFBI/P4HA2 in the retrievable text",not requested
+MED:23213547,23213547,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:22934674,22934674,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:23954262,23954262,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:27600067,27600067,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:8071957,8071957,excluded,"fails rule (ii): cytobands or size only, no coordinates with a stated build and no explicit statement on FBN2/SMAD5/TGFBI/P4HA2 in the retrievable text",PMC1049804: not retrievable (HTTP 500)
+MED:2325108,2325108,excluded,"fails rule (ii): cytobands or size only, no coordinates with a stated build and no explicit statement on FBN2/SMAD5/TGFBI/P4HA2 in the retrievable text",PMC1017033: not retrievable (HTTP 500)
+MED:16645218,16645218,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:21078186,21078186,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:8822947,8822947,excluded,"acquired (somatic) 5q loss in leukaemia, myelodysplasia or tumour; not a constitutional deletion",not requested
+MED:1776638,1776638,excluded,"fails rule (ii): cytobands or size only, no coordinates with a stated build and no explicit statement on FBN2/SMAD5/TGFBI/P4HA2 in the retrievable text",not requested
+MED:10463609,10463609,excluded,"acquired (somatic) 5q loss in leukaemia, myelodysplasia or tumour; not a constitutional deletion",not requested
+MED:35269693,35269693,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:10813803,10813803,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:1800672,1800672,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:16222306,16222306,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:7638206,7638206,excluded,"acquired (somatic) 5q loss in leukaemia, myelodysplasia or tumour; not a constitutional deletion",not requested
+MED:25426170,25426170,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:1829836,1829836,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:9686427,9686427,excluded,"not an individual case report with phenotype (mapping, workshop, cohort or review)",not requested
+MED:2294753,2294753,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:25646515,25646515,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:8438156,8438156,excluded,"acquired (somatic) 5q loss in leukaemia, myelodysplasia or tumour; not a constitutional deletion",not requested
+MED:8980382,8980382,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:20373663,20373663,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:1395713,1395713,excluded,"not an individual case report with phenotype (mapping, workshop, cohort or review)",not requested
+MED:19506734,19506734,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:3465964,3465964,excluded,"acquired (somatic) 5q loss in leukaemia, myelodysplasia or tumour; not a constitutional deletion",not requested
+MED:2996334,2996334,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:7473655,7473655,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:3497400,3497400,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:9598728,9598728,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:21489405,21489405,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:7205434,7205434,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:19927377,19927377,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:7177110,7177110,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:10588740,10588740,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:7618904,7618904,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:3785212,3785212,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:8381579,8381579,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:10662811,10662811,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:19691111,19691111,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:9678698,9678698,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:1682510,1682510,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:8103600,8103600,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:9529344,9529344,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested
+MED:7977648,7977648,excluded,title and abstract: no constitutional chr5 deletion overlapping FBN2 with an individual phenotype is described,not requested

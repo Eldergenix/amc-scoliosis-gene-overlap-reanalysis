@@ -1,0 +1,31 @@
+count,value
+PATO curvature qualities in Q,17
+ZFA terms in STRICT entity set,96
+disease genes (protein-coding; HPO-annotated or AMC list),5234
+disease genes: AMC list,439
+ZFIN phenoGeneCleanData rows,172461
+"ZFIN rows: primary evidence (allele, no MO/CRISPR/TALEN in fish)",98200
+ZFIN rows: primary evidence and control environment,98132
+"ZFIN rows: S4 evidence (allele or crispant, no MO) and control environment",105966
+"ZFIN rows: S5 evidence (all, incl. MO) and control environment",172367
+ZFIN human-zebrafish orthology pairs (with HGNC ID),17253
+one-to-one human-zebrafish pairs,10396
+primary universe before covariate filter,1443
+primary universe before covariate filter: AMC genes,159
+primary universe with complete covariates,1431
+primary universe with complete covariates: AMC genes,158
+primary universe: genes with 2+ zebrafish co-orthologues with phenotype,119
+S3 universe (one-to-one),1071
+S4 universe,1597
+S5 universe,2423
+S2 AMC genes in limb atlas (before covariate filter),159
+mouse universe: disease genes with one-to-one orthologue and characterised mutant,4636
+mouse universe: AMC genes,413
+mouse curvature genes,208
+mouse curvature genes: AMC,66
+mouse curvature genes: other,142
+post hoc: primary-universe genes that also have mouse data,1330
+"post hoc PH2 STRICT: mouse+/zf+, mouse+/zf-, mouse-/zf+, mouse-/zf-","7, 86, 47, 1190"
+"post hoc PH2 BROAD: mouse+/zf+, mouse+/zf-, mouse-/zf+, mouse-/zf-","3, 90, 87, 1150"
+"post hoc PH3: genes with a non-curvature phenotype recorded at >= 14 dpf, AMC",78 of 158
+"post hoc PH3: genes with a non-curvature phenotype recorded at >= 14 dpf, other",630 of 1273

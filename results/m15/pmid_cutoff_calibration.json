@@ -1,0 +1,24 @@
+{
+  "check_above_cutoff_dated_on_or_before": 0,
+  "check_below_cutoff_dated_after": 0,
+  "check_n_above": 189,
+  "check_n_below": 207,
+  "check_n_dated": 396,
+  "check_n_sampled": 400,
+  "coarse_bracket": [
+    33840000,
+    33850000
+  ],
+  "coarse_grid": [
+    33500000,
+    34200000,
+    10000
+  ],
+  "coarse_monotone": true,
+  "coarse_n_dated": 68,
+  "cutoff_date": "2021-04-13",
+  "fine_n_dated": 40,
+  "fine_step": 250,
+  "next_fine_grid_pmid_after_cutoff": 33849250,
+  "pmid_cutoff": 33849000
+}

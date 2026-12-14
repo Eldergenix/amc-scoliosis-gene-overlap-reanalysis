@@ -1,0 +1,72 @@
+{
+  "datasets": {
+    "d1": "Sharma et al. 2020 Nature 577:392; GEO GSE139088 / GSM4130750; adult mouse DRG (P28-42) scRNA-seq, 10x; 11,139 cells; author 'Cell identity' labels",
+    "d2": "Zheng et al. 2019 Neuron 103:598; GEO GSE131230; FACS-purified genetically labelled mouse DRG subtypes, bulk RNA-seq (author RPKM), 8 subtypes, 26 samples",
+    "d3": "Yu et al. 2024 Nat Neurosci; GEO GSE249746; human DRG single-soma Smart-seq2 (LCM), 1,136 somata; author 'cell identity' per sample",
+    "d4": "Bornstein et al. 2023 eLife 12:e81843; GEO GSE208147; mouse deep-masseter muscle spindle (5) vs adjacent extrafusal muscle (6), bulk RNA-seq, author DESeq2 output"
+  },
+  "design_logged_utc": "2026-12-01T04:20:45Z",
+  "expressed_fraction_threshold": 0.1,
+  "included_types": {
+    "d1": [
+      "Abeta-Field",
+      "Abeta-RA-LTMR",
+      "Adelta-LTMR",
+      "C-LTMR",
+      "CGRP-Alpha",
+      "CGRP-Beta",
+      "CGRP-Epsilion",
+      "CGRP-Eta",
+      "CGRP-Gamma",
+      "CGRP-Theta",
+      "CGRP-Zeta",
+      "Nonpeptidergic nociceptors",
+      "Proprioceptors",
+      "Sst",
+      "TrpM8"
+    ],
+    "d2": [
+      "A\u03b2 Field-LTMR",
+      "A\u03b2 RA-LTMR",
+      "A\u03b2 SA1-LTMR",
+      "A\u03b4-LTMR",
+      "C-LTMR",
+      "Nonpeptidergic Nociceptor",
+      "Peptidergic Nociceptor",
+      "Proprioceptor"
+    ],
+    "d3": [
+      "hATF3",
+      "hAb.LTMR",
+      "hAd.LTMR",
+      "hNP1",
+      "hNP2",
+      "hPEP.0",
+      "hPEP.CHRNA7",
+      "hPEP.KIT",
+      "hPEP.NTRK3",
+      "hPEP.PIEZOh",
+      "hPEP.SST",
+      "hPEP.TRPV1/A1.1",
+      "hPEP.TRPV1/A1.2",
+      "hPropr"
+    ]
+  },
+  "min_cells_per_type": 20,
+  "min_group": 30,
+  "min_n": 100,
+  "reused_cache_files": {
+    "hgnc/hgnc_complete_set.txt": "cache part 1 (M0)",
+    "mgi/HGNC_AllianceHomology.rpt": "cache part 3 (M17)"
+  },
+  "sources": {
+    "m31/GSE131230_counts_official.csv.gz": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE131nnn/GSE131230/suppl/GSE131230_counts_official.csv.gz",
+    "m31/GSE131230_project-summary.csv.gz": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE131nnn/GSE131230/suppl/GSE131230_project-summary.csv.gz",
+    "m31/GSE131230_rpkm.csv.gz": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE131nnn/GSE131230/suppl/GSE131230_rpkm.csv.gz",
+    "m31/GSE208147_Deseq_all_results.xlsx": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE208nnn/GSE208147/suppl/GSE208147_Deseq_all_results.xlsx",
+    "m31/GSE249746_Expression_matrix_raw_counts.csv.gz": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE249nnn/GSE249746/suppl/GSE249746_Expression_matrix_raw_counts.csv.gz",
+    "m31/GSE249746_series_matrix.txt.gz": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE249nnn/GSE249746/matrix/GSE249746_series_matrix.txt.gz",
+    "m31/GSM4130750_WT_1.csv.gz": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4130nnn/GSM4130750/suppl/GSM4130750_WT_1.csv.gz",
+    "m31/MGI_EntrezGene.rpt": "https://www.informatics.jax.org/downloads/reports/MGI_EntrezGene.rpt"
+  }
+}

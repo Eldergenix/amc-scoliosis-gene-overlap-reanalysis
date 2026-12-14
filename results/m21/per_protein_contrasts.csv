@@ -1,0 +1,11 @@
+gene,predictor,n_loss_type,n_gain_or_dn,mean_loss_type,mean_gain_or_dn,median_loss_type,median_gain_or_dn,mean_difference,mann_whitney_p_one_sided,status
+MYH3,ddg_thermompnn,3,14,1.013933333,1.097171429,0.8406,1.16605,-0.08323809524,0.6617647059,assessed
+MYH3,ddg_evoef2,3,14,18.68666667,23.23142857,4.44,10.92,-4.544761905,0.5235294118,assessed
+PIEZO2,ddg_thermompnn,3,11,1.649033333,1.192836364,1.3438,0.8574,0.4561969697,0.228021978,assessed
+PIEZO2,ddg_evoef2,3,11,10.32333333,8.065454545,-0.19,6.44,2.257878788,0.8159340659,assessed
+RYR1,ddg_thermompnn,12,52,1.748908333,0.6848173077,1.69155,0.5975,1.064091026,0.0002041134208,assessed
+RYR1,ddg_evoef2,12,52,22.94916667,10.46057692,6.545,4.68,12.48858974,0.08846685955,assessed
+FBN2,ddg_thermompnn,0,70,,0.5670657143,,0.58095,,,not assessable (fewer than 2 units in a class)
+FBN2,ddg_evoef2,0,70,,44.56757143,,23.59,,,not assessable (fewer than 2 units in a class)
+TNNI2,ddg_thermompnn,0,1,,0.5899,,0.5899,,,not assessable (fewer than 2 units in a class)
+TNNI2,ddg_evoef2,0,1,,-1.15,,-1.15,,,not assessable (fewer than 2 units in a class)

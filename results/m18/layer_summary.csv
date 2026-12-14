@@ -1,0 +1,8 @@
+layer,n_features,features,layer_name,tau_mean,tau_median,tau_q05,tau_q95
+L0,5,mechanism_unknown|inheritance_unknown|not_in_network|no_proteome_row|no_truncating_share,annotation completeness,0.3385465825,0.3132166148,0.1743436995,0.5875208322
+L1,3,heldout_signed_rwr|log10_degree|participation_coefficient,"network (M1, M11)",0.3835379748,0.3506620208,0.1861465681,0.6950326854
+L2,6,any_gof_or_dn|has_lof_evidence|inh_AD|inh_AD_AR|inh_XL|clinvar_truncating_share,mechanism and inheritance (M7),0.07997395191,0.06564660106,0.005827306456,0.2069128356
+L3,5,limb_z_skeletal_myocyte|limb_z_tenocyte_fibroblast|limb_z_schwann_cell|evodevo_prenatal_bias|fetal_restricted_any,fetal expression (M8),0.2375461289,0.2191983509,0.08622426185,0.4504491107
+L4,0,not assessed in the model: no feature passed the sparsity rule,regulatory DNA at AIS loci (M9),,,,
+L5,1,n_fetal_tissues_detected,fetal proteome (M11),0.2450046216,0.197305713,0.02224276923,0.6343887419
+L6,1,chromatin_regulator,epigenetic regulation (M13),0.194363436,0.1382899366,0.01287550012,0.5651122117

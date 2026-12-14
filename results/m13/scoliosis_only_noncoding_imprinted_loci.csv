@@ -1,0 +1,8 @@
+symbol_named_in_task,hgnc_id,hgnc_locus_group,hgnc_locus_type,hgnc_location,in_catalogue,partition,in_geneimprint,geneimprint_statuses,geneimprint_alleles,geneimprint_statuses_lenient_D1,imprinted_lenient_D1
+H19,HGNC:4713,non-coding RNA,"RNA, long non-coding",11p15.5,True,scoliosis_only,True,Imprinted,Maternal,Imprinted,True
+KCNQ1OT1,HGNC:6295,non-coding RNA,"RNA, long non-coding",11p15.5,True,scoliosis_only,True,Imprinted,Paternal,Imprinted,True
+SNHG14,HGNC:37462,non-coding RNA,"RNA, long non-coding",15q11.2,True,scoliosis_only,False,,,,False
+SNORD115-1,HGNC:33020,non-coding RNA,"RNA, small nucleolar",15q11.2,True,scoliosis_only,False,,,Imprinted,True
+SNORD116-1,HGNC:33067,non-coding RNA,"RNA, small nucleolar",15q11.2,True,scoliosis_only,False,,,Imprinted,True
+PWAR1,HGNC:30089,non-coding RNA,"RNA, long non-coding",15q11.2,True,scoliosis_only,False,,,,False
+PWRN1,HGNC:33235,non-coding RNA,"RNA, long non-coding",15q11.2,True,scoliosis_only,False,,,,False

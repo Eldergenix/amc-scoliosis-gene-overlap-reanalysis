@@ -1,0 +1,9 @@
+{
+ "genes in genes_to_phenotype": 5283,
+ "protein-coding HGNC match": 5210,
+ "in limb atlas": 5206,
+ "complete covariates": 5111,
+ "depth > 0 (deviation: log of depth undefined at 0)": 5103,
+ "primary universe (Latypova excluded)": 4039,
+ "primary y=1": 316
+}

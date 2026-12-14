@@ -1,0 +1,23 @@
+{
+ "caveats": [
+  "parameters are not fitted to data",
+  "no p-value is produced by this step",
+  "the answer to the pre-registered question is in double_curve_answer.json"
+ ],
+ "ci95": [
+  null,
+  null
+ ],
+ "covariate_adjusted": false,
+ "design_logged_utc": "2026-11-30T13:49:15+00:00",
+ "effect": null,
+ "effect_name": null,
+ "n_by_group": null,
+ "n_total": null,
+ "outcome": "not assessable",
+ "p_value": null,
+ "primary_test": "none: modelling step; predictions conditional on stated assumptions; verification gates only",
+ "question": "Does a double curve without fusion appear in the 3D, postnatal, closed-loop rod model?",
+ "reason_if_not_assessable": "modelling step: verification gates only",
+ "step": "M20"
+}

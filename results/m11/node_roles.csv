@@ -1,0 +1,7 @@
+set,role,n,n_with_role,share,null_mean_share,p_upper,p_lower
+amc_sc_intersection,connector (P > 0.62),222,41,0.1846846847,0.1467157658,0.06329367063,0.9549045095
+amc_sc_intersection,hub (z >= 2.5),222,16,0.07207207207,0.03630675676,0.002699730027,0.99960004
+amc_sc_intersection,connector hub (both),222,2,0.009009009009,0.002044144144,0.07059294071,0.9906009399
+amc_only,connector (P > 0.62),200,42,0.21,0.13855,0.003399660034,0.99810019
+amc_only,hub (z >= 2.5),200,8,0.04,0.026465,0.1402859714,0.9330066993
+amc_only,connector hub (both),200,0,0,0.001321,1,0.7635236476

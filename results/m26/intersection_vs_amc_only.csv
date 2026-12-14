@@ -1,0 +1,7 @@
+analysis,role,record,statistic,model,n_amc_genes,n_with_statistic,n,n_intersection,n_amc_only,or_per_sd,ci_low,ci_high,p_two_sided_plrt,mean_z_intersection,mean_z_amc_only
+intersection_vs_amc_only,secondary,M41_scoliosis,"signed burden z, pLoF",adjusted (M0 covariates),441,407,406,210,196,0.9698059715,0.7962842809,1.181140511,0.7582399574,0.02654980563,0.05628762891
+intersection_vs_amc_only,secondary,M41_scoliosis,"signed burden z, pLoF",unadjusted,441,407,406,210,196,0.9657261793,0.7949055211,1.173255222,0.7240630762,0.02654980563,0.05628762891
+intersection_vs_amc_only,secondary,M41_scoliosis,"signed burden z, missense|LC",adjusted (M0 covariates),441,420,418,217,201,0.9628792978,0.7922153835,1.170308683,0.7014982284,0.02701765378,0.05036205808
+intersection_vs_amc_only,secondary,M41_scoliosis,"signed burden z, missense|LC",unadjusted,441,420,418,217,201,0.9767323297,0.8061832289,1.183361313,0.8091596044,0.02701765378,0.05036205808
+intersection_vs_amc_only,secondary,M41_scoliosis,"signed burden z, pLoF+missense|LC (Stouffer)",adjusted (M0 covariates),441,407,406,210,196,0.9435332762,0.774348639,1.149682454,0.5605911746,0.03107259281,0.07902311001
+intersection_vs_amc_only,secondary,M41_scoliosis,"signed burden z, pLoF+missense|LC (Stouffer)",unadjusted,441,407,406,210,196,0.949661474,0.7815730176,1.153899757,0.6014720068,0.03107259281,0.07902311001

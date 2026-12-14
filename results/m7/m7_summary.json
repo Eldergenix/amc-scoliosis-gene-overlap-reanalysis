@@ -1,0 +1,120 @@
+{
+  "design_logged_utc": "2026-11-29T22:50:54Z",
+  "seed": 42,
+  "n_amc_genes": 441,
+  "n_analysis_set": 437,
+  "genes_without_complete_covariates": [
+    "HGNC:10031",
+    "HGNC:11190",
+    "HGNC:155",
+    "HGNC:1645"
+  ],
+  "mechanism_calls": {
+    "+1": 11,
+    "-1": 297,
+    "mixed": 39,
+    "unknown": 94
+  },
+  "n_any_gof_or_dn": 50,
+  "n_any_gof_or_dn_g2p_only": 47,
+  "genes_with_gof_or_dn_from_literature_only": [
+    "HGNC:11946",
+    "HGNC:26270",
+    "HGNC:7573"
+  ],
+  "n_g2p_assessed": 328,
+  "inheritance_class": {
+    "AD": 75,
+    "AD_AR": 97,
+    "AR": 202,
+    "XL": 36,
+    "unknown": 31
+  },
+  "inheritance_class_incl_supportive": {
+    "AD": 69,
+    "AD_AR": 138,
+    "AR": 173,
+    "XL": 36,
+    "unknown": 25
+  },
+  "genes_with_inheritance_by_source": {
+    "gencc": 410,
+    "clingen": 280,
+    "g2p": 328
+  },
+  "inheritance_levels_not_estimated": {
+    "S7a": [],
+    "S7b": [],
+    "S7d": [],
+    "S9": []
+  },
+  "n_truncating_share_genes": 324,
+  "source_files": {
+    "gencc/gencc_submissions.tsv.gz": {
+      "url": "https://thegencc.org/download/action/submissions-export-tsv",
+      "sha256": "9174a3ce7a0ae93322cb18ce281a1e942ae2674fa14bd401a6e0c58c2ac4f7c6",
+      "bytes": 5316765,
+      "upstream_sha256": "21367bbba6500e0910bd76330fd479a3d77a4ba965de959029c3669d3b152830",
+      "upstream_bytes": 27536251
+    },
+    "clingen/clingen_gene_validity.csv.gz": {
+      "url": "https://search.clinicalgenome.org/kb/gene-validity/download",
+      "sha256": "445aeb28032275adc58fa8ae97005995e942b241bdff26a296641b72fb15499d",
+      "bytes": 228107,
+      "upstream_sha256": "c223acfd441e126dd7eb2cd58368a0d3513f88d60b4a38eaa39b31cdcc39141e",
+      "upstream_bytes": 1142445
+    },
+    "g2p/G2P_all_panels.csv.gz": {
+      "url": "https://www.ebi.ac.uk/gene2phenotype/api/panel/all/download/",
+      "sha256": "8e8b3beb0a7429ee52072c92658541d1553b203566cf98cc4c0990354181d7cf",
+      "bytes": 874608,
+      "upstream_sha256": "c2669a4bcf17256400390925d64f5a1ae5386b35776843ed35c95f6097bfee18",
+      "upstream_bytes": 2692230
+    }
+  },
+  "source_meta": {
+    "gencc_rows": 31856,
+    "gencc_latest_submitted_run_date": "2026-11-29",
+    "clingen_rows": 3741,
+    "clingen_file_created": "2026-11-29",
+    "g2p_rows": 3860,
+    "g2p_rows_without_hgnc_id": 0,
+    "records_all_genes": {
+      "ClinGen": 3741,
+      "G2P": 3860,
+      "GenCC": 31856
+    }
+  },
+  "constants": {
+    "alpha": 0.05,
+    "min_n": 100,
+    "min_group": 10,
+    "min_level": 5,
+    "min_plp": 10,
+    "power_odds_ratios": [
+      2.0,
+      3.0,
+      5.0,
+      8.0,
+      0.5,
+      0.3333333333333333,
+      0.2,
+      0.125
+    ],
+    "gencc_class_ok": [
+      "Definitive",
+      "Strong",
+      "Moderate"
+    ],
+    "clingen_class_ok": [
+      "Definitive",
+      "Strong",
+      "Moderate"
+    ],
+    "g2p_confidence_ok": [
+      "definitive",
+      "strong",
+      "moderate"
+    ]
+  }
+}

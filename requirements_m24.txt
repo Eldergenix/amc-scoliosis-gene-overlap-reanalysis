@@ -1,0 +1,4 @@
+# Added for M24 (additive install into the conda environment 'amcsc').
+# Needed only to rebuild the L1000 extract from the upstream GCTX file (amc_sc.m24_sources.build_lincs_extract);
+# the runner amc_sc.m24.run() and tests/test_m24.py do not import it.
+h5py==3.16.0

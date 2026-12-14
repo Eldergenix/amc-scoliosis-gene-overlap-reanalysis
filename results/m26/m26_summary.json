@@ -1,0 +1,128 @@
+{
+  "exploratory_gene_level": {
+    "missense_LC": {
+      "amc_genes_tested": 420,
+      "bonferroni_all_genes": 2.631717458813622e-06,
+      "bonferroni_amc_genes": 0.00011904761904761905,
+      "genes_tested": 18999,
+      "min_p_all_genes": 4.26243731710407e-05,
+      "min_p_amc_genes": 0.0037507019036227,
+      "n_all_genes_below_bonferroni": 0,
+      "n_all_genes_bh_q_lt_0.05": 0,
+      "n_amc_genes_below_bonferroni_amc": 0,
+      "n_amc_genes_bh_q_lt_0.05": 0
+    },
+    "pLoF": {
+      "amc_genes_tested": 407,
+      "bonferroni_all_genes": 2.8568163638441324e-06,
+      "bonferroni_amc_genes": 0.00012285012285012285,
+      "genes_tested": 17502,
+      "min_p_all_genes": 3.1560594468294e-05,
+      "min_p_amc_genes": 0.00470166036620334,
+      "n_all_genes_below_bonferroni": 0,
+      "n_all_genes_bh_q_lt_0.05": 0,
+      "n_amc_genes_below_bonferroni_amc": 0,
+      "n_amc_genes_bh_q_lt_0.05": 0
+    }
+  },
+  "external_lookups": {
+    "finngen_max_p": 0.000999907900837669,
+    "finngen_rows_scoliosis": 20,
+    "finngen_rows_total": 28648,
+    "opentargets_cached": true,
+    "opentargets_query": "Open Targets Platform GraphQL (MCP connector), disease.associatedTargets with enableIndirect=true, all pages of 500; rows kept = targets with a gene_burden datasource score",
+    "opentargets_rows": 0
+  },
+  "posthoc_phenotype_calibration": {
+    "all_40_records": {
+      "centre_shifted_p_one_sided": 0.012429043547531335,
+      "centre_shifted_z": 2.2436009654331506,
+      "empirical_p_one_sided": 0.024390243902439025,
+      "mean_ci95_high": 0.520580891268344,
+      "mean_ci95_low": 0.5120647720720822,
+      "n_records": 40,
+      "n_records_one_sided_p_lt_0.05": 11,
+      "n_records_theta_above_0.5": 37,
+      "n_records_theta_ge_primary": 0,
+      "primary_theta_minus_control_mean": 0.03310991899601645,
+      "primary_theta_z_against_controls": 2.4868400975754676,
+      "theta_max": 0.5443580702974921,
+      "theta_mean": 0.5163228316702131,
+      "theta_median": 0.5155324136303716,
+      "theta_min": 0.49342489674608053,
+      "theta_sd": 0.013314052249799577
+    },
+    "definitions": {
+      "centre_shifted_p_one_sided": "normal test of theta(M41) against the MEAN theta of the control records instead of 0.5; standard error = sqrt(null SE of theta(M41)^2 + SD(control)^2 / n)",
+      "empirical_p_one_sided": "(1 + number of control records with theta >= theta(M41)) / (number of control records + 1)"
+    },
+    "excluding_chapters_M_Q_G": {
+      "centre_shifted_p_one_sided": 0.012533144937300482,
+      "centre_shifted_z": 2.24037959442866,
+      "empirical_p_one_sided": 0.02857142857142857,
+      "mean_ci95_high": null,
+      "mean_ci95_low": null,
+      "n_records": 34,
+      "n_records_one_sided_p_lt_0.05": 10,
+      "n_records_theta_above_0.5": 31,
+      "n_records_theta_ge_primary": 0,
+      "primary_theta_minus_control_mean": 0.03314480923945029,
+      "primary_theta_z_against_controls": 2.4196371199516573,
+      "theta_max": 0.5443580702974921,
+      "theta_mean": 0.5162879414267793,
+      "theta_median": 0.5155324136303716,
+      "theta_min": 0.49342489674608053,
+      "theta_sd": 0.013698256224517048
+    },
+    "label": "POST HOC",
+    "note": "control records overlap in participants and in genes, so their thetas are not independent; the interval of the mean (t, 39 df) ignores this",
+    "null_se_theta_primary": 0.014606570913338869,
+    "theta_primary_M41": 0.5494327506662295
+  },
+  "power": {
+    "detectable_theta_80pct_power_one_sided_alpha_0.05": 0.5363188713744839,
+    "note": "normal approximation from the null variance of the van Elteren statistic"
+  },
+  "primary": {
+    "ci95": [
+      0.5237362405533038,
+      0.5760357696799513
+    ],
+    "effect": 0.5494327506662295,
+    "n_by_group": {
+      "AMC genes": 407,
+      "matched comparison genes": 15251
+    },
+    "n_total": 15658,
+    "outcome": "supported",
+    "p_value": 0.00035682371286896805,
+    "p_value_permutation_check": 0.0007999200079992001
+  },
+  "records": {
+    "M40_kyphosis_lordosis": {
+      "n_cases": 451,
+      "n_controls": 394390
+    },
+    "M41_scoliosis": {
+      "n_cases": 2323,
+      "n_controls": 392518
+    },
+    "Q76_congenital_spine": {
+      "n_cases": 582,
+      "n_controls": 394259
+    },
+    "selfreport_scoliosis": {
+      "n_cases": 260,
+      "n_controls": 394523
+    }
+  },
+  "sources_not_assessed": {
+    "AstraZeneca PheWAS portal": "gene-level associations served only for p <= 0.1",
+    "FinnGen R12 LoF burden": "served only for p < 0.001; imputed array data",
+    "Open Targets": "significant associations only (look-up)"
+  },
+  "sources_qualifying_for_competitive_test": [
+    "Genebass"
+  ],
+  "step": "M26"
+}

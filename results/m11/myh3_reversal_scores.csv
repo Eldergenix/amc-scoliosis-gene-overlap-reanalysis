@@ -1,0 +1,57 @@
+case,disease_gene,drug,chembl_id,role,graph,operator,reversal_score,score_defined,disease_vector_propagates,drug_vector_propagates,drug_directed_targets,m11_curated_edges_in_graph
+MYH3_GoF,MYH3,PARA-AMINOBLEBBISTATIN,not found in ChEMBL by name,curated myosin II ATPase inhibitor,G0_database_only,K_k1to3,,False,False,False,MYH3(-1),0
+MYH3_GoF,MYH3,PARA-AMINOBLEBBISTATIN,not found in ChEMBL by name,curated myosin II ATPase inhibitor,G0_database_only,K0_k0to3,1,True,True,True,MYH3(-1),0
+TNNI2_GoF,TNNI2,ROXADUSTAT,CHEMBL2338329,HIF-prolyl-hydroxylase inhibitor (ChEMBL),G0_database_only,K_k1to3,,False,False,True,EGLN1(-1);EGLN2(-1);EGLN3(-1);P4HTM(-1),0
+TNNI2_GoF,TNNI2,DAPRODUSTAT,CHEMBL3544988,HIF-prolyl-hydroxylase inhibitor (ChEMBL),G0_database_only,K_k1to3,,False,False,True,EGLN1(-1);EGLN2(-1);EGLN3(-1);P4HTM(-1),0
+TNNI2_GoF,TNNI2,MOLIDUSTAT,CHEMBL3646118,HIF-prolyl-hydroxylase inhibitor (ChEMBL),G0_database_only,K_k1to3,,False,False,True,EGLN1(-1);EGLN2(-1);EGLN3(-1),0
+TNNI2_GoF,TNNI2,VADADUSTAT,CHEMBL3646221,HIF-prolyl-hydroxylase inhibitor (ChEMBL),G0_database_only,K_k1to3,,False,False,True,EGLN1(-1);EGLN2(-1);EGLN3(-1),0
+TNNI2_GoF,TNNI2,ENARODUSTAT,CHEMBL4297619,HIF-prolyl-hydroxylase inhibitor (ChEMBL),G0_database_only,K_k1to3,,False,False,True,EGLN1(-1),0
+TNNI2_GoF,TNNI2,ROXADUSTAT,CHEMBL2338329,HIF-prolyl-hydroxylase inhibitor (ChEMBL),G0_database_only,K0_k0to3,-0,True,True,True,EGLN1(-1);EGLN2(-1);EGLN3(-1);P4HTM(-1),0
+TNNI2_GoF,TNNI2,DAPRODUSTAT,CHEMBL3544988,HIF-prolyl-hydroxylase inhibitor (ChEMBL),G0_database_only,K0_k0to3,-0,True,True,True,EGLN1(-1);EGLN2(-1);EGLN3(-1);P4HTM(-1),0
+TNNI2_GoF,TNNI2,MOLIDUSTAT,CHEMBL3646118,HIF-prolyl-hydroxylase inhibitor (ChEMBL),G0_database_only,K0_k0to3,-0,True,True,True,EGLN1(-1);EGLN2(-1);EGLN3(-1),0
+TNNI2_GoF,TNNI2,VADADUSTAT,CHEMBL3646221,HIF-prolyl-hydroxylase inhibitor (ChEMBL),G0_database_only,K0_k0to3,-0,True,True,True,EGLN1(-1);EGLN2(-1);EGLN3(-1),0
+TNNI2_GoF,TNNI2,ENARODUSTAT,CHEMBL4297619,HIF-prolyl-hydroxylase inhibitor (ChEMBL),G0_database_only,K0_k0to3,-0,True,True,True,EGLN1(-1),0
+TNNI2_GoF,TNNI2,BELZUTIFAN,CHEMBL4585668,other HIF-axis drug (ChEMBL; context),G0_database_only,K_k1to3,,False,False,True,EPAS1(-1),0
+TNNI2_GoF,TNNI2,BELZUTIFAN,CHEMBL4585668,other HIF-axis drug (ChEMBL; context),G0_database_only,K0_k0to3,-0,True,True,True,EPAS1(-1),0
+MYH3_GoF,MYH3,PARA-AMINOBLEBBISTATIN,not found in ChEMBL by name,curated myosin II ATPase inhibitor,G1_plus_m5_curated,K_k1to3,,False,False,False,MYH3(-1),0
+MYH3_GoF,MYH3,PARA-AMINOBLEBBISTATIN,not found in ChEMBL by name,curated myosin II ATPase inhibitor,G1_plus_m5_curated,K0_k0to3,1,True,True,True,MYH3(-1),0
+TNNI2_GoF,TNNI2,ROXADUSTAT,CHEMBL2338329,HIF-prolyl-hydroxylase inhibitor (ChEMBL),G1_plus_m5_curated,K_k1to3,0.02054644667,True,True,True,EGLN1(-1);EGLN2(-1);EGLN3(-1);P4HTM(-1),0
+TNNI2_GoF,TNNI2,DAPRODUSTAT,CHEMBL3544988,HIF-prolyl-hydroxylase inhibitor (ChEMBL),G1_plus_m5_curated,K_k1to3,0.02054644667,True,True,True,EGLN1(-1);EGLN2(-1);EGLN3(-1);P4HTM(-1),0
+TNNI2_GoF,TNNI2,MOLIDUSTAT,CHEMBL3646118,HIF-prolyl-hydroxylase inhibitor (ChEMBL),G1_plus_m5_curated,K_k1to3,0.02054644667,True,True,True,EGLN1(-1);EGLN2(-1);EGLN3(-1),0
+TNNI2_GoF,TNNI2,VADADUSTAT,CHEMBL3646221,HIF-prolyl-hydroxylase inhibitor (ChEMBL),G1_plus_m5_curated,K_k1to3,0.02054644667,True,True,True,EGLN1(-1);EGLN2(-1);EGLN3(-1),0
+TNNI2_GoF,TNNI2,ENARODUSTAT,CHEMBL4297619,HIF-prolyl-hydroxylase inhibitor (ChEMBL),G1_plus_m5_curated,K_k1to3,0.02611659933,True,True,True,EGLN1(-1),0
+TNNI2_GoF,TNNI2,ROXADUSTAT,CHEMBL2338329,HIF-prolyl-hydroxylase inhibitor (ChEMBL),G1_plus_m5_curated,K0_k0to3,2.733442512e-06,True,True,True,EGLN1(-1);EGLN2(-1);EGLN3(-1);P4HTM(-1),0
+TNNI2_GoF,TNNI2,DAPRODUSTAT,CHEMBL3544988,HIF-prolyl-hydroxylase inhibitor (ChEMBL),G1_plus_m5_curated,K0_k0to3,2.733442512e-06,True,True,True,EGLN1(-1);EGLN2(-1);EGLN3(-1);P4HTM(-1),0
+TNNI2_GoF,TNNI2,MOLIDUSTAT,CHEMBL3646118,HIF-prolyl-hydroxylase inhibitor (ChEMBL),G1_plus_m5_curated,K0_k0to3,3.156015918e-06,True,True,True,EGLN1(-1);EGLN2(-1);EGLN3(-1),0
+TNNI2_GoF,TNNI2,VADADUSTAT,CHEMBL3646221,HIF-prolyl-hydroxylase inhibitor (ChEMBL),G1_plus_m5_curated,K0_k0to3,3.156015918e-06,True,True,True,EGLN1(-1);EGLN2(-1);EGLN3(-1),0
+TNNI2_GoF,TNNI2,ENARODUSTAT,CHEMBL4297619,HIF-prolyl-hydroxylase inhibitor (ChEMBL),G1_plus_m5_curated,K0_k0to3,1.912414893e-06,True,True,True,EGLN1(-1),0
+TNNI2_GoF,TNNI2,BELZUTIFAN,CHEMBL4585668,other HIF-axis drug (ChEMBL; context),G1_plus_m5_curated,K_k1to3,-0.009868951935,True,True,True,EPAS1(-1),0
+TNNI2_GoF,TNNI2,BELZUTIFAN,CHEMBL4585668,other HIF-axis drug (ChEMBL; context),G1_plus_m5_curated,K0_k0to3,-0.0006083919453,True,True,True,EPAS1(-1),0
+MYH3_GoF,MYH3,PARA-AMINOBLEBBISTATIN,not found in ChEMBL by name,curated myosin II ATPase inhibitor,G2_plus_m11_gene_level,K_k1to3,1,True,True,True,MYH3(-1),13
+MYH3_GoF,MYH3,PARA-AMINOBLEBBISTATIN,not found in ChEMBL by name,curated myosin II ATPase inhibitor,G2_plus_m11_gene_level,K0_k0to3,1,True,True,True,MYH3(-1),13
+TNNI2_GoF,TNNI2,ROXADUSTAT,CHEMBL2338329,HIF-prolyl-hydroxylase inhibitor (ChEMBL),G2_plus_m11_gene_level,K_k1to3,0.02054644667,True,True,True,EGLN1(-1);EGLN2(-1);EGLN3(-1);P4HTM(-1),13
+TNNI2_GoF,TNNI2,DAPRODUSTAT,CHEMBL3544988,HIF-prolyl-hydroxylase inhibitor (ChEMBL),G2_plus_m11_gene_level,K_k1to3,0.02054644667,True,True,True,EGLN1(-1);EGLN2(-1);EGLN3(-1);P4HTM(-1),13
+TNNI2_GoF,TNNI2,MOLIDUSTAT,CHEMBL3646118,HIF-prolyl-hydroxylase inhibitor (ChEMBL),G2_plus_m11_gene_level,K_k1to3,0.02054644667,True,True,True,EGLN1(-1);EGLN2(-1);EGLN3(-1),13
+TNNI2_GoF,TNNI2,VADADUSTAT,CHEMBL3646221,HIF-prolyl-hydroxylase inhibitor (ChEMBL),G2_plus_m11_gene_level,K_k1to3,0.02054644667,True,True,True,EGLN1(-1);EGLN2(-1);EGLN3(-1),13
+TNNI2_GoF,TNNI2,ENARODUSTAT,CHEMBL4297619,HIF-prolyl-hydroxylase inhibitor (ChEMBL),G2_plus_m11_gene_level,K_k1to3,0.02611659933,True,True,True,EGLN1(-1),13
+TNNI2_GoF,TNNI2,ROXADUSTAT,CHEMBL2338329,HIF-prolyl-hydroxylase inhibitor (ChEMBL),G2_plus_m11_gene_level,K0_k0to3,2.733442512e-06,True,True,True,EGLN1(-1);EGLN2(-1);EGLN3(-1);P4HTM(-1),13
+TNNI2_GoF,TNNI2,DAPRODUSTAT,CHEMBL3544988,HIF-prolyl-hydroxylase inhibitor (ChEMBL),G2_plus_m11_gene_level,K0_k0to3,2.733442512e-06,True,True,True,EGLN1(-1);EGLN2(-1);EGLN3(-1);P4HTM(-1),13
+TNNI2_GoF,TNNI2,MOLIDUSTAT,CHEMBL3646118,HIF-prolyl-hydroxylase inhibitor (ChEMBL),G2_plus_m11_gene_level,K0_k0to3,3.156015918e-06,True,True,True,EGLN1(-1);EGLN2(-1);EGLN3(-1),13
+TNNI2_GoF,TNNI2,VADADUSTAT,CHEMBL3646221,HIF-prolyl-hydroxylase inhibitor (ChEMBL),G2_plus_m11_gene_level,K0_k0to3,3.156015918e-06,True,True,True,EGLN1(-1);EGLN2(-1);EGLN3(-1),13
+TNNI2_GoF,TNNI2,ENARODUSTAT,CHEMBL4297619,HIF-prolyl-hydroxylase inhibitor (ChEMBL),G2_plus_m11_gene_level,K0_k0to3,1.912414893e-06,True,True,True,EGLN1(-1),13
+TNNI2_GoF,TNNI2,BELZUTIFAN,CHEMBL4585668,other HIF-axis drug (ChEMBL; context),G2_plus_m11_gene_level,K_k1to3,-0.009868951935,True,True,True,EPAS1(-1),13
+TNNI2_GoF,TNNI2,BELZUTIFAN,CHEMBL4585668,other HIF-axis drug (ChEMBL; context),G2_plus_m11_gene_level,K0_k0to3,-0.0006083919453,True,True,True,EPAS1(-1),13
+MYH3_GoF,MYH3,PARA-AMINOBLEBBISTATIN,not found in ChEMBL by name,curated myosin II ATPase inhibitor,G3_plus_m11_all,K_k1to3,1,True,True,True,MYH3(-1),14
+MYH3_GoF,MYH3,PARA-AMINOBLEBBISTATIN,not found in ChEMBL by name,curated myosin II ATPase inhibitor,G3_plus_m11_all,K0_k0to3,1,True,True,True,MYH3(-1),14
+TNNI2_GoF,TNNI2,ROXADUSTAT,CHEMBL2338329,HIF-prolyl-hydroxylase inhibitor (ChEMBL),G3_plus_m11_all,K_k1to3,0.02054644667,True,True,True,EGLN1(-1);EGLN2(-1);EGLN3(-1);P4HTM(-1),14
+TNNI2_GoF,TNNI2,DAPRODUSTAT,CHEMBL3544988,HIF-prolyl-hydroxylase inhibitor (ChEMBL),G3_plus_m11_all,K_k1to3,0.02054644667,True,True,True,EGLN1(-1);EGLN2(-1);EGLN3(-1);P4HTM(-1),14
+TNNI2_GoF,TNNI2,MOLIDUSTAT,CHEMBL3646118,HIF-prolyl-hydroxylase inhibitor (ChEMBL),G3_plus_m11_all,K_k1to3,0.02054644667,True,True,True,EGLN1(-1);EGLN2(-1);EGLN3(-1),14
+TNNI2_GoF,TNNI2,VADADUSTAT,CHEMBL3646221,HIF-prolyl-hydroxylase inhibitor (ChEMBL),G3_plus_m11_all,K_k1to3,0.02054644667,True,True,True,EGLN1(-1);EGLN2(-1);EGLN3(-1),14
+TNNI2_GoF,TNNI2,ENARODUSTAT,CHEMBL4297619,HIF-prolyl-hydroxylase inhibitor (ChEMBL),G3_plus_m11_all,K_k1to3,0.02611659933,True,True,True,EGLN1(-1),14
+TNNI2_GoF,TNNI2,ROXADUSTAT,CHEMBL2338329,HIF-prolyl-hydroxylase inhibitor (ChEMBL),G3_plus_m11_all,K0_k0to3,2.733442512e-06,True,True,True,EGLN1(-1);EGLN2(-1);EGLN3(-1);P4HTM(-1),14
+TNNI2_GoF,TNNI2,DAPRODUSTAT,CHEMBL3544988,HIF-prolyl-hydroxylase inhibitor (ChEMBL),G3_plus_m11_all,K0_k0to3,2.733442512e-06,True,True,True,EGLN1(-1);EGLN2(-1);EGLN3(-1);P4HTM(-1),14
+TNNI2_GoF,TNNI2,MOLIDUSTAT,CHEMBL3646118,HIF-prolyl-hydroxylase inhibitor (ChEMBL),G3_plus_m11_all,K0_k0to3,3.156015918e-06,True,True,True,EGLN1(-1);EGLN2(-1);EGLN3(-1),14
+TNNI2_GoF,TNNI2,VADADUSTAT,CHEMBL3646221,HIF-prolyl-hydroxylase inhibitor (ChEMBL),G3_plus_m11_all,K0_k0to3,3.156015918e-06,True,True,True,EGLN1(-1);EGLN2(-1);EGLN3(-1),14
+TNNI2_GoF,TNNI2,ENARODUSTAT,CHEMBL4297619,HIF-prolyl-hydroxylase inhibitor (ChEMBL),G3_plus_m11_all,K0_k0to3,1.912414893e-06,True,True,True,EGLN1(-1),14
+TNNI2_GoF,TNNI2,BELZUTIFAN,CHEMBL4585668,other HIF-axis drug (ChEMBL; context),G3_plus_m11_all,K_k1to3,-0.009868951935,True,True,True,EPAS1(-1),14
+TNNI2_GoF,TNNI2,BELZUTIFAN,CHEMBL4585668,other HIF-axis drug (ChEMBL; context),G3_plus_m11_all,K0_k0to3,-0.0006083919453,True,True,True,EPAS1(-1),14

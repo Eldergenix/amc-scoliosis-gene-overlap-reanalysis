@@ -1,0 +1,82 @@
+{
+  "step": "M17",
+  "seed": 42,
+  "design_logged_utc": "2026-11-30T08:07:58+00:00",
+  "label_table": {
+    "file": "data/processed/m17_model_organism_spine_labels.parquet",
+    "n_genes": 19309,
+    "n_mouse_characterised": 14082,
+    "n_mouse_spine": 335,
+    "n_zfish_characterised": 2554,
+    "n_zfish_spine_strict": 123,
+    "n_zfish_spine_broad": 316,
+    "n_impc_xray_done": 6072,
+    "n_impc_spine": 65
+  },
+  "amc_genes": {
+    "n": 441,
+    "mouse_orthologue": 438,
+    "zfish_orthologue": 414,
+    "mouse_characterised": 420,
+    "zfish_characterised": 159,
+    "any_characterised": 423,
+    "impc_xray_done": 171
+  },
+  "primary": {
+    "n_total": 420,
+    "n_by_group": {
+      "intersection": {
+        "n": 225,
+        "with_spine_curvature_label": 56
+      },
+      "amc_only": {
+        "n": 195,
+        "with_spine_curvature_label": 22
+      }
+    },
+    "effect": 2.448643735423897,
+    "ci95": [
+      1.437888800495603,
+      4.288439013784624
+    ],
+    "p_value": 0.00042661471605775646,
+    "p_value_two_sided": 0.0008532294321155129,
+    "outcome": "supported"
+  },
+  "source_counts": {
+    "mgi_genepheno_rows_after_marker_split": 283825,
+    "mgi_markers_with_annotation": 16546,
+    "mgi_markers_with_spine_curvature": 345,
+    "impc_markers_xray_done": 6012,
+    "impc_markers_spine_call": 62,
+    "zfin_statements": 172461,
+    "zfin_statements_by_fish_class": {
+      "knockdown_or_f0": 74261,
+      "stable_mutant": 98200
+    },
+    "zfin_genes_stable_mutant_statement": 5378,
+    "zfin_genes_strict_curvature_stable": 178,
+    "zfin_genes_broad_curvature_stable": 522,
+    "zfin_curvature_statements_stable_by_entity_class": {
+      "body": 1337,
+      "notochord": 138,
+      "other": 305,
+      "vertebral": 342
+    },
+    "mouse_orthology_pairs": 24591,
+    "zebrafish_orthology_pairs": 17253
+  },
+  "orthology_qa": {
+    "pairs_mgi_alliance_report": 22245,
+    "pairs_hgnc_mgd_id": 21665,
+    "shared": 21650,
+    "only_mgi_report": 595,
+    "only_hgnc": 15,
+    "jaccard": 0.972596585804133
+  },
+  "min_sizes": {
+    "label": 10,
+    "group": 30
+  },
+  "n_draws": 10000
+}

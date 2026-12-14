@@ -1,0 +1,58 @@
+step,tier_group,bound_status,equivalence_class,n_rows
+M0,scan,bounded,equivalent_narrow,30
+M0,scan,bounded,equivalent_wide_only,274
+M0,scan,bounded,not_bounded_by_margins,1427
+M0,target / primary / secondary,bounded,equivalent_narrow,5
+M0,target / primary / secondary,bounded,equivalent_wide_only,26
+M0,target / primary / secondary,bounded,not_bounded_by_margins,27
+M0,target / primary / secondary,not assessable,none,1
+M1,scan,bounded,interval_only,109
+M1,scan,not applicable,none,6
+M1,target / primary / secondary,bounded,equivalent_wide_only,4
+M1,target / primary / secondary,bounded,interval_only,7
+M1,target / primary / secondary,no stored estimate,none,4
+M1,target / primary / secondary,not applicable,none,2
+M1,target / primary / secondary,not assessable,none,2
+M2,target / primary / secondary,bounded,interval_only,112
+M2,target / primary / secondary,bounded,not_bounded_by_margins,8
+M2,target / primary / secondary,no stored estimate,none,14
+M3,target / primary / secondary,bounded,equivalent_narrow,60
+M3,target / primary / secondary,bounded,equivalent_wide_only,31
+M3,target / primary / secondary,bounded,interval_only,1
+M3,target / primary / secondary,bounded,not_bounded_by_margins,1
+M3,target / primary / secondary,no stored estimate,none,1
+M3,target / primary / secondary,not assessable,none,22
+M3,target / primary / secondary,se not derivable,none,17
+M4,target / primary / secondary,not applicable,none,1
+M5,target / primary / secondary,not applicable,none,1
+M7,target / primary / secondary,bounded,equivalent_wide_only,8
+M7,target / primary / secondary,bounded,not_bounded_by_margins,30
+M7,target / primary / secondary,no stored estimate,none,1
+M7,target / primary / secondary,not assessable,none,1
+M8,target / primary / secondary,bounded,equivalent_narrow,3
+M8,target / primary / secondary,bounded,equivalent_wide_only,61
+M8,target / primary / secondary,bounded,not_bounded_by_margins,6
+M8,target / primary / secondary,not applicable,none,1
+M8,target / primary / secondary,not assessable,none,3
+M9,target / primary / secondary,bounded,interval_only,3
+M9,target / primary / secondary,bounded,not_bounded_by_margins,30
+M9,target / primary / secondary,not assessable,none,1
+M10,scan,bounded,interval_only,16
+M10,target / primary / secondary,bounded,interval_only,2
+M10,target / primary / secondary,bounded,not_bounded_by_margins,2
+M10,target / primary / secondary,not assessable,none,6
+M11,scan,bounded,not_bounded_by_margins,20
+M11,target / primary / secondary,bounded,equivalent_narrow,4
+M11,target / primary / secondary,bounded,equivalent_wide_only,10
+M11,target / primary / secondary,bounded,interval_only,11
+M11,target / primary / secondary,bounded,not_bounded_by_margins,6
+M11,target / primary / secondary,no stored estimate,none,4
+M11,target / primary / secondary,not assessable,none,2
+M12,target / primary / secondary,bounded,equivalent_narrow,1
+M12,target / primary / secondary,bounded,equivalent_wide_only,3
+M12,target / primary / secondary,bounded,not_bounded_by_margins,6
+M12,target / primary / secondary,no stored estimate,none,49
+M12,target / primary / secondary,not assessable,none,11
+M13,target / primary / secondary,bounded,equivalent_wide_only,7
+M13,target / primary / secondary,bounded,not_bounded_by_margins,64
+M13,target / primary / secondary,not assessable,none,1

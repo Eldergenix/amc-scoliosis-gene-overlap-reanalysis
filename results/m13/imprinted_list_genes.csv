@@ -1,0 +1,27 @@
+hgnc_id,approved_symbol,partition,locus_group,location,imprinted,imprint_predicted,imprinted_lenient,geneimprint_statuses,geneimprint_statuses_lenient,geneimprint_alleles
+HGNC:4319,GLI3,amc_only,protein-coding gene,7p14.1,True,False,True,Imprinted,Imprinted,Paternal
+HGNC:6283,KCNK9,amc_only,protein-coding gene,8q24.3,True,False,True,Imprinted,Imprinted,Maternal
+HGNC:8851,PEX10,amc_only,protein-coding gene,1p36.32,False,True,False,Predicted,Predicted,Maternal
+HGNC:4006,FUCA1,amc_sc_intersection,protein-coding gene,1p36.11,False,True,False,Predicted,Predicted,Paternal
+HGNC:5466,IGF2,amc_sc_intersection,protein-coding gene,11p15.5,True,False,True,Imprinted,Imprinted,Paternal
+HGNC:6654,LMX1B,amc_sc_intersection,protein-coding gene,9q33.3,False,True,False,Predicted,Predicted,Maternal
+HGNC:6814,MAGEL2,amc_sc_intersection,protein-coding gene,15q11.2,True,False,True,Imprinted,Imprinted,Paternal
+HGNC:12496,UBE3A,amc_sc_intersection,protein-coding gene,15q11.2,True,False,True,Imprinted,Imprinted,Maternal
+HGNC:3084,DVL1,scoliosis_only,protein-coding gene,1p36.33,False,True,False,Predicted,Predicted,Maternal
+HGNC:3693,FGFRL1,scoliosis_only,protein-coding gene,4p16.3,False,True,False,Predicted,Predicted,Maternal
+HGNC:3811,FOXG1,scoliosis_only,protein-coding gene,14q12,False,True,False,Predicted,Predicted,Paternal
+HGNC:28510,GLIS3,scoliosis_only,protein-coding gene,9p24.2,True,False,True,Imprinted,Imprinted,Paternal
+HGNC:4392,GNAS,scoliosis_only,protein-coding gene,20q13.32,True,False,True,Imprinted,Imprinted,Isoform Dependent
+HGNC:4713,H19,scoliosis_only,non-coding RNA,11p15.5,True,False,True,Imprinted,Imprinted,Maternal
+HGNC:6295,KCNQ1OT1,scoliosis_only,non-coding RNA,11p15.5,True,False,True,Imprinted,Imprinted,Paternal
+HGNC:7114,MKRN3,scoliosis_only,protein-coding gene,15q11.2,True,False,True,Imprinted,Imprinted,Paternal
+HGNC:7675,NDN,scoliosis_only,protein-coding gene,15q11.2,True,False,True,Imprinted,Imprinted,Paternal
+HGNC:19321,NKX6-2,scoliosis_only,protein-coding gene,10q26.3,False,True,False,Predicted,Predicted,Maternal
+HGNC:1190,NPAP1,scoliosis_only,protein-coding gene,15q11.2,True,False,True,Imprinted,Imprinted,Paternal
+HGNC:14000,PRDM16,scoliosis_only,protein-coding gene,1p36.32,False,True,False,Predicted,Predicted,Paternal
+HGNC:33020,SNORD115-1,scoliosis_only,non-coding RNA,15q11.2,False,False,True,,Imprinted,
+HGNC:33067,SNORD116-1,scoliosis_only,non-coding RNA,15q11.2,False,False,True,,Imprinted,
+HGNC:11164,SNRPN,scoliosis_only,protein-coding gene,15q11.2,True,False,True,Imprinted,Imprinted,Paternal
+HGNC:25792,USB1,scoliosis_only,protein-coding gene,16q21,False,True,False,Predicted,Predicted,Maternal
+HGNC:12796,WT1,scoliosis_only,protein-coding gene,11p13,True,False,True,Imprinted,Imprinted,Paternal
+HGNC:12872,ZIC1,scoliosis_only,protein-coding gene,3q24,False,True,False,Predicted,Predicted,Maternal

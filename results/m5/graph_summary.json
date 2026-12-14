@@ -1,0 +1,139 @@
+{
+  "beta": 0.024086181307495215,
+  "beta_times_spectral_radius": 0.5,
+  "clinvar_records_kept": 553052,
+  "clinvar_retrieved_utc": "2026-11-29T07:56:22.022792+00:00",
+  "clinvar_upstream_bytes": 201647329,
+  "clinvar_upstream_sha256": "5aaf944cad89c8b9d409ad74e4eae8b414c14c7f10fd1247fd677a6f445d68d5",
+  "clinvar_vcf_file_date": "2026-11-22",
+  "coverage_amc_genes": {
+    "in_graph": 274,
+    "n": 441,
+    "with_outgoing_edges": 170
+  },
+  "coverage_drug_target_genes": {
+    "in_graph": 1110,
+    "n": 1410,
+    "with_outgoing_edges": 739
+  },
+  "coverage_intersection_genes": {
+    "in_graph": 141,
+    "n": 229,
+    "with_outgoing_edges": 89
+  },
+  "disclaimer": "Computational hypotheses for research only. Not treatment recommendations; no row is evidence of clinical efficacy or safety.",
+  "drug_table": {
+    "chembl_release_date": "2026-05-01",
+    "chembl_retrieved_utc": "2026-11-29T04:44:50.608161+00:00",
+    "chembl_version": "ChEMBL_37",
+    "drug_gene_pairs": 11833,
+    "drugs": 4109,
+    "functional_override_drugs": [
+      "DECAMETHONIUM",
+      "SUXAMETHONIUM"
+    ],
+    "functional_override_pairs": 10,
+    "genes": 1529,
+    "literature_curated_pairs": 1,
+    "mechanism_rows": 7561,
+    "mechanism_rows_mapped_to_human_gene": 5730,
+    "mechanism_rows_without_target": 577,
+    "molecule_records_retrieved": 504,
+    "pairs_activating": 2482,
+    "pairs_conflicting": 1,
+    "pairs_inhibiting": 8281,
+    "pairs_undirected": 1069,
+    "para_aminoblebbistatin_chembl_lookup": "not found in ChEMBL by name search",
+    "target_components_unmapped_to_hgnc": 52,
+    "targets": 1518,
+    "targets_non_human": 307
+  },
+  "edges_augmented": 30313,
+  "edges_database": 30311,
+  "evodevo_retrieved_utc": "2026-11-29T08:01:44.357565+00:00",
+  "evodevo_status": "retrieved",
+  "g2p_retrieved_utc": "2026-11-29T04:44:08.177653+00:00",
+  "hgnc_release": "2026-11-20",
+  "katz_order": 3,
+  "literature_curated_edges": 2,
+  "literature_curated_edges_already_in_database_graph": 0,
+  "merge": {
+    "dropped_cross_database_conflict": 323,
+    "dropped_self_loops": 266,
+    "edges": 30311,
+    "negative": 8393,
+    "pairs_in_both": 14605,
+    "pairs_union": 30900,
+    "positive": 21918
+  },
+  "nodes_in_graph": 7700,
+  "nodes_in_scoring_universe": 8182,
+  "omnipath": {
+    "dropped_complex_or_non_protein_endpoint": 52936,
+    "dropped_conflicting_sign": 242,
+    "dropped_tie_after_gene_collapse": 42,
+    "dropped_undirected": 0,
+    "dropped_unmapped_uniprot": 368,
+    "dropped_unsigned": 20337,
+    "edges_kept": 26567,
+    "rows": 101456,
+    "sign_resolved_by_consensus": 1694
+  },
+  "omnipath_retrieved_utc": "2026-11-29T04:02:37.728886+00:00",
+  "omnipath_server": "Hello, this is the omnipath-server 0.1.5.",
+  "pipeline_counts": {
+    "amc_genes_with_a_drug_database": 73,
+    "drug_gene_pairs_on_amc_genes_database": 785,
+    "drugs_on_amc_genes_database": 410,
+    "functional_override_pair_rows": 12,
+    "functional_override_rows_that_would_have_been_SAFE_without_it": 8,
+    "g2p_records_used": 369,
+    "genes_with_safe_pair": 11,
+    "genes_with_sign_rejected_pair": 38,
+    "mechanism_calls_all_amc_genes": {
+      "+1": 11,
+      "-1": 297,
+      "mixed": 39,
+      "unknown": 94
+    },
+    "mechanism_calls_intersection": {
+      "+1": 10,
+      "-1": 164,
+      "mixed": 23,
+      "unknown": 32
+    },
+    "mechanism_calls_resting_only_on_g2p_inferred": 67,
+    "mechanism_calls_with_clinvar_lof_support": 275,
+    "pair_rows_database": {
+      "NEEDS_MANUAL_REVIEW": 566,
+      "REJECTED": 291,
+      "SAFE": 70
+    },
+    "pair_rows_literature_curated": {
+      "NEEDS_MANUAL_REVIEW": 1,
+      "REJECTED": 1
+    },
+    "safe_pairs_with_defined_category_score": 52,
+    "time_window_rejections": 14,
+    "window_classes": {
+      "developmental_perinatal": 2,
+      "prenatal_only": 1,
+      "sustained": 428,
+      "unknown": 10
+    }
+  },
+  "signor": {
+    "dropped_complex_or_non_protein_endpoint": 16284,
+    "dropped_conflicting_sign": 103,
+    "dropped_unmapped_uniprot": 232,
+    "dropped_unsigned": 976,
+    "edges_kept": 18938,
+    "rows": 43824,
+    "rows_malformed": 0
+  },
+  "signor_retrieved_utc": "2026-11-29T04:31:07.829463+00:00",
+  "spectral_radius_abs": 20.758790844292466,
+  "spectral_radius_iterations": 37,
+  "uniprot_accessions_ambiguous_dropped": 71,
+  "uniprot_accessions_mapped_to_hgnc": 20181
+}

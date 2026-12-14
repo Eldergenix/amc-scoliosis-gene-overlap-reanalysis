@@ -1,0 +1,830 @@
+{
+ "a_MYH3_myosin_inhibitor": {
+  "Pi_min": 0.36953125000000003,
+  "constant_normalizing_dose": {
+   "H_max": 0.0018628256613036761,
+   "J": 0.20000002371302758,
+   "Pi_E_mean": 0.9979209398631842,
+   "V_min": 0.9999618693721118,
+   "cobb_deg": 0.6980355652444606,
+   "cost_terms": {
+    "curve": 0.0,
+    "dose": 0.2,
+    "fusion": 2.371302756006462e-08
+   },
+   "fusion_integral": 2.371302756006462e-10,
+   "fusion_max": 2.402217313957067e-10,
+   "note": "u = 1 - 1/beta restores the wild-type force exactly; by construction of the model this reproduces the wild-type run",
+   "terminated_early": false,
+   "u": 0.5
+  },
+  "constraint": "Pi_F_WT beta (1 - u) > Pi_min",
+  "dose_upper_bound": 0.815234375,
+  "genotype_mods": {
+   "beta": 2.0
+  },
+  "optimized": {
+   "H_max": 0.3063215938779624,
+   "J": 0.011125570196586556,
+   "Pi_E_mean": 1.2843916158865463,
+   "V_min": 0.566292269583699,
+   "cobb_deg": 9.866255851767384,
+   "cost_terms": {
+    "curve": 0.0,
+    "dose": 0.011020658782841773,
+    "fusion": 0.00010491141374478301
+   },
+   "fusion_integral": 1.04911413744783e-06,
+   "fusion_max": 4.686257909614078e-06,
+   "knot_values": [
+    0.14995778808528193,
+    0.1959240250641239,
+    0.0749022095560677,
+    0.05388314448711612,
+    0.01376510717614829
+   ],
+   "min_Pi_F_over_Pi_min": 4.3518699700546355,
+   "terminated_early": false
+  },
+  "optimizer_convergence": {
+   "J_of_each_start": [
+    0.011126539846163548,
+    0.011125571102823525,
+    0.011125570196586556,
+    0.011125752828919658,
+    0.011125606542249832
+   ],
+   "best_J": 0.011125570196586556,
+   "best_schedule": [
+    0.14995778808528193,
+    0.1959240250641239,
+    0.0749022095560677,
+    0.05388314448711612,
+    0.01376510717614829
+   ],
+   "max_schedule_distance_among_those": 0.0009816527337860037,
+   "n_starts": 5,
+   "starts_within_tolerance_of_best": 5,
+   "tolerances": {
+    "relative_J": 0.001
+   }
+  },
+  "starts": [
+   {
+    "J": 0.011126539846163548,
+    "J_after_lbfgs": 0.05740529119008269,
+    "cobb_deg": 9.753473525141596,
+    "function_evaluations": 456,
+    "message": "Maximum number of function evaluations has been exceeded.",
+    "nelder_mead_converged": false,
+    "phi_max": 4.482478918488297e-06,
+    "terms": {
+     "curve": 0.0,
+     "dose": 0.011026130118394328,
+     "fusion": 0.00010040972776922027
+    },
+    "x": [
+     0.15086820670679338,
+     0.1960358871397699,
+     0.0739205568222817,
+     0.05391580443656539,
+     0.014307701361282593
+    ],
+    "x0": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "J": 0.011125571102823525,
+    "J_after_lbfgs": 0.0226887341391673,
+    "cobb_deg": 9.82101209070124,
+    "function_evaluations": 373,
+    "message": "Optimization terminated successfully.",
+    "nelder_mead_converged": true,
+    "phi_max": 4.373115506384195e-06,
+    "terms": {
+     "curve": 0.0,
+     "dose": 0.011026826965146912,
+     "fusion": 9.874413767661333e-05
+    },
+    "x": [
+     0.14944742857231486,
+     0.19622001025435765,
+     0.07492376834419581,
+     0.05399821330150266,
+     0.013763782015088887
+    ],
+    "x0": [
+     0.4076171875,
+     0.4076171875,
+     0.4076171875,
+     0.4076171875,
+     0.4076171875
+    ]
+   },
+   {
+    "J": 0.011125570196586556,
+    "J_after_lbfgs": 0.05508846950117729,
+    "cobb_deg": 9.866255851767384,
+    "function_evaluations": 389,
+    "message": "Optimization terminated successfully.",
+    "nelder_mead_converged": true,
+    "phi_max": 4.686257909614078e-06,
+    "terms": {
+     "curve": 0.0,
+     "dose": 0.011020658782841773,
+     "fusion": 0.00010491141374478301
+    },
+    "x": [
+     0.14995778808528193,
+     0.1959240250641239,
+     0.0749022095560677,
+     0.05388314448711612,
+     0.01376510717614829
+    ],
+    "x0": [
+     0.6309555755219904,
+     0.3577887905322395,
+     0.6999585386152559,
+     0.5685183893151924,
+     0.07677661134434553
+    ]
+   },
+   {
+    "J": 0.011125752828919658,
+    "J_after_lbfgs": 0.019616430954680443,
+    "cobb_deg": 9.784543482591486,
+    "function_evaluations": 323,
+    "message": "Optimization terminated successfully.",
+    "nelder_mead_converged": true,
+    "phi_max": 4.464457183828152e-06,
+    "terms": {
+     "curve": 0.0,
+     "dose": 0.011024525659380146,
+     "fusion": 0.00010122716953951211
+    },
+    "x": [
+     0.14967719758642772,
+     0.1959369230085864,
+     0.07494908014681982,
+     0.05428769774141709,
+     0.014189215036747652
+    ],
+    "x0": [
+     0.7953608780726209,
+     0.6205072492397916,
+     0.6408266426222666,
+     0.10444263726322821,
+     0.36717009858908145
+    ]
+   },
+   {
+    "J": 0.011125606542249832,
+    "J_after_lbfgs": 0.017793948757580117,
+    "cobb_deg": 9.85524925129,
+    "function_evaluations": 351,
+    "message": "Optimization terminated successfully.",
+    "nelder_mead_converged": true,
+    "phi_max": 4.507093510186522e-06,
+    "terms": {
+     "curve": 0.0,
+     "dose": 0.011024450561618328,
+     "fusion": 0.00010115598063150283
+    },
+    "x": [
+     0.1506973045540248,
+     0.1955067477715801,
+     0.0750808865932546,
+     0.05395159422659,
+     0.01366009966329132
+    ],
+    "x0": [
+     0.3022872955364832,
+     0.7555306764558718,
+     0.5249009787532605,
+     0.6707435495688367,
+     0.361486497247125
+    ]
+   }
+  ],
+  "uncontrolled": {
+   "H_max": 0.988721559822346,
+   "Pi_E_mean": 1.078887607957506,
+   "V_min": 0.08601655122184317,
+   "cobb_deg": 67.25496486587537,
+   "fusion_integral": 0.4151992877293148,
+   "fusion_max": 0.966507179649549,
+   "terminated_early": false
+  }
+ },
+ "b_TNNI2_hif3a_axis": {
+  "a_priori_genotype": {
+   "mods": {
+    "H_basal": 0.3,
+    "beta": 1.5
+   },
+   "note": "the a-priori TNNI2 map of the configuration",
+   "uncontrolled": {
+    "H_max": 0.31281477185348705,
+    "Pi_E_mean": 1.13114617630688,
+    "V_min": 0.4785585806111411,
+    "cobb_deg": 1.9454291840318043,
+    "fusion_integral": 0.0003315830693333216,
+    "fusion_max": 0.00046843273625807313,
+    "terminated_early": false
+   }
+  },
+  "calibrated_case_mods": {
+   "H_basal": 0.3,
+   "beta": 1.6
+  },
+  "calibration_rule": "first (H_basal, beta) on the fixed grid with uncontrolled Cobb(T) >= 20 deg and max fusion >= 0.05",
+  "calibration_scan": [
+   {
+    "H_basal": 0.3,
+    "beta": 1.5,
+    "cobb_deg": 1.9454291840318043,
+    "fusion_max": 0.00046843273625807313,
+    "regime": "homeostatic"
+   },
+   {
+    "H_basal": 0.3,
+    "beta": 1.6,
+    "cobb_deg": 68.68335103164509,
+    "fusion_max": 0.7850161620845677,
+    "regime": "hypercontractile_fusion"
+   },
+   {
+    "H_basal": 0.3,
+    "beta": 1.7,
+    "cobb_deg": 74.4893244299212,
+    "fusion_max": 0.9682435756175531,
+    "regime": "hypercontractile_fusion"
+   },
+   {
+    "H_basal": 0.3,
+    "beta": 1.8,
+    "cobb_deg": 77.85739434178328,
+    "fusion_max": 0.9950734137310464,
+    "regime": "hypercontractile_fusion"
+   },
+   {
+    "H_basal": 0.6,
+    "beta": 1.5,
+    "cobb_deg": 87.20442913647499,
+    "fusion_max": 0.9978891187672797,
+    "regime": "hypercontractile_fusion"
+   },
+   {
+    "H_basal": 0.6,
+    "beta": 1.6,
+    "cobb_deg": 88.67215186437119,
+    "fusion_max": 0.999482604272901,
+    "regime": "hypercontractile_fusion"
+   },
+   {
+    "H_basal": 0.6,
+    "beta": 1.7,
+    "cobb_deg": 89.97964284192334,
+    "fusion_max": 0.9998701321506952,
+    "regime": "hypercontractile_fusion"
+   },
+   {
+    "H_basal": 0.6,
+    "beta": 1.8,
+    "cobb_deg": 91.31371859613347,
+    "fusion_max": 0.9999652845495233,
+    "regime": "hypercontractile_fusion"
+   },
+   {
+    "H_basal": 0.9,
+    "beta": 1.5,
+    "cobb_deg": 97.52298080845172,
+    "fusion_max": 0.9999045277339518,
+    "regime": "hypercontractile_fusion"
+   },
+   {
+    "H_basal": 0.9,
+    "beta": 1.6,
+    "cobb_deg": 97.77891058111143,
+    "fusion_max": 0.9999637540627383,
+    "regime": "hypercontractile_fusion"
+   },
+   {
+    "H_basal": 0.9,
+    "beta": 1.7,
+    "cobb_deg": 98.25092429345526,
+    "fusion_max": 0.9999861010528288,
+    "regime": "hypercontractile_fusion"
+   },
+   {
+    "H_basal": 0.9,
+    "beta": 1.8,
+    "cobb_deg": 98.91825244075073,
+    "fusion_max": 0.9999941706590983,
+    "regime": "hypercontractile_fusion"
+   },
+   {
+    "H_basal": 1.2,
+    "beta": 1.5,
+    "cobb_deg": 103.23741685340826,
+    "fusion_max": 0.9999728411811863,
+    "regime": "hypercontractile_fusion"
+   },
+   {
+    "H_basal": 1.2,
+    "beta": 1.6,
+    "cobb_deg": 103.06356828446779,
+    "fusion_max": 0.9999875387788906,
+    "regime": "hypercontractile_fusion"
+   },
+   {
+    "H_basal": 1.2,
+    "beta": 1.7,
+    "cobb_deg": 103.1684774199668,
+    "fusion_max": 0.9999941558194536,
+    "regime": "hypercontractile_fusion"
+   },
+   {
+    "H_basal": 1.2,
+    "beta": 1.8,
+    "cobb_deg": 103.51087341781306,
+    "fusion_max": 0.9999970224903273,
+    "regime": "hypercontractile_fusion"
+   }
+  ],
+  "maximal_dose": {
+   "H_max": 0.031224823945193856,
+   "J": 0.6481159597295278,
+   "Pi_E_mean": 1.2415873256820036,
+   "V_min": 0.989283622990321,
+   "cobb_deg": 1.4334675416930935,
+   "cost_terms": {
+    "curve": 0.0,
+    "dose": 0.6480000000000001,
+    "fusion": 0.0001159597295276778
+   },
+   "fusion_integral": 1.159597295276778e-06,
+   "fusion_max": 1.1647567906836187e-06,
+   "terminated_early": false,
+   "u": 0.9
+  },
+  "optimized": {
+   "H_max": 0.3142045683999035,
+   "J": 0.07726828097878448,
+   "Pi_E_mean": 1.1725435768126962,
+   "V_min": 0.4834114069462144,
+   "cobb_deg": 2.2951577697051895,
+   "cost_terms": {
+    "curve": 0.0,
+    "dose": 0.06528511369616288,
+    "fusion": 0.01198316728262159
+   },
+   "fusion_integral": 0.00011983167282621591,
+   "fusion_max": 0.0002032746930266116,
+   "knot_values": [
+    0.5773199537481056,
+    0.4221771344276299,
+    0.0602976522459318,
+    0.06564569662107951,
+    0.0065785006885832375
+   ],
+   "terminated_early": false
+  },
+  "optimizer_convergence": {
+   "J_of_each_start": [
+    0.07726833631623307,
+    0.07726828269894401,
+    0.07726828097878448,
+    0.07726828283623999,
+    0.07726828108489159
+   ],
+   "best_J": 0.07726828097878448,
+   "best_schedule": [
+    0.5773199537481056,
+    0.4221771344276299,
+    0.0602976522459318,
+    0.06564569662107951,
+    0.0065785006885832375
+   ],
+   "max_schedule_distance_among_those": 0.00030561551297603184,
+   "n_starts": 5,
+   "starts_within_tolerance_of_best": 5,
+   "tolerances": {
+    "relative_J": 0.001
+   }
+  },
+  "starts": [
+   {
+    "J": 0.07726833631623307,
+    "J_after_lbfgs": 0.07726977110478808,
+    "cobb_deg": 2.29461025361445,
+    "function_evaluations": 248,
+    "message": "Optimization terminated successfully.",
+    "nelder_mead_converged": true,
+    "phi_max": 0.00020310501381204382,
+    "terms": {
+     "curve": 0.0,
+     "dose": 0.06529760620881167,
+     "fusion": 0.01197073010742141
+    },
+    "x": [
+     0.5776255692610817,
+     0.42191947409420527,
+     0.06057473745736941,
+     0.06594491658042365,
+     0.00662674834642647
+    ],
+    "x0": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "J": 0.07726828269894401,
+    "J_after_lbfgs": 0.07726828269894401,
+    "cobb_deg": 2.29520198450427,
+    "function_evaluations": 310,
+    "message": "Optimization terminated successfully.",
+    "nelder_mead_converged": true,
+    "phi_max": 0.00020329951817699143,
+    "terms": {
+     "curve": 0.0,
+     "dose": 0.06528338919398614,
+     "fusion": 0.011984893504957869
+    },
+    "x": [
+     0.5773631244158914,
+     0.4221425384892482,
+     0.06029422185140358,
+     0.065611356846027,
+     0.006582951790386668
+    ],
+    "x0": [
+     0.45,
+     0.45,
+     0.45,
+     0.45,
+     0.45
+    ]
+   },
+   {
+    "J": 0.07726828097878448,
+    "J_after_lbfgs": 0.07726828097878448,
+    "cobb_deg": 2.2951577697051895,
+    "function_evaluations": 407,
+    "message": "Optimization terminated successfully.",
+    "nelder_mead_converged": true,
+    "phi_max": 0.0002032746930266116,
+    "terms": {
+     "curve": 0.0,
+     "dose": 0.06528511369616288,
+     "fusion": 0.01198316728262159
+    },
+    "x": [
+     0.5773199537481056,
+     0.4221771344276299,
+     0.0602976522459318,
+     0.06564569662107951,
+     0.0065785006885832375
+    ],
+    "x0": [
+     0.6965604437003671,
+     0.3949905957768471,
+     0.7727381279202442,
+     0.6276312261534275,
+     0.08475961309888458
+    ]
+   },
+   {
+    "J": 0.07726828283623999,
+    "J_after_lbfgs": 0.07726828283623999,
+    "cobb_deg": 2.2952010474143782,
+    "function_evaluations": 299,
+    "message": "Optimization terminated successfully.",
+    "nelder_mead_converged": true,
+    "phi_max": 0.0002033000919399175,
+    "terms": {
+     "curve": 0.0,
+     "dose": 0.06528334779432537,
+     "fusion": 0.011984935041914611
+    },
+    "x": [
+     0.5773682332582921,
+     0.4221386912314943,
+     0.060293870668980606,
+     0.0656141893873856,
+     0.0065778199928483855
+    ],
+    "x0": [
+     0.8780601164730804,
+     0.6850257317913176,
+     0.7074578747492585,
+     0.11530226940799129,
+     0.4053473441060104
+    ]
+   },
+   {
+    "J": 0.07726828108489159,
+    "J_after_lbfgs": 0.07726828108489159,
+    "cobb_deg": 2.2951820068273117,
+    "function_evaluations": 285,
+    "message": "Optimization terminated successfully.",
+    "nelder_mead_converged": true,
+    "phi_max": 0.00020325717846647606,
+    "terms": {
+     "curve": 0.0,
+     "dose": 0.06528545988963709,
+     "fusion": 0.011982821195254494
+    },
+    "x": [
+     0.5773652461774298,
+     0.42216140872072744,
+     0.060263365672459074,
+     0.06563704291842665,
+     0.00655564198490319
+    ],
+    "x0": [
+     0.33371822180932315,
+     0.8340884899637416,
+     0.5794786080725981,
+     0.740485451943747,
+     0.39907277894459803
+    ]
+   }
+  ],
+  "uncontrolled": {
+   "H_max": 1.2772625376041062,
+   "Pi_E_mean": 0.8833736579522748,
+   "V_min": 0.05363895833221032,
+   "cobb_deg": 68.68335103164509,
+   "fusion_integral": 0.2833147509156923,
+   "fusion_max": 0.7850161620845677,
+   "terminated_early": false
+  }
+ },
+ "c_CHRNG_window": {
+  "all_runs_started_at_or_after_switch_identical_to_untreated": true,
+  "by_construction": "The zero effect at or after week 33 follows from the definition of the target in the model: u_gamma multiplies only the fetal-receptor term, which is switched off at t_switch. It is not an emergent result.",
+  "by_start_week": [
+   {
+    "cobb_deg": 0.6980355652444606,
+    "cobb_difference_from_untreated": -78.56779285778002,
+    "fusion_max": 2.402217313957067e-10,
+    "identical_to_untreated": false,
+    "t_on_weeks": 8.0
+   },
+   {
+    "cobb_deg": 0.7000811737338268,
+    "cobb_difference_from_untreated": -78.56574724929067,
+    "fusion_max": 2.4160351497215515e-10,
+    "identical_to_untreated": false,
+    "t_on_weeks": 9.0
+   },
+   {
+    "cobb_deg": 0.7054254740898417,
+    "cobb_difference_from_untreated": -78.56040294893465,
+    "fusion_max": 2.502738016829653e-10,
+    "identical_to_untreated": false,
+    "t_on_weeks": 10.0
+   },
+   {
+    "cobb_deg": 0.7200139840370746,
+    "cobb_difference_from_untreated": -78.5458144389874,
+    "fusion_max": 6.376126739615628e-05,
+    "identical_to_untreated": false,
+    "t_on_weeks": 11.0
+   },
+   {
+    "cobb_deg": 0.769100259299294,
+    "cobb_difference_from_untreated": -78.4967281637252,
+    "fusion_max": 0.033156566630280104,
+    "identical_to_untreated": false,
+    "t_on_weeks": 12.0
+   },
+   {
+    "cobb_deg": 0.925595385716865,
+    "cobb_difference_from_untreated": -78.34023303730763,
+    "fusion_max": 0.18466041411495426,
+    "identical_to_untreated": false,
+    "t_on_weeks": 13.0
+   },
+   {
+    "cobb_deg": 1.4783808693111735,
+    "cobb_difference_from_untreated": -77.78744755371332,
+    "fusion_max": 0.412835354114101,
+    "identical_to_untreated": false,
+    "t_on_weeks": 14.0
+   },
+   {
+    "cobb_deg": 3.184226233929009,
+    "cobb_difference_from_untreated": -76.08160218909548,
+    "fusion_max": 0.6048164039957653,
+    "identical_to_untreated": false,
+    "t_on_weeks": 15.0
+   },
+   {
+    "cobb_deg": 7.4791946057070255,
+    "cobb_difference_from_untreated": -71.78663381731747,
+    "fusion_max": 0.7304683997433701,
+    "identical_to_untreated": false,
+    "t_on_weeks": 16.0
+   },
+   {
+    "cobb_deg": 15.514000135502785,
+    "cobb_difference_from_untreated": -63.751828287521704,
+    "fusion_max": 0.807495853899153,
+    "identical_to_untreated": false,
+    "t_on_weeks": 17.0
+   },
+   {
+    "cobb_deg": 24.542286479225268,
+    "cobb_difference_from_untreated": -54.72354194379922,
+    "fusion_max": 0.8552774183953279,
+    "identical_to_untreated": false,
+    "t_on_weeks": 18.0
+   },
+   {
+    "cobb_deg": 31.598118499089793,
+    "cobb_difference_from_untreated": -47.667709923934694,
+    "fusion_max": 0.885977863181133,
+    "identical_to_untreated": false,
+    "t_on_weeks": 19.0
+   },
+   {
+    "cobb_deg": 37.08264550092194,
+    "cobb_difference_from_untreated": -42.183182922102546,
+    "fusion_max": 0.9095545675707398,
+    "identical_to_untreated": false,
+    "t_on_weeks": 20.0
+   },
+   {
+    "cobb_deg": 41.69588928854547,
+    "cobb_difference_from_untreated": -37.569939134479014,
+    "fusion_max": 0.929762475563349,
+    "identical_to_untreated": false,
+    "t_on_weeks": 21.0
+   },
+   {
+    "cobb_deg": 45.671503908050546,
+    "cobb_difference_from_untreated": -33.59432451497394,
+    "fusion_max": 0.9457462923648643,
+    "identical_to_untreated": false,
+    "t_on_weeks": 22.0
+   },
+   {
+    "cobb_deg": 49.16585249547903,
+    "cobb_difference_from_untreated": -30.099975927545458,
+    "fusion_max": 0.9572877972435843,
+    "identical_to_untreated": false,
+    "t_on_weeks": 23.0
+   },
+   {
+    "cobb_deg": 52.309214119457835,
+    "cobb_difference_from_untreated": -26.956614303566653,
+    "fusion_max": 0.9649819048024004,
+    "identical_to_untreated": false,
+    "t_on_weeks": 24.0
+   },
+   {
+    "cobb_deg": 55.21506154006511,
+    "cobb_difference_from_untreated": -24.05076688295938,
+    "fusion_max": 0.9696682857212495,
+    "identical_to_untreated": false,
+    "t_on_weeks": 25.0
+   },
+   {
+    "cobb_deg": 57.97797823824716,
+    "cobb_difference_from_untreated": -21.287850184777326,
+    "fusion_max": 0.9719985822371201,
+    "identical_to_untreated": false,
+    "t_on_weeks": 26.0
+   },
+   {
+    "cobb_deg": 60.67545099617357,
+    "cobb_difference_from_untreated": -18.590377426850914,
+    "fusion_max": 0.972300623560726,
+    "identical_to_untreated": false,
+    "t_on_weeks": 27.0
+   },
+   {
+    "cobb_deg": 63.373344634545106,
+    "cobb_difference_from_untreated": -15.892483788479382,
+    "fusion_max": 0.9705563095241694,
+    "identical_to_untreated": false,
+    "t_on_weeks": 28.0
+   },
+   {
+    "cobb_deg": 66.13281547448835,
+    "cobb_difference_from_untreated": -13.133012948536134,
+    "fusion_max": 0.9663619974878991,
+    "identical_to_untreated": false,
+    "t_on_weeks": 29.0
+   },
+   {
+    "cobb_deg": 69.01767854972302,
+    "cobb_difference_from_untreated": -10.248149873301472,
+    "fusion_max": 0.9588070253104773,
+    "identical_to_untreated": false,
+    "t_on_weeks": 30.0
+   },
+   {
+    "cobb_deg": 72.102087886871,
+    "cobb_difference_from_untreated": -7.163740536153483,
+    "fusion_max": 0.9462184389641153,
+    "identical_to_untreated": false,
+    "t_on_weeks": 31.0
+   },
+   {
+    "cobb_deg": 75.47854596232216,
+    "cobb_difference_from_untreated": -3.787282460702329,
+    "fusion_max": 0.9256984194383031,
+    "identical_to_untreated": false,
+    "t_on_weeks": 32.0
+   },
+   {
+    "cobb_deg": 79.26582842302449,
+    "cobb_difference_from_untreated": 0.0,
+    "fusion_max": 0.8923421790191889,
+    "identical_to_untreated": true,
+    "t_on_weeks": 33.0
+   },
+   {
+    "cobb_deg": 79.26582842302449,
+    "cobb_difference_from_untreated": 0.0,
+    "fusion_max": 0.8923421790191889,
+    "identical_to_untreated": true,
+    "t_on_weeks": 34.0
+   },
+   {
+    "cobb_deg": 79.26582842302449,
+    "cobb_difference_from_untreated": 0.0,
+    "fusion_max": 0.8923421790191889,
+    "identical_to_untreated": true,
+    "t_on_weeks": 35.0
+   },
+   {
+    "cobb_deg": 79.26582842302449,
+    "cobb_difference_from_untreated": 0.0,
+    "fusion_max": 0.8923421790191889,
+    "identical_to_untreated": true,
+    "t_on_weeks": 36.0
+   },
+   {
+    "cobb_deg": 79.26582842302449,
+    "cobb_difference_from_untreated": 0.0,
+    "fusion_max": 0.8923421790191889,
+    "identical_to_untreated": true,
+    "t_on_weeks": 37.0
+   },
+   {
+    "cobb_deg": 79.26582842302449,
+    "cobb_difference_from_untreated": 0.0,
+    "fusion_max": 0.8923421790191889,
+    "identical_to_untreated": true,
+    "t_on_weeks": 38.0
+   },
+   {
+    "cobb_deg": 79.26582842302449,
+    "cobb_difference_from_untreated": 0.0,
+    "fusion_max": 0.8923421790191889,
+    "identical_to_untreated": true,
+    "t_on_weeks": 39.0
+   }
+  ],
+  "genotype_mods": {
+   "a_gamma": 0.2
+  },
+  "intervention": "full rescue of the fetal gamma receptor (u_gamma = 1) from t_on to term",
+  "latest_start_week_with_cobb_below_10": 16.0,
+  "max_abs_cobb_difference_when_started_at_or_after_switch": 0.0,
+  "min_abs_cobb_difference_when_started_before_switch": 3.787282460702329,
+  "model_output": "How early the rescue must start to keep Cobb(T) below 10 degrees (latest_start_week_with_cobb_below_10) is not fixed by construction; it depends on the remodelling kinetics.",
+  "t_switch_weeks": 33.0,
+  "uncontrolled": {
+   "H_max": 0.917487472452039,
+   "Pi_E_mean": 0.57589628588902,
+   "V_min": 0.13277078975516574,
+   "cobb_deg": 79.26582842302449,
+   "fusion_integral": 0.3928710794719901,
+   "fusion_max": 0.8923421790191889,
+   "terminated_early": false
+  }
+ },
+ "cost": "J = w1 max(0, Cobb(T) - 10)^2 + w2 int phi ds + w3 int u^2 d(t/T_gest)",
+ "optimizer": "scipy.optimize.minimize: L-BFGS-B (bounds, 2-point gradients, eps 1e-4) followed by a bounded Nelder-Mead polish",
+ "quantity_type": "dimensionless model predictions; no animal experiment is reproduced quantitatively",
+ "schedule": "piecewise linear through 5 knots on [8.0, 40.0] weeks",
+ "weights": {
+  "w1": 1.0,
+  "w2": 100.0,
+  "w3": 1.0
+ }
+}

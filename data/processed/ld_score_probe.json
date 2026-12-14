@@ -1,0 +1,5 @@
+{
+  "error": "https://data.broadinstitute.org/alkesgroup/LDSCORE/eas_ldscores.tar.bz2: failed after 2 attempts (HTTP 404: <!DOCTYPE html>\n<html>\n<head>\n  <title>Alkes Group</title>\n</head>\n<body>\n  <div id=\"navigation\"></div>\n  <div id=\"listing\"></div>\n\n<script type=\"text/javascript\" src=\"https://ajax.googleapis.",
+  "obtained": false,
+  "url": "https://data.broadinstitute.org/alkesgroup/LDSCORE/eas_ldscores.tar.bz2"
+}

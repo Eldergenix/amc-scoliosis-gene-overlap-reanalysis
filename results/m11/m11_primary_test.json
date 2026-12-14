@@ -1,0 +1,40 @@
+{
+  "caveats": [
+    "Set-level permutation test: degree is controlled by matching in 20 degree bins; the M0 covariates (publication count, CDS length, tau, LOEUF) cannot enter this test. They enter the secondary intersection vs AMC-only regression, reported with and without adjustment.",
+    "The 95% interval is a percentile bootstrap over the set's genes; it does not include the Monte-Carlo error of the null mean nor the dependence between genes that share modules.",
+    "The participation coefficient depends on the module partition: Louvain, weighted, resolution 1.0, median of 25 seeds; other resolutions and matching schemes are secondary sensitivity analyses.",
+    "7 of 229 intersection genes are not nodes of the primary interactome and are not assessed.",
+    "The null is degree-matched random genes from the whole network; it does not separate a property of intersection genes from a property of disease genes in general (see the AMC-only result and the direct contrast).",
+    "The raw p-value is not corrected for the family of primary tests M7-M13 (the lead applies Benjamini-Hochberg)."
+  ],
+  "ci95": [
+    -0.01187369122809372,
+    0.04935180591106233
+  ],
+  "covariate_adjusted": false,
+  "design_logged_utc": "2026-11-30T01:23:24Z",
+  "effect": 0.01828929528031209,
+  "effect_name": "difference in mean participation coefficient (intersection genes minus mean of degree-matched random sets)",
+  "n_by_group": {
+    "intersection_genes_in_catalogue": 229,
+    "intersection_genes_in_network": 222,
+    "network_nodes": 16908,
+    "random_sets": 10000
+  },
+  "n_total": 222,
+  "null_mean": 0.3356824489823704,
+  "null_q025_q975": [
+    0.30654785991060696,
+    0.36482826010943714
+  ],
+  "null_sd": 0.014687492558937856,
+  "observed_statistic": 0.35397174426268246,
+  "outcome": "not supported",
+  "p_value": 0.1055894410558944,
+  "primary_test": "One-sided test that the mean participation coefficient of the intersection genes (median over 25 Louvain runs, weighted, resolution 1.0, primary M1 interactome) is higher than for 10,000 degree-matched random gene sets (20 degree bins).",
+  "question": "Do intersection genes (AMC and scoliosis) bridge network modules, i.e. do they have a higher participation coefficient across modules of the primary interactome than degree-matched random gene sets?",
+  "reason_if_not_assessable": "",
+  "sidedness": "one-sided (intersection higher)",
+  "step": "M11",
+  "z": 1.245229245694658
+}

@@ -1,0 +1,88 @@
+{
+ "design_logged_utc": "2026-11-30T11:12:16Z",
+ "part1": {
+  "by_bound_status": {
+   "bounded": 2415,
+   "no stored estimate": 73,
+   "not applicable": 11,
+   "not assessable": 50,
+   "se not derivable": 17
+  },
+  "by_equivalence_class": {
+   "equivalent_narrow": 103,
+   "equivalent_wide_only": 424,
+   "interval_only": 261,
+   "none": 151,
+   "not_bounded_by_margins": 1627
+  },
+  "by_equivalence_class_without_scan": {
+   "equivalent_narrow": 73,
+   "equivalent_wide_only": 150,
+   "interval_only": 136,
+   "none": 145,
+   "not_bounded_by_margins": 180
+  },
+  "by_inclusion_rule": {
+   "I1": 30,
+   "I2": 9,
+   "I3": 2515,
+   "I4": 12
+  },
+  "by_tier": {
+   "primary": 9,
+   "scan": 1882,
+   "secondary": 645,
+   "target": 30
+  },
+  "margins_analysis_scale": {
+   "angstrom": [
+    5.0,
+    10.0
+   ],
+   "auroc_diff": [
+    0.05,
+    0.1
+   ],
+   "omnibus_f2": [
+    0.02,
+    0.15
+   ],
+   "or_binary": [
+    0.4054651081,
+    0.6931471806
+   ],
+   "or_per_sd": [
+    0.2,
+    0.5
+   ],
+   "relative": [
+    0.2,
+    0.5
+   ],
+   "smd": [
+    0.2,
+    0.5
+   ],
+   "zscore": [
+    null,
+    null
+   ]
+  },
+  "n_inventory_rows": 2566,
+  "n_r2_flagged_rows": 33,
+  "result_files_scanned": 171,
+  "result_files_with_rows": 54
+ },
+ "part2": {
+  "convergence_criteria_met": {
+   "covariates_only": true,
+   "full": true
+  },
+  "elpd_diff_full_minus_covariates_only": 33.66761926,
+  "n_genes": 437,
+  "se_diff": 7.238676387,
+  "statement": "This posterior re-describes the same labels it was fitted to. It is not a validation: the time-split validation of the scoliosis annotation is M15."
+ },
+ "seed": 42,
+ "step": "M18"
+}

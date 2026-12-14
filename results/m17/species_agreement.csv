@@ -1,0 +1,4 @@
+universe,n_characterised_both,both,mouse_only,zebrafish_only,neither,cohen_kappa
+amc_genes,156,7,31,9,109,0.13429522752497242
+all_list_genes,376,8,49,33,286,0.041710698079194426
+all_genes,2313,9,113,107,2084,0.025527106991709493

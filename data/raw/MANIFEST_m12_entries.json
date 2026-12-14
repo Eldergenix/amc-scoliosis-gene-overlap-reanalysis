@@ -1,0 +1,233 @@
+{
+  "clinvar/m12_vcv_hub_alleles.jsonl.gz": {
+    "bytes": 2179062,
+    "http_status": null,
+    "retrieved_utc": "2026-11-30T01:32:01.294729+00:00",
+    "sha256": "770047c2ef2503c4deff72834a2200a88394b96b0b3467f3b7335bba511d32d5",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&rettype=vcv&is_variationid=true (1380 VariationIDs; 448 pathogenic / likely pathogenic single amino-acid substitutions of M3 (five hubs) + all MYH3 single amino-acid substitutions on GRCh38 of the variant_summary extract)"
+  },
+  "clinvar/m12_vcv_hub_alleles.meta.json": {
+    "bytes": 462,
+    "http_status": null,
+    "retrieved_utc": "2026-11-30T01:32:01.297207+00:00",
+    "sha256": "b900951b933f62fca25948b1eeebd0be573076b2a79d0dee597b202a20b6cd5a",
+    "url": "metadata of the ClinVar VCV extract of step M12"
+  },
+  "europepmc/PMC4858979_fulltext.xml": {
+    "bytes": 135312,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T01:44:24.945597+00:00",
+    "sha256": "30d308af7e50dbc2f8b04797506f034a50e7c32b39792de18005401d52f4b91c",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4858979/fullTextXML"
+  },
+  "europepmc/PMC5443993_fulltext.xml": {
+    "bytes": 54762,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T01:45:17.663487+00:00",
+    "sha256": "ec33e5cdfd99429ca813b12d45c4ab0a8b13d419a20c036c6e96f7f1fe5eff23",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5443993/fullTextXML"
+  },
+  "europepmc/PMC5632818_fulltext.xml": {
+    "bytes": 118708,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T01:45:15.081268+00:00",
+    "sha256": "ee66a2b983d3117e4ff6fb4e65c9090b9a44ab2f2f0ee0ac7f6e10017876021b",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5632818/fullTextXML"
+  },
+  "europepmc/PMC6337914_fulltext.xml": {
+    "bytes": 137035,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T01:46:31.653415+00:00",
+    "sha256": "a76dd7e9cf0d2060512882951344fec2b307569350af0778ff1233fed4074f42",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6337914/fullTextXML"
+  },
+  "europepmc/PMC7015705_fulltext.xml": {
+    "bytes": 94112,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T01:47:10.631517+00:00",
+    "sha256": "10f46df1f0d6133b79cf0f6ed88da794b2ff1a98c2ddcbbf39e91164528b89a1",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7015705/fullTextXML"
+  },
+  "europepmc/PMC8200558_fulltext.xml": {
+    "bytes": 124627,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T01:47:47.432916+00:00",
+    "sha256": "77a679ebe26facc7c2760ef185a3e4469a556e604146a8003c678ee939088e45",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8200558/fullTextXML"
+  },
+  "europepmc/PMC8340955_fulltext.xml": {
+    "bytes": 99113,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T01:48:11.963368+00:00",
+    "sha256": "10e95eb3f35d48250546d1867ce92db59c5d99bab361b5eeb7cbc1569f6dc905",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8340955/fullTextXML"
+  },
+  "europepmc/m12_fulltext_index.json": {
+    "bytes": 11224,
+    "http_status": null,
+    "retrieved_utc": "2026-11-30T01:48:18.750208+00:00",
+    "sha256": "0f1fb52aaa437285325543cb8d036e1059a96671dcc9ffa92bb49856c1c0bf13",
+    "url": "index of Europe PMC lookups (https://www.ebi.ac.uk/europepmc/webservices/rest) for 23 PubMed IDs, step M12"
+  },
+  "europepmc/m12_pmid_16642020.json": {
+    "bytes": 4720,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T01:38:00.606238+00:00",
+    "sha256": "4f430cf67085a43df280a47273bdcce3478c257943e75feecbf06a3e6e5832eb",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A16642020+AND+SRC%3AMED&resultType=core&format=json"
+  },
+  "europepmc/m12_pmid_18470895.json": {
+    "bytes": 6601,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T01:41:00.748961+00:00",
+    "sha256": "e1e73650d3317e799cebfc510c7925a04f1b52fee3fe147171fc8d0111b7196e",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A18470895+AND+SRC%3AMED&resultType=core&format=json"
+  },
+  "europepmc/m12_pmid_18695058.json": {
+    "bytes": 7569,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T01:38:05.459238+00:00",
+    "sha256": "2c8882a7a473908b3f099ea4323504556884919b00c3c65cdc55d273c16fb60e",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A18695058+AND+SRC%3AMED&resultType=core&format=json"
+  },
+  "europepmc/m12_pmid_20924721.json": {
+    "bytes": 4710,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T01:41:13.739722+00:00",
+    "sha256": "de2b8765e7637ac272abe907da35ba9bba878ffea7cffcbd9bcba89aeb7f6a01",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A20924721+AND+SRC%3AMED&resultType=core&format=json"
+  },
+  "europepmc/m12_pmid_25256237.json": {
+    "bytes": 6722,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T01:41:26.358629+00:00",
+    "sha256": "b8bcaf02dffa7eb7d30b279901686d21edba704a07e803d7404559530963a13b",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A25256237+AND+SRC%3AMED&resultType=core&format=json"
+  },
+  "europepmc/m12_pmid_25740846.json": {
+    "bytes": 9210,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T01:41:26.870925+00:00",
+    "sha256": "8377f290a44e6ff6c8d0ef4f1a571b3667e14e13346e3788a877b31ad07d27e0",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A25740846+AND+SRC%3AMED&resultType=core&format=json"
+  },
+  "europepmc/m12_pmid_25741868.json": {
+    "bytes": 11443,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T01:42:13.382523+00:00",
+    "sha256": "36ece7612a3bc7695c350c85671cd1b57339d300aea67d4b279043a0158ce491",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A25741868+AND+SRC%3AMED&resultType=core&format=json"
+  },
+  "europepmc/m12_pmid_25741870.json": {
+    "bytes": 6135,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T01:43:20.564102+00:00",
+    "sha256": "99053cf3f706249dcf95cb68e4ce92f9a810e3b313cff98fc913d40203455e94",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A25741870+AND+SRC%3AMED&resultType=core&format=json"
+  },
+  "europepmc/m12_pmid_25957469.json": {
+    "bytes": 18853,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T01:38:17.346344+00:00",
+    "sha256": "84305cab5ffa633d3d2050feebd5c389711280ed5c197a314c576828e9bd3b17",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A25957469+AND+SRC%3AMED&resultType=core&format=json"
+  },
+  "europepmc/m12_pmid_26945064.json": {
+    "bytes": 8259,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T01:44:07.920089+00:00",
+    "sha256": "7c959bd5802d6ffca1da339e28a2e567f8faace6efb3645bc9ee2a22e3782ae0",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A26945064+AND+SRC%3AMED&resultType=core&format=json"
+  },
+  "europepmc/m12_pmid_26996280.json": {
+    "bytes": 6195,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T01:44:33.410878+00:00",
+    "sha256": "a5c294dd11afb9c58ea5e7ad3b5a3a24006db9c1102c70f2d6a14528318de442",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A26996280+AND+SRC%3AMED&resultType=core&format=json"
+  },
+  "europepmc/m12_pmid_27381093.json": {
+    "bytes": 10687,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T01:38:43.650295+00:00",
+    "sha256": "643054bd4a5aac5881e1f3898cb7beae39681a96615db29c341a9432cab70d0e",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A27381093+AND+SRC%3AMED&resultType=core&format=json"
+  },
+  "europepmc/m12_pmid_28492532.json": {
+    "bytes": 11382,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T01:44:57.954564+00:00",
+    "sha256": "f1f9566aa26f9b602b40f12a3938c8ecc758bcd2a1a7dacbf5cabc2786364b1a",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A28492532+AND+SRC%3AMED&resultType=core&format=json"
+  },
+  "europepmc/m12_pmid_28584669.json": {
+    "bytes": 5173,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T01:45:15.689941+00:00",
+    "sha256": "b39a9a433dbab74212f3d1040fd9e485a2af26d5ec05a44f2ce594b5d0f275c7",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A28584669+AND+SRC%3AMED&resultType=core&format=json"
+  },
+  "europepmc/m12_pmid_29314551.json": {
+    "bytes": 7525,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T01:39:23.372201+00:00",
+    "sha256": "45fe551f5be7fd22f8201e40b1d7a156770ac683c8a257fdc3b5f794cef62c82",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A29314551+AND+SRC%3AMED&resultType=core&format=json"
+  },
+  "europepmc/m12_pmid_29625835.json": {
+    "bytes": 6320,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T01:45:25.237695+00:00",
+    "sha256": "8392ca2fda3a6a5de0568617a0514a4bb10e2475df75f2ae80e0ba2cb74cd026",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A29625835+AND+SRC%3AMED&resultType=core&format=json"
+  },
+  "europepmc/m12_pmid_29805041.json": {
+    "bytes": 14370,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T01:45:26.051716+00:00",
+    "sha256": "63c0909f68838079e883da1eff89f5c7129dcee90f09e9c85fcddb36d3b7a827",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A29805041+AND+SRC%3AMED&resultType=core&format=json"
+  },
+  "europepmc/m12_pmid_30379605.json": {
+    "bytes": 8523,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T01:46:05.485161+00:00",
+    "sha256": "39babd9325022a3cffb3a3e2bf40ae0a74e2c55af3ae5bf10787c4240a523d65",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A30379605+AND+SRC%3AMED&resultType=core&format=json"
+  },
+  "europepmc/m12_pmid_30826400.json": {
+    "bytes": 9993,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T01:46:43.197204+00:00",
+    "sha256": "b33f3f65e2626ca01e6f1f363d534cf187a20dac66a9ca307f60654f421ed3d6",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A30826400+AND+SRC%3AMED&resultType=core&format=json"
+  },
+  "europepmc/m12_pmid_32732226.json": {
+    "bytes": 23886,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T01:47:23.404673+00:00",
+    "sha256": "70e060b0188b020b20206cff7e11a32dd57f11a5ad5f4947a06f861213a78e66",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A32732226+AND+SRC%3AMED&resultType=core&format=json"
+  },
+  "europepmc/m12_pmid_34136434.json": {
+    "bytes": 8509,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T01:47:23.994660+00:00",
+    "sha256": "e554e07b07a4c67bcb5b601c4bc7f1a678c9a8573a6bf335c36144184bde1111",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A34136434+AND+SRC%3AMED&resultType=core&format=json"
+  },
+  "europepmc/m12_pmid_34367232.json": {
+    "bytes": 6995,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T01:47:48.167537+00:00",
+    "sha256": "5c0c7c9806da7095462e6b47e6c29c1eefab7b3666bb6be5820e6aa666c9ffd3",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A34367232+AND+SRC%3AMED&resultType=core&format=json"
+  },
+  "europepmc/m12_pmid_34664542.json": {
+    "bytes": 6851,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T01:48:18.735482+00:00",
+    "sha256": "ccfd38454c531d68ae06c16ff829c617fb95f489d8979501ac1d2ab790a92ae8",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A34664542+AND+SRC%3AMED&resultType=core&format=json"
+  }
+}

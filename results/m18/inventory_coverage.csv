@@ -1,0 +1,172 @@
+result_file,p_like_columns_or_keys,inventory_rows,reason_if_none
+results/m0/capture_recapture.json,,1,
+results/m0/contrast_covariate_model.csv,p_plrt,3,
+results/m0/contrast_go_scan.csv,p_naive|p_adj|q_naive|q_adj,1731,
+results/m0/contrast_prespecified_categories.csv,p_naive|p_adj|q_naive|q_adj,22,
+results/m0/contrast_prespecified_sensitivity.csv,p_adj|q_adj,33,
+results/m0/m0_summary.json,,0,no p-value column
+results/m0/overlap_enrichment.csv,log10_p|p,0,"all stored p-values < 0.05, not test results (see NOT_A_TEST), or missing"
+results/m1/chr5_cnv_dissection.csv,rwr_p_emp_leave_locus_out|contrast_p_emp_leave_locus_out,114,
+results/m1/chr5_interval_gene_content.csv,,0,no p-value column
+results/m1/chr5_module_proximity_percentiles.csv,,0,no p-value column
+results/m1/chr5_random_window_coverage.csv,,0,"null draws / random windows: input of a test, no test result of its own"
+results/m1/chr5_summary.json,,6,
+results/m1/cv_significance.json,p_one_sided|p_perm_vs_chance,3,
+results/m1/cv_summary.csv,,0,no p-value column
+results/m1/cv_task1_folds.csv,,0,no p-value column
+results/m1/cv_task1_heldout_percentiles.parquet,,0,no p-value column
+results/m1/cv_task2_folds.csv,,0,no p-value column
+results/m1/cv_task2_heldout_scores.parquet,,0,no p-value column
+results/m1/genome_wide_amc_sc_diffusion_ranks.parquet,rwr_p_emp|heat_p_emp|contrast_p_emp|rwr_q_emp|heat_q_emp|contrast_q_emp,6,
+results/m1/m1_params.json,,0,no p-value column
+results/m1/m1_targets.json,observed_p,3,
+results/m1/network_summary.json,,0,no p-value column
+results/m2/betti_curves.csv,,0,no p-value column
+results/m2/h1_generators.json,,0,no p-value column
+results/m2/m2_targets.json,p_one_sided,0,"targets / primary-test record: its nulls are inventory rows citing the underlying result file, or it has none"
+results/m2/pds_attractors_and_control.json,p,0,"all stored p-values < 0.05, not test results (see NOT_A_TEST), or missing"
+results/m2/pds_edge_evidence.csv,,0,no p-value column
+results/m2/persistence_diagrams.parquet,,0,no p-value column
+results/m2/persistent_homology_summary.json,p_lower|p_upper,134,
+results/m2/ph_background_null_draws.parquet,,0,"null draws / random windows: input of a test, no test result of its own"
+results/m2/ph_contrast_null_draws.parquet,,0,"null draws / random windows: input of a test, no test result of its own"
+results/m3/ais_gwas_enrichment.json,mannwhitney_p_one_sided|perm_p_one_sided|regression_p_one_sided,107,
+results/m3/condition_classification.csv,,0,no p-value column
+results/m3/exploratory_disease_entity_separation.csv,p_sep_3d|p_sep_3d_holm|p_sep_3d_bh|p_sep_seq|p_sep_3d_resid|p_nn_3d|p_nn_seq|p_domain_chi2,6,
+results/m3/gwas_gene_level.parquet,min_p|neglog10_min_p,0,"all stored p-values < 0.05, not test results (see NOT_A_TEST), or missing"
+results/m3/gwas_sources.json,invalid_p_or_position|min_p|n_p_below_5e-8|p|p_below_floor,0,"all stored p-values < 0.05, not test results (see NOT_A_TEST), or missing"
+results/m3/m3_targets.json,mannwhitney_p_one_sided|perm_p_one_sided|regression_p_one_sided,0,"targets / primary-test record: its nulls are inventory rows citing the underlying result file, or it has none"
+results/m3/spatial_clustering.csv,p_sep_3d|p_sep_3d_holm|p_sep_3d_bh|p_sep_seq|p_sep_3d_resid|p_nn_3d|p_nn_seq|p_domain_chi2,20,
+results/m3/variant_coordinates.parquet,,0,no p-value column
+results/m3/variant_filter_counts.json,,0,no p-value column
+results/m3/variant_fragment_coordinates.parquet,,0,no p-value column
+results/m4/control_summary.json,,0,no p-value column
+results/m4/convergence.json,,0,no p-value column
+results/m4/derived_parameters.json,,0,no p-value column
+results/m4/genotype_mapping.csv,,0,no p-value column
+results/m4/genotype_trajectories.parquet,,0,no p-value column
+results/m4/linear_buckling_validation.csv,,0,no p-value column
+results/m4/m4_targets.json,,0,no p-value column
+results/m4/mechanobiological_phase_diagram.parquet,,0,no p-value column
+results/m4/optimal_control_trajectories.parquet,,0,no p-value column
+results/m4/phase_summary.json,,1,
+results/m4/sensitivity.json,,0,no p-value column
+results/m4/stability_corridor.csv,,0,no p-value column
+results/m4/stability_corridor_grid.csv,,0,no p-value column
+results/m5/all_pairs_scored.parquet,,0,no p-value column
+results/m5/blueprint_case_scores.csv,,0,no p-value column
+results/m5/drug_target_actions.parquet,,0,no p-value column
+results/m5/expression_windows.csv,,0,no p-value column
+results/m5/graph_summary.json,,0,no p-value column
+results/m5/literature_quote_verification.csv,,0,no p-value column
+results/m5/m5_preregistration.json,,0,no p-value column
+results/m5/m5_targets.json,,1,
+results/m5/mechanism_annotations.csv,,0,no p-value column
+results/m5/rejected_pairs.csv,,0,no p-value column
+results/m5/safe_repurposed_drugs.csv,,0,no p-value column
+results/m5/score_separation.json,gene_level_mannwhitney_p,0,"all stored p-values < 0.05, not test results (see NOT_A_TEST), or missing"
+results/m5/signed_graph_edges.parquet,,0,no p-value column
+results/m6/network_absence_breakdown.json,,0,no p-value column
+results/m6/reproducibility.json,,0,no p-value column
+results/m7/m7_ascertainment.json,mannwhitney_p|or_per_sd_log_publications_alone_p_plrt|or_per_sd_log_publications_with_other_covariates_p_plrt|truncating_share_unadjusted_mannwhitney_p,1,
+results/m7/m7_contingency.csv,,0,no p-value column
+results/m7/m7_models.csv,p_plrt,38,
+results/m7/m7_power.csv,,0,no p-value column
+results/m7/m7_predictor_by_publication_quartile.csv,,0,no p-value column
+results/m7/m7_primary_test.json,p_value,0,"targets / primary-test record: its nulls are inventory rows citing the underlying result file, or it has none"
+results/m7/m7_summary.json,,0,no p-value column
+results/m8/atlas_celltypes.csv,,0,no p-value column
+results/m8/evodevo_window_per_gene.csv,,0,no p-value column
+results/m8/fetal_restricted_genes.csv,,0,no p-value column
+results/m8/fetal_restricted_tests.csv,p_uncorrected,6,
+results/m8/gene_specificity_scores.csv,,0,no p-value column
+results/m8/label_qc_markers.csv,,0,no p-value column
+results/m8/m8_primary_test.json,p_value,3,
+results/m8/m8_summary.json,,0,no p-value column
+results/m8/omnibus_tests.csv,p|p_parametric_bootstrap_post_hoc|p_label,1,
+results/m8/panel_coefficients.csv,p_plrt_uncorrected,60,
+results/m8/paralogue_replacement_pairs.csv,,0,no p-value column
+results/m8/positive_control_chrng.json,,1,
+results/m8/source_probes.csv,,0,no p-value column
+results/m8/window_counts.csv,,0,no p-value column
+results/m8/window_tests.csv,p_uncorrected,3,
+results/m9/gene_level_table.parquet,,0,no p-value column
+results/m9/liftover_report.json,,0,no p-value column
+results/m9/list_genes_at_gws_loci.csv,lead_p|rE2G_min_p_linked_variant,0,"all stored p-values < 0.05, not test results (see NOT_A_TEST), or missing"
+results/m9/locus_table.csv,lead_p,0,"all stored p-values < 0.05, not test results (see NOT_A_TEST), or missing"
+results/m9/m9_primary_test.json,p_one_sided|p_value,1,
+results/m9/named_gene_loci.csv,gws_locus_lead_p|suggestive_rE2G_min_p_linked_variant|best_p_within_500kb,0,"all stored p-values < 0.05, not test results (see NOT_A_TEST), or missing"
+results/m9/s1_intersection_vs_amc_only.csv,,3,
+results/m9/s9_circular_shift.json,p_one_sided,3,
+results/m9/secondary_tests.csv,p_unadj|p_adj,27,
+results/m9/tissue_set.csv,,0,no p-value column
+results/m9/universe_summary.json,min_p|n_p_below_1e-5_outside_mhc|n_p_below_5e-8|n_p_below_5e-8_outside_mhc,0,"all stored p-values < 0.05, not test results (see NOT_A_TEST), or missing"
+results/m10/breakpoint_domain_genes.csv,,0,no p-value column
+results/m10/breakpoint_domains.csv,,0,no p-value column
+results/m10/chr5_fbn2_deletion_records.csv,,0,no p-value column
+results/m10/chr5_fbn2_deletion_units.csv,,0,no p-value column
+results/m10/chr5_flank_leave_locus_out_scores.csv,rwr_p_emp|contrast_p_emp,7,
+results/m10/chr5_interval_gene_annotation.csv,,0,no p-value column
+results/m10/chr5_noncoding_summary.csv,,0,no p-value column
+results/m10/chrX_interval_gene_content.csv,,0,no p-value column
+results/m10/chrX_leave_locus_out_scores.csv,rwr_p_emp|contrast_p_emp,11,
+results/m10/clingen_dosage_locus_genes.csv,,0,no p-value column
+results/m10/domain_genes_by_cell_type.csv,,0,no p-value column
+results/m10/literature_screening.csv,,0,no p-value column
+results/m10/m10_primary_test.json,,1,
+results/m10/m10_secondary.json,p_one_sided,3,
+results/m10/m10_summary.json,,0,no p-value column
+results/m10/primary_2x2_counts.csv,,0,no p-value column
+results/m10/retained_domain_segments.csv,,0,no p-value column
+results/m11/bridging_contrast_regression.csv,p_plrt,3,
+results/m11/bridging_null_draws.parquet,,0,"null draws / random windows: input of a test, no test result of its own"
+results/m11/bridging_sensitivity.csv,p_upper|p_lower,5,
+results/m11/bridging_summary.json,p_lower|p_two_sided|p_upper,1,
+results/m11/complex_enrichment_summary.json,p_lower|p_two_sided|p_upper|scan_min_q|scan_n_p_lt_0_05,2,
+results/m11/complex_gene_level_contrast.csv,p_plrt,4,
+results/m11/complex_scan.csv,p_fisher|q_bh_within_scan,20,
+results/m11/fetal_proteome_contrast.csv,p_plrt,2,
+results/m11/fetal_proteome_summary.json,,0,no p-value column
+results/m11/hub_variant_alphamissense_location.csv,,0,no p-value column
+results/m11/hub_variant_label_comparison.csv,p_mannwhitney_am|p_fisher_buried,10,
+results/m11/hub_variant_summary.json,,0,no p-value column
+results/m11/m11_primary_test.json,p_value,1,
+results/m11/mechanical_coupling_not_admitted.csv,,0,no p-value column
+results/m11/mechanical_coupling_quote_verification.csv,,0,no p-value column
+results/m11/mechanical_coupling_summary.json,,0,no p-value column
+results/m11/module_summary.csv,,0,no p-value column
+results/m11/myh3_all_drug_scores.csv,,0,no p-value column
+results/m11/myh3_downstream_footprint.csv,,0,no p-value column
+results/m11/myh3_reversal_scores.csv,,0,no p-value column
+results/m11/node_roles.csv,p_upper|p_lower,4,
+results/m11/physical_network_bridging.json,p_lower|p_two_sided|p_upper,3,
+results/m12/allele_inheritance_zygosity.csv,,0,no p-value column
+results/m12/class_counts_by_protein.csv,,0,no p-value column
+results/m12/hub_secondary_contrasts.csv,p_sep_3d_resid|p_sep_3d|p_sep_seq|p_nn_3d|p_nn_seq|p_domain_chi2,16,
+results/m12/m12_primary_test.json,p_value,1,
+results/m12/m12_sources.json,,0,no p-value column
+results/m12/myh3_all_missense_labels.csv,,0,no p-value column
+results/m12/myh3_alleles_clinvar_uniprot.csv,,0,no p-value column
+results/m12/myh3_class_by_domain.csv,,0,no p-value column
+results/m12/myh3_class_by_inheritance.csv,,0,no p-value column
+results/m12/myh3_contrasts.csv,p_sep_3d_resid|p_sep_3d|p_sep_seq|p_nn_3d|p_nn_seq|p_domain_chi2,53,
+results/m12/myh3_primary_positions.csv,,0,no p-value column
+results/m12/scv_conditions.parquet,,0,no p-value column
+results/m12/uniprot_literature_alleles.csv,,0,no p-value column
+results/m13/chromatin_regulator_contrast.csv,p_fisher_two_sided|p_naive|p_adj,9,
+results/m13/chromatin_regulator_list_genes.csv,,0,no p-value column
+results/m13/chromatin_regulator_vs_universe.csv,p_fisher,12,
+results/m13/episignature_contrast.csv,p_fisher_two_sided|p_naive|p_adj,3,
+results/m13/episignature_list_genes.csv,,0,no p-value column
+results/m13/episignature_vs_universe.csv,p_fisher,4,
+results/m13/geneimprint_unmapped.csv,,0,no p-value column
+results/m13/imprinted_list_genes.csv,,0,no p-value column
+results/m13/imprinting_contrast.csv,p_fisher_two_sided|p_naive|p_adj,12,
+results/m13/imprinting_vs_universe.csv,p_fisher,23,
+results/m13/m13_primary_test.json,p_adjusted|p_fisher_two_sided_descriptive|p_naive,1,
+results/m13/m13_summary.json,,0,no p-value column
+results/m13/posthoc_scoliosis_only_vs_amc.csv,p_naive|p_adj,7,
+results/m13/power_by_m.csv,min_k_intersection_for_p_lt_0.05_or_gt_1,0,"all stored p-values < 0.05, not test results (see NOT_A_TEST), or missing"
+results/m13/power_min_detectable_or.json,,0,no p-value column
+results/m13/scoliosis_only_noncoding_imprinted_loci.csv,,0,no p-value column
+results/m13/set_content_summary.csv,,0,no p-value column

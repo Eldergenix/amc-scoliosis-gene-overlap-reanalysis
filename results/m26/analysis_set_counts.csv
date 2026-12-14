@@ -1,0 +1,7 @@
+record,mask,genes_returned,with_burden_statistic,with_statistic_and_constraint,lost_no_constraint,amc_genes_in_list,amc_returned,amc_in_analysis_set,intersection_in_analysis_set,amc_only_in_analysis_set,scoliosis_only_in_analysis_set,comparison_in_analysis_set,p_burden_clipped
+M41_scoliosis,pLoF,17986,17502,16910,592,441,414,407,210,197,600,15903,70
+M41_scoliosis,missense_LC,19010,18999,17855,1144,441,420,419,217,202,647,16789,161
+M41_scoliosis,synonymous,18979,18962,17836,1126,441,420,417,217,200,647,16772,133
+M40_kyphosis_lordosis,pLoF,18038,17553,16961,592,441,414,407,211,196,599,15955,18
+Q76_congenital_spine,pLoF,18040,17556,16965,591,441,417,410,213,197,596,15959,16
+selfreport_scoliosis,pLoF,18090,17605,17013,592,441,417,410,212,198,600,16003,23

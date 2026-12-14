@@ -1,0 +1,49 @@
+gene_id,external_name,biotype,hgnc_id,role,network,symbol,partition,degree,rwr_z,rwr_p_emp,contrast_z,contrast_p_emp,n_seed_neighbors,ns_rwr,ns_contrast,ns_dosage,ns_expression,composite,composite_percentile_among_nonseed,LOEUF,in_m1_locus
+ENSG00000069018,TRPC7,protein_coding,HGNC:20754,outside gene sharing a disrupted domain or gap neighbour (primary cell type),scored,TRPC7,background,6,-0.1701207923541818,0.23909957412289595,1.145654926562644,0.128987101289871,0.0,0.3222287649886446,0.9331962299362819,0.5023751366160756,-1.4745052179825235,0.07082372838961964,0.5344993581514762,0.541,True
+ENSG00000113658,SMAD5,protein_coding,HGNC:6771,outside gene sharing a disrupted domain or gap neighbour (primary cell type),scored,SMAD5,background,29,1.922564223317892,0.05615572768039136,1.5858945299502718,0.040495950404959506,1.0,1.3991842184194119,1.3972092430518481,1.7576107134710928,0.4873574519450783,1.2603404067218578,0.9844351732991015,0.16,True
+ENSG00000152377,SPOCK1,protein_coding,HGNC:11251,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000164621,SMAD5-AS1,lncRNA,HGNC:30586,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000168916,ZNF608,protein_coding,HGNC:29238,outside gene sharing a disrupted domain or gap neighbour (primary cell type),scored,ZNF608,background,2,6.013169707176677,0.0025020016012810248,0.9703351304591475,0.19868013198680132,1.0,1.931618008840472,0.7476575411942751,1.72716415034098,-0.1404106630467543,1.066507259332243,0.9642811296534018,0.165,False
+ENSG00000222107,RN7SKP117,misc_RNA,HGNC:45841,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000222285,RNA5SP193,rRNA_pseudogene,HGNC:43093,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000235275,KRT18P16,processed_pseudogene,HGNC:33384,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000242814,,processed_pseudogene,,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000248211,TRPC7-AS1,lncRNA,HGNC:40936,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000248296,,lncRNA,,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000248443,,lncRNA,,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000248600,,lncRNA,,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000248616,ANKRD49P3,processed_pseudogene,HGNC:54621,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000249112,,lncRNA,HGNC:59124,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000249261,,lncRNA,,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000249904,,processed_pseudogene,,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000249950,,processed_pseudogene,,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000250194,,processed_pseudogene,,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000250402,,lncRNA,,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000250438,,lncRNA,,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000250721,HMGB1P22,processed_pseudogene,HGNC:39107,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000250862,HMGB1P29,processed_pseudogene,HGNC:39120,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000251214,,lncRNA,,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000251421,,lncRNA,,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000251456,,lncRNA,,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000253807,LINC01170,lncRNA,HGNC:49542,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000260192,LINC02240,lncRNA,HGNC:53118,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000271824,SMIM32,protein_coding,HGNC:53640,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000274934,,misc_RNA,,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000275646,,misc_RNA,,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000277524,,misc_RNA,,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000277859,,misc_RNA,,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000288008,,lncRNA,,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000289458,,lncRNA,,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000294182,,lncRNA,,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000294473,,lncRNA,,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000296985,,lncRNA,,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000297714,,lncRNA,,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000297736,,lncRNA,,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000297759,,lncRNA,,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000303105,,lncRNA,,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000303365,,lncRNA,,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000308684,,lncRNA,,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000309809,,lncRNA,,outside gene sharing a disrupted domain or gap neighbour (primary cell type),not assessed (gene absent from the network),,,,,,,,,,,,,,,,False
+ENSG00000072682,P4HA2,protein_coding,HGNC:8547,reference: ECM-BMP gene of the primary test,scored,P4HA2,background,34,6.26222910833525,0.0004065453806281126,2.1752145918850894,0.013098690130986902,7.0,1.9501418482403596,2.0719732470115955,0.3053604643864809,0.7104274633976406,1.259475755759019,0.9843068035943517,0.657,True
+ENSG00000120708,TGFBI,protein_coding,HGNC:11771,reference: ECM-BMP gene of the primary test,scored,TGFBI,background,15,1.7156327240294849,0.05759480835530319,1.1086476930578386,0.26707329267073293,1.0,1.3379268779364994,0.8905737949051088,0.07938537368702796,2.713370154099979,1.2553140501571538,0.9838575096277279,0.796,True
+ENSG00000138829,FBN2,protein_coding,HGNC:3604,reference: ECM-BMP gene of the primary test,scored,FBN2,amc_sc_intersection,13,4.540720907135558,0.0031199677938808373,0.258818255207725,0.35376462353764626,1.0,1.83879655786577,0.18128163299256772,1.4926645687093978,1.3136988803666332,1.2066104099835921,0.9805840821566111,0.205,True

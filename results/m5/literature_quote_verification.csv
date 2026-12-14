@@ -1,0 +1,13 @@
+kind,subject,source,pmid,quote,found_verbatim
+mechanism,CHRNG,latypova2021,34356068,mutations of CHRNG that cause MPS are loss of function mutations,True
+mechanism,CHRNG,hoffmann2006,16826520,Escobar syndrome is a prenatal myasthenia caused by disruption of the acetylcholine receptor fetal gamma subunit,True
+mechanism,MYH3,whittle2020,33016623,suggesting that the mutant allele causes notochord and vertebral abnormalities through a mechanical increase in muscle tension,True
+mechanism,MYH3,whittle2020,33016623,suggests that some mutations may also contribute to disease pathogenesis through a loss of function or hypomorphic mechanism,True
+mechanism,TNNI2,zhu2014,25340332,The gain-of-function Tnni2 K175del mutation resulted in the enhanced ability to transactivate Hif3a and the reduced vegf expression,True
+mechanism,PIEZO2,coste2013,23487782,Gain-of-function mutations in the mechanically activated ion channel PIEZO2 cause a subtype of Distal Arthrogryposis,True
+window,CHRNG,latypova2021,34356068,the CHRNG encoded protein is only expressed up to the 33rd week of pregnancy,True
+window,MYH3,schiaffino2015,26180627,These myosin isoforms are transiently expressed during embryonic and fetal development and disappear shortly after birth when adult fast and slow myosins become prevalent,True
+window,MYH8,schiaffino2015,26180627,These myosin isoforms are transiently expressed during embryonic and fetal development and disappear shortly after birth when adult fast and slow myosins become prevalent,True
+edge,TNNI2,zhu2014,25340332,the mutant tnni2 protein had a higher capacity to transactivate Hif3a than the wild-type protein,True
+edge,HIF3A,zhu2014,25340332,suggesting that hif3a counteracted hif1a-induced Vegf expression in DA2B mice,True
+drug,PARA-AMINOBLEBBISTATIN,whittle2020,33016623,"with the myosin ATPase inhibitor, para-aminoblebbistatin, which decreases actin-myosin affinity, normalized the notochord phenotype",True

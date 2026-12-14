@@ -1,0 +1,976 @@
+clinvar_variation_id,clinvar_name,protein_change,position,ref,alt,clinical_significance,cls_not_benign,plddt,domain_class
+321775,NM_002470.4(MYH3):c.19A>G (p.Met7Val),p.M7V,7,M,V,Conflicting classifications of pathogenicity,distal_arthrogryposis,76.44,unannotated
+1945879,NM_002470.4(MYH3):c.21G>A (p.Met7Ile),p.M7I,7,M,I,Conflicting classifications of pathogenicity,unlabelled,76.44,unannotated
+2997957,NM_002470.4(MYH3):c.26T>C (p.Val9Ala),p.V9A,9,V,A,Uncertain significance,unlabelled,78.44,unannotated
+2628501,NM_002470.4(MYH3):c.31G>A (p.Gly11Ser),p.G11S,11,G,S,Uncertain significance,unlabelled,82.56,unannotated
+5005683,NM_002470.4(MYH3):c.31G>C (p.Gly11Arg),p.G11R,11,G,R,Uncertain significance,both,82.56,unannotated
+2725882,NM_002470.4(MYH3):c.34A>C (p.Ile12Leu),p.I12L,12,I,L,Uncertain significance,unlabelled,85.06,unannotated
+1926394,NM_002470.4(MYH3):c.38C>T (p.Ala13Val),p.A13V,13,A,V,Uncertain significance,unlabelled,85.56,unannotated
+4800689,NM_002470.4(MYH3):c.37G>T (p.Ala13Ser),p.A13S,13,A,S,Uncertain significance,unlabelled,85.56,unannotated
+2090540,NM_002470.4(MYH3):c.41C>T (p.Ala14Val),p.A14V,14,A,V,Uncertain significance,unlabelled,84.06,unannotated
+1995121,NM_002470.4(MYH3):c.44C>A (p.Pro15His),p.P15H,15,P,H,Uncertain significance,unlabelled,83.62,unannotated
+2728873,NM_002470.4(MYH3):c.43C>T (p.Pro15Ser),p.P15S,15,P,S,Uncertain significance,unlabelled,83.62,unannotated
+1929746,NM_002470.4(MYH3):c.52C>T (p.Arg18Trp),p.R18W,18,R,W,Uncertain significance,unlabelled,82.81,unannotated
+2145230,NM_002470.4(MYH3):c.53G>A (p.Arg18Gln),p.R18Q,18,R,Q,Uncertain significance,unlabelled,82.81,unannotated
+1684931,NM_002470.4(MYH3):c.62A>G (p.Glu21Gly),p.E21G,21,E,G,Uncertain significance,unlabelled,70.75,unannotated
+1963836,NM_002470.4(MYH3):c.66G>T (p.Lys22Asn),p.K22N,22,K,N,Uncertain significance,unlabelled,74.56,unannotated
+1511012,NM_002470.4(MYH3):c.76G>A (p.Glu26Lys),p.E26K,26,E,K,Uncertain significance,unlabelled,75.56,unannotated
+4800688,NM_002470.4(MYH3):c.78G>C (p.Glu26Asp),p.E26D,26,E,D,Uncertain significance,unlabelled,75.56,unannotated
+4860550,NM_002470.4(MYH3):c.83A>G (p.Gln28Arg),p.Q28R,28,Q,R,Uncertain significance,unlabelled,70,unannotated
+1498916,NM_002470.4(MYH3):c.97G>C (p.Asp33His),p.D33H,33,D,H,Uncertain significance,unlabelled,76.88,Domain: Myosin N-terminal SH3-like
+3157555,NM_002470.4(MYH3):c.104A>G (p.Lys35Arg),p.K35R,35,K,R,Uncertain significance,unlabelled,72.38,Domain: Myosin N-terminal SH3-like
+1438808,NM_002470.4(MYH3):c.107C>T (p.Thr36Met),p.T36M,36,T,M,Uncertain significance,unlabelled,81.5,Domain: Myosin N-terminal SH3-like
+161596,NM_002470.4(MYH3):c.118G>A (p.Val40Met),p.V40M,40,V,M,Uncertain significance,both,88.38,Domain: Myosin N-terminal SH3-like
+2989915,NM_002470.4(MYH3):c.118G>T (p.Val40Leu),p.V40L,40,V,L,Uncertain significance,unlabelled,88.38,Domain: Myosin N-terminal SH3-like
+2782256,NM_002470.4(MYH3):c.121G>A (p.Val41Met),p.V41M,41,V,M,Uncertain significance,unlabelled,84.88,Domain: Myosin N-terminal SH3-like
+2699012,NM_002470.4(MYH3):c.124G>C (p.Asp42His),p.D42H,42,D,H,Uncertain significance,unlabelled,80.38,Domain: Myosin N-terminal SH3-like
+1999378,NM_002470.4(MYH3):c.128C>T (p.Ser43Leu),p.S43L,43,S,L,Uncertain significance,unlabelled,75.94,Domain: Myosin N-terminal SH3-like
+2129082,NM_002470.4(MYH3):c.153A>T (p.Lys51Asn),p.K51N,51,K,N,Uncertain significance,unlabelled,86.75,Domain: Myosin N-terminal SH3-like
+3907050,NM_002470.4(MYH3):c.151A>C (p.Lys51Gln),p.K51Q,51,K,Q,Uncertain significance,unlabelled,86.75,Domain: Myosin N-terminal SH3-like
+3349582,NM_002470.4(MYH3):c.161G>A (p.Ser54Asn),p.S54N,54,S,N,Uncertain significance,unlabelled,82.56,Domain: Myosin N-terminal SH3-like
+3157566,NM_002470.4(MYH3):c.164C>G (p.Ser55Cys),p.S55C,55,S,C,Uncertain significance,unlabelled,81,Domain: Myosin N-terminal SH3-like
+321774,NM_002470.4(MYH3):c.166C>G (p.Gln56Glu),p.Q56E,56,Q,E,Conflicting classifications of pathogenicity,distal_arthrogryposis,77.12,Domain: Myosin N-terminal SH3-like
+5025109,NM_002470.4(MYH3):c.166C>A (p.Gln56Lys),p.Q56K,56,Q,K,Uncertain significance,unlabelled,77.12,Domain: Myosin N-terminal SH3-like
+2523078,NM_002470.4(MYH3):c.173G>T (p.Gly58Val),p.G58V,58,G,V,Uncertain significance,unlabelled,75.56,Domain: Myosin N-terminal SH3-like
+3632759,NM_002470.4(MYH3):c.173G>C (p.Gly58Ala),p.G58A,58,G,A,Uncertain significance,unlabelled,75.56,Domain: Myosin N-terminal SH3-like
+3665876,NM_002470.4(MYH3):c.185T>C (p.Val62Ala),p.V62A,62,V,A,Uncertain significance,unlabelled,85.81,Domain: Myosin N-terminal SH3-like
+4114765,NM_002470.4(MYH3):c.201C>G (p.Asn67Lys),p.N67K,67,N,K,Uncertain significance,unlabelled,77.69,Domain: Myosin N-terminal SH3-like
+2730555,NM_002470.4(MYH3):c.206C>T (p.Thr69Ile),p.T69I,69,T,I,Uncertain significance,unlabelled,82.62,Domain: Myosin N-terminal SH3-like
+4707482,NM_002470.4(MYH3):c.206C>A (p.Thr69Asn),p.T69N,69,T,N,Uncertain significance,unlabelled,82.62,Domain: Myosin N-terminal SH3-like
+2083757,NM_002470.4(MYH3):c.211G>C (p.Val71Leu),p.V71L,71,V,L,Uncertain significance,unlabelled,83.69,Domain: Myosin N-terminal SH3-like
+4800686,NM_002470.4(MYH3):c.215T>C (p.Val72Ala),p.V72A,72,V,A,Uncertain significance,unlabelled,83.5,Domain: Myosin N-terminal SH3-like
+3611618,NM_002470.4(MYH3):c.223G>C (p.Glu75Gln),p.E75Q,75,E,Q,Uncertain significance,unlabelled,81.44,Domain: Myosin N-terminal SH3-like
+3730967,NM_002470.4(MYH3):c.223G>A (p.Glu75Lys),p.E75K,75,E,K,Uncertain significance,unlabelled,81.44,Domain: Myosin N-terminal SH3-like
+4800685,NM_002470.4(MYH3):c.225G>T (p.Glu75Asp),p.E75D,75,E,D,Uncertain significance,unlabelled,81.44,Domain: Myosin N-terminal SH3-like
+3011791,NM_002470.4(MYH3):c.235G>A (p.Ala79Thr),p.A79T,79,A,T,Uncertain significance,unlabelled,83.62,Domain: Myosin N-terminal SH3-like
+1374202,NM_002470.4(MYH3):c.238A>G (p.Met80Val),p.M80V,80,M,V,Uncertain significance,unlabelled,85.06,Domain: Myosin N-terminal SH3-like
+2135729,NM_002470.4(MYH3):c.244C>T (p.Pro82Ser),p.P82S,82,P,S,Uncertain significance,unlabelled,77.94,Domain: Myosin N-terminal SH3-like
+2701772,NM_002470.4(MYH3):c.245C>T (p.Pro82Leu),p.P82L,82,P,L,Uncertain significance,unlabelled,77.94,Domain: Myosin N-terminal SH3-like
+321773,NM_002470.4(MYH3):c.248C>G (p.Pro83Arg),p.P83R,83,P,R,Conflicting classifications of pathogenicity,distal_arthrogryposis,77.31,unannotated
+1411515,NM_002470.4(MYH3):c.248C>A (p.Pro83His),p.P83H,83,P,H,Uncertain significance,unlabelled,77.31,unannotated
+2805289,NM_002470.4(MYH3):c.248C>T (p.Pro83Leu),p.P83L,83,P,L,Uncertain significance,unlabelled,77.31,unannotated
+3620121,NM_002470.4(MYH3):c.247C>G (p.Pro83Ala),p.P83A,83,P,A,Uncertain significance,unlabelled,77.31,unannotated
+4933877,NM_002470.4(MYH3):c.247C>A (p.Pro83Thr),p.P83T,83,P,T,Uncertain significance,unlabelled,77.31,unannotated
+2420641,NM_002470.4(MYH3):c.251A>G (p.Lys84Arg),p.K84R,84,K,R,Uncertain significance,unlabelled,73.69,unannotated
+1471924,NM_002470.4(MYH3):c.256G>A (p.Asp86Asn),p.D86N,86,D,N,Uncertain significance,unlabelled,75.69,Domain: Myosin motor
+452380,NM_002470.4(MYH3):c.271A>C (p.Met91Leu),p.M91L,91,M,L,Likely pathogenic,unlabelled,84.81,Domain: Myosin motor
+1950200,NM_002470.4(MYH3):c.271A>G (p.Met91Val),p.M91V,91,M,V,Uncertain significance,unlabelled,84.81,Domain: Myosin motor
+2806480,NM_002470.4(MYH3):c.286C>T (p.His96Tyr),p.H96Y,96,H,Y,Uncertain significance,unlabelled,78,Domain: Myosin motor
+3257399,NM_002470.4(MYH3):c.287A>T (p.His96Leu),p.H96L,96,H,L,Uncertain significance,unlabelled,78,Domain: Myosin motor
+4797129,NM_002470.4(MYH3):c.287A>G (p.His96Arg),p.H96R,96,H,R,Uncertain significance,unlabelled,78,Domain: Myosin motor
+891747,NM_002470.4(MYH3):c.298C>T (p.Pro100Ser),p.P100S,100,P,S,Conflicting classifications of pathogenicity,distal_arthrogryposis,88.19,Domain: Myosin motor
+2012863,NM_002470.4(MYH3):c.299C>T (p.Pro100Leu),p.P100L,100,P,L,Uncertain significance,unlabelled,88.19,Domain: Myosin motor
+2085894,NM_002470.4(MYH3):c.297_298delinsAT (p.Pro100Ser),p.P100S,100,P,S,Uncertain significance,unlabelled,88.19,Domain: Myosin motor
+4933876,NM_002470.4(MYH3):c.299C>A (p.Pro100Gln),p.P100Q,100,P,Q,Uncertain significance,unlabelled,88.19,Domain: Myosin motor
+4933875,NM_002470.4(MYH3):c.301G>C (p.Ala101Pro),p.A101P,101,A,P,Uncertain significance,unlabelled,88.06,Domain: Myosin motor
+4836914,NM_002470.4(MYH3):c.314A>T (p.Asn105Ile),p.N105I,105,N,I,Uncertain significance,unlabelled,90.81,Domain: Myosin motor
+1321646,NM_002470.4(MYH3):c.326G>A (p.Arg109His),p.R109H,109,R,H,Likely pathogenic,unlabelled,91.12,Domain: Myosin motor
+1704777,NM_002470.4(MYH3):c.325C>T (p.Arg109Cys),p.R109C,109,R,C,Uncertain significance,unlabelled,91.12,Domain: Myosin motor
+4933873,NM_002470.4(MYH3):c.325C>G (p.Arg109Gly),p.R109G,109,R,G,Uncertain significance,unlabelled,91.12,Domain: Myosin motor
+4688879,NM_002470.4(MYH3):c.343A>T (p.Ile115Phe),p.I115F,115,I,F,Uncertain significance,unlabelled,92.44,Domain: Myosin motor
+891746,NM_002470.4(MYH3):c.347A>G (p.Tyr116Cys),p.Y116C,116,Y,C,Conflicting classifications of pathogenicity,distal_arthrogryposis,94.06,Domain: Myosin motor
+2612967,NM_002470.4(MYH3):c.353A>G (p.Tyr118Cys),p.Y118C,118,Y,C,Uncertain significance,unlabelled,90.12,Domain: Myosin motor
+1064574,NM_002470.4(MYH3):c.356C>T (p.Ser119Leu),p.S119L,119,S,L,Uncertain significance,distal_arthrogryposis,86.31,Domain: Myosin motor
+4800684,NM_002470.4(MYH3):c.373A>G (p.Thr125Ala),p.T125A,125,T,A,Uncertain significance,unlabelled,93.69,Domain: Myosin motor
+211553,NM_002470.4(MYH3):c.376G>C (p.Val126Leu),p.V126L,126,V,L,Conflicting classifications of pathogenicity,unlabelled,93.06,Domain: Myosin motor
+211554,NM_002470.4(MYH3):c.379A>G (p.Asn127Asp),p.N127D,127,N,D,Likely benign,unlabelled,91.25,Domain: Myosin motor
+3634464,NM_002470.4(MYH3):c.382C>A (p.Pro128Thr),p.P128T,128,P,T,Uncertain significance,unlabelled,90,Domain: Myosin motor
+1683807,NM_002470.4(MYH3):c.398C>T (p.Pro133Leu),p.P133L,133,P,L,Uncertain significance,unlabelled,87.06,Domain: Myosin motor
+2051376,NM_002470.4(MYH3):c.409C>A (p.Pro137Thr),p.P137T,137,P,T,Uncertain significance,unlabelled,83.06,Domain: Myosin motor
+321771,NM_002470.4(MYH3):c.412G>A (p.Glu138Lys),p.E138K,138,E,K,Benign/Likely benign,unlabelled,84.94,Domain: Myosin motor
+1379794,NM_002470.4(MYH3):c.414G>C (p.Glu138Asp),p.E138D,138,E,D,Uncertain significance,unlabelled,84.94,Domain: Myosin motor
+3665766,NM_002470.4(MYH3):c.413A>G (p.Glu138Gly),p.E138G,138,E,G,Uncertain significance,unlabelled,84.94,Domain: Myosin motor
+3297441,NM_002470.4(MYH3):c.425G>C (p.Gly142Ala),p.G142A,142,G,A,Uncertain significance,unlabelled,85.19,Domain: Myosin motor
+2175720,NM_002470.4(MYH3):c.431G>A (p.Arg144Gln),p.R144Q,144,R,Q,Uncertain significance,unlabelled,87.19,Domain: Myosin motor
+321770,NM_002470.4(MYH3):c.440A>G (p.Lys147Arg),p.K147R,147,K,R,Uncertain significance,distal_arthrogryposis,73.12,Domain: Myosin motor
+1936478,NM_002470.4(MYH3):c.442C>T (p.Arg148Cys),p.R148C,148,R,C,Uncertain significance,unlabelled,75.69,Domain: Myosin motor
+2761076,NM_002470.4(MYH3):c.443G>A (p.Arg148His),p.R148H,148,R,H,Uncertain significance,unlabelled,75.69,Domain: Myosin motor
+4805710,NM_002470.4(MYH3):c.442C>G (p.Arg148Gly),p.R148G,148,R,G,Uncertain significance,unlabelled,75.69,Domain: Myosin motor
+2816020,NM_002470.4(MYH3):c.451G>C (p.Ala151Pro),p.A151P,151,A,P,Uncertain significance,unlabelled,79.25,Domain: Myosin motor
+3367704,NM_002470.4(MYH3):c.460C>T (p.His154Tyr),p.H154Y,154,H,Y,Uncertain significance,unlabelled,92.12,Domain: Myosin motor
+2130141,NM_002470.4(MYH3):c.470C>T (p.Ser157Phe),p.S157F,157,S,F,Uncertain significance,unlabelled,90.94,Domain: Myosin motor
+1969714,NM_002470.4(MYH3):c.473T>C (p.Ile158Thr),p.I158T,158,I,T,Uncertain significance,unlabelled,91.25,Domain: Myosin motor
+3699667,NM_002470.4(MYH3):c.473T>G (p.Ile158Ser),p.I158S,158,I,S,Uncertain significance,unlabelled,91.25,Domain: Myosin motor
+4706334,NM_002470.4(MYH3):c.472A>G (p.Ile158Val),p.I158V,158,I,V,Uncertain significance,unlabelled,91.25,Domain: Myosin motor
+1932820,NM_002470.4(MYH3):c.484G>A (p.Ala162Thr),p.A162T,162,A,T,Conflicting classifications of pathogenicity,vertebral_fusion,90.75,Domain: Myosin motor
+3702434,NM_002470.4(MYH3):c.495C>A (p.Phe165Leu),p.F165L,165,F,L,Uncertain significance,unlabelled,86.25,Domain: Myosin motor
+3876392,NM_002470.4(MYH3):c.494T>A (p.Phe165Tyr),p.F165Y,165,F,Y,Uncertain significance,unlabelled,86.25,Domain: Myosin motor
+889939,NM_002470.4(MYH3):c.509G>A (p.Arg170His),p.R170H,170,R,H,Uncertain significance,distal_arthrogryposis,85.19,Domain: Myosin motor
+4933871,NM_002470.4(MYH3):c.516C>G (p.Asn172Lys),p.N172K,172,N,K,Uncertain significance,unlabelled,92.5,Domain: Myosin motor
+989268,NM_002470.4(MYH3):c.523A>C (p.Ile175Leu),p.I175L,175,I,L,Uncertain significance,unlabelled,94.25,Domain: Myosin motor
+2157337,NM_002470.4(MYH3):c.523A>G (p.Ile175Val),p.I175V,175,I,V,Uncertain significance,unlabelled,94.25,Domain: Myosin motor
+14140,NM_002470.4(MYH3):c.533C>T (p.Thr178Ile),p.T178I,178,T,I,Pathogenic,distal_arthrogryposis,87.12,Domain: Myosin motor
+1927277,NM_002470.4(MYH3):c.545G>C (p.Gly182Ala),p.G182A,182,G,A,Uncertain significance,unlabelled,76.06,Domain: Myosin motor
+4750292,NM_002470.4(MYH3):c.547G>A (p.Ala183Thr),p.A183T,183,A,T,Uncertain significance,unlabelled,83.5,Domain: Myosin motor
+1433350,NM_002470.4(MYH3):c.559_560delinsAA (p.Val187Lys),p.V187K,187,V,K,Uncertain significance,unlabelled,84.12,Domain: Myosin motor
+3634463,NM_002470.4(MYH3):c.559G>A (p.Val187Met),p.V187M,187,V,M,Uncertain significance,unlabelled,84.12,Domain: Myosin motor
+3252994,NM_002470.4(MYH3):c.563A>T (p.Asn188Ile),p.N188I,188,N,I,Likely pathogenic,unlabelled,89.75,Domain: Myosin motor
+889938,NM_002470.4(MYH3):c.571C>T (p.Arg191Trp),p.R191W,191,R,W,Conflicting classifications of pathogenicity,distal_arthrogryposis,89.12,Domain: Myosin motor
+4800683,NM_002470.4(MYH3):c.572G>A (p.Arg191Gln),p.R191Q,191,R,Q,Uncertain significance,unlabelled,89.12,Domain: Myosin motor
+1161423,NM_002470.4(MYH3):c.593C>T (p.Thr198Ile),p.T198I,198,T,I,Conflicting classifications of pathogenicity,unlabelled,81.5,Domain: Myosin motor
+1910354,NM_002470.4(MYH3):c.595A>G (p.Ile199Val),p.I199V,199,I,V,Uncertain significance,unlabelled,84.25,Domain: Myosin motor
+3634462,NM_002470.4(MYH3):c.605C>G (p.Thr202Ser),p.T202S,202,T,S,Uncertain significance,unlabelled,61.75,Domain: Myosin motor
+935198,NM_002470.4(MYH3):c.614T>C (p.Leu205Pro),p.L205P,205,L,P,Uncertain significance,unlabelled,50.22,Domain: Myosin motor
+1375059,NM_002470.4(MYH3):c.637A>G (p.Met213Val),p.M213V,213,M,V,Uncertain significance,unlabelled,52.78,Domain: Myosin motor
+1307348,NM_002470.4(MYH3):c.643G>A (p.Gly215Arg),p.G215R,215,G,R,Uncertain significance,unlabelled,60.06,Domain: Myosin motor
+2747835,NM_002470.4(MYH3):c.692T>C (p.Phe231Ser),p.F231S,231,F,S,Uncertain significance,unlabelled,93.81,Domain: Myosin motor
+4291957,NM_002470.4(MYH3):c.697A>T (p.Asn233Tyr),p.N233Y,233,N,Y,Uncertain significance,distal_arthrogryposis,89.81,Domain: Myosin motor
+14145,NM_002470.4(MYH3):c.700G>A (p.Ala234Thr),p.A234T,234,A,T,Conflicting classifications of pathogenicity,both,87.94,Domain: Myosin motor
+2575060,NM_002470.4(MYH3):c.703A>G (p.Lys235Glu),p.K235E,235,K,E,Likely pathogenic,both,86.19,Domain: Myosin motor
+4625446,NM_002470.4(MYH3):c.704A>G (p.Lys235Arg),p.K235R,235,K,R,Uncertain significance,unlabelled,86.19,Domain: Myosin motor
+520870,NM_002470.4(MYH3):c.706A>C (p.Thr236Pro),p.T236P,236,T,P,Likely pathogenic,unlabelled,79.38,Domain: Myosin motor
+2069954,NM_002470.4(MYH3):c.709G>A (p.Val237Met),p.V237M,237,V,M,Uncertain significance,unlabelled,77.81,Domain: Myosin motor
+590258,NM_002470.4(MYH3):c.721A>G (p.Asn241Asp),p.N241D,241,N,D,no classification for the single variant,unlabelled,82.19,Domain: Myosin motor
+2765774,NM_002470.4(MYH3):c.722A>G (p.Asn241Ser),p.N241S,241,N,S,Uncertain significance,unlabelled,82.19,Domain: Myosin motor
+590257,NM_002470.3(MYH3):c.725C>T (p.Ser242Phe),p.S242F,242,S,F,Conflicting classifications of pathogenicity,unlabelled,80.69,Domain: Myosin motor
+2048344,NM_002470.4(MYH3):c.724T>C (p.Ser242Pro),p.S242P,242,S,P,Uncertain significance,unlabelled,80.69,Domain: Myosin motor
+2572550,NM_002470.4(MYH3):c.730C>T (p.Arg244Cys),p.R244C,244,R,C,Uncertain significance,vertebral_fusion,84.19,Domain: Myosin motor
+3634461,NM_002470.4(MYH3):c.730C>A (p.Arg244Ser),p.R244S,244,R,S,Uncertain significance,unlabelled,84.19,Domain: Myosin motor
+3387761,NM_002470.4(MYH3):c.735T>G (p.Phe245Leu),p.F245L,245,F,L,Uncertain significance,distal_arthrogryposis,83.5,Domain: Myosin motor
+3658914,NM_002470.4(MYH3):c.736G>C (p.Gly246Arg),p.G246R,246,G,R,Uncertain significance,unlabelled,80.56,Domain: Myosin motor
+1428406,NM_002470.4(MYH3):c.749G>A (p.Arg250Gln),p.R250Q,250,R,Q,Uncertain significance,unlabelled,90.94,Domain: Myosin motor
+1907968,NM_002470.4(MYH3):c.755A>T (p.His252Leu),p.H252L,252,H,L,Uncertain significance,unlabelled,91.06,Domain: Myosin motor
+694358,NM_002470.4(MYH3):c.782C>T (p.Ser261Phe),p.S261F,261,S,F,Likely pathogenic,distal_arthrogryposis,89.38,Domain: Myosin motor
+2715635,NM_002470.4(MYH3):c.785C>G (p.Ala262Gly),p.A262G,262,A,G,Uncertain significance,unlabelled,90.31,Domain: Myosin motor
+1439380,NM_002470.4(MYH3):c.787G>T (p.Asp263Tyr),p.D263Y,263,D,Y,Uncertain significance,unlabelled,91.06,Domain: Myosin motor
+2029393,NM_002470.4(MYH3):c.791T>C (p.Ile264Thr),p.I264T,264,I,T,Uncertain significance,unlabelled,91,Domain: Myosin motor
+421210,NM_002470.4(MYH3):c.803T>C (p.Leu268Pro),p.L268P,268,L,P,Conflicting classifications of pathogenicity,unlabelled,70.69,Domain: Myosin motor
+4997572,NM_002470.4(MYH3):c.806T>A (p.Leu269Gln),p.L269Q,269,L,Q,Uncertain significance,unlabelled,81.44,Domain: Myosin motor
+2835869,NM_002470.4(MYH3):c.836A>C (p.Lys279Thr),p.K279T,279,K,T,Uncertain significance,unlabelled,78.25,Domain: Myosin motor
+3573875,NM_002470.4(MYH3):c.836A>G (p.Lys279Arg),p.K279R,279,K,R,Uncertain significance,unlabelled,78.25,Domain: Myosin motor
+3634459,NM_002470.4(MYH3):c.837G>C (p.Lys279Asn),p.K279N,279,K,N,Uncertain significance,unlabelled,78.25,Domain: Myosin motor
+1065361,NM_002470.4(MYH3):c.841G>A (p.Glu281Lys),p.E281K,281,E,K,Likely pathogenic,unlabelled,85.31,Domain: Myosin motor
+2038568,NM_002470.4(MYH3):c.848G>C (p.Ser283Thr),p.S283T,283,S,T,Uncertain significance,unlabelled,91.06,Domain: Myosin motor
+3617541,NM_002470.4(MYH3):c.848G>A (p.Ser283Asn),p.S283N,283,S,N,Uncertain significance,unlabelled,91.06,Domain: Myosin motor
+281212,NM_002470.4(MYH3):c.850T>G (p.Tyr284Asp),p.Y284D,284,Y,D,Likely pathogenic,unlabelled,93.44,Domain: Myosin motor
+2298295,NM_002470.4(MYH3):c.856A>G (p.Ile286Val),p.I286V,286,I,V,Uncertain significance,unlabelled,94.31,Domain: Myosin motor
+634841,NM_002470.4(MYH3):c.859T>G (p.Phe287Val),p.F287V,287,F,V,Likely pathogenic,vertebral_fusion,94.12,Domain: Myosin motor
+2574965,NM_002470.4(MYH3):c.861C>G (p.Phe287Leu),p.F287L,287,F,L,Uncertain significance,unlabelled,94.12,Domain: Myosin motor
+2816253,NM_002470.4(MYH3):c.863A>G (p.Tyr288Cys),p.Y288C,288,Y,C,Uncertain significance,unlabelled,93.62,Domain: Myosin motor
+2072016,NM_002470.4(MYH3):c.872T>G (p.Leu291Arg),p.L291R,291,L,R,Uncertain significance,unlabelled,92.12,Domain: Myosin motor
+2090264,NM_002470.4(MYH3):c.871C>G (p.Leu291Val),p.L291V,291,L,V,Uncertain significance,unlabelled,92.12,Domain: Myosin motor
+211557,NM_002470.4(MYH3):c.875C>G (p.Ser292Cys),p.S292C,292,S,C,Conflicting classifications of pathogenicity,both,90,Domain: Myosin motor
+4933869,NM_002470.4(MYH3):c.880A>G (p.Lys294Glu),p.K294E,294,K,E,Uncertain significance,unlabelled,89.25,Domain: Myosin motor
+4933868,NM_002470.4(MYH3):c.886C>T (p.Pro296Ser),p.P296S,296,P,S,Uncertain significance,unlabelled,87.94,Domain: Myosin motor
+1483053,NM_002470.4(MYH3):c.891G>C (p.Glu297Asp),p.E297D,297,E,D,Uncertain significance,unlabelled,89.88,Domain: Myosin motor
+1363146,NM_002470.4(MYH3):c.892C>T (p.Leu298Phe),p.L298F,298,L,F,Uncertain significance,unlabelled,89.62,Domain: Myosin motor
+1721882,NM_002470.4(MYH3):c.897A>G (p.Ile299Met),p.I299M,299,I,M,Uncertain significance,unlabelled,89.94,Domain: Myosin motor
+321765,NM_002470.4(MYH3):c.910A>G (p.Ile304Val),p.I304V,304,I,V,Uncertain significance,distal_arthrogryposis,90.88,Domain: Myosin motor
+2795602,NM_002470.4(MYH3):c.921C>G (p.Asn307Lys),p.N307K,307,N,K,Uncertain significance,unlabelled,90.5,Domain: Myosin motor
+2764679,NM_002470.4(MYH3):c.923C>T (p.Pro308Leu),p.P308L,308,P,L,Uncertain significance,unlabelled,87.94,Domain: Myosin motor
+4625447,NM_002470.4(MYH3):c.928G>A (p.Asp310Asn),p.D310N,310,D,N,Uncertain significance,unlabelled,89.44,Domain: Myosin motor
+3632363,NM_002470.4(MYH3):c.932A>G (p.Tyr311Cys),p.Y311C,311,Y,C,Uncertain significance,unlabelled,91.19,Domain: Myosin motor
+2006009,NM_002470.4(MYH3):c.935C>T (p.Pro312Leu),p.P312L,312,P,L,Uncertain significance,unlabelled,89.81,Domain: Myosin motor
+2078730,NM_002470.4(MYH3):c.941T>G (p.Ile314Ser),p.I314S,314,I,S,Uncertain significance,unlabelled,90.12,Domain: Myosin motor
+3703265,NM_002470.4(MYH3):c.942T>G (p.Ile314Met),p.I314M,314,I,M,Uncertain significance,unlabelled,90.12,Domain: Myosin motor
+3701045,NM_002470.4(MYH3):c.954G>T (p.Glu318Asp),p.E318D,318,E,D,Uncertain significance,unlabelled,85,Domain: Myosin motor
+3697145,NM_002470.4(MYH3):c.971T>A (p.Ile324Lys),p.I324K,324,I,K,Uncertain significance,unlabelled,83.44,Domain: Myosin motor
+2764460,NM_002470.4(MYH3):c.983A>C (p.Glu328Ala),p.E328A,328,E,A,Uncertain significance,unlabelled,90.5,Domain: Myosin motor
+2179495,NM_002470.4(MYH3):c.985_986delinsTT (p.Glu329Leu),p.E329L,329,E,L,Uncertain significance,unlabelled,90.5,Domain: Myosin motor
+4685447,NM_002470.4(MYH3):c.985G>A (p.Glu329Lys),p.E329K,329,E,K,Uncertain significance,unlabelled,90.5,Domain: Myosin motor
+3367566,NM_002470.4(MYH3):c.989T>C (p.Leu330Pro),p.L330P,330,L,P,Uncertain significance,unlabelled,92.81,Domain: Myosin motor
+634839,NM_002470.4(MYH3):c.998C>G (p.Thr333Arg),p.T333R,333,T,R,Likely pathogenic,vertebral_fusion,92.25,Domain: Myosin motor
+3895719,NM_002470.4(MYH3):c.997A>G (p.Thr333Ala),p.T333A,333,T,A,Uncertain significance,unlabelled,92.25,Domain: Myosin motor
+1461011,NM_002470.4(MYH3):c.1009A>G (p.Ile337Val),p.I337V,337,I,V,Uncertain significance,unlabelled,91.5,Domain: Myosin motor
+2114706,NM_002470.4(MYH3):c.1010T>A (p.Ile337Asn),p.I337N,337,I,N,Uncertain significance,unlabelled,91.5,Domain: Myosin motor
+3616245,NM_002470.4(MYH3):c.1017C>G (p.Ile339Met),p.I339M,339,I,M,Uncertain significance,unlabelled,87.69,Domain: Myosin motor
+4696424,NM_002470.4(MYH3):c.1028C>T (p.Thr343Ile),p.T343I,343,T,I,Uncertain significance,unlabelled,90,Domain: Myosin motor
+2974799,NM_002470.4(MYH3):c.1043C>G (p.Ser348Cys),p.S348C,348,S,C,Uncertain significance,unlabelled,91,Domain: Myosin motor
+2011223,NM_002470.4(MYH3):c.1052A>G (p.Tyr351Cys),p.Y351C,351,Y,C,Uncertain significance,unlabelled,94.19,Domain: Myosin motor
+2150721,NM_002470.4(MYH3):c.1061C>T (p.Thr354Met),p.T354M,354,T,M,Uncertain significance,unlabelled,93.81,Domain: Myosin motor
+3679359,NM_002470.4(MYH3):c.1060A>T (p.Thr354Ser),p.T354S,354,T,S,Uncertain significance,unlabelled,93.81,Domain: Myosin motor
+808232,NM_002470.4(MYH3):c.1064G>A (p.Gly355Glu),p.G355E,355,G,E,Uncertain significance,unlabelled,92.69,Domain: Myosin motor
+4800682,NM_002470.4(MYH3):c.1063G>A (p.Gly355Arg),p.G355R,355,G,R,Uncertain significance,unlabelled,92.69,Domain: Myosin motor
+4528176,NM_002470.4(MYH3):c.1067C>T (p.Ala356Val),p.A356V,356,A,V,Uncertain significance,unlabelled,93.19,Domain: Myosin motor
+2073640,NM_002470.4(MYH3):c.1069G>A (p.Val357Met),p.V357M,357,V,M,Uncertain significance,unlabelled,93.69,Domain: Myosin motor
+2204954,NM_002470.4(MYH3):c.1077C>G (p.His359Gln),p.H359Q,359,H,Q,Uncertain significance,unlabelled,92.81,Domain: Myosin motor
+4855446,NM_002470.4(MYH3):c.1079A>G (p.Tyr360Cys),p.Y360C,360,Y,C,Uncertain significance,vertebral_fusion,91.75,Domain: Myosin motor
+1395439,NM_002470.4(MYH3):c.1081G>T (p.Gly361Trp),p.G361W,361,G,W,Uncertain significance,unlabelled,89.06,Domain: Myosin motor
+3767588,NM_002470.4(MYH3):c.1081G>A (p.Gly361Arg),p.G361R,361,G,R,Uncertain significance,unlabelled,89.06,Domain: Myosin motor
+5005682,NM_002470.4(MYH3):c.1095C>A (p.Phe365Leu),p.F365L,365,F,L,Uncertain significance,both,90.19,Domain: Myosin motor
+4114758,NM_002470.4(MYH3):c.1097A>G (p.Lys366Arg),p.K366R,366,K,R,Uncertain significance,unlabelled,89.56,Domain: Myosin motor
+4778170,NM_002470.4(MYH3):c.1101G>C (p.Gln367His),p.Q367H,367,Q,H,Uncertain significance,unlabelled,87.88,Domain: Myosin motor
+4933865,NM_002470.4(MYH3):c.1109G>A (p.Arg370Gln),p.R370Q,370,R,Q,Uncertain significance,unlabelled,71.19,Domain: Myosin motor
+14143,NM_002470.4(MYH3):c.1123G>A (p.Glu375Lys),p.E375K,375,E,K,Conflicting classifications of pathogenicity,distal_arthrogryposis,87.19,Domain: Myosin motor
+4860551,NM_002470.4(MYH3):c.1127C>A (p.Pro376Gln),p.P376Q,376,P,Q,Uncertain significance,unlabelled,87.62,Domain: Myosin motor
+891422,NM_002470.4(MYH3):c.1130A>G (p.Asp377Gly),p.D377G,377,D,G,Uncertain significance,distal_arthrogryposis,87,Domain: Myosin motor
+1305336,NM_002470.4(MYH3):c.1133G>A (p.Gly378Asp),p.G378D,378,G,D,Uncertain significance,unlabelled,85.44,Domain: Myosin motor
+393284,NM_002470.4(MYH3):c.1141G>T (p.Val381Leu),p.V381L,381,V,L,Uncertain significance,unlabelled,89.12,Domain: Myosin motor
+3699456,NM_002470.4(MYH3):c.1142T>C (p.Val381Ala),p.V381A,381,V,A,Uncertain significance,unlabelled,89.12,Domain: Myosin motor
+2572488,NM_002470.4(MYH3):c.1156G>T (p.Ala386Ser),p.A386S,386,A,S,Uncertain significance,vertebral_fusion,91.69,Domain: Myosin motor
+631471,NM_002470.4(MYH3):c.1160A>G (p.Tyr387Cys),p.Y387C,387,Y,C,Likely pathogenic,distal_arthrogryposis,92.81,Domain: Myosin motor
+3876393,NM_002470.4(MYH3):c.1181C>T (p.Ser394Leu),p.S394L,394,S,L,Uncertain significance,unlabelled,90.5,Domain: Myosin motor
+3679346,NM_002470.4(MYH3):c.1186_1187delinsTA (p.Leu396Tyr),p.L396Y,396,L,Y,Uncertain significance,unlabelled,90.81,Domain: Myosin motor
+2115273,NM_002470.4(MYH3):c.1195G>C (p.Ala399Pro),p.A399P,399,A,P,Uncertain significance,unlabelled,88.69,Domain: Myosin motor
+1461293,NM_002470.4(MYH3):c.1200G>T (p.Leu400Phe),p.L400F,400,L,F,Uncertain significance,unlabelled,90.5,Domain: Myosin motor
+3634458,NM_002470.4(MYH3):c.1201T>A (p.Cys401Ser),p.C401S,401,C,S,Uncertain significance,unlabelled,89.75,Domain: Myosin motor
+321762,NM_002470.4(MYH3):c.1211G>C (p.Arg404Thr),p.R404T,404,R,T,Uncertain significance,distal_arthrogryposis,82.81,Domain: Myosin motor
+3774585,NM_002470.4(MYH3):c.1220T>C (p.Val407Ala),p.V407A,407,V,A,Uncertain significance,distal_arthrogryposis,71.88,Domain: Myosin motor
+4800681,NM_002470.4(MYH3):c.1228G>C (p.Glu410Gln),p.E410Q,410,E,Q,Uncertain significance,unlabelled,75.38,Domain: Myosin motor
+2803295,NM_002470.4(MYH3):c.1231T>C (p.Tyr411His),p.Y411H,411,Y,H,Uncertain significance,unlabelled,79,Domain: Myosin motor
+2772150,NM_002470.4(MYH3):c.1234G>A (p.Val412Ile),p.V412I,412,V,I,Uncertain significance,unlabelled,81.62,Domain: Myosin motor
+2831908,NM_002470.4(MYH3):c.1248A>C (p.Gln416His),p.Q416H,416,Q,H,Uncertain significance,unlabelled,87.62,Domain: Myosin motor
+2433908,NM_002470.4(MYH3):c.1249A>T (p.Thr417Ser),p.T417S,417,T,S,Uncertain significance,unlabelled,88.94,Domain: Myosin motor
+3063618,NM_002470.4(MYH3):c.1259A>G (p.Gln420Arg),p.Q420R,420,Q,R,Likely pathogenic,unlabelled,85.94,Domain: Myosin motor
+1327746,NM_002470.4(MYH3):c.1261G>T (p.Val421Phe),p.V421F,421,V,F,Uncertain significance,unlabelled,87.94,Domain: Myosin motor
+4713968,NM_002470.4(MYH3):c.1262T>C (p.Val421Ala),p.V421A,421,V,A,Uncertain significance,unlabelled,87.94,Domain: Myosin motor
+4840044,NM_002470.4(MYH3):c.1268A>G (p.His423Arg),p.H423R,423,H,R,Uncertain significance,unlabelled,84,Domain: Myosin motor
+3337353,NM_002470.4(MYH3):c.1271C>T (p.Ala424Val),p.A424V,424,A,V,Likely pathogenic,unlabelled,85.5,Domain: Myosin motor
+4830761,NM_002470.4(MYH3):c.1282C>T (p.Leu428Phe),p.L428F,428,L,F,Uncertain significance,unlabelled,89.06,Domain: Myosin motor
+4808159,NM_002470.4(MYH3):c.1285T>C (p.Ser429Pro),p.S429P,429,S,P,Uncertain significance,unlabelled,91.62,Domain: Myosin motor
+3634457,NM_002470.4(MYH3):c.1294G>A (p.Val432Ile),p.V432I,432,V,I,Uncertain significance,unlabelled,91.69,Domain: Myosin motor
+321761,NM_002470.4(MYH3):c.1309T>A (p.Phe437Ile),p.F437I,437,F,I,Uncertain significance,unlabelled,92.88,Domain: Myosin motor
+3775219,NM_002470.4(MYH3):c.1309T>G (p.Phe437Val),p.F437V,437,F,V,Uncertain significance,distal_arthrogryposis,92.88,Domain: Myosin motor
+1937125,NM_002470.4(MYH3):c.1325C>T (p.Thr442Ile),p.T442I,442,T,I,Uncertain significance,unlabelled,91.31,Domain: Myosin motor
+2967225,NM_002470.4(MYH3):c.1328G>A (p.Arg443His),p.R443H,443,R,H,Uncertain significance,unlabelled,91.25,Domain: Myosin motor
+2080549,NM_002470.4(MYH3):c.1337A>G (p.Gln446Arg),p.Q446R,446,Q,R,Uncertain significance,unlabelled,89.38,Domain: Myosin motor
+3638032,NM_002470.4(MYH3):c.1349C>T (p.Thr450Met),p.T450M,450,T,M,Uncertain significance,unlabelled,81.5,Domain: Myosin motor
+2087312,NM_002470.4(MYH3):c.1357C>T (p.Pro453Ser),p.P453S,453,P,S,Uncertain significance,unlabelled,72.31,Domain: Myosin motor
+4539888,NM_002470.4(MYH3):c.1358C>T (p.Pro453Leu),p.P453L,453,P,L,Uncertain significance,unlabelled,72.31,Domain: Myosin motor
+1716075,NM_002470.4(MYH3):c.1368C>G (p.His456Gln),p.H456Q,456,H,Q,Uncertain significance,unlabelled,89.44,Domain: Myosin motor
+2632255,NM_002470.4(MYH3):c.1372A>T (p.Ile458Phe),p.I458F,458,I,F,Uncertain significance,unlabelled,93.75,Domain: Myosin motor
+2764994,NM_002470.4(MYH3):c.1383G>C (p.Leu461Phe),p.L461F,461,L,F,Uncertain significance,unlabelled,90.62,Domain: Myosin motor
+14144,NM_002470.4(MYH3):c.1385A>G (p.Asp462Gly),p.D462G,462,D,G,Uncertain significance,distal_arthrogryposis,84.94,Domain: Myosin motor
+4875642,NM_002470.4(MYH3):c.1386C>G (p.Asp462Glu),p.D462E,462,D,E,Likely pathogenic,distal_arthrogryposis,84.94,Domain: Myosin motor
+3376301,NM_002470.4(MYH3):c.1393G>A (p.Gly465Ser),p.G465S,465,G,S,Uncertain significance,distal_arthrogryposis,73.38,Domain: Myosin motor
+1065362,NM_002470.4(MYH3):c.1400A>C (p.Glu467Ala),p.E467A,467,E,A,Likely pathogenic,unlabelled,75,Domain: Myosin motor
+4819362,NM_002470.4(MYH3):c.1400A>T (p.Glu467Val),p.E467V,467,E,V,Likely pathogenic,distal_arthrogryposis,75,Domain: Myosin motor
+321760,NM_002470.4(MYH3):c.1411T>C (p.Tyr471His),p.Y471H,471,Y,H,Conflicting classifications of pathogenicity,unlabelled,77.5,Domain: Myosin motor
+2634010,NM_002470.4(MYH3):c.1421T>C (p.Leu474Pro),p.L474P,474,L,P,Uncertain significance,unlabelled,83.56,Domain: Myosin motor
+4991815,NM_002470.4(MYH3):c.1430T>G (p.Leu477Arg),p.L477R,477,L,R,Uncertain significance,unlabelled,88.38,Domain: Myosin motor
+4763801,NM_002470.4(MYH3):c.1448A>G (p.Asn483Ser),p.N483S,483,N,S,Uncertain significance,unlabelled,86.31,Domain: Myosin motor
+4800680,NM_002470.4(MYH3):c.1453A>G (p.Lys485Glu),p.K485E,485,K,E,Uncertain significance,unlabelled,89.19,Domain: Myosin motor
+2632798,NM_002470.4(MYH3):c.1472A>C (p.Asn491Thr),p.N491T,491,N,T,Uncertain significance,unlabelled,86.62,Domain: Myosin motor
+4993356,NM_002470.4(MYH3):c.1472A>G (p.Asn491Ser),p.N491S,491,N,S,Uncertain significance,unlabelled,86.62,Domain: Myosin motor
+1216035,NM_002470.4(MYH3):c.1474C>T (p.His492Tyr),p.H492Y,492,H,Y,Uncertain significance,unlabelled,85.94,Domain: Myosin motor
+211549,NM_002470.4(MYH3):c.1480A>G (p.Met494Val),p.M494V,494,M,V,Uncertain significance,unlabelled,80.38,Domain: Myosin motor
+1721781,NM_002470.4(MYH3):c.1483T>G (p.Phe495Val),p.F495V,495,F,V,Likely pathogenic,unlabelled,82.75,Domain: Myosin motor
+4933864,NM_002470.4(MYH3):c.1483T>A (p.Phe495Ile),p.F495I,495,F,I,Uncertain significance,unlabelled,82.75,Domain: Myosin motor
+2413699,NM_002470.4(MYH3):c.1486G>A (p.Val496Met),p.V496M,496,V,M,Uncertain significance,unlabelled,83.62,Domain: Myosin motor
+1383286,NM_002470.4(MYH3):c.1501G>A (p.Glu501Lys),p.E501K,501,E,K,Uncertain significance,unlabelled,83.69,Domain: Myosin motor
+211550,NM_002470.4(MYH3):c.1504T>G (p.Tyr502Asp),p.Y502D,502,Y,D,Likely pathogenic,distal_arthrogryposis,88.25,Domain: Myosin motor
+3642082,NM_002470.4(MYH3):c.1510A>G (p.Lys504Glu),p.K504E,504,K,E,Uncertain significance,unlabelled,86.5,Domain: Myosin motor
+1187934,NM_002470.4(MYH3):c.1520T>C (p.Ile507Thr),p.I507T,507,I,T,Uncertain significance,unlabelled,86.19,Domain: Myosin motor
+4800679,NM_002470.4(MYH3):c.1519A>G (p.Ile507Val),p.I507V,507,I,V,Uncertain significance,unlabelled,86.19,Domain: Myosin motor
+3400774,NM_002470.4(MYH3):c.1524G>C (p.Glu508Asp),p.E508D,508,E,D,Uncertain significance,unlabelled,81.31,Domain: Myosin motor
+1923628,NM_002470.4(MYH3):c.1529C>T (p.Thr510Met),p.T510M,510,T,M,Uncertain significance,unlabelled,80.62,Domain: Myosin motor
+2629417,NM_002470.4(MYH3):c.1535T>C (p.Ile512Thr),p.I512T,512,I,T,Likely pathogenic,unlabelled,78.19,Domain: Myosin motor
+2981868,NM_002470.4(MYH3):c.1543G>A (p.Gly515Arg),p.G515R,515,G,R,Uncertain significance,unlabelled,66.69,Domain: Myosin motor
+5025111,NM_002470.4(MYH3):c.1544G>C (p.Gly515Ala),p.G515A,515,G,A,Uncertain significance,unlabelled,66.69,Domain: Myosin motor
+5019775,NM_002470.4(MYH3):c.1547T>C (p.Met516Thr),p.M516T,516,M,T,Likely pathogenic,both,69.62,Domain: Myosin motor
+694359,NM_002470.4(MYH3):c.1549G>T (p.Asp517Tyr),p.D517Y,517,D,Y,Conflicting classifications of pathogenicity,distal_arthrogryposis,78.38,Domain: Myosin motor
+1196214,NM_002470.4(MYH3):c.1555G>T (p.Ala519Ser),p.A519S,519,A,S,Uncertain significance,unlabelled,84.12,Domain: Myosin motor
+2048250,NM_002470.4(MYH3):c.1567G>A (p.Glu523Lys),p.E523K,523,E,K,Uncertain significance,unlabelled,87.06,Domain: Myosin motor
+2880182,NM_002470.4(MYH3):c.1582C>G (p.Pro528Ala),p.P528A,528,P,A,Uncertain significance,unlabelled,68.81,Domain: Myosin motor
+4840265,NM_002470.4(MYH3):c.1595T>C (p.Phe532Ser),p.F532S,532,F,S,Uncertain significance,unlabelled,90.25,Domain: Myosin motor
+4933862,NM_002470.4(MYH3):c.1611G>C (p.Glu537Asp),p.E537D,537,E,D,Uncertain significance,unlabelled,83.25,Domain: Myosin motor
+2091212,NM_002470.4(MYH3):c.1616G>A (p.Cys539Tyr),p.C539Y,539,C,Y,Uncertain significance,unlabelled,80.44,Domain: Myosin motor
+1359687,NM_002470.4(MYH3):c.1620G>A (p.Met540Ile),p.M540I,540,M,I,Uncertain significance,unlabelled,69.25,Domain: Myosin motor
+373372,NM_002470.4(MYH3):c.1625C>G (p.Pro542Arg),p.P542R,542,P,R,Uncertain significance,unlabelled,70.12,Domain: Myosin motor
+1330222,NM_002470.4(MYH3):c.1624C>A (p.Pro542Thr),p.P542T,542,P,T,Likely pathogenic,distal_arthrogryposis,70.12,Domain: Myosin motor
+889201,NM_002470.4(MYH3):c.1628A>T (p.Lys543Met),p.K543M,543,K,M,Uncertain significance,distal_arthrogryposis,78.5,Domain: Myosin motor
+5019714,NM_002470.4(MYH3):c.1627A>G (p.Lys543Glu),p.K543E,543,K,E,Uncertain significance,both,78.5,Domain: Myosin motor
+2956914,NM_002470.4(MYH3):c.1642T>A (p.Ser548Thr),p.S548T,548,S,T,Uncertain significance,unlabelled,88.31,Domain: Myosin motor
+3915533,NM_002470.4(MYH3):c.1652A>G (p.Asn551Ser),p.N551S,551,N,S,Uncertain significance,unlabelled,88.88,Domain: Myosin motor
+3613920,NM_002470.4(MYH3):c.1666C>A (p.Gln556Lys),p.Q556K,556,Q,K,Uncertain significance,unlabelled,87.19,Domain: Myosin motor
+2113444,NM_002470.4(MYH3):c.1675G>A (p.Gly559Arg),p.G559R,559,G,R,Uncertain significance,unlabelled,79.19,Domain: Myosin motor
+2795107,NM_002470.4(MYH3):c.1685A>G (p.Asn562Ser),p.N562S,562,N,S,Uncertain significance,unlabelled,83.69,Domain: Myosin motor
+1953850,NM_002470.4(MYH3):c.1689C>A (p.Asn563Lys),p.N563K,563,N,K,Uncertain significance,unlabelled,87.62,Domain: Myosin motor
+321757,NM_002470.4(MYH3):c.1703A>G (p.Lys568Arg),p.K568R,568,K,R,Conflicting classifications of pathogenicity,distal_arthrogryposis,75.81,Domain: Myosin motor
+2001906,NM_002470.4(MYH3):c.1708G>A (p.Val570Ile),p.V570I,570,V,I,Uncertain significance,unlabelled,65.06,Domain: Myosin motor
+1660232,NM_002470.4(MYH3):c.1712A>G (p.Lys571Arg),p.K571R,571,K,R,Likely benign,unlabelled,55.75,Domain: Myosin motor
+2096246,NM_002470.4(MYH3):c.1715G>A (p.Gly572Asp),p.G572D,572,G,D,Uncertain significance,unlabelled,61.31,Domain: Myosin motor
+2789048,NM_002470.4(MYH3):c.1715G>C (p.Gly572Ala),p.G572A,572,G,A,Uncertain significance,unlabelled,61.31,Domain: Myosin motor
+5037556,NM_002470.4(MYH3):c.1715G>T (p.Gly572Val),p.G572V,572,G,V,Uncertain significance,unlabelled,61.31,Domain: Myosin motor
+2121319,NM_002470.4(MYH3):c.1718G>A (p.Arg573Lys),p.R573K,573,R,K,Uncertain significance,unlabelled,60.72,Domain: Myosin motor
+2732302,NM_002470.4(MYH3):c.1723G>A (p.Glu575Lys),p.E575K,575,E,K,Uncertain significance,unlabelled,68.56,Domain: Myosin motor
+4883348,NM_002470.4(MYH3):c.1729C>G (p.His577Asp),p.H577D,577,H,D,Uncertain significance,unlabelled,84.12,Domain: Myosin motor
+694360,NM_002470.4(MYH3):c.1748A>C (p.Tyr583Ser),p.Y583S,583,Y,S,Pathogenic,both,83.69,Domain: Myosin motor
+2747190,NM_002470.4(MYH3):c.1748A>G (p.Tyr583Cys),p.Y583C,583,Y,C,Uncertain significance,unlabelled,83.69,Domain: Myosin motor
+2776609,NM_002470.4(MYH3):c.1751C>T (p.Ala584Val),p.A584V,584,A,V,Uncertain significance,unlabelled,78,Domain: Myosin motor
+2078719,NM_002470.4(MYH3):c.1756A>G (p.Thr586Ala),p.T586A,586,T,A,Uncertain significance,unlabelled,86.44,Domain: Myosin motor
+1392025,NM_002470.4(MYH3):c.1759G>A (p.Val587Met),p.V587M,587,V,M,Uncertain significance,unlabelled,87.31,Domain: Myosin motor
+2903148,NM_002470.4(MYH3):c.1759G>C (p.Val587Leu),p.V587L,587,V,L,Uncertain significance,unlabelled,87.31,Domain: Myosin motor
+1396088,NM_002470.4(MYH3):c.1771G>T (p.Val591Phe),p.V591F,591,V,F,Uncertain significance,unlabelled,89,Domain: Myosin motor
+1507796,NM_002470.4(MYH3):c.1775C>T (p.Ser592Leu),p.S592L,592,S,L,Uncertain significance,unlabelled,85.19,Domain: Myosin motor
+2815338,NM_002470.4(MYH3):c.1795A>G (p.Lys599Glu),p.K599E,599,K,E,Uncertain significance,unlabelled,72.19,Domain: Myosin motor
+211551,NM_002470.4(MYH3):c.1802C>T (p.Pro601Leu),p.P601L,601,P,L,Uncertain significance,unlabelled,67.81,Domain: Myosin motor
+4056487,NM_002470.4(MYH3):c.1802C>G (p.Pro601Arg),p.P601R,601,P,R,Likely pathogenic,distal_arthrogryposis,67.81,Domain: Myosin motor
+1717617,NM_002470.4(MYH3):c.1805T>C (p.Leu602Pro),p.L602P,602,L,P,Uncertain significance,unlabelled,74.81,Domain: Myosin motor
+4886024,NM_002470.4(MYH3):c.1807A>G (p.Asn603Asp),p.N603D,603,N,D,Uncertain significance,unlabelled,76.88,Domain: Myosin motor
+2089668,NM_002470.4(MYH3):c.1810G>A (p.Glu604Lys),p.E604K,604,E,K,Uncertain significance,unlabelled,77.81,Domain: Myosin motor
+3368109,NM_002470.4(MYH3):c.1836G>T (p.Lys612Asn),p.K612N,612,K,N,Uncertain significance,unlabelled,87,Domain: Myosin motor
+1013383,NM_002470.4(MYH3):c.1838C>T (p.Ser613Phe),p.S613F,613,S,F,Likely pathogenic,unlabelled,91,Domain: Myosin motor
+2693652,NM_002470.4(MYH3):c.1840T>C (p.Ser614Pro),p.S614P,614,S,P,Uncertain significance,unlabelled,91.19,Domain: Myosin motor
+1909384,NM_002470.4(MYH3):c.1844A>G (p.Asn615Ser),p.N615S,615,N,S,Uncertain significance,unlabelled,89.12,Domain: Myosin motor
+3634456,NM_002470.4(MYH3):c.1844A>T (p.Asn615Ile),p.N615I,615,N,I,Uncertain significance,unlabelled,89.12,Domain: Myosin motor
+3400777,NM_002470.4(MYH3):c.1850T>C (p.Leu617Pro),p.L617P,617,L,P,Uncertain significance,unlabelled,91,Domain: Myosin motor
+3634455,NM_002470.4(MYH3):c.1853T>C (p.Leu618Pro),p.L618P,618,L,P,Uncertain significance,unlabelled,91.81,Domain: Myosin motor
+1974050,NM_002470.4(MYH3):c.1865A>G (p.Tyr622Cys),p.Y622C,622,Y,C,Uncertain significance,unlabelled,87.44,Domain: Myosin motor
+1934682,NM_002470.4(MYH3):c.1871C>T (p.Thr624Met),p.T624M,624,T,M,Uncertain significance,unlabelled,68.81,Domain: Myosin motor
+1413863,NM_002470.4(MYH3):c.1880C>T (p.Thr627Met),p.T627M,627,T,M,Uncertain significance,unlabelled,40.34,Domain: Myosin motor
+2975935,NM_002470.4(MYH3):c.1883C>T (p.Ala628Val),p.A628V,628,A,V,Uncertain significance,unlabelled,36.47,Domain: Myosin motor
+3400785,NM_002470.4(MYH3):c.1882G>A (p.Ala628Thr),p.A628T,628,A,T,Likely benign,unlabelled,36.47,Domain: Myosin motor
+4933860,NM_002470.4(MYH3):c.1885G>A (p.Asp629Asn),p.D629N,629,D,N,Uncertain significance,unlabelled,36.16,Domain: Myosin motor
+2733642,NM_002470.4(MYH3):c.1888G>A (p.Ala630Thr),p.A630T,630,A,T,Uncertain significance,unlabelled,31.55,Domain: Myosin motor
+1914759,NM_002470.4(MYH3):c.1894A>T (p.Ser632Cys),p.S632C,632,S,C,Uncertain significance,unlabelled,30.25,Domain: Myosin motor
+2608590,NM_002470.4(MYH3):c.1895G>A (p.Ser632Asn),p.S632N,632,S,N,Uncertain significance,unlabelled,30.25,Domain: Myosin motor
+3634454,NM_002470.4(MYH3):c.1894A>C (p.Ser632Arg),p.S632R,632,S,R,Uncertain significance,unlabelled,30.25,Domain: Myosin motor
+3715398,NM_002470.4(MYH3):c.1908A>C (p.Lys636Asn),p.K636N,636,K,N,Uncertain significance,unlabelled,32.12,Domain: Myosin motor
+4761761,NM_002470.4(MYH3):c.1906A>G (p.Lys636Glu),p.K636E,636,K,E,Uncertain significance,unlabelled,32.12,Domain: Myosin motor
+3365388,NM_002470.4(MYH3):c.1917G>C (p.Lys639Asn),p.K639N,639,K,N,Uncertain significance,unlabelled,29.02,Domain: Myosin motor
+1998592,NM_002470.4(MYH3):c.1922A>G (p.Lys641Arg),p.K641R,641,K,R,Uncertain significance,unlabelled,29.14,Domain: Myosin motor
+3634453,NM_002470.4(MYH3):c.1924G>T (p.Gly642Cys),p.G642C,642,G,C,Uncertain significance,unlabelled,34.25,Domain: Myosin motor
+4855727,NM_002470.4(MYH3):c.1924G>C (p.Gly642Arg),p.G642R,642,G,R,Uncertain significance,distal_arthrogryposis,34.25,Domain: Myosin motor
+1721874,NM_002470.4(MYH3):c.1930T>C (p.Ser644Pro),p.S644P,644,S,P,Uncertain significance,unlabelled,39.53,Domain: Myosin motor
+617792,NM_002470.4(MYH3):c.1934T>G (p.Phe645Cys),p.F645C,645,F,C,Likely pathogenic,vertebral_fusion,51.53,Domain: Myosin motor
+4933858,NM_002470.4(MYH3):c.1960G>A (p.Glu654Lys),p.E654K,654,E,K,Likely pathogenic,unlabelled,79.19,Domain: Myosin motor
+1522789,NM_002470.4(MYH3):c.1980G>A (p.Met660Ile),p.M660I,660,M,I,Uncertain significance,unlabelled,87.94,Domain: Myosin motor
+2056555,NM_002470.4(MYH3):c.1978A>T (p.Met660Leu),p.M660L,660,M,L,Uncertain significance,unlabelled,87.94,Domain: Myosin motor
+2811950,NM_002470.4(MYH3):c.1999C>G (p.His667Asp),p.H667D,667,H,D,Uncertain significance,unlabelled,88.44,Domain: Myosin motor
+14138,NM_002470.4(MYH3):c.2015G>A (p.Arg672His),p.R672H,672,R,H,Pathogenic,both,91.19,Domain: Myosin motor
+14139,NM_002470.4(MYH3):c.2014C>T (p.Arg672Cys),p.R672C,672,R,C,Pathogenic,both,91.19,Domain: Myosin motor
+1489313,NM_002470.4(MYH3):c.2026C>G (p.Pro676Ala),p.P676A,676,P,A,Uncertain significance,unlabelled,90.56,Domain: Myosin motor
+3157577,NM_002470.4(MYH3):c.2030A>G (p.Asn677Ser),p.N677S,677,N,S,Uncertain significance,unlabelled,88,Domain: Myosin motor
+4800678,NM_002470.4(MYH3):c.2038A>G (p.Lys680Glu),p.K680E,680,K,E,Uncertain significance,unlabelled,78.69,Domain: Myosin motor
+1299400,NM_002470.4(MYH3):c.2045C>A (p.Pro682Gln),p.P682Q,682,P,Q,Pathogenic,vertebral_fusion,85.31,Domain: Myosin motor
+3915535,NM_002470.4(MYH3):c.2051C>T (p.Ala684Val),p.A684V,684,A,V,Uncertain significance,unlabelled,87.06,Domain: Myosin motor
+1308768,NM_002470.4(MYH3):c.2055G>A (p.Met685Ile),p.M685I,685,M,I,Uncertain significance,unlabelled,89.06,Domain: Myosin motor
+3621981,NM_002470.4(MYH3):c.2053A>G (p.Met685Val),p.M685V,685,M,V,Uncertain significance,unlabelled,89.06,Domain: Myosin motor
+3915541,NM_002470.4(MYH3):c.2062A>G (p.Ser688Gly),p.S688G,688,S,G,Uncertain significance,unlabelled,86.94,Domain: Myosin motor
+4114772,NM_002470.4(MYH3):c.2064C>A (p.Ser688Arg),p.S688R,688,S,R,Uncertain significance,unlabelled,86.94,Domain: Myosin motor
+2859819,NM_002470.4(MYH3):c.2066T>G (p.Leu689Arg),p.L689R,689,L,R,Uncertain significance,unlabelled,87.44,Domain: Myosin motor
+1719404,NM_002470.4(MYH3):c.2068G>A (p.Val690Ile),p.V690I,690,V,I,Uncertain significance,unlabelled,89.25,Domain: Myosin motor
+2755555,NM_002470.4(MYH3):c.2075A>T (p.His692Leu),p.H692L,692,H,L,Uncertain significance,unlabelled,84.31,Domain: Myosin motor
+2859855,NM_002470.4(MYH3):c.2084G>A (p.Arg695Gln),p.R695Q,695,R,Q,Uncertain significance,unlabelled,83,Domain: Myosin motor
+3377247,NM_002470.4(MYH3):c.2083C>T (p.Arg695Trp),p.R695W,695,R,W,Uncertain significance,unlabelled,83,Domain: Myosin motor
+2579122,NM_002470.4(MYH3):c.2096T>A (p.Val699Asp),p.V699D,699,V,D,Likely pathogenic,distal_arthrogryposis,83.81,Domain: Myosin motor
+423544,NM_002470.4(MYH3):c.2099T>C (p.Leu700Pro),p.L700P,700,L,P,Likely pathogenic,unlabelled,83.69,Domain: Myosin motor
+1299399,NM_002470.4(MYH3):c.2103G>C (p.Glu701Asp),p.E701D,701,E,D,Pathogenic,vertebral_fusion,82.69,Domain: Myosin motor
+2278571,NM_002470.4(MYH3):c.2109C>G (p.Ile703Met),p.I703M,703,I,M,Uncertain significance,unlabelled,83.94,Domain: Myosin motor
+3157586,NM_002470.4(MYH3):c.2110C>T (p.Arg704Cys),p.R704C,704,R,C,Uncertain significance,unlabelled,82.75,Domain: Myosin motor
+2867108,NM_002470.4(MYH3):c.2113A>G (p.Ile705Val),p.I705V,705,I,V,Uncertain significance,unlabelled,80.12,Domain: Myosin motor
+3365652,NM_002470.4(MYH3):c.2119A>G (p.Arg707Gly),p.R707G,707,R,G,Uncertain significance,unlabelled,75.94,Domain: Myosin motor
+3672970,NM_002470.4(MYH3):c.2152G>A (p.Asp718Asn),p.D718N,718,D,N,Uncertain significance,unlabelled,84,Domain: Myosin motor
+1402960,NM_002470.4(MYH3):c.2186G>A (p.Ser729Asn),p.S729N,729,S,N,Uncertain significance,unlabelled,78.31,Domain: Myosin motor
+4760597,NM_002470.4(MYH3):c.2191A>T (p.Ile731Phe),p.I731F,731,I,F,Uncertain significance,unlabelled,74.31,Domain: Myosin motor
+3347864,NM_002470.4(MYH3):c.2194C>G (p.Pro732Ala),p.P732A,732,P,A,Uncertain significance,unlabelled,69.69,Domain: Myosin motor
+4690937,NM_002470.4(MYH3):c.2199G>C (p.Glu733Asp),p.E733D,733,E,D,Uncertain significance,unlabelled,63.97,Domain: Myosin motor
+2778606,NM_002470.4(MYH3):c.2216G>A (p.Ser739Asn),p.S739N,739,S,N,Uncertain significance,unlabelled,83.56,Domain: Myosin motor
+3602388,NM_002470.4(MYH3):c.2225C>A (p.Ala742Asp),p.A742D,742,A,D,Uncertain significance,unlabelled,84.19,Domain: Myosin motor
+2700482,NM_002470.4(MYH3):c.2248A>G (p.Ile750Val),p.I750V,750,I,V,Uncertain significance,unlabelled,77.12,Domain: Myosin motor
+2633898,NM_002470.4(MYH3):c.2264C>G (p.Thr755Ser),p.T755S,755,T,S,Uncertain significance,unlabelled,77.69,Domain: Myosin motor
+4933855,NM_002470.4(MYH3):c.2264C>T (p.Thr755Ile),p.T755I,755,T,I,Uncertain significance,unlabelled,77.69,Domain: Myosin motor
+2189505,NM_002470.4(MYH3):c.2300A>G (p.Lys767Arg),p.K767R,767,K,R,Uncertain significance,unlabelled,80.06,Domain: Myosin motor
+1468132,NM_002470.4(MYH3):c.2302G>C (p.Ala768Pro),p.A768P,768,A,P,Uncertain significance,unlabelled,65.75,Domain: Myosin motor
+1335252,NM_002470.4(MYH3):c.2306G>A (p.Gly769Asp),p.G769D,769,G,D,Likely pathogenic,unlabelled,67,Domain: Myosin motor
+1335812,NM_002470.4(MYH3):c.2305G>A (p.Gly769Ser),p.G769S,769,G,S,Uncertain significance,distal_arthrogryposis,67,Domain: Myosin motor
+4071972,NM_002470.4(MYH3):c.2306G>C (p.Gly769Ala),p.G769A,769,G,A,Likely pathogenic,distal_arthrogryposis,67,Domain: Myosin motor
+3676424,NM_002470.4(MYH3):c.2317A>G (p.Thr773Ala),p.T773A,773,T,A,Uncertain significance,unlabelled,78.06,Domain: Myosin motor
+3676832,NM_002470.4(MYH3):c.2332C>T (p.Arg778Trp),p.R778W,778,R,W,Uncertain significance,unlabelled,86.12,Domain: Myosin motor
+977411,NM_002470.4(MYH3):c.2341C>T (p.Arg781Cys),p.R781C,781,R,C,Uncertain significance,distal_arthrogryposis,84.81,unannotated
+2055161,NM_002470.4(MYH3):c.2342G>A (p.Arg781His),p.R781H,781,R,H,Uncertain significance,unlabelled,84.81,unannotated
+4990888,NM_002470.4(MYH3):c.2359A>T (p.Thr787Ser),p.T787S,787,T,S,Uncertain significance,unlabelled,88.62,Domain: IQ
+4711872,NM_002470.4(MYH3):c.2363G>A (p.Arg788Gln),p.R788Q,788,R,Q,Uncertain significance,unlabelled,88.25,Domain: IQ
+321748,NM_002470.4(MYH3):c.2371G>A (p.Ala791Thr),p.A791T,791,A,T,Uncertain significance,distal_arthrogryposis,91.06,Domain: IQ
+1926630,NM_002470.4(MYH3):c.2378G>A (p.Cys793Tyr),p.C793Y,793,C,Y,Uncertain significance,unlabelled,89.62,Domain: IQ
+2992518,NM_002470.4(MYH3):c.2377T>G (p.Cys793Gly),p.C793G,793,C,G,Uncertain significance,unlabelled,89.62,Domain: IQ
+1489667,NM_002470.4(MYH3):c.2384G>C (p.Gly795Ala),p.G795A,795,G,A,Uncertain significance,unlabelled,91.44,Domain: IQ
+373683,NM_002470.4(MYH3):c.2389C>T (p.Leu797Phe),p.L797F,797,L,F,Uncertain significance,unlabelled,88.38,Domain: IQ
+931908,NM_002470.4(MYH3):c.2392A>G (p.Met798Val),p.M798V,798,M,V,Uncertain significance,distal_arthrogryposis,89.12,Domain: IQ
+872648,NM_002470.4(MYH3):c.2395C>T (p.Arg799Cys),p.R799C,799,R,C,Uncertain significance,unlabelled,91.38,Domain: IQ
+1934619,NM_002470.4(MYH3):c.2396G>A (p.Arg799His),p.R799H,799,R,H,Uncertain significance,unlabelled,91.38,Domain: IQ
+2040928,NM_002470.4(MYH3):c.2395C>A (p.Arg799Ser),p.R799S,799,R,S,Uncertain significance,unlabelled,91.38,Domain: IQ
+2818288,NM_002470.4(MYH3):c.2398G>A (p.Val800Met),p.V800M,800,V,M,Uncertain significance,unlabelled,88.62,Domain: IQ
+2015058,NM_002470.4(MYH3):c.2421G>C (p.Gln807His),p.Q807H,807,Q,H,Uncertain significance,unlabelled,85.5,Domain: IQ
+4625444,NM_002470.4(MYH3):c.2423G>A (p.Arg808Lys),p.R808K,808,R,K,Uncertain significance,unlabelled,88.12,Domain: IQ
+1521724,NM_002470.4(MYH3):c.2432C>A (p.Ser811Tyr),p.S811Y,811,S,Y,Uncertain significance,unlabelled,88.81,Domain: IQ
+2098601,NM_002470.4(MYH3):c.2455A>T (p.Ile819Phe),p.I819F,819,I,F,Uncertain significance,unlabelled,90.88,unannotated
+3400778,NM_002470.4(MYH3):c.2455A>G (p.Ile819Val),p.I819V,819,I,V,Uncertain significance,unlabelled,90.88,unannotated
+1364052,NM_002470.4(MYH3):c.2458C>T (p.Arg820Cys),p.R820C,820,R,C,Uncertain significance,unlabelled,91.06,unannotated
+4540200,NM_002470.4(MYH3):c.2466C>G (p.Phe822Leu),p.F822L,822,F,L,Uncertain significance,unlabelled,88.81,unannotated
+3238766,NM_002470.4(MYH3):c.2467A>G (p.Met823Val),p.M823V,823,M,V,Uncertain significance,vertebral_fusion,88.69,unannotated
+14141,NM_002470.4(MYH3):c.2474T>A (p.Val825Asp),p.V825D,825,V,D,Likely pathogenic,distal_arthrogryposis,87.44,unannotated
+982993,NM_002470.4(MYH3):c.2473G>A (p.Val825Ile),p.V825I,825,V,I,Uncertain significance,distal_arthrogryposis,87.44,unannotated
+4531633,NM_002470.4(MYH3):c.2474T>G (p.Val825Gly),p.V825G,825,V,G,Uncertain significance,distal_arthrogryposis,87.44,unannotated
+3390470,NM_002470.4(MYH3):c.2484G>T (p.Trp828Cys),p.W828C,828,W,C,Uncertain significance,unlabelled,87.81,unannotated
+321747,NM_002470.4(MYH3):c.2486C>T (p.Pro829Leu),p.P829L,829,P,L,Uncertain significance,distal_arthrogryposis,86.44,unannotated
+3337351,NM_002470.4(MYH3):c.2488T>C (p.Trp830Arg),p.W830R,830,W,R,Uncertain significance,distal_arthrogryposis,86.69,unannotated
+4075191,NM_002470.4(MYH3):c.2489G>C (p.Trp830Ser),p.W830S,830,W,S,Uncertain significance,unlabelled,86.69,unannotated
+3619924,NM_002470.4(MYH3):c.2494A>C (p.Lys832Gln),p.K832Q,832,K,Q,Uncertain significance,unlabelled,84.81,unannotated
+1177399,NM_002470.4(MYH3):c.2501T>C (p.Phe834Ser),p.F834S,834,F,S,Pathogenic,vertebral_fusion,84.94,unannotated
+995417,NM_002470.4(MYH3):c.2512A>C (p.Lys838Gln),p.K838Q,838,K,Q,Likely pathogenic,unlabelled,80.38,unannotated
+3765936,NM_002470.4(MYH3):c.2525A>G (p.Lys842Arg),p.K842R,842,K,R,Uncertain significance,unlabelled,77,Coiled coil
+2067942,NM_002470.4(MYH3):c.2531_2532inv (p.Ala844Val),p.A844V,844,A,V,Uncertain significance,unlabelled,76.19,Coiled coil
+2100989,NM_002470.4(MYH3):c.2530G>A (p.Ala844Thr),p.A844T,844,A,T,Uncertain significance,unlabelled,76.19,Coiled coil
+2433909,NM_002470.4(MYH3):c.2535G>C (p.Glu845Asp),p.E845D,845,E,D,Uncertain significance,unlabelled,76.38,Coiled coil
+4114770,NM_002470.4(MYH3):c.2545G>C (p.Glu849Gln),p.E849Q,849,E,Q,Uncertain significance,unlabelled,83.38,Coiled coil
+2465485,NM_002470.4(MYH3):c.2555C>T (p.Thr852Ile),p.T852I,852,T,I,Uncertain significance,unlabelled,85.56,Coiled coil
+2014884,NM_002470.4(MYH3):c.2558T>C (p.Met853Thr),p.M853T,853,M,T,Uncertain significance,unlabelled,85.19,Coiled coil
+3251651,NM_002470.4(MYH3):c.2559G>A (p.Met853Ile),p.M853I,853,M,I,Uncertain significance,unlabelled,85.19,Coiled coil
+2959495,NM_002470.4(MYH3):c.2566G>C (p.Glu856Gln),p.E856Q,856,E,Q,Uncertain significance,unlabelled,87.31,Coiled coil
+2167439,NM_002470.4(MYH3):c.2585A>G (p.Asp862Gly),p.D862G,862,D,G,Uncertain significance,unlabelled,84.5,Coiled coil
+4933854,NM_002470.4(MYH3):c.2591T>C (p.Leu864Pro),p.L864P,864,L,P,Uncertain significance,unlabelled,86,Coiled coil
+2173265,NM_002470.4(MYH3):c.2593G>A (p.Ala865Thr),p.A865T,865,A,T,Uncertain significance,unlabelled,86.5,Coiled coil
+3613550,NM_002470.4(MYH3):c.2593G>T (p.Ala865Ser),p.A865S,865,A,S,Uncertain significance,unlabelled,86.5,Coiled coil
+4079312,NM_002470.4(MYH3):c.2594C>T (p.Ala865Val),p.A865V,865,A,V,Uncertain significance,unlabelled,86.5,Coiled coil
+3607450,NM_002470.4(MYH3):c.2600C>T (p.Ser867Leu),p.S867L,867,S,L,Uncertain significance,unlabelled,82.31,Coiled coil
+4933853,NM_002470.4(MYH3):c.2599T>C (p.Ser867Pro),p.S867P,867,S,P,Likely pathogenic,unlabelled,82.31,Coiled coil
+418357,NM_002470.4(MYH3):c.2621T>C (p.Leu874Pro),p.L874P,874,L,P,Likely pathogenic,unlabelled,80,Coiled coil
+2875862,NM_002470.4(MYH3):c.2620C>G (p.Leu874Val),p.L874V,874,L,V,Uncertain significance,unlabelled,80,Coiled coil
+4807226,NM_002470.4(MYH3):c.2628A>C (p.Glu876Asp),p.E876D,876,E,D,Uncertain significance,unlabelled,83.31,Coiled coil
+2635997,NM_002470.4(MYH3):c.2631A>C (p.Lys877Asn),p.K877N,877,K,N,Uncertain significance,unlabelled,81.81,Coiled coil
+2078021,NM_002470.4(MYH3):c.2652G>C (p.Glu884Asp),p.E884D,884,E,D,Uncertain significance,unlabelled,82.75,Coiled coil
+4800677,NM_002470.4(MYH3):c.2657A>C (p.Asn886Thr),p.N886T,886,N,T,Uncertain significance,unlabelled,87.75,Coiled coil
+3634452,NM_002470.4(MYH3):c.2666A>G (p.Gln889Arg),p.Q889R,889,Q,R,Uncertain significance,unlabelled,84.88,Coiled coil
+252605,NM_002470.4(MYH3):c.2668C>G (p.Leu890Val),p.L890V,890,L,V,Uncertain significance,unlabelled,85.5,Coiled coil
+4692685,NM_002470.4(MYH3):c.2681C>G (p.Ala894Gly),p.A894G,894,A,G,Uncertain significance,unlabelled,84,Coiled coil
+4538175,NM_002470.4(MYH3):c.2688C>G (p.Ser896Arg),p.S896R,896,S,R,Uncertain significance,unlabelled,82.31,Coiled coil
+4800676,NM_002470.4(MYH3):c.2687G>C (p.Ser896Thr),p.S896T,896,S,T,Uncertain significance,unlabelled,82.31,Coiled coil
+2985609,NM_002470.4(MYH3):c.2689G>A (p.Glu897Lys),p.E897K,897,E,K,Uncertain significance,unlabelled,83.5,Coiled coil
+3611452,NM_002470.4(MYH3):c.2692A>G (p.Asn898Asp),p.N898D,898,N,D,Uncertain significance,unlabelled,81.88,Coiled coil
+2959655,NM_002470.4(MYH3):c.2696T>G (p.Leu899Trp),p.L899W,899,L,W,Uncertain significance,unlabelled,77.56,Coiled coil
+3634451,NM_002470.4(MYH3):c.2699T>C (p.Leu900Ser),p.L900S,900,L,S,Uncertain significance,unlabelled,81.44,Coiled coil
+891299,NM_002470.4(MYH3):c.2716T>A (p.Cys906Ser),p.C906S,906,C,S,Uncertain significance,distal_arthrogryposis,80,Coiled coil
+2055479,NM_002470.4(MYH3):c.2717G>A (p.Cys906Tyr),p.C906Y,906,C,Y,Uncertain significance,unlabelled,80,Coiled coil
+3012403,NM_002470.4(MYH3):c.2719G>A (p.Asp907Asn),p.D907N,907,D,N,Uncertain significance,unlabelled,81.25,Coiled coil
+4800675,NM_002470.4(MYH3):c.2737A>C (p.Lys913Gln),p.K913Q,913,K,Q,Uncertain significance,unlabelled,84.31,Coiled coil
+1909356,NM_002470.4(MYH3):c.2749G>A (p.Glu917Lys),p.E917K,917,E,K,Uncertain significance,unlabelled,81.5,Coiled coil
+2166193,NM_002470.4(MYH3):c.2755A>G (p.Lys919Glu),p.K919E,919,K,E,Uncertain significance,unlabelled,83.75,Coiled coil
+4114760,NM_002470.4(MYH3):c.2759T>C (p.Ile920Thr),p.I920T,920,I,T,Uncertain significance,unlabelled,79.69,Coiled coil
+1030560,NM_002470.4(MYH3):c.2767G>T (p.Val923Leu),p.V923L,923,V,L,Uncertain significance,distal_arthrogryposis,80.44,Coiled coil
+2630061,NM_002470.4(MYH3):c.2768T>C (p.Val923Ala),p.V923A,923,V,A,Uncertain significance,unlabelled,80.44,Coiled coil
+4860549,NM_002470.4(MYH3):c.2775G>C (p.Glu925Asp),p.E925D,925,E,D,Uncertain significance,unlabelled,82.75,Coiled coil
+2820713,NM_002470.4(MYH3):c.2786A>G (p.Asp929Gly),p.D929G,929,D,G,Uncertain significance,unlabelled,81.81,Coiled coil
+1382315,NM_002470.4(MYH3):c.2801A>G (p.Asn934Ser),p.N934S,934,N,S,Uncertain significance,unlabelled,76.94,Coiled coil
+1304318,NM_002470.4(MYH3):c.2806G>A (p.Glu936Lys),p.E936K,936,E,K,Uncertain significance,unlabelled,81.75,Coiled coil
+4535194,NM_002470.4(MYH3):c.2810T>C (p.Leu937Pro),p.L937P,937,L,P,Uncertain significance,unlabelled,77.44,Coiled coil
+321745,NM_002470.4(MYH3):c.2813C>A (p.Thr938Lys),p.T938K,938,T,K,Uncertain significance,distal_arthrogryposis,77.69,Coiled coil
+1474497,NM_002470.4(MYH3):c.2813C>T (p.Thr938Met),p.T938M,938,T,M,Uncertain significance,unlabelled,77.69,Coiled coil
+2576833,NM_002470.4(MYH3):c.2831T>C (p.Leu944Pro),p.L944P,944,L,P,Uncertain significance,unlabelled,76.94,Coiled coil
+2101673,NM_002470.4(MYH3):c.2839G>A (p.Glu947Lys),p.E947K,947,E,K,Uncertain significance,unlabelled,80.38,Coiled coil
+2196619,NM_002470.4(MYH3):c.2846C>T (p.Ser949Leu),p.S949L,949,S,L,Uncertain significance,unlabelled,79.5,Coiled coil
+3680770,NM_002470.4(MYH3):c.2849A>C (p.Glu950Ala),p.E950A,950,E,A,Uncertain significance,unlabelled,79.81,Coiled coil
+3634450,NM_002470.4(MYH3):c.2856G>T (p.Lys952Asn),p.K952N,952,K,N,Uncertain significance,unlabelled,79.06,Coiled coil
+2287549,NM_002470.4(MYH3):c.2868T>G (p.Asp956Glu),p.D956E,956,D,E,Uncertain significance,unlabelled,77.44,Coiled coil
+2293655,NM_002470.4(MYH3):c.2867A>C (p.Asp956Ala),p.D956A,956,D,A,Uncertain significance,unlabelled,77.44,Coiled coil
+2318845,NM_002470.4(MYH3):c.2867A>G (p.Asp956Gly),p.D956G,956,D,G,Uncertain significance,unlabelled,77.44,Coiled coil
+1941613,NM_002470.4(MYH3):c.2870A>G (p.Asp957Gly),p.D957G,957,D,G,Uncertain significance,unlabelled,77.81,Coiled coil
+3634449,NM_002470.4(MYH3):c.2875G>A (p.Glu959Lys),p.E959K,959,E,K,Uncertain significance,unlabelled,70.69,Coiled coil
+5025108,NM_002470.4(MYH3):c.2887G>A (p.Ala963Thr),p.A963T,963,A,T,Uncertain significance,unlabelled,68.44,Coiled coil
+973882,NM_002470.4(MYH3):c.2891A>G (p.Lys964Arg),p.K964R,964,K,R,Uncertain significance,distal_arthrogryposis,69.44,Coiled coil
+1432012,NM_002470.4(MYH3):c.2893G>A (p.Val965Ile),p.V965I,965,V,I,Uncertain significance,unlabelled,63.09,Coiled coil
+2120614,NM_002470.4(MYH3):c.2909A>G (p.His970Arg),p.H970R,970,H,R,Uncertain significance,unlabelled,59.16,Coiled coil
+4999604,NM_002470.4(MYH3):c.2910T>G (p.His970Gln),p.H970Q,970,H,Q,Uncertain significance,unlabelled,59.16,Coiled coil
+5005681,NM_002470.4(MYH3):c.2912C>T (p.Ala971Val),p.A971V,971,A,V,Uncertain significance,both,57.56,Coiled coil
+2087306,NM_002470.4(MYH3):c.2917G>A (p.Glu973Lys),p.E973K,973,E,K,Uncertain significance,unlabelled,53.81,Coiled coil
+1302111,NM_002470.4(MYH3):c.2924A>C (p.Lys975Thr),p.K975T,975,K,T,Uncertain significance,unlabelled,55.38,Coiled coil
+2732469,NM_002470.4(MYH3):c.2960A>G (p.Asp987Gly),p.D987G,987,D,G,Uncertain significance,unlabelled,53.5,Coiled coil
+2821123,NM_002470.4(MYH3):c.2963A>C (p.Glu988Ala),p.E988A,988,E,A,Uncertain significance,unlabelled,58.47,Coiled coil
+3400783,NM_002470.4(MYH3):c.2965A>G (p.Thr989Ala),p.T989A,989,T,A,Uncertain significance,unlabelled,56.47,Coiled coil
+1720433,NM_002470.4(MYH3):c.2975A>G (p.Lys992Arg),p.K992R,992,K,R,Uncertain significance,unlabelled,58.03,Coiled coil
+2066366,NM_002470.4(MYH3):c.2981C>T (p.Thr994Ile),p.T994I,994,T,I,Uncertain significance,unlabelled,55.56,Coiled coil
+3690136,NM_002470.4(MYH3):c.2990A>G (p.Lys997Arg),p.K997R,997,K,R,Uncertain significance,unlabelled,48.56,Coiled coil
+1933944,NM_002470.4(MYH3):c.2995G>C (p.Ala999Pro),p.A999P,999,A,P,Uncertain significance,unlabelled,55.56,Coiled coil
+3769281,NM_002470.4(MYH3):c.2999T>G (p.Leu1000Arg),p.L1000R,1000,L,R,Uncertain significance,unlabelled,51.22,Coiled coil
+129654,NM_002470.4(MYH3):c.3008C>T (p.Ala1003Val),p.A1003V,1003,A,V,Benign/Likely benign,unlabelled,56.97,Coiled coil
+3683459,NM_002470.4(MYH3):c.3007G>T (p.Ala1003Ser),p.A1003S,1003,A,S,Uncertain significance,unlabelled,56.97,Coiled coil
+2284345,NM_002470.4(MYH3):c.3017A>G (p.Gln1006Arg),p.Q1006R,1006,Q,R,Uncertain significance,unlabelled,60.5,Coiled coil
+4699886,NM_002470.4(MYH3):c.3031C>G (p.Leu1011Val),p.L1011V,1011,L,V,Uncertain significance,unlabelled,54.91,Coiled coil
+3670104,NM_002470.4(MYH3):c.3041A>G (p.Glu1014Gly),p.E1014G,1014,E,G,Uncertain significance,unlabelled,58.28,Coiled coil
+1908937,NM_002470.4(MYH3):c.3047A>C (p.Asp1016Ala),p.D1016A,1016,D,A,Uncertain significance,unlabelled,56.69,Coiled coil
+4779083,NM_002470.4(MYH3):c.3047A>G (p.Asp1016Gly),p.D1016G,1016,D,G,Uncertain significance,unlabelled,56.69,Coiled coil
+2707931,NM_002470.4(MYH3):c.3050A>C (p.Lys1017Thr),p.K1017T,1017,K,T,Uncertain significance,unlabelled,61.34,Coiled coil
+1363408,NM_002470.4(MYH3):c.3056A>C (p.Asn1019Thr),p.N1019T,1019,N,T,Uncertain significance,unlabelled,53.75,Coiled coil
+2184231,NM_002470.4(MYH3):c.3056A>G (p.Asn1019Ser),p.N1019S,1019,N,S,Uncertain significance,unlabelled,53.75,Coiled coil
+2726932,NM_002470.4(MYH3):c.3059C>A (p.Ser1020Tyr),p.S1020Y,1020,S,Y,Uncertain significance,unlabelled,60.38,Coiled coil
+3297443,NM_002470.4(MYH3):c.3058T>A (p.Ser1020Thr),p.S1020T,1020,S,T,Uncertain significance,unlabelled,60.38,Coiled coil
+2072003,NM_002470.4(MYH3):c.3062T>C (p.Leu1021Ser),p.L1021S,1021,L,S,Uncertain significance,unlabelled,55.03,Coiled coil
+2196036,NM_002470.4(MYH3):c.3083T>A (p.Leu1028Gln),p.L1028Q,1028,L,Q,Uncertain significance,unlabelled,56.78,Coiled coil
+3654415,NM_002470.4(MYH3):c.3091C>G (p.Gln1031Glu),p.Q1031E,1031,Q,E,Uncertain significance,unlabelled,58.91,Coiled coil
+2051528,NM_002470.4(MYH3):c.3104T>G (p.Leu1035Arg),p.L1035R,1035,L,R,Uncertain significance,unlabelled,54.34,Coiled coil
+978138,NM_002470.4(MYH3):c.3125A>G (p.Glu1042Gly),p.E1042G,1042,E,G,Uncertain significance,distal_arthrogryposis,52.44,Coiled coil
+1967924,NM_002470.4(MYH3):c.3131A>T (p.Lys1044Met),p.K1044M,1044,K,M,Uncertain significance,unlabelled,53.5,Coiled coil
+4933849,NM_002470.4(MYH3):c.3134T>C (p.Leu1045Pro),p.L1045P,1045,L,P,Uncertain significance,unlabelled,51.47,Coiled coil
+321743,NM_002470.4(MYH3):c.3137G>A (p.Arg1046Gln),p.R1046Q,1046,R,Q,Conflicting classifications of pathogenicity,distal_arthrogryposis,56.44,Coiled coil
+1406918,NM_002470.4(MYH3):c.3137_3138delinsAC (p.Arg1046His),p.R1046H,1046,R,H,Uncertain significance,unlabelled,56.44,Coiled coil
+321742,NM_002470.4(MYH3):c.3139G>A (p.Val1047Ile),p.V1047I,1047,V,I,Conflicting classifications of pathogenicity,distal_arthrogryposis,57.72,Coiled coil
+1354392,NM_002470.4(MYH3):c.3138_3139delinsCA (p.Val1047Ile),p.V1047I,1047,V,I,Uncertain significance,unlabelled,57.72,Coiled coil
+321741,NM_002470.4(MYH3):c.3173G>A (p.Gly1058Glu),p.G1058E,1058,G,E,Uncertain significance,distal_arthrogryposis,66.56,Coiled coil
+3730569,NM_002470.4(MYH3):c.3172G>A (p.Gly1058Arg),p.G1058R,1058,G,R,Uncertain significance,unlabelled,66.56,Coiled coil
+2014742,NM_002470.4(MYH3):c.3187G>A (p.Ala1063Thr),p.A1063T,1063,A,T,Uncertain significance,unlabelled,69.56,Coiled coil
+3157630,NM_002470.4(MYH3):c.3188C>T (p.Ala1063Val),p.A1063V,1063,A,V,Uncertain significance,unlabelled,69.56,Coiled coil
+2896611,NM_002470.4(MYH3):c.3199A>G (p.Ile1067Val),p.I1067V,1067,I,V,Uncertain significance,unlabelled,73.31,Coiled coil
+3157631,NM_002470.4(MYH3):c.3201A>G (p.Ile1067Met),p.I1067M,1067,I,M,Uncertain significance,unlabelled,73.31,Coiled coil
+3366249,NM_002470.4(MYH3):c.3206A>G (p.Asp1069Gly),p.D1069G,1069,D,G,Uncertain significance,unlabelled,71.62,Coiled coil
+2841989,NM_002470.4(MYH3):c.3208C>A (p.Leu1070Met),p.L1070M,1070,L,M,Uncertain significance,unlabelled,72.06,Coiled coil
+203471,NM_002470.4(MYH3):c.3224A>C (p.Gln1075Pro),p.Q1075P,1075,Q,P,Pathogenic,vertebral_fusion,72.69,Coiled coil
+2572458,NM_002470.4(MYH3):c.3227A>C (p.Gln1076Pro),p.Q1076P,1076,Q,P,Uncertain significance,vertebral_fusion,69.19,Coiled coil
+4741437,NM_002470.4(MYH3):c.3228G>C (p.Gln1076His),p.Q1076H,1076,Q,H,Uncertain significance,unlabelled,69.19,Coiled coil
+4704838,NM_002470.4(MYH3):c.3230T>G (p.Leu1077Arg),p.L1077R,1077,L,R,Uncertain significance,unlabelled,69.12,Coiled coil
+2011431,NM_002470.4(MYH3):c.3233A>G (p.Asp1078Gly),p.D1078G,1078,D,G,Uncertain significance,unlabelled,71.12,Coiled coil
+2705685,NM_002470.4(MYH3):c.3240G>T (p.Arg1080Ser),p.R1080S,1080,R,S,Uncertain significance,unlabelled,70.31,Coiled coil
+3634448,NM_002470.4(MYH3):c.3245A>G (p.Lys1082Arg),p.K1082R,1082,K,R,Uncertain significance,unlabelled,71,Coiled coil
+3915545,NM_002470.4(MYH3):c.3249G>T (p.Lys1083Asn),p.K1083N,1083,K,N,Uncertain significance,unlabelled,70.75,Coiled coil
+887120,NM_002470.4(MYH3):c.3252A>T (p.Lys1084Asn),p.K1084N,1084,K,N,Uncertain significance,distal_arthrogryposis,69.25,Coiled coil
+4730309,NM_002470.4(MYH3):c.3251A>G (p.Lys1084Arg),p.K1084R,1084,K,R,Uncertain significance,unlabelled,69.25,Coiled coil
+2114238,NM_002470.4(MYH3):c.3254A>G (p.Asp1085Gly),p.D1085G,1085,D,G,Uncertain significance,unlabelled,69.75,Coiled coil
+3678690,NM_002470.4(MYH3):c.3253G>T (p.Asp1085Tyr),p.D1085Y,1085,D,Y,Uncertain significance,unlabelled,69.75,Coiled coil
+2572814,NM_002470.4(MYH3):c.3265T>C (p.Cys1089Arg),p.C1089R,1089,C,R,Uncertain significance,unlabelled,72,Coiled coil
+521706,NM_002470.4(MYH3):c.3269A>C (p.Gln1090Pro),p.Q1090P,1090,Q,P,Likely pathogenic,unlabelled,66.12,Coiled coil
+2443658,NM_002470.4(MYH3):c.3272T>C (p.Leu1091Pro),p.L1091P,1091,L,P,Uncertain significance,unlabelled,67.75,Coiled coil
+2042064,NM_002470.4(MYH3):c.3286G>A (p.Glu1096Lys),p.E1096K,1096,E,K,Uncertain significance,unlabelled,69.5,Coiled coil
+2174086,NM_002470.4(MYH3):c.3287A>C (p.Glu1096Ala),p.E1096A,1096,E,A,Uncertain significance,unlabelled,69.5,Coiled coil
+1897580,NM_002470.4(MYH3):c.3305G>A (p.Gly1102Asp),p.G1102D,1102,G,D,Uncertain significance,unlabelled,63.53,Coiled coil
+2706975,NM_002470.4(MYH3):c.3320A>G (p.Lys1107Arg),p.K1107R,1107,K,R,Uncertain significance,unlabelled,66.88,Coiled coil
+1718313,NM_002470.4(MYH3):c.3336G>T (p.Leu1112Phe),p.L1112F,1112,L,F,Uncertain significance,unlabelled,56.5,Coiled coil
+1432626,NM_002470.4(MYH3):c.3344G>A (p.Arg1115Gln),p.R1115Q,1115,R,Q,Uncertain significance,unlabelled,60.69,Coiled coil
+2078325,NM_002470.4(MYH3):c.3347T>C (p.Ile1116Thr),p.I1116T,1116,I,T,Conflicting classifications of pathogenicity,unlabelled,61.25,Coiled coil
+3684430,NM_002470.4(MYH3):c.3347T>A (p.Ile1116Asn),p.I1116N,1116,I,N,Uncertain significance,unlabelled,61.25,Coiled coil
+3157636,NM_002470.4(MYH3):c.3353A>G (p.Glu1118Gly),p.E1118G,1118,E,G,Uncertain significance,unlabelled,59.91,Coiled coil
+2989483,NM_002470.4(MYH3):c.3355C>G (p.Leu1119Val),p.L1119V,1119,L,V,Uncertain significance,unlabelled,52.03,Coiled coil
+3011326,NM_002470.4(MYH3):c.3359A>T (p.Glu1120Val),p.E1120V,1120,E,V,Uncertain significance,unlabelled,55.97,Coiled coil
+2112878,NM_002470.4(MYH3):c.3366G>T (p.Glu1122Asp),p.E1122D,1122,E,D,Uncertain significance,unlabelled,55.28,Coiled coil
+2782545,NM_002470.4(MYH3):c.3369A>G (p.Ile1123Met),p.I1123M,1123,I,M,Uncertain significance,unlabelled,61.16,Coiled coil
+3876391,NM_002470.4(MYH3):c.3368T>C (p.Ile1123Thr),p.I1123T,1123,I,T,Uncertain significance,unlabelled,61.16,Coiled coil
+705035,NM_002470.4(MYH3):c.3389G>A (p.Arg1130His),p.R1130H,1130,R,H,Benign/Likely benign,unlabelled,60.59,Coiled coil
+729876,NM_002470.4(MYH3):c.3388C>G (p.Arg1130Gly),p.R1130G,1130,R,G,Likely benign,unlabelled,60.59,Coiled coil
+1966415,NM_002470.4(MYH3):c.3388C>T (p.Arg1130Cys),p.R1130C,1130,R,C,Uncertain significance,unlabelled,60.59,Coiled coil
+2292338,NM_002470.4(MYH3):c.3391G>A (p.Ala1131Thr),p.A1131T,1131,A,T,Uncertain significance,unlabelled,61.59,Coiled coil
+2823965,NM_002470.4(MYH3):c.3392C>G (p.Ala1131Gly),p.A1131G,1131,A,G,Uncertain significance,unlabelled,61.59,Coiled coil
+4114771,NM_002470.4(MYH3):c.3392C>T (p.Ala1131Val),p.A1131V,1131,A,V,Uncertain significance,unlabelled,61.59,Coiled coil
+2244980,NM_002470.4(MYH3):c.3394A>G (p.Lys1132Glu),p.K1132E,1132,K,E,Uncertain significance,unlabelled,60.69,Coiled coil
+3015713,NM_002470.4(MYH3):c.3397A>G (p.Thr1133Ala),p.T1133A,1133,T,A,Uncertain significance,unlabelled,59,Coiled coil
+258680,NM_002470.4(MYH3):c.3409C>T (p.Arg1137Cys),p.R1137C,1137,R,C,Benign/Likely benign,unlabelled,58.94,Coiled coil
+2731921,NM_002470.4(MYH3):c.3410G>A (p.Arg1137His),p.R1137H,1137,R,H,Uncertain significance,unlabelled,58.94,Coiled coil
+4527123,NM_002470.4(MYH3):c.3410G>C (p.Arg1137Pro),p.R1137P,1137,R,P,Uncertain significance,unlabelled,58.94,Coiled coil
+2070711,NM_002470.4(MYH3):c.3413G>A (p.Ser1138Asn),p.S1138N,1138,S,N,Uncertain significance,unlabelled,66.12,Coiled coil
+2992478,NM_002470.4(MYH3):c.3415G>A (p.Asp1139Asn),p.D1139N,1139,D,N,Uncertain significance,unlabelled,57.22,Coiled coil
+3659020,NM_002470.4(MYH3):c.3416A>G (p.Asp1139Gly),p.D1139G,1139,D,G,Uncertain significance,unlabelled,57.22,Coiled coil
+2713158,NM_002470.4(MYH3):c.3424C>T (p.Arg1142Trp),p.R1142W,1142,R,W,Uncertain significance,unlabelled,64.38,Coiled coil
+4798347,NM_002470.4(MYH3):c.3425G>A (p.Arg1142Gln),p.R1142Q,1142,R,Q,Uncertain significance,unlabelled,64.38,Coiled coil
+321740,NM_002470.4(MYH3):c.3439C>A (p.Leu1147Met),p.L1147M,1147,L,M,Uncertain significance,distal_arthrogryposis,54.78,Coiled coil
+886115,NM_002470.4(MYH3):c.3445G>C (p.Glu1149Gln),p.E1149Q,1149,E,Q,Benign/Likely benign,unlabelled,52.28,Coiled coil
+2041683,NM_002470.4(MYH3):c.3445G>A (p.Glu1149Lys),p.E1149K,1149,E,K,Uncertain significance,unlabelled,52.28,Coiled coil
+722005,NM_002470.4(MYH3):c.3449G>A (p.Arg1150Gln),p.R1150Q,1150,R,Q,Likely benign,unlabelled,55.09,Coiled coil
+1441918,NM_002470.4(MYH3):c.3448C>T (p.Arg1150Trp),p.R1150W,1150,R,W,Uncertain significance,unlabelled,55.09,Coiled coil
+3720030,NM_002470.4(MYH3):c.3461C>T (p.Ala1154Val),p.A1154V,1154,A,V,Uncertain significance,unlabelled,41.97,Coiled coil
+3633130,NM_002470.4(MYH3):c.3463G>A (p.Gly1155Arg),p.G1155R,1155,G,R,Uncertain significance,unlabelled,41.88,Coiled coil
+2169063,NM_002470.4(MYH3):c.3469G>A (p.Val1157Ile),p.V1157I,1157,V,I,Uncertain significance,both,36.66,Coiled coil
+3367105,NM_002470.4(MYH3):c.3472A>C (p.Thr1158Pro),p.T1158P,1158,T,P,Uncertain significance,vertebral_fusion,40.72,Coiled coil
+321738,NM_002470.4(MYH3):c.3479C>T (p.Thr1160Met),p.T1160M,1160,T,M,Conflicting classifications of pathogenicity,distal_arthrogryposis,41.53,Coiled coil
+1373922,NM_002470.4(MYH3):c.3485T>C (p.Ile1162Thr),p.I1162T,1162,I,T,Uncertain significance,unlabelled,53.44,Coiled coil
+2469314,NM_002470.4(MYH3):c.3486A>G (p.Ile1162Met),p.I1162M,1162,I,M,Uncertain significance,unlabelled,53.44,Coiled coil
+2116845,NM_002470.4(MYH3):c.3490C>T (p.Leu1164Phe),p.L1164F,1164,L,F,Uncertain significance,unlabelled,48.34,Coiled coil
+2705321,NM_002470.4(MYH3):c.3496A>C (p.Lys1166Gln),p.K1166Q,1166,K,Q,Uncertain significance,unlabelled,53.69,Coiled coil
+4800672,NM_002470.4(MYH3):c.3497A>G (p.Lys1166Arg),p.K1166R,1166,K,R,Uncertain significance,unlabelled,53.69,Coiled coil
+1974417,NM_002470.4(MYH3):c.3502C>T (p.Arg1168Trp),p.R1168W,1168,R,W,Uncertain significance,unlabelled,52.5,Coiled coil
+3915543,NM_002470.4(MYH3):c.3503G>A (p.Arg1168Gln),p.R1168Q,1168,R,Q,Uncertain significance,unlabelled,52.5,Coiled coil
+2750271,NM_002470.4(MYH3):c.3505G>A (p.Glu1169Lys),p.E1169K,1169,E,K,Uncertain significance,unlabelled,50.72,Coiled coil
+321737,NM_002470.4(MYH3):c.3509C>A (p.Ala1170Glu),p.A1170E,1170,A,E,Benign/Likely benign,unlabelled,56.12,Coiled coil
+1927712,NM_002470.4(MYH3):c.3509C>T (p.Ala1170Val),p.A1170V,1170,A,V,Uncertain significance,unlabelled,56.12,Coiled coil
+1706355,NM_002470.4(MYH3):c.3513G>T (p.Glu1171Asp),p.E1171D,1171,E,D,Uncertain significance,unlabelled,53.91,Coiled coil
+2080548,NM_002470.4(MYH3):c.3523C>G (p.Leu1175Val),p.L1175V,1175,L,V,Uncertain significance,unlabelled,51.41,Coiled coil
+939914,NM_002470.4(MYH3):c.3527G>C (p.Arg1176Pro),p.R1176P,1176,R,P,Uncertain significance,unlabelled,57.41,Coiled coil
+1469614,NM_002470.4(MYH3):c.3527G>T (p.Arg1176Leu),p.R1176L,1176,R,L,Uncertain significance,unlabelled,57.41,Coiled coil
+3005301,NM_002470.4(MYH3):c.3526C>T (p.Arg1176Cys),p.R1176C,1176,R,C,Uncertain significance,unlabelled,57.41,Coiled coil
+885219,NM_002470.4(MYH3):c.3532G>A (p.Asp1178Asn),p.D1178N,1178,D,N,Conflicting classifications of pathogenicity,both,56.75,Coiled coil
+321736,NM_002470.4(MYH3):c.3535C>G (p.Leu1179Val),p.L1179V,1179,L,V,Conflicting classifications of pathogenicity,distal_arthrogryposis,53.12,Coiled coil
+1898868,NM_002470.4(MYH3):c.3543G>T (p.Glu1181Asp),p.E1181D,1181,E,D,Uncertain significance,unlabelled,61.16,Coiled coil
+3634447,NM_002470.4(MYH3):c.3554A>G (p.Gln1185Arg),p.Q1185R,1185,Q,R,Uncertain significance,unlabelled,56.84,Coiled coil
+2747276,NM_002470.4(MYH3):c.3562G>A (p.Ala1188Thr),p.A1188T,1188,A,T,Uncertain significance,unlabelled,62.88,Coiled coil
+129658,NM_002470.4(MYH3):c.3574G>A (p.Ala1192Thr),p.A1192T,1192,A,T,Benign,unlabelled,57.91,Coiled coil
+2134859,NM_002470.4(MYH3):c.3574_3575delinsAT (p.Ala1192Met),p.A1192M,1192,A,M,Uncertain significance,unlabelled,57.91,Coiled coil
+4724581,NM_002470.4(MYH3):c.3573_3574delinsTA (p.Ala1192Thr),p.A1192T,1192,A,T,Likely benign,unlabelled,57.91,Coiled coil
+1442914,NM_002470.4(MYH3):c.3590A>G (p.His1197Arg),p.H1197R,1197,H,R,Uncertain significance,unlabelled,57.66,Coiled coil
+1983009,NM_002470.4(MYH3):c.3589C>T (p.His1197Tyr),p.H1197Y,1197,H,Y,Uncertain significance,unlabelled,57.66,Coiled coil
+211552,NM_002470.4(MYH3):c.3592G>A (p.Ala1198Thr),p.A1198T,1198,A,T,Benign/Likely benign,unlabelled,60.84,Coiled coil
+1345251,NM_002470.4(MYH3):c.3593C>T (p.Ala1198Val),p.A1198V,1198,A,V,Uncertain significance,unlabelled,60.84,Coiled coil
+2637954,NM_002470.4(MYH3):c.3593C>A (p.Ala1198Glu),p.A1198E,1198,A,E,Uncertain significance,unlabelled,60.84,Coiled coil
+2751263,NM_002470.4(MYH3):c.3595G>T (p.Asp1199Tyr),p.D1199Y,1199,D,Y,Uncertain significance,unlabelled,63.28,Coiled coil
+1946174,NM_002470.4(MYH3):c.3598A>G (p.Ser1200Gly),p.S1200G,1200,S,G,Uncertain significance,unlabelled,59.38,Coiled coil
+2076064,NM_002470.4(MYH3):c.3604G>T (p.Ala1202Ser),p.A1202S,1202,A,S,Uncertain significance,unlabelled,66.38,Coiled coil
+4114761,NM_002470.4(MYH3):c.3604G>A (p.Ala1202Thr),p.A1202T,1202,A,T,Uncertain significance,unlabelled,66.38,Coiled coil
+2168470,NM_002470.4(MYH3):c.3609G>C (p.Glu1203Asp),p.E1203D,1203,E,D,Uncertain significance,unlabelled,60.12,Coiled coil
+2188634,NM_002470.4(MYH3):c.3607G>A (p.Glu1203Lys),p.E1203K,1203,E,K,Uncertain significance,unlabelled,60.12,Coiled coil
+372830,NM_002470.4(MYH3):c.3611T>C (p.Leu1204Pro),p.L1204P,1204,L,P,Conflicting classifications of pathogenicity,unlabelled,52.66,Coiled coil
+1974222,NM_002470.4(MYH3):c.3623T>C (p.Ile1208Thr),p.I1208T,1208,I,T,Uncertain significance,unlabelled,61.69,Coiled coil
+1700424,NM_002470.4(MYH3):c.3629A>G (p.Asn1210Ser),p.N1210S,1210,N,S,Uncertain significance,unlabelled,65,Coiled coil
+1363318,NM_002470.4(MYH3):c.3638G>A (p.Arg1213Gln),p.R1213Q,1213,R,Q,Uncertain significance,unlabelled,64.56,Coiled coil
+2174413,NM_002470.4(MYH3):c.3637C>T (p.Arg1213Trp),p.R1213W,1213,R,W,Uncertain significance,unlabelled,64.56,Coiled coil
+5025110,NM_002470.4(MYH3):c.3652C>A (p.Leu1218Met),p.L1218M,1218,L,M,Uncertain significance,unlabelled,56.5,Coiled coil
+2000509,NM_002470.4(MYH3):c.3656A>T (p.Glu1219Val),p.E1219V,1219,E,V,Uncertain significance,unlabelled,63.66,Coiled coil
+3687568,NM_002470.4(MYH3):c.3659A>G (p.Lys1220Arg),p.K1220R,1220,K,R,Uncertain significance,unlabelled,67.38,Coiled coil
+2634011,NM_002470.4(MYH3):c.3661G>A (p.Glu1221Lys),p.E1221K,1221,E,K,Uncertain significance,unlabelled,64.75,Coiled coil
+2094981,NM_002470.4(MYH3):c.3671A>C (p.Glu1224Ala),p.E1224A,1224,E,A,Uncertain significance,unlabelled,68.5,Coiled coil
+3696290,NM_002470.4(MYH3):c.3670G>A (p.Glu1224Lys),p.E1224K,1224,E,K,Uncertain significance,unlabelled,68.5,Coiled coil
+4752456,NM_002470.4(MYH3):c.3687C>G (p.Ile1229Met),p.I1229M,1229,I,M,Uncertain significance,unlabelled,65.25,Coiled coil
+2693849,NM_002470.4(MYH3):c.3689A>C (p.Asp1230Ala),p.D1230A,1230,D,A,Uncertain significance,unlabelled,72.06,Coiled coil
+3693695,NM_002470.4(MYH3):c.3688G>A (p.Asp1230Asn),p.D1230N,1230,D,N,Uncertain significance,unlabelled,72.06,Coiled coil
+4625449,NM_002470.4(MYH3):c.3697T>C (p.Ser1233Pro),p.S1233P,1233,S,P,Uncertain significance,unlabelled,72.12,Coiled coil
+1309779,NM_002470.4(MYH3):c.3707T>C (p.Met1236Thr),p.M1236T,1236,M,T,Uncertain significance,unlabelled,66.94,Coiled coil
+1489681,NM_002470.4(MYH3):c.3714T>G (p.Ser1238Arg),p.S1238R,1238,S,R,Uncertain significance,unlabelled,71.69,Coiled coil
+886057,NM_002470.4(MYH3):c.3718T>A (p.Ser1240Thr),p.S1240T,1240,S,T,Conflicting classifications of pathogenicity,distal_arthrogryposis,71,Coiled coil
+1621923,NM_002470.4(MYH3):c.3719C>T (p.Ser1240Leu),p.S1240L,1240,S,L,Conflicting classifications of pathogenicity,unlabelled,71,Coiled coil
+3375960,NM_002470.4(MYH3):c.3722A>G (p.Lys1241Arg),p.K1241R,1241,K,R,Uncertain significance,unlabelled,74.81,Coiled coil
+321731,NM_002470.4(MYH3):c.3731C>T (p.Ala1244Val),p.A1244V,1244,A,V,Conflicting classifications of pathogenicity,unlabelled,70.31,Coiled coil
+2797928,NM_002470.4(MYH3):c.3751C>G (p.Arg1251Gly),p.R1251G,1251,R,G,Uncertain significance,unlabelled,70.62,Coiled coil
+4694906,NM_002470.4(MYH3):c.3752G>A (p.Arg1251Gln),p.R1251Q,1251,R,Q,Uncertain significance,unlabelled,70.62,Coiled coil
+4625445,NM_002470.4(MYH3):c.3754A>G (p.Thr1252Ala),p.T1252A,1252,T,A,Uncertain significance,unlabelled,69.5,Coiled coil
+2498693,NM_002470.4(MYH3):c.3767A>C (p.Gln1256Pro),p.Q1256P,1256,Q,P,Uncertain significance,unlabelled,66.5,Coiled coil
+1512575,NM_002470.4(MYH3):c.3773G>T (p.Ser1258Ile),p.S1258I,1258,S,I,Uncertain significance,unlabelled,73.5,Coiled coil
+3669846,NM_002470.4(MYH3):c.3783G>C (p.Arg1261Ser),p.R1261S,1261,R,S,Uncertain significance,unlabelled,71.69,Coiled coil
+1046850,NM_002470.4(MYH3):c.3785G>T (p.Gly1262Val),p.G1262V,1262,G,V,Uncertain significance,unlabelled,73.31,Coiled coil
+733488,NM_002470.4(MYH3):c.3817G>A (p.Glu1273Lys),p.E1273K,1273,E,K,Likely benign,unlabelled,69.19,Coiled coil
+1384598,NM_002470.4(MYH3):c.3831G>C (p.Gln1277His),p.Q1277H,1277,Q,H,Uncertain significance,unlabelled,65.75,Coiled coil
+1912109,NM_002470.4(MYH3):c.3830A>G (p.Gln1277Arg),p.Q1277R,1277,Q,R,Uncertain significance,unlabelled,65.75,Coiled coil
+2141505,NM_002470.4(MYH3):c.3839G>A (p.Arg1280His),p.R1280H,1280,R,H,Uncertain significance,unlabelled,69.19,Coiled coil
+2778845,NM_002470.4(MYH3):c.3838C>T (p.Arg1280Cys),p.R1280C,1280,R,C,Uncertain significance,distal_arthrogryposis,69.19,Coiled coil
+1907652,NM_002470.4(MYH3):c.3845A>G (p.Gln1282Arg),p.Q1282R,1282,Q,R,Uncertain significance,unlabelled,66.19,Coiled coil
+885149,NM_002470.4(MYH3):c.3850G>A (p.Glu1284Lys),p.E1284K,1284,E,K,Conflicting classifications of pathogenicity,distal_arthrogryposis,64.69,Coiled coil
+2050743,NM_002470.4(MYH3):c.3859G>A (p.Glu1287Lys),p.E1287K,1287,E,K,Uncertain significance,unlabelled,68.38,Coiled coil
+2829093,NM_002470.4(MYH3):c.3869G>A (p.Arg1290His),p.R1290H,1290,R,H,Uncertain significance,unlabelled,71.75,Coiled coil
+3669020,NM_002470.4(MYH3):c.3868C>T (p.Arg1290Cys),p.R1290C,1290,R,C,Uncertain significance,unlabelled,71.75,Coiled coil
+3382401,NM_002470.4(MYH3):c.3872A>C (p.Gln1291Pro),p.Q1291P,1291,Q,P,Uncertain significance,both,64.06,Coiled coil
+321730,NM_002470.4(MYH3):c.3883A>G (p.Lys1295Glu),p.K1295E,1295,K,E,Uncertain significance,distal_arthrogryposis,65.38,Coiled coil
+2732787,NM_002470.4(MYH3):c.3884A>T (p.Lys1295Ile),p.K1295I,1295,K,I,Uncertain significance,unlabelled,65.38,Coiled coil
+3915546,NM_002470.4(MYH3):c.3885A>C (p.Lys1295Asn),p.K1295N,1295,K,N,Uncertain significance,unlabelled,65.38,Coiled coil
+3297442,NM_002470.4(MYH3):c.3890G>A (p.Ser1297Asn),p.S1297N,1297,S,N,Uncertain significance,unlabelled,72,Coiled coil
+3625544,NM_002470.4(MYH3):c.3905T>G (p.Leu1302Arg),p.L1302R,1302,L,R,Uncertain significance,unlabelled,65.81,Coiled coil
+1984024,NM_002470.4(MYH3):c.3907T>G (p.Ser1303Ala),p.S1303A,1303,S,A,Uncertain significance,unlabelled,65.31,Coiled coil
+3712124,NM_002470.4(MYH3):c.3907T>C (p.Ser1303Pro),p.S1303P,1303,S,P,Uncertain significance,unlabelled,65.31,Coiled coil
+1679316,NM_002470.4(MYH3):c.3912G>T (p.Arg1304Ser),p.R1304S,1304,R,S,Uncertain significance,unlabelled,68.69,Coiled coil
+2988632,NM_002470.4(MYH3):c.3922G>A (p.Ala1308Thr),p.A1308T,1308,A,T,Uncertain significance,unlabelled,70.25,Coiled coil
+3698893,NM_002470.4(MYH3):c.3929C>G (p.Thr1310Ser),p.T1310S,1310,T,S,Uncertain significance,unlabelled,62.41,Coiled coil
+2204001,NM_002470.4(MYH3):c.3935A>G (p.Gln1312Arg),p.Q1312R,1312,Q,R,Uncertain significance,unlabelled,68.69,Coiled coil
+129660,NM_002470.4(MYH3):c.3938C>T (p.Thr1313Ile),p.T1313I,1313,T,I,Benign/Likely benign,unlabelled,62.62,Coiled coil
+2961843,NM_002470.4(MYH3):c.3937A>G (p.Thr1313Ala),p.T1313A,1313,T,A,Uncertain significance,unlabelled,62.62,Coiled coil
+1443451,NM_002470.4(MYH3):c.3943_3944delinsAT (p.Glu1315Met),p.E1315M,1315,E,M,Uncertain significance,unlabelled,70.31,Coiled coil
+2872151,NM_002470.4(MYH3):c.3943G>A (p.Glu1315Lys),p.E1315K,1315,E,K,Uncertain significance,unlabelled,70.31,Coiled coil
+2723050,NM_002470.4(MYH3):c.3946C>T (p.Leu1316Phe),p.L1316F,1316,L,F,Uncertain significance,unlabelled,63.66,Coiled coil
+2791397,NM_002470.4(MYH3):c.3949A>G (p.Lys1317Glu),p.K1317E,1317,K,E,Uncertain significance,unlabelled,63,Coiled coil
+2972685,NM_002470.4(MYH3):c.3968A>C (p.Glu1323Ala),p.E1323A,1323,E,A,Uncertain significance,unlabelled,59.34,Coiled coil
+3634446,NM_002470.4(MYH3):c.3969G>C (p.Glu1323Asp),p.E1323D,1323,E,D,Uncertain significance,unlabelled,59.34,Coiled coil
+4840012,NM_002470.4(MYH3):c.3967G>A (p.Glu1323Lys),p.E1323K,1323,E,K,Uncertain significance,unlabelled,59.34,Coiled coil
+4886035,NM_002470.4(MYH3):c.3971A>G (p.Asn1324Ser),p.N1324S,1324,N,S,Uncertain significance,unlabelled,60.84,Coiled coil
+2637955,NM_002470.4(MYH3):c.3976G>C (p.Ala1326Pro),p.A1326P,1326,A,P,Uncertain significance,unlabelled,64.19,Coiled coil
+3876390,NM_002470.4(MYH3):c.3976G>T (p.Ala1326Ser),p.A1326S,1326,A,S,Uncertain significance,unlabelled,64.19,Coiled coil
+3373230,NM_002470.4(MYH3):c.3985G>A (p.Ala1329Thr),p.A1329T,1329,A,T,Uncertain significance,unlabelled,63.06,Coiled coil
+2196129,NM_002470.4(MYH3):c.3992C>T (p.Ala1331Val),p.A1331V,1331,A,V,Uncertain significance,unlabelled,57.59,Coiled coil
+2861800,NM_002470.4(MYH3):c.3994C>T (p.His1332Tyr),p.H1332Y,1332,H,Y,Uncertain significance,unlabelled,59.59,Coiled coil
+1369523,NM_002470.4(MYH3):c.4004A>G (p.Gln1335Arg),p.Q1335R,1335,Q,R,Uncertain significance,unlabelled,59.34,Coiled coil
+2727746,NM_002470.4(MYH3):c.4012C>T (p.Arg1338Cys),p.R1338C,1338,R,C,Uncertain significance,unlabelled,57.03,Coiled coil
+2987017,NM_002470.4(MYH3):c.4013G>A (p.Arg1338His),p.R1338H,1338,R,H,Uncertain significance,unlabelled,57.03,Coiled coil
+2054763,NM_002470.4(MYH3):c.4017C>G (p.His1339Gln),p.H1339Q,1339,H,Q,Uncertain significance,unlabelled,56.44,Coiled coil
+2042508,NM_002470.4(MYH3):c.4018G>A (p.Asp1340Asn),p.D1340N,1340,D,N,Uncertain significance,unlabelled,60.66,Coiled coil
+634840,NM_002470.4(MYH3):c.4031T>C (p.Leu1344Pro),p.L1344P,1344,L,P,Uncertain significance,vertebral_fusion,51.25,Coiled coil
+2220683,NM_002470.4(MYH3):c.4030C>A (p.Leu1344Met),p.L1344M,1344,L,M,Uncertain significance,unlabelled,51.25,Coiled coil
+1003978,NM_002470.4(MYH3):c.4033C>G (p.Arg1345Gly),p.R1345G,1345,R,G,Uncertain significance,both,52.44,Coiled coil
+2975390,NM_002470.4(MYH3):c.4033C>T (p.Arg1345Trp),p.R1345W,1345,R,W,Uncertain significance,unlabelled,52.44,Coiled coil
+3297440,NM_002470.4(MYH3):c.4034G>A (p.Arg1345Gln),p.R1345Q,1345,R,Q,Uncertain significance,unlabelled,52.44,Coiled coil
+3014305,NM_002470.4(MYH3):c.4049A>C (p.Glu1350Ala),p.E1350A,1350,E,A,Uncertain significance,unlabelled,57.03,Coiled coil
+3370643,NM_002470.4(MYH3):c.4051G>A (p.Glu1351Lys),p.E1351K,1351,E,K,Uncertain significance,unlabelled,48.16,Coiled coil
+4706897,NM_002470.4(MYH3):c.4054C>G (p.Gln1352Glu),p.Q1352E,1352,Q,E,Uncertain significance,unlabelled,46.41,Coiled coil
+2574557,NM_002470.4(MYH3):c.4061G>A (p.Gly1354Asp),p.G1354D,1354,G,D,Uncertain significance,unlabelled,60.28,Coiled coil
+4742261,NM_002470.4(MYH3):c.4064A>G (p.Lys1355Arg),p.K1355R,1355,K,R,Uncertain significance,unlabelled,50.34,Coiled coil
+2859292,NM_002470.4(MYH3):c.4066G>A (p.Ala1356Thr),p.A1356T,1356,A,T,Uncertain significance,unlabelled,60.03,Coiled coil
+321729,NM_002470.4(MYH3):c.4082C>T (p.Ala1361Val),p.A1361V,1361,A,V,Conflicting classifications of pathogenicity,unlabelled,61.38,Coiled coil
+4933843,NM_002470.4(MYH3):c.4081G>T (p.Ala1361Ser),p.A1361S,1361,A,S,Uncertain significance,unlabelled,61.38,Coiled coil
+2055973,NM_002470.4(MYH3):c.4091A>G (p.Lys1364Arg),p.K1364R,1364,K,R,Uncertain significance,unlabelled,66.5,Coiled coil
+3157691,NM_002470.4(MYH3):c.4097A>G (p.Asn1366Ser),p.N1366S,1366,N,S,Uncertain significance,unlabelled,65.12,Coiled coil
+2155442,NM_002470.4(MYH3):c.4100G>A (p.Ser1367Asn),p.S1367N,1367,S,N,Uncertain significance,unlabelled,64.06,Coiled coil
+3603710,NM_002470.4(MYH3):c.4101T>A (p.Ser1367Arg),p.S1367R,1367,S,R,Uncertain significance,unlabelled,64.06,Coiled coil
+5005680,NM_002470.4(MYH3):c.4103A>G (p.Glu1368Gly),p.E1368G,1368,E,G,Uncertain significance,both,62.31,Coiled coil
+321728,NM_002470.4(MYH3):c.4109C>T (p.Ala1370Val),p.A1370V,1370,A,V,Conflicting classifications of pathogenicity,distal_arthrogryposis,61.78,Coiled coil
+2046421,NM_002470.4(MYH3):c.4113G>T (p.Gln1371His),p.Q1371H,1371,Q,H,Uncertain significance,unlabelled,63.69,Coiled coil
+4114766,NM_002470.4(MYH3):c.4121C>T (p.Thr1374Ile),p.T1374I,1374,T,I,Uncertain significance,unlabelled,57.47,Coiled coil
+587607,NM_002470.4(MYH3):c.4129G>C (p.Glu1377Gln),p.E1377Q,1377,E,Q,Uncertain significance,both,58.25,Coiled coil
+5025112,NM_002470.4(MYH3):c.4129G>A (p.Glu1377Lys),p.E1377K,1377,E,K,Uncertain significance,unlabelled,58.25,Coiled coil
+1966409,NM_002470.4(MYH3):c.4133C>T (p.Thr1378Met),p.T1378M,1378,T,M,Uncertain significance,unlabelled,55.69,Coiled coil
+2709384,NM_002470.4(MYH3):c.4138G>A (p.Ala1380Thr),p.A1380T,1380,A,T,Uncertain significance,unlabelled,45.5,Coiled coil
+2788893,NM_002470.4(MYH3):c.4139C>T (p.Ala1380Val),p.A1380V,1380,A,V,Uncertain significance,unlabelled,45.5,Coiled coil
+1706956,NM_002470.4(MYH3):c.4141A>G (p.Ile1381Val),p.I1381V,1381,I,V,Uncertain significance,unlabelled,49.06,Coiled coil
+3573754,NM_002470.4(MYH3):c.4142T>C (p.Ile1381Thr),p.I1381T,1381,I,T,Uncertain significance,unlabelled,49.06,Coiled coil
+886990,NM_002470.4(MYH3):c.4148G>A (p.Arg1383His),p.R1383H,1383,R,H,Uncertain significance,distal_arthrogryposis,46.75,Coiled coil
+1921702,NM_002470.4(MYH3):c.4147C>T (p.Arg1383Cys),p.R1383C,1383,R,C,Uncertain significance,unlabelled,46.75,Coiled coil
+1930447,NM_002470.4(MYH3):c.4156G>C (p.Glu1386Gln),p.E1386Q,1386,E,Q,Uncertain significance,unlabelled,48.25,Coiled coil
+3297445,NM_002470.4(MYH3):c.4180C>G (p.Leu1394Val),p.L1394V,1394,L,V,Uncertain significance,unlabelled,52.72,Coiled coil
+3297444,NM_002470.4(MYH3):c.4183G>A (p.Ala1395Thr),p.A1395T,1395,A,T,Uncertain significance,unlabelled,66.19,Coiled coil
+2721229,NM_002470.4(MYH3):c.4189C>T (p.Arg1397Cys),p.R1397C,1397,R,C,Uncertain significance,unlabelled,67,Coiled coil
+4933842,NM_002470.4(MYH3):c.4190G>A (p.Arg1397His),p.R1397H,1397,R,H,Uncertain significance,unlabelled,67,Coiled coil
+2171905,NM_002470.4(MYH3):c.4204G>A (p.Glu1402Lys),p.E1402K,1402,E,K,Uncertain significance,unlabelled,69.88,Coiled coil
+2087106,NM_002470.4(MYH3):c.4213G>A (p.Val1405Ile),p.V1405I,1405,V,I,Uncertain significance,unlabelled,70.31,Coiled coil
+3355909,NM_002470.4(MYH3):c.4214T>C (p.Val1405Ala),p.V1405A,1405,V,A,Uncertain significance,unlabelled,70.31,Coiled coil
+1699872,NM_002470.4(MYH3):c.4217A>G (p.Glu1406Gly),p.E1406G,1406,E,G,Uncertain significance,unlabelled,71.81,Coiled coil
+3634445,NM_002470.4(MYH3):c.4218G>C (p.Glu1406Asp),p.E1406D,1406,E,D,Uncertain significance,unlabelled,71.81,Coiled coil
+3400784,NM_002470.4(MYH3):c.4229C>T (p.Ala1410Val),p.A1410V,1410,A,V,Uncertain significance,unlabelled,68.12,Coiled coil
+4685059,NM_002470.4(MYH3):c.4232A>T (p.Lys1411Ile),p.K1411I,1411,K,I,Uncertain significance,unlabelled,65.5,Coiled coil
+321726,NM_002470.4(MYH3):c.4238C>T (p.Ala1413Val),p.A1413V,1413,A,V,Conflicting classifications of pathogenicity,distal_arthrogryposis,69.38,Coiled coil
+1065365,NM_002470.4(MYH3):c.4244T>G (p.Leu1415Arg),p.L1415R,1415,L,R,Likely pathogenic,unlabelled,56.69,Coiled coil
+2849753,NM_002470.4(MYH3):c.4262G>A (p.Arg1421Lys),p.R1421K,1421,R,K,Uncertain significance,unlabelled,64.56,Coiled coil
+4702404,NM_002470.4(MYH3):c.4263G>T (p.Arg1421Ser),p.R1421S,1421,R,S,Uncertain significance,unlabelled,64.56,Coiled coil
+1356765,NM_002470.4(MYH3):c.4292T>C (p.Val1431Ala),p.V1431A,1431,V,A,Uncertain significance,unlabelled,70.62,Coiled coil
+4114769,NM_002470.4(MYH3):c.4294G>C (p.Asp1432His),p.D1432H,1432,D,H,Uncertain significance,unlabelled,63.81,Coiled coil
+2729019,NM_002470.4(MYH3):c.4306G>C (p.Ala1436Pro),p.A1436P,1436,A,P,Uncertain significance,unlabelled,61,Coiled coil
+1701310,NM_002470.4(MYH3):c.4313C>T (p.Ser1438Phe),p.S1438F,1438,S,F,Uncertain significance,unlabelled,69.5,Coiled coil
+3339646,NM_002470.4(MYH3):c.4313C>G (p.Ser1438Cys),p.S1438C,1438,S,C,Uncertain significance,unlabelled,69.5,Coiled coil
+1405358,NM_002470.4(MYH3):c.4321G>A (p.Ala1441Thr),p.A1441T,1441,A,T,Uncertain significance,unlabelled,69.81,Coiled coil
+1628803,NM_002470.4(MYH3):c.4324G>A (p.Ala1442Thr),p.A1442T,1442,A,T,Conflicting classifications of pathogenicity,unlabelled,69.94,Coiled coil
+2139461,NM_002470.4(MYH3):c.4324G>T (p.Ala1442Ser),p.A1442S,1442,A,S,Uncertain significance,unlabelled,69.94,Coiled coil
+4697823,NM_002470.4(MYH3):c.4340A>G (p.Gln1447Arg),p.Q1447R,1447,Q,R,Uncertain significance,unlabelled,60.75,Coiled coil
+3641507,NM_002470.4(MYH3):c.4354A>G (p.Lys1452Glu),p.K1452E,1452,K,E,Uncertain significance,unlabelled,78.44,Coiled coil
+772237,NM_002470.4(MYH3):c.4358T>C (p.Val1453Ala),p.V1453A,1453,V,A,Likely benign,unlabelled,76.06,Coiled coil
+2082339,NM_002470.4(MYH3):c.4357G>A (p.Val1453Met),p.V1453M,1453,V,M,Uncertain significance,unlabelled,76.06,Coiled coil
+3677027,NM_002470.4(MYH3):c.4382G>A (p.Cys1461Tyr),p.C1461Y,1461,C,Y,Uncertain significance,unlabelled,71.06,Coiled coil
+2222439,NM_002470.4(MYH3):c.4405G>A (p.Glu1469Lys),p.E1469K,1469,E,K,Uncertain significance,unlabelled,81.25,Coiled coil
+2422128,NM_002470.4(MYH3):c.4411T>C (p.Ser1471Pro),p.S1471P,1471,S,P,Uncertain significance,unlabelled,82,Coiled coil
+2822052,NM_002470.4(MYH3):c.4424C>T (p.Ser1475Phe),p.S1475F,1475,S,F,Uncertain significance,unlabelled,80.94,Coiled coil
+2867189,NM_002470.4(MYH3):c.4424C>A (p.Ser1475Tyr),p.S1475Y,1475,S,Y,Uncertain significance,unlabelled,80.94,Coiled coil
+1936771,NM_002470.4(MYH3):c.4426C>T (p.Arg1476Cys),p.R1476C,1476,R,C,Uncertain significance,unlabelled,84.06,Coiled coil
+2336487,NM_002470.4(MYH3):c.4427G>A (p.Arg1476His),p.R1476H,1476,R,H,Uncertain significance,unlabelled,84.06,Coiled coil
+1939919,NM_002470.4(MYH3):c.4430C>T (p.Ser1477Phe),p.S1477F,1477,S,F,Uncertain significance,unlabelled,84.81,Coiled coil
+2896819,NM_002470.4(MYH3):c.4429T>G (p.Ser1477Ala),p.S1477A,1477,S,A,Likely benign,unlabelled,84.81,Coiled coil
+2086162,NM_002470.4(MYH3):c.4434G>C (p.Leu1478Phe),p.L1478F,1478,L,F,Uncertain significance,unlabelled,84.06,Coiled coil
+3915544,NM_002470.4(MYH3):c.4433T>C (p.Leu1478Ser),p.L1478S,1478,L,S,Uncertain significance,unlabelled,84.06,Coiled coil
+4800670,NM_002470.4(MYH3):c.4445T>C (p.Leu1482Pro),p.L1482P,1482,L,P,Uncertain significance,unlabelled,80.56,Coiled coil
+885072,NM_002470.4(MYH3):c.4451A>G (p.Lys1484Arg),p.K1484R,1484,K,R,Benign/Likely benign,unlabelled,84.75,Coiled coil
+3012505,NM_002470.4(MYH3):c.4453C>G (p.Leu1485Val),p.L1485V,1485,L,V,Uncertain significance,unlabelled,82.06,Coiled coil
+2727292,NM_002470.4(MYH3):c.4468G>A (p.Glu1490Lys),p.E1490K,1490,E,K,Uncertain significance,unlabelled,81.5,Coiled coil
+2198288,NM_002470.4(MYH3):c.4475C>T (p.Ala1492Val),p.A1492V,1492,A,V,Uncertain significance,unlabelled,83.12,Coiled coil
+2157569,NM_002470.4(MYH3):c.4481A>C (p.Asp1494Ala),p.D1494A,1494,D,A,Uncertain significance,unlabelled,81.69,Coiled coil
+4745393,NM_002470.4(MYH3):c.4487T>G (p.Leu1496Arg),p.L1496R,1496,L,R,Uncertain significance,unlabelled,79.31,Coiled coil
+2724752,NM_002470.4(MYH3):c.4495G>C (p.Val1499Leu),p.V1499L,1499,V,L,Uncertain significance,unlabelled,81.75,Coiled coil
+3620455,NM_002470.4(MYH3):c.4496T>C (p.Val1499Ala),p.V1499A,1499,V,A,Uncertain significance,unlabelled,81.75,Coiled coil
+3688925,NM_002470.4(MYH3):c.4495G>A (p.Val1499Met),p.V1499M,1499,V,M,Uncertain significance,unlabelled,81.75,Coiled coil
+2241283,NM_002470.4(MYH3):c.4502G>A (p.Arg1501Gln),p.R1501Q,1501,R,Q,Uncertain significance,unlabelled,81.06,Coiled coil
+2719130,NM_002470.4(MYH3):c.4501C>G (p.Arg1501Gly),p.R1501G,1501,R,G,Uncertain significance,unlabelled,81.06,Coiled coil
+2719543,NM_002470.4(MYH3):c.4501C>T (p.Arg1501Trp),p.R1501W,1501,R,W,Uncertain significance,unlabelled,81.06,Coiled coil
+3157713,NM_002470.4(MYH3):c.4515C>G (p.Asn1505Lys),p.N1505K,1505,N,K,Uncertain significance,unlabelled,82.25,Coiled coil
+885071,NM_002470.4(MYH3):c.4529T>C (p.Ile1510Thr),p.I1510T,1510,I,T,Uncertain significance,distal_arthrogryposis,78,Coiled coil
+2196035,NM_002470.4(MYH3):c.4531G>A (p.Ala1511Thr),p.A1511T,1511,A,T,Uncertain significance,unlabelled,80.88,Coiled coil
+4800669,NM_002470.4(MYH3):c.4534G>A (p.Asp1512Asn),p.D1512N,1512,D,N,Uncertain significance,unlabelled,78.75,Coiled coil
+1394750,NM_002470.4(MYH3):c.4543G>C (p.Glu1515Gln),p.E1515Q,1515,E,Q,Uncertain significance,unlabelled,74.12,Coiled coil
+3400782,NM_002470.4(MYH3):c.4543G>A (p.Glu1515Lys),p.E1515K,1515,E,K,Uncertain significance,unlabelled,74.12,Coiled coil
+2057507,NM_002470.4(MYH3):c.4550T>C (p.Ile1517Thr),p.I1517T,1517,I,T,Uncertain significance,unlabelled,69.62,Coiled coil
+2069734,NM_002470.4(MYH3):c.4574A>G (p.His1525Arg),p.H1525R,1525,H,R,Uncertain significance,unlabelled,49.5,Coiled coil
+885070,NM_002470.4(MYH3):c.4591A>G (p.Arg1531Gly),p.R1531G,1531,R,G,Uncertain significance,distal_arthrogryposis,69.69,Coiled coil
+1714428,NM_002470.4(MYH3):c.4593A>C (p.Arg1531Ser),p.R1531S,1531,R,S,Uncertain significance,unlabelled,69.69,Coiled coil
+4800668,NM_002470.4(MYH3):c.4600A>T (p.Ile1534Phe),p.I1534F,1534,I,F,Uncertain significance,unlabelled,75.75,Coiled coil
+2194367,NM_002470.4(MYH3):c.4615G>A (p.Ala1539Thr),p.A1539T,1539,A,T,Uncertain significance,unlabelled,80.81,Coiled coil
+1962340,NM_002470.4(MYH3):c.4626G>C (p.Gln1542His),p.Q1542H,1542,Q,H,Uncertain significance,unlabelled,81,Coiled coil
+2114688,NM_002470.4(MYH3):c.4630G>A (p.Ala1544Thr),p.A1544T,1544,A,T,Uncertain significance,unlabelled,83.38,Coiled coil
+321724,NM_002470.4(MYH3):c.4647G>C (p.Glu1549Asp),p.E1549D,1549,E,D,Uncertain significance,distal_arthrogryposis,83.62,Coiled coil
+711994,NM_002470.4(MYH3):c.4645G>C (p.Glu1549Gln),p.E1549Q,1549,E,Q,Likely benign,unlabelled,83.62,Coiled coil
+2201690,NM_002470.4(MYH3):c.4648G>T (p.Ala1550Ser),p.A1550S,1550,A,S,Uncertain significance,unlabelled,82.69,Coiled coil
+4777085,NM_002470.4(MYH3):c.4649C>G (p.Ala1550Gly),p.A1550G,1550,A,G,Uncertain significance,unlabelled,82.69,Coiled coil
+3664600,NM_002470.4(MYH3):c.4652C>T (p.Ala1551Val),p.A1551V,1551,A,V,Uncertain significance,unlabelled,83.38,Coiled coil
+3384831,NM_002470.4(MYH3):c.4661A>T (p.His1554Leu),p.H1554L,1554,H,L,Uncertain significance,unlabelled,83.38,Coiled coil
+725989,NM_002470.4(MYH3):c.4673A>G (p.Lys1558Arg),p.K1558R,1558,K,R,Likely benign,unlabelled,87.25,Coiled coil
+4767686,NM_002470.4(MYH3):c.4672A>G (p.Lys1558Glu),p.K1558E,1558,K,E,Uncertain significance,unlabelled,87.25,Coiled coil
+4114763,NM_002470.4(MYH3):c.4675A>T (p.Ile1559Phe),p.I1559F,1559,I,F,Uncertain significance,unlabelled,85.75,Coiled coil
+3020190,NM_002470.4(MYH3):c.4682G>A (p.Arg1561Gln),p.R1561Q,1561,R,Q,Uncertain significance,unlabelled,86.31,Coiled coil
+4742923,NM_002470.4(MYH3):c.4681C>G (p.Arg1561Gly),p.R1561G,1561,R,G,Uncertain significance,unlabelled,86.31,Coiled coil
+2723286,NM_002470.4(MYH3):c.4697T>C (p.Leu1566Ser),p.L1566S,1566,L,S,Uncertain significance,unlabelled,84.19,Coiled coil
+3001170,NM_002470.4(MYH3):c.4709A>T (p.Lys1570Ile),p.K1570I,1570,K,I,Uncertain significance,unlabelled,86.44,Coiled coil
+3634444,NM_002470.4(MYH3):c.4712C>T (p.Ser1571Leu),p.S1571L,1571,S,L,Uncertain significance,unlabelled,85.44,Coiled coil
+2778947,NM_002470.4(MYH3):c.4717A>G (p.Ile1573Val),p.I1573V,1573,I,V,Uncertain significance,unlabelled,84.69,Coiled coil
+3238787,NM_002470.4(MYH3):c.4721A>T (p.Asp1574Val),p.D1574V,1574,D,V,Uncertain significance,vertebral_fusion,83.88,Coiled coil
+2087604,NM_002470.4(MYH3):c.4723A>G (p.Arg1575Gly),p.R1575G,1575,R,G,Uncertain significance,unlabelled,84.25,Coiled coil
+2182409,NM_002470.4(MYH3):c.4729A>G (p.Ile1577Val),p.I1577V,1577,I,V,Uncertain significance,unlabelled,83.44,Coiled coil
+2899149,NM_002470.4(MYH3):c.4730T>C (p.Ile1577Thr),p.I1577T,1577,I,T,Uncertain significance,unlabelled,83.44,Coiled coil
+1390300,NM_002470.4(MYH3):c.4732G>A (p.Ala1578Thr),p.A1578T,1578,A,T,Uncertain significance,unlabelled,84.06,Coiled coil
+3634443,NM_002470.4(MYH3):c.4732G>C (p.Ala1578Pro),p.A1578P,1578,A,P,Uncertain significance,unlabelled,84.06,Coiled coil
+2723376,NM_002470.4(MYH3):c.4735G>A (p.Glu1579Lys),p.E1579K,1579,E,K,Uncertain significance,unlabelled,83.5,Coiled coil
+1345441,NM_002470.4(MYH3):c.4753G>A (p.Glu1585Lys),p.E1585K,1585,E,K,Uncertain significance,unlabelled,78.56,Coiled coil
+1970695,NM_002470.4(MYH3):c.4760T>C (p.Leu1587Pro),p.L1587P,1587,L,P,Uncertain significance,unlabelled,80.31,Coiled coil
+1913559,NM_002470.4(MYH3):c.4770C>G (p.Asn1590Lys),p.N1590K,1590,N,K,Uncertain significance,unlabelled,80,Coiled coil
+4705284,NM_002470.4(MYH3):c.4771T>C (p.Tyr1591His),p.Y1591H,1591,Y,H,Uncertain significance,unlabelled,81.12,Coiled coil
+321723,NM_002470.4(MYH3):c.4778G>C (p.Arg1593Thr),p.R1593T,1593,R,T,Uncertain significance,distal_arthrogryposis,76.56,Coiled coil
+3673732,NM_002470.4(MYH3):c.4778G>A (p.Arg1593Lys),p.R1593K,1593,R,K,Uncertain significance,unlabelled,76.56,Coiled coil
+2103600,NM_002470.4(MYH3):c.4783G>A (p.Val1595Met),p.V1595M,1595,V,M,Uncertain significance,unlabelled,77.19,Coiled coil
+1718506,NM_002470.4(MYH3):c.4800C>G (p.Ser1600Arg),p.S1600R,1600,S,R,Uncertain significance,unlabelled,74.5,Coiled coil
+4800667,NM_002470.4(MYH3):c.4798A>C (p.Ser1600Arg),p.S1600R,1600,S,R,Uncertain significance,unlabelled,74.5,Coiled coil
+808230,NM_002470.4(MYH3):c.4801G>A (p.Ala1601Thr),p.A1601T,1601,A,T,Conflicting classifications of pathogenicity,unlabelled,76.62,Coiled coil
+704093,NM_002470.4(MYH3):c.4810G>A (p.Ala1604Thr),p.A1604T,1604,A,T,Conflicting classifications of pathogenicity,distal_arthrogryposis,72.38,Coiled coil
+3901489,NM_002470.4(MYH3):c.4813G>A (p.Glu1605Lys),p.E1605K,1605,E,K,Uncertain significance,unlabelled,71.62,Coiled coil
+2664326,NM_002470.4(MYH3):c.4816G>T (p.Val1606Leu),p.V1606L,1606,V,L,Uncertain significance,distal_arthrogryposis,72.12,Coiled coil
+1982973,NM_002470.4(MYH3):c.4819C>T (p.Arg1607Trp),p.R1607W,1607,R,W,Uncertain significance,unlabelled,72.25,Coiled coil
+2412289,NM_002470.4(MYH3):c.4820G>A (p.Arg1607Gln),p.R1607Q,1607,R,Q,Uncertain significance,unlabelled,72.25,Coiled coil
+522656,NM_002470.4(MYH3):c.4826G>A (p.Arg1609Lys),p.R1609K,1609,R,K,Uncertain significance,distal_arthrogryposis,71.69,Coiled coil
+1471249,NM_002470.4(MYH3):c.4840C>T (p.Arg1614Trp),p.R1614W,1614,R,W,Uncertain significance,both,72.88,Coiled coil
+2080299,NM_002470.4(MYH3):c.4841G>A (p.Arg1614Gln),p.R1614Q,1614,R,Q,Uncertain significance,unlabelled,72.88,Coiled coil
+1915699,NM_002470.4(MYH3):c.4857G>A (p.Met1619Ile),p.M1619I,1619,M,I,Uncertain significance,unlabelled,70.75,Coiled coil
+1510538,NM_002470.4(MYH3):c.4862G>A (p.Gly1621Glu),p.G1621E,1621,G,E,Uncertain significance,unlabelled,73.12,Coiled coil
+2137921,NM_002470.4(MYH3):c.4865A>C (p.Asp1622Ala),p.D1622A,1622,D,A,Uncertain significance,unlabelled,73.19,Coiled coil
+3297446,NM_002470.4(MYH3):c.4865A>T (p.Asp1622Val),p.D1622V,1622,D,V,Uncertain significance,unlabelled,73.19,Coiled coil
+4800666,NM_002470.4(MYH3):c.4864G>A (p.Asp1622Asn),p.D1622N,1622,D,N,Uncertain significance,unlabelled,73.19,Coiled coil
+4700164,NM_002470.4(MYH3):c.4878C>G (p.Ile1626Met),p.I1626M,1626,I,M,Uncertain significance,unlabelled,74.62,Coiled coil
+3611780,NM_002470.4(MYH3):c.4880A>C (p.Glu1627Ala),p.E1627A,1627,E,A,Uncertain significance,unlabelled,77.69,Coiled coil
+1347321,NM_002470.4(MYH3):c.4893C>A (p.Ser1631Arg),p.S1631R,1631,S,R,Uncertain significance,unlabelled,78.06,Coiled coil
+3915536,NM_002470.4(MYH3):c.4897G>A (p.Ala1633Thr),p.A1633T,1633,A,T,Uncertain significance,unlabelled,78.44,Coiled coil
+3628369,NM_002470.4(MYH3):c.4902C>G (p.Asn1634Lys),p.N1634K,1634,N,K,Uncertain significance,unlabelled,81.69,Coiled coil
+4114762,NM_002470.4(MYH3):c.4901A>G (p.Asn1634Ser),p.N1634S,1634,N,S,Uncertain significance,unlabelled,81.69,Coiled coil
+2049731,NM_002470.4(MYH3):c.4903C>G (p.Arg1635Gly),p.R1635G,1635,R,G,Uncertain significance,unlabelled,78.31,Coiled coil
+2727355,NM_002470.4(MYH3):c.4903C>T (p.Arg1635Cys),p.R1635C,1635,R,C,Uncertain significance,unlabelled,78.31,Coiled coil
+2764040,NM_002470.4(MYH3):c.4904G>A (p.Arg1635His),p.R1635H,1635,R,H,Uncertain significance,unlabelled,78.31,Coiled coil
+211555,NM_002470.4(MYH3):c.4910C>T (p.Ala1637Val),p.A1637V,1637,A,V,Conflicting classifications of pathogenicity,distal_arthrogryposis,79.38,Coiled coil
+2196727,NM_002470.4(MYH3):c.4913C>T (p.Ala1638Val),p.A1638V,1638,A,V,Uncertain significance,unlabelled,81,Coiled coil
+4747700,NM_002470.4(MYH3):c.4912G>A (p.Ala1638Thr),p.A1638T,1638,A,T,Uncertain significance,unlabelled,81,Coiled coil
+2059183,NM_002470.4(MYH3):c.4917G>T (p.Glu1639Asp),p.E1639D,1639,E,D,Uncertain significance,unlabelled,79.12,Coiled coil
+321722,NM_002470.4(MYH3):c.4925A>G (p.Lys1642Arg),p.K1642R,1642,K,R,Uncertain significance,unlabelled,79.62,Coiled coil
+2831580,NM_002470.4(MYH3):c.4925A>C (p.Lys1642Thr),p.K1642T,1642,K,T,Uncertain significance,unlabelled,79.62,Coiled coil
+3876395,NM_002470.4(MYH3):c.4930C>T (p.Leu1644Phe),p.L1644F,1644,L,F,Uncertain significance,unlabelled,76.88,Coiled coil
+4933840,NM_002470.4(MYH3):c.4940T>C (p.Val1647Ala),p.V1647A,1647,V,A,Uncertain significance,unlabelled,77.94,Coiled coil
+2007612,NM_002470.4(MYH3):c.4949A>G (p.Gln1650Arg),p.Q1650R,1650,Q,R,Uncertain significance,unlabelled,77.38,Coiled coil
+4811427,NM_002470.4(MYH3):c.4958A>T (p.Asp1653Val),p.D1653V,1653,D,V,Uncertain significance,unlabelled,77.06,Coiled coil
+1525952,NM_002470.4(MYH3):c.4961C>T (p.Thr1654Met),p.T1654M,1654,T,M,Uncertain significance,unlabelled,76.62,Coiled coil
+4738313,NM_002470.4(MYH3):c.4984C>T (p.Leu1662Phe),p.L1662F,1662,L,F,Uncertain significance,unlabelled,75.25,Coiled coil
+1188002,NM_002470.4(MYH3):c.4987C>T (p.Arg1663Trp),p.R1663W,1663,R,W,Conflicting classifications of pathogenicity,unlabelled,75.75,Coiled coil
+1370997,NM_002470.4(MYH3):c.4987C>G (p.Arg1663Gly),p.R1663G,1663,R,G,Uncertain significance,unlabelled,75.75,Coiled coil
+2757312,NM_002470.4(MYH3):c.4988G>A (p.Arg1663Gln),p.R1663Q,1663,R,Q,Uncertain significance,unlabelled,75.75,Coiled coil
+1706746,NM_002470.4(MYH3):c.4991G>A (p.Gly1664Asp),p.G1664D,1664,G,D,Uncertain significance,unlabelled,76,Coiled coil
+3157723,NM_002470.4(MYH3):c.5010G>T (p.Glu1670Asp),p.E1670D,1670,E,D,Uncertain significance,unlabelled,71.94,Coiled coil
+4933839,NM_002470.4(MYH3):c.5015T>C (p.Leu1672Pro),p.L1672P,1672,L,P,Uncertain significance,unlabelled,74.31,Coiled coil
+2122476,NM_002470.4(MYH3):c.5017G>A (p.Ala1673Thr),p.A1673T,1673,A,T,Uncertain significance,unlabelled,73.81,Coiled coil
+3617403,NM_002470.4(MYH3):c.5018C>T (p.Ala1673Val),p.A1673V,1673,A,V,Uncertain significance,unlabelled,73.81,Coiled coil
+2550642,NM_002470.4(MYH3):c.5021T>C (p.Ile1674Thr),p.I1674T,1674,I,T,Uncertain significance,unlabelled,72.56,Coiled coil
+2137902,NM_002470.4(MYH3):c.5028G>T (p.Glu1676Asp),p.E1676D,1676,E,D,Uncertain significance,unlabelled,70.62,Coiled coil
+2079765,NM_002470.4(MYH3):c.5030G>A (p.Arg1677His),p.R1677H,1677,R,H,Uncertain significance,unlabelled,69.62,Coiled coil
+2085115,NM_002470.4(MYH3):c.5029C>T (p.Arg1677Cys),p.R1677C,1677,R,C,Uncertain significance,unlabelled,69.62,Coiled coil
+2719915,NM_002470.4(MYH3):c.5039A>G (p.Asn1680Ser),p.N1680S,1680,N,S,Uncertain significance,unlabelled,70,Coiled coil
+2770404,NM_002470.4(MYH3):c.5039A>T (p.Asn1680Ile),p.N1680I,1680,N,I,Uncertain significance,unlabelled,70,Coiled coil
+1357951,NM_002470.4(MYH3):c.5048A>C (p.Gln1683Pro),p.Q1683P,1683,Q,P,Uncertain significance,unlabelled,68.75,Coiled coil
+2851092,NM_002470.4(MYH3):c.5053G>A (p.Glu1685Lys),p.E1685K,1685,E,K,Uncertain significance,unlabelled,57.84,Coiled coil
+3400786,NM_002470.4(MYH3):c.5057T>C (p.Val1686Ala),p.V1686A,1686,V,A,Uncertain significance,unlabelled,58.94,Coiled coil
+1913888,NM_002470.4(MYH3):c.5068C>T (p.Arg1690Trp),p.R1690W,1690,R,W,Uncertain significance,unlabelled,61.22,Coiled coil
+1936674,NM_002470.4(MYH3):c.5069G>A (p.Arg1690Gln),p.R1690Q,1690,R,Q,Uncertain significance,unlabelled,61.22,Coiled coil
+1699579,NM_002470.4(MYH3):c.5071G>C (p.Ala1691Pro),p.A1691P,1691,A,P,Uncertain significance,unlabelled,58.22,Coiled coil
+771968,NM_002470.4(MYH3):c.5074A>G (p.Thr1692Ala),p.T1692A,1692,T,A,Conflicting classifications of pathogenicity,unlabelled,58.84,Coiled coil
+3681019,NM_002470.4(MYH3):c.5077C>G (p.Leu1693Val),p.L1693V,1693,L,V,Uncertain significance,unlabelled,47.84,Coiled coil
+2095267,NM_002470.4(MYH3):c.5087C>G (p.Thr1696Arg),p.T1696R,1696,T,R,Uncertain significance,unlabelled,55.03,Coiled coil
+3016855,NM_002470.4(MYH3):c.5087C>T (p.Thr1696Met),p.T1696M,1696,T,M,Uncertain significance,unlabelled,55.03,Coiled coil
+2074090,NM_002470.4(MYH3):c.5098C>G (p.Arg1700Gly),p.R1700G,1700,R,G,Uncertain significance,unlabelled,54.88,Coiled coil
+3400776,NM_002470.4(MYH3):c.5099G>A (p.Arg1700Gln),p.R1700Q,1700,R,Q,Uncertain significance,unlabelled,54.88,Coiled coil
+733475,NM_002470.4(MYH3):c.5108C>T (p.Ala1703Val),p.A1703V,1703,A,V,Likely benign,unlabelled,57.25,Coiled coil
+5020812,NM_002470.4(MYH3):c.5119C>T (p.Leu1707Phe),p.L1707F,1707,L,F,Uncertain significance,unlabelled,57.44,Coiled coil
+321721,NM_002470.4(MYH3):c.5134G>C (p.Glu1712Gln),p.E1712Q,1712,E,Q,Uncertain significance,distal_arthrogryposis,70.56,Coiled coil
+1991022,NM_002470.4(MYH3):c.5134G>A (p.Glu1712Lys),p.E1712K,1712,E,K,Uncertain significance,both,70.56,Coiled coil
+3915542,NM_002470.4(MYH3):c.5140G>A (p.Val1714Met),p.V1714M,1714,V,M,Uncertain significance,unlabelled,69.19,Coiled coil
+3632513,NM_002470.4(MYH3):c.5147T>C (p.Leu1716Pro),p.L1716P,1716,L,P,Uncertain significance,unlabelled,74.75,Coiled coil
+2038806,NM_002470.4(MYH3):c.5179A>G (p.Thr1727Ala),p.T1727A,1727,T,A,Conflicting classifications of pathogenicity,unlabelled,75.25,Coiled coil
+1501006,NM_002470.4(MYH3):c.5194G>A (p.Glu1732Lys),p.E1732K,1732,E,K,Uncertain significance,unlabelled,74.5,Coiled coil
+1706113,NM_002470.4(MYH3):c.5195A>C (p.Glu1732Ala),p.E1732A,1732,E,A,Uncertain significance,unlabelled,74.5,Coiled coil
+211556,NM_002470.4(MYH3):c.5198C>A (p.Thr1733Lys),p.T1733K,1733,T,K,Conflicting classifications of pathogenicity,unlabelled,76.88,Coiled coil
+3776037,NM_002470.4(MYH3):c.5201A>C (p.Asp1734Ala),p.D1734A,1734,D,A,Uncertain significance,vertebral_fusion,75.31,Coiled coil
+2797243,NM_002470.4(MYH3):c.5208G>T (p.Met1736Ile),p.M1736I,1736,M,I,Uncertain significance,unlabelled,76.31,Coiled coil
+4760996,NM_002470.4(MYH3):c.5207T>C (p.Met1736Thr),p.M1736T,1736,M,T,Uncertain significance,unlabelled,76.31,Coiled coil
+2818939,NM_002470.4(MYH3):c.5212C>G (p.Leu1738Val),p.L1738V,1738,L,V,Uncertain significance,unlabelled,72.25,Coiled coil
+1446259,NM_002470.4(MYH3):c.5224G>A (p.Val1742Ile),p.V1742I,1742,V,I,Uncertain significance,unlabelled,72.81,Coiled coil
+888128,NM_002470.4(MYH3):c.5231A>G (p.Asp1744Gly),p.D1744G,1744,D,G,Conflicting classifications of pathogenicity,distal_arthrogryposis,73.38,Coiled coil
+2055904,NM_002470.4(MYH3):c.5230G>A (p.Asp1744Asn),p.D1744N,1744,D,N,Uncertain significance,unlabelled,73.38,Coiled coil
+1410296,NM_002470.4(MYH3):c.5233G>A (p.Ala1745Thr),p.A1745T,1745,A,T,Uncertain significance,unlabelled,70.06,Coiled coil
+4800665,NM_002470.4(MYH3):c.5242G>T (p.Asp1748Tyr),p.D1748Y,1748,D,Y,Uncertain significance,unlabelled,69.81,Coiled coil
+931339,NM_002470.4(MYH3):c.5251A>G (p.Asn1751Asp),p.N1751D,1751,N,D,Uncertain significance,distal_arthrogryposis,70.69,Coiled coil
+3573706,NM_002470.4(MYH3):c.5252A>G (p.Asn1751Ser),p.N1751S,1751,N,S,Uncertain significance,unlabelled,70.69,Coiled coil
+129664,NM_002470.4(MYH3):c.5254G>A (p.Ala1752Thr),p.A1752T,1752,A,T,Benign,unlabelled,64.5,Coiled coil
+704293,NM_002470.4(MYH3):c.5254G>T (p.Ala1752Ser),p.A1752S,1752,A,S,Benign/Likely benign,unlabelled,64.5,Coiled coil
+3718862,NM_002470.4(MYH3):c.5263A>G (p.Lys1755Glu),p.K1755E,1755,K,E,Uncertain significance,unlabelled,65.75,Coiled coil
+1957848,NM_002470.4(MYH3):c.5267C>T (p.Ala1756Val),p.A1756V,1756,A,V,Uncertain significance,unlabelled,57.94,Coiled coil
+1309912,NM_002470.4(MYH3):c.5269A>G (p.Lys1757Glu),p.K1757E,1757,K,E,Uncertain significance,unlabelled,67.12,Coiled coil
+2275213,NM_002470.4(MYH3):c.5279T>C (p.Ile1760Thr),p.I1760T,1760,I,T,Uncertain significance,unlabelled,63.22,Coiled coil
+1523500,NM_002470.4(MYH3):c.5282C>T (p.Thr1761Met),p.T1761M,1761,T,M,Uncertain significance,unlabelled,63.88,Coiled coil
+2197013,NM_002470.4(MYH3):c.5282C>A (p.Thr1761Lys),p.T1761K,1761,T,K,Uncertain significance,unlabelled,63.88,Coiled coil
+4809787,NM_002470.4(MYH3):c.5281A>G (p.Thr1761Ala),p.T1761A,1761,T,A,Uncertain significance,unlabelled,63.88,Coiled coil
+4883299,NM_002470.4(MYH3):c.5282C>G (p.Thr1761Arg),p.T1761R,1761,T,R,Uncertain significance,unlabelled,63.88,Coiled coil
+2722447,NM_002470.4(MYH3):c.5286C>G (p.Asp1762Glu),p.D1762E,1762,D,E,Uncertain significance,unlabelled,59.56,Coiled coil
+4860548,NM_002470.4(MYH3):c.5291C>T (p.Ala1764Val),p.A1764V,1764,A,V,Uncertain significance,unlabelled,60.78,Coiled coil
+321717,NM_002470.4(MYH3):c.5299G>A (p.Ala1767Thr),p.A1767T,1767,A,T,Conflicting classifications of pathogenicity,distal_arthrogryposis,56.5,Coiled coil
+1979110,NM_002470.4(MYH3):c.5300C>T (p.Ala1767Val),p.A1767V,1767,A,V,Uncertain significance,unlabelled,56.5,Coiled coil
+2629645,NM_002470.4(MYH3):c.5308C>A (p.Leu1770Met),p.L1770M,1770,L,M,Uncertain significance,unlabelled,52.41,Coiled coil
+3581605,NM_002470.4(MYH3):c.5316G>C (p.Lys1772Asn),p.K1772N,1772,K,N,Uncertain significance,both,55.5,Coiled coil
+3696878,NM_002470.4(MYH3):c.5314A>G (p.Lys1772Glu),p.K1772E,1772,K,E,Uncertain significance,unlabelled,55.5,Coiled coil
+1520248,NM_002470.4(MYH3):c.5318A>C (p.Glu1773Ala),p.E1773A,1773,E,A,Uncertain significance,unlabelled,51.09,Coiled coil
+3696877,NM_002470.4(MYH3):c.5317G>C (p.Glu1773Gln),p.E1773Q,1773,E,Q,Uncertain significance,unlabelled,51.09,Coiled coil
+3669957,NM_002470.4(MYH3):c.5329A>G (p.Ser1777Gly),p.S1777G,1777,S,G,Uncertain significance,unlabelled,53.56,Coiled coil
+2725211,NM_002470.4(MYH3):c.5332G>A (p.Ala1778Thr),p.A1778T,1778,A,T,Uncertain significance,both,58.69,Coiled coil
+3675887,NM_002470.4(MYH3):c.5335C>G (p.His1779Asp),p.H1779D,1779,H,D,Uncertain significance,unlabelled,57.91,Coiled coil
+4114768,NM_002470.4(MYH3):c.5341G>A (p.Glu1781Lys),p.E1781K,1781,E,K,Uncertain significance,unlabelled,60.34,Coiled coil
+2061812,NM_002470.4(MYH3):c.5345G>A (p.Arg1782Gln),p.R1782Q,1782,R,Q,Uncertain significance,unlabelled,60.03,Coiled coil
+2078340,NM_002470.4(MYH3):c.5344C>T (p.Arg1782Trp),p.R1782W,1782,R,W,Uncertain significance,unlabelled,60.03,Coiled coil
+2839555,NM_002470.4(MYH3):c.5369C>A (p.Thr1790Lys),p.T1790K,1790,T,K,Uncertain significance,unlabelled,57.78,Coiled coil
+3619513,NM_002470.4(MYH3):c.5369C>T (p.Thr1790Met),p.T1790M,1790,T,M,Uncertain significance,unlabelled,57.78,Coiled coil
+2060465,NM_002470.4(MYH3):c.5372T>C (p.Val1791Ala),p.V1791A,1791,V,A,Uncertain significance,unlabelled,57.56,Coiled coil
+2397612,NM_002470.4(MYH3):c.5387A>G (p.His1796Arg),p.H1796R,1796,H,R,Uncertain significance,unlabelled,61.5,Coiled coil
+321715,NM_002470.4(MYH3):c.5390G>A (p.Arg1797His),p.R1797H,1797,R,H,Conflicting classifications of pathogenicity,unlabelled,57.31,Coiled coil
+2050313,NM_002470.4(MYH3):c.5405A>C (p.Glu1802Ala),p.E1802A,1802,E,A,Uncertain significance,unlabelled,54.38,Coiled coil
+2331394,NM_002470.4(MYH3):c.5404G>A (p.Glu1802Lys),p.E1802K,1802,E,K,Uncertain significance,unlabelled,54.38,Coiled coil
+4800663,NM_002470.4(MYH3):c.5408A>T (p.Gln1803Leu),p.Q1803L,1803,Q,L,Uncertain significance,unlabelled,55.06,Coiled coil
+1392838,NM_002470.4(MYH3):c.5414C>T (p.Ala1805Val),p.A1805V,1805,A,V,Uncertain significance,unlabelled,50.84,Coiled coil
+4781249,NM_002470.4(MYH3):c.5423G>A (p.Gly1808Asp),p.G1808D,1808,G,D,Uncertain significance,unlabelled,51.66,Coiled coil
+2052456,NM_002470.4(MYH3):c.5425G>A (p.Gly1809Arg),p.G1809R,1809,G,R,Uncertain significance,unlabelled,49.09,Coiled coil
+4114764,NM_002470.4(MYH3):c.5426G>A (p.Gly1809Glu),p.G1809E,1809,G,E,Uncertain significance,unlabelled,49.09,Coiled coil
+2703597,NM_002470.4(MYH3):c.5441A>G (p.Gln1814Arg),p.Q1814R,1814,Q,R,Uncertain significance,unlabelled,59.5,Coiled coil
+1675303,NM_002470.4(MYH3):c.5457G>C (p.Arg1819Ser),p.R1819S,1819,R,S,Uncertain significance,vertebral_fusion,65.12,Coiled coil
+2052532,NM_002470.4(MYH3):c.5462G>T (p.Arg1821Leu),p.R1821L,1821,R,L,Uncertain significance,unlabelled,70.06,Coiled coil
+2729514,NM_002470.4(MYH3):c.5462G>A (p.Arg1821Gln),p.R1821Q,1821,R,Q,Uncertain significance,unlabelled,70.06,Coiled coil
+4086439,NM_002470.4(MYH3):c.5466G>T (p.Glu1822Asp),p.E1822D,1822,E,D,Uncertain significance,unlabelled,68,Coiled coil
+2257067,NM_002470.4(MYH3):c.5468T>G (p.Leu1823Arg),p.L1823R,1823,L,R,Uncertain significance,unlabelled,65.38,Coiled coil
+930995,NM_002470.4(MYH3):c.5473T>C (p.Phe1825Leu),p.F1825L,1825,F,L,Uncertain significance,distal_arthrogryposis,74.44,Coiled coil
+1929278,NM_002470.4(MYH3):c.5475T>G (p.Phe1825Leu),p.F1825L,1825,F,L,Uncertain significance,unlabelled,74.44,Coiled coil
+2808759,NM_002470.4(MYH3):c.5473T>G (p.Phe1825Val),p.F1825V,1825,F,V,Uncertain significance,unlabelled,74.44,Coiled coil
+2831077,NM_002470.4(MYH3):c.5480T>C (p.Leu1827Pro),p.L1827P,1827,L,P,Uncertain significance,unlabelled,65.75,Coiled coil
+1716902,NM_002470.4(MYH3):c.5490G>T (p.Glu1830Asp),p.E1830D,1830,E,D,Uncertain significance,unlabelled,64.44,Coiled coil
+4278838,NM_002470.4(MYH3):c.5488G>C (p.Glu1830Gln),p.E1830Q,1830,E,Q,Uncertain significance,unlabelled,64.44,Coiled coil
+1413895,NM_002470.4(MYH3):c.5494A>G (p.Lys1832Glu),p.K1832E,1832,K,E,Uncertain significance,unlabelled,70.5,Coiled coil
+3915540,NM_002470.4(MYH3):c.5498A>C (p.Lys1833Thr),p.K1833T,1833,K,T,Uncertain significance,unlabelled,69.38,Coiled coil
+2098388,NM_002470.4(MYH3):c.5504C>A (p.Thr1835Lys),p.T1835K,1835,T,K,Uncertain significance,unlabelled,71.31,Coiled coil
+4880344,NM_002470.4(MYH3):c.5515A>G (p.Lys1839Glu),p.K1839E,1839,K,E,Uncertain significance,unlabelled,63.97,Coiled coil
+624096,NM_002470.4(MYH3):c.5528A>G (p.Lys1843Arg),p.K1843R,1843,K,R,Uncertain significance,unlabelled,61.47,Coiled coil
+2709234,NM_002470.4(MYH3):c.5529G>T (p.Lys1843Asn),p.K1843N,1843,K,N,Uncertain significance,unlabelled,61.47,Coiled coil
+2761078,NM_002470.4(MYH3):c.5531A>T (p.Tyr1844Phe),p.Y1844F,1844,Y,F,Uncertain significance,unlabelled,62.06,Coiled coil
+4933838,NM_002470.4(MYH3):c.5531A>G (p.Tyr1844Cys),p.Y1844C,1844,Y,C,Uncertain significance,unlabelled,62.06,Coiled coil
+4933837,NM_002470.4(MYH3):c.5533G>A (p.Glu1845Lys),p.E1845K,1845,E,K,Uncertain significance,unlabelled,65.75,Coiled coil
+2040397,NM_002470.4(MYH3):c.5536C>T (p.Arg1846Trp),p.R1846W,1846,R,W,Uncertain significance,unlabelled,66.06,Coiled coil
+1698379,NM_002470.4(MYH3):c.5555C>T (p.Thr1852Met),p.T1852M,1852,T,M,Conflicting classifications of pathogenicity,unlabelled,71,Coiled coil
+2903828,NM_002470.4(MYH3):c.5557T>C (p.Tyr1853His),p.Y1853H,1853,Y,H,Uncertain significance,unlabelled,71.31,Coiled coil
+3634442,NM_002470.4(MYH3):c.5558A>G (p.Tyr1853Cys),p.Y1853C,1853,Y,C,Uncertain significance,unlabelled,71.31,Coiled coil
+3400779,NM_002470.4(MYH3):c.5561A>G (p.Gln1854Arg),p.Q1854R,1854,Q,R,Uncertain significance,unlabelled,71.5,Coiled coil
+4933836,NM_002470.4(MYH3):c.5578A>G (p.Lys1860Glu),p.K1860E,1860,K,E,Uncertain significance,unlabelled,76.12,Coiled coil
+1065447,NM_002470.4(MYH3):c.5618A>C (p.Gln1873Pro),p.Q1873P,1873,Q,P,Uncertain significance,vertebral_fusion,70,Coiled coil
+4886021,NM_002470.4(MYH3):c.5618A>G (p.Gln1873Arg),p.Q1873R,1873,Q,R,Uncertain significance,unlabelled,70,Coiled coil
+1371435,NM_002470.4(MYH3):c.5620G>A (p.Val1874Met),p.V1874M,1874,V,M,Likely benign,unlabelled,74.56,Coiled coil
+4799326,NM_002470.4(MYH3):c.5621T>C (p.Val1874Ala),p.V1874A,1874,V,A,Uncertain significance,unlabelled,74.56,Coiled coil
+3668359,NM_002470.4(MYH3):c.5636A>G (p.Tyr1879Cys),p.Y1879C,1879,Y,C,Uncertain significance,unlabelled,72.56,Coiled coil
+1987300,NM_002470.4(MYH3):c.5647_5648delinsTT (p.Ala1883Leu),p.A1883L,1883,A,L,Uncertain significance,unlabelled,70.31,Coiled coil
+3906315,NM_002470.4(MYH3):c.5655G>C (p.Glu1885Asp),p.E1885D,1885,E,D,Uncertain significance,unlabelled,74.12,Coiled coil
+321711,NM_002470.4(MYH3):c.5660A>G (p.Asp1887Gly),p.D1887G,1887,D,G,Conflicting classifications of pathogenicity,distal_arthrogryposis,70.94,Coiled coil
+321710,NM_002470.4(MYH3):c.5669C>G (p.Ala1890Gly),p.A1890G,1890,A,G,Uncertain significance,distal_arthrogryposis,71.38,Coiled coil
+321709,NM_002470.4(MYH3):c.5674G>A (p.Ala1892Thr),p.A1892T,1892,A,T,Uncertain significance,distal_arthrogryposis,73.88,Coiled coil
+4811428,NM_002470.4(MYH3):c.5675C>T (p.Ala1892Val),p.A1892V,1892,A,V,Uncertain significance,unlabelled,73.88,Coiled coil
+2072412,NM_002470.4(MYH3):c.5677C>T (p.His1893Tyr),p.H1893Y,1893,H,Y,Uncertain significance,unlabelled,74.88,Coiled coil
+1926315,NM_002470.4(MYH3):c.5690T>A (p.Phe1897Tyr),p.F1897Y,1897,F,Y,Uncertain significance,unlabelled,72.44,Coiled coil
+2988686,NM_002470.4(MYH3):c.5693G>A (p.Arg1898Gln),p.R1898Q,1898,R,Q,Uncertain significance,unlabelled,73.31,Coiled coil
+2647480,NM_002470.4(MYH3):c.5695A>G (p.Lys1899Glu),p.K1899E,1899,K,E,Uncertain significance,unlabelled,74.19,Coiled coil
+2059425,NM_002470.4(MYH3):c.5716G>A (p.Glu1906Lys),p.E1906K,1906,E,K,Uncertain significance,unlabelled,74.06,Coiled coil
+2198560,NM_002470.4(MYH3):c.5722G>A (p.Glu1908Lys),p.E1908K,1908,E,K,Uncertain significance,unlabelled,72.62,Coiled coil
+2560240,NM_002470.4(MYH3):c.5722G>C (p.Glu1908Gln),p.E1908Q,1908,E,Q,Uncertain significance,unlabelled,72.62,Coiled coil
+1721213,NM_002470.4(MYH3):c.5732C>T (p.Ala1911Val),p.A1911V,1911,A,V,Uncertain significance,unlabelled,72.56,Coiled coil
+2174283,NM_002470.4(MYH3):c.5735A>G (p.Asp1912Gly),p.D1912G,1912,D,G,Uncertain significance,unlabelled,72.62,Coiled coil
+2716579,NM_002470.4(MYH3):c.5738_5739delinsGT (p.Ile1913Ser),p.I1913S,1913,I,S,Uncertain significance,unlabelled,72.12,Coiled coil
+3915539,NM_002470.4(MYH3):c.5738T>G (p.Ile1913Ser),p.I1913S,1913,I,S,Uncertain significance,unlabelled,72.12,Coiled coil
+1980725,NM_002470.4(MYH3):c.5740G>A (p.Ala1914Thr),p.A1914T,1914,A,T,Uncertain significance,unlabelled,73.31,Coiled coil
+4933834,NM_002470.4(MYH3):c.5760G>C (p.Lys1920Asn),p.K1920N,1920,K,N,Uncertain significance,unlabelled,67.25,Coiled coil
+4860552,NM_002470.4(MYH3):c.5761C>G (p.Leu1921Val),p.L1921V,1921,L,V,Uncertain significance,unlabelled,64.38,Coiled coil
+2414169,NM_002470.4(MYH3):c.5764C>T (p.Arg1922Cys),p.R1922C,1922,R,C,Uncertain significance,unlabelled,64.44,Coiled coil
+2041654,NM_002470.4(MYH3):c.5767G>A (p.Ala1923Thr),p.A1923T,1923,A,T,Uncertain significance,unlabelled,58.56,Coiled coil
+2237422,NM_002470.4(MYH3):c.5774C>G (p.Thr1925Ser),p.T1925S,1925,T,S,Uncertain significance,unlabelled,53.06,Coiled coil
+4779087,NM_002470.4(MYH3):c.5773A>G (p.Thr1925Ala),p.T1925A,1925,T,A,Uncertain significance,unlabelled,53.06,Coiled coil
+2807010,NM_002470.4(MYH3):c.5777G>A (p.Arg1926Gln),p.R1926Q,1926,R,Q,Uncertain significance,unlabelled,51.31,Coiled coil
+2853922,NM_002470.4(MYH3):c.5786C>T (p.Thr1929Ile),p.T1929I,1929,T,I,Uncertain significance,unlabelled,43.88,Coiled coil
+3007996,NM_002470.4(MYH3):c.5788T>A (p.Ser1930Thr),p.S1930T,1930,S,T,Uncertain significance,unlabelled,43.41,Coiled coil
+4526089,NM_002470.4(MYH3):c.5797A>G (p.Met1933Val),p.M1933V,1933,M,V,Uncertain significance,unlabelled,36.19,Coiled coil
+2061705,NM_002470.4(MYH3):c.5800G>A (p.Val1934Met),p.V1934M,1934,V,M,Uncertain significance,unlabelled,35.69,unannotated
+321708,NM_002470.4(MYH3):c.5804T>C (p.Val1935Ala),p.V1935A,1935,V,A,Uncertain significance,distal_arthrogryposis,36.38,unannotated
+3629987,NM_002470.4(MYH3):c.5806C>A (p.His1936Asn),p.H1936N,1936,H,N,Uncertain significance,unlabelled,32.03,unannotated
+2907827,NM_002470.4(MYH3):c.5809G>A (p.Glu1937Lys),p.E1937K,1937,E,K,Uncertain significance,unlabelled,30.36,unannotated
+2724712,NM_002470.4(MYH3):c.5815G>A (p.Glu1939Lys),p.E1939K,1939,E,K,Uncertain significance,unlabelled,29.56,unannotated

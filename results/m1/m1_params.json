@@ -1,0 +1,8 @@
+{
+  "heat_t": 2.0,
+  "rwr_alpha": 0.7,
+  "signed_rwr_alpha": 0.9,
+  "B_perm": 10000,
+  "primary_network": "notm040_tissue",
+  "seed": 42
+}

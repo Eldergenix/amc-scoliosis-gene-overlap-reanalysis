@@ -1,0 +1,5 @@
+gene,hgnc_id,source,status,reason
+TNNI2,HGNC:11946,"Robinson et al. 2007, PMID 17194691, doi:10.1096/fj.06-6899com",not modelled,closed access: no full text retrievable; the abstract states increased calcium sensitivity for Arg174Gln and Arg156ter without a number
+MYH3,HGNC:7573,"Das et al. 2019, PMID 30826400 (Drosophila)",not modelled,no numeric value for a specific substitution in the retrieved text (figures only)
+MYH3,HGNC:7573,"Whittle et al. 2020, PMID 33016623 (zebrafish smyhc1 R673H)",not modelled,no numeric kinetic or force value in the retrieved text (figures only)
+MYH3,HGNC:7573,"Vogel et al. 2024, PMID 39054317 (UNC-45 folding)",not modelled,reports impaired chaperone-assisted folding of a Freeman-Sheldon variant; no kinetic or force ratio in the retrieved text

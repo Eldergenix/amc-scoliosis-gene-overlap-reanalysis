@@ -1,0 +1,65 @@
+{
+ "m10": {
+  "added": 29,
+  "added_raw": 269,
+  "identical": 0,
+  "conflict_kept_main": [],
+  "refused": 30,
+  "manifest_new": 269,
+  "manifest_conflicts": []
+ },
+ "m11": {
+  "added": 40,
+  "added_raw": 538,
+  "identical": 0,
+  "conflict_kept_main": [],
+  "refused": 0,
+  "manifest_new": 538,
+  "manifest_conflicts": []
+ },
+ "m12": {
+  "added": 22,
+  "added_raw": 33,
+  "identical": 0,
+  "conflict_kept_main": [],
+  "refused": 23,
+  "manifest_new": 33,
+  "manifest_conflicts": []
+ },
+ "m13": {
+  "added": 29,
+  "added_raw": 9,
+  "identical": 0,
+  "conflict_kept_main": [],
+  "refused": 41,
+  "manifest_new": 9,
+  "manifest_conflicts": []
+ },
+ "m7": {
+  "added": 17,
+  "added_raw": 2,
+  "identical": 0,
+  "conflict_kept_main": [],
+  "refused": 0,
+  "manifest_new": 2,
+  "manifest_conflicts": []
+ },
+ "m8": {
+  "added": 27,
+  "added_raw": 642,
+  "identical": 0,
+  "conflict_kept_main": [],
+  "refused": 674,
+  "manifest_new": 642,
+  "manifest_conflicts": []
+ },
+ "m9": {
+  "added": 26,
+  "added_raw": 88,
+  "identical": 0,
+  "conflict_kept_main": [],
+  "refused": 120,
+  "manifest_new": 169,
+  "manifest_conflicts": []
+ }
+}

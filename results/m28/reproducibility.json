@@ -1,0 +1,39 @@
+{
+ "description": "Re-run of the Tier 3 runners, one step at a time, with results/<step> moved away (scripts/rerun_check.py); SHA-256 of every regenerated file compared with the merged state.",
+ "steps": [
+  "m15",
+  "m16",
+  "m17",
+  "m18",
+  "m19",
+  "m20",
+  "m21",
+  "m22",
+  "m24",
+  "m25",
+  "m26",
+  "m27"
+ ],
+ "steps_not_rerun": {},
+ "runner_failures": 0,
+ "runner_seconds": {
+  "m16": 18,
+  "m17": 28,
+  "m15": 8,
+  "m18": 6,
+  "m21": 10,
+  "m25": 8,
+  "m24": 138,
+  "m20": 1272,
+  "m19": 3174,
+  "m26": 117,
+  "m27": 27,
+  "m22": 269
+ },
+ "regenerated": 175,
+ "regenerated_identical": 175,
+ "changed": [],
+ "changed_explained": {},
+ "not_regenerated_by_runners": {},
+ "not_covered": "build stages are not re-run: stored posterior draws (M18), stability-predictor outputs (M21, separate environment), the L1000 extract (M24), GWAS extracts and LD-panel subsets (M27), downloads; the runners read these intermediates."
+}

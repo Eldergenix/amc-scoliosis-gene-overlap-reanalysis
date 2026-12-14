@@ -1,0 +1,27 @@
+repository,query_id,term,n_hits,n_retrieved
+GEO DataSets (esearch db=gds),ais_1,"""idiopathic scoliosis""[All Fields] AND gse[Entry Type]",16,16
+GEO DataSets (esearch db=gds),ais_2,scoliosis[All Fields] AND gse[Entry Type],45,45
+GEO DataSets (esearch db=gds),hub_MYH3,MYH3[All Fields] AND gse[Entry Type] AND (knockout OR knock-out OR mutant OR mutation OR knockdown OR deficient OR null OR patient OR myopathy OR arthrogryposis),2,2
+GEO DataSets (esearch db=gds),hub_PIEZO2,PIEZO2[All Fields] AND gse[Entry Type] AND (knockout OR knock-out OR mutant OR mutation OR knockdown OR deficient OR null OR patient OR myopathy OR arthrogryposis),33,33
+GEO DataSets (esearch db=gds),hub_RYR1,RYR1[All Fields] AND gse[Entry Type] AND (knockout OR knock-out OR mutant OR mutation OR knockdown OR deficient OR null OR patient OR myopathy OR arthrogryposis),31,31
+GEO DataSets (esearch db=gds),hub_FBN2,FBN2[All Fields] AND gse[Entry Type] AND (knockout OR knock-out OR mutant OR mutation OR knockdown OR deficient OR null OR patient OR myopathy OR arthrogryposis),17,17
+GEO DataSets (esearch db=gds),hub_TNNI2,TNNI2[All Fields] AND gse[Entry Type] AND (knockout OR knock-out OR mutant OR mutation OR knockdown OR deficient OR null OR patient OR myopathy OR arthrogryposis),5,5
+GEO DataSets (esearch db=gds),hub_CHRNG,CHRNG[All Fields] AND gse[Entry Type] AND (knockout OR knock-out OR mutant OR mutation OR knockdown OR deficient OR null OR patient OR myopathy OR arthrogryposis),5,5
+GEO DataSets (esearch db=gds),hub_ZC4H2,ZC4H2[All Fields] AND gse[Entry Type] AND (knockout OR knock-out OR mutant OR mutation OR knockdown OR deficient OR null OR patient OR myopathy OR arthrogryposis),2,2
+GEO DataSets (esearch db=gds),ais_3,"(paraspinal[All Fields] OR paravertebral[All Fields]) AND muscle[All Fields] AND gse[Entry Type] AND ""Homo sapiens""[Organism]",25,25
+GEO DataSets (esearch db=gds),hub_syn_arthrogryposis,arthrogryposis[All Fields] AND gse[Entry Type],6,6
+GEO DataSets (esearch db=gds),hub_syn_RYR1,"(""ryanodine receptor 1""[All Fields] OR dyspedic[All Fields] OR ""central core""[All Fields] OR ""RYR1-related""[All Fields]) AND gse[Entry Type]",21,21
+GEO DataSets (esearch db=gds),hub_syn_FBN2,"(""fibrillin-2""[All Fields] OR ""fibrillin 2""[All Fields] OR ""contractural arachnodactyly""[All Fields]) AND gse[Entry Type]",22,22
+GEO DataSets (esearch db=gds),hub_syn_MYH3,"(""embryonic myosin""[All Fields] OR ""Freeman-Sheldon""[All Fields] OR ""MyHC-emb""[All Fields] OR ""myosin heavy chain-embryonic""[All Fields]) AND gse[Entry Type]",4,4
+GEO DataSets (esearch db=gds),hub_syn_ZC4H2,"(""Wieacker-Wolff""[All Fields] OR ""Wieacker Wolff""[All Fields]) AND gse[Entry Type]",1,1
+GEO DataSets (esearch db=gds),hub_syn_CHRNG,"(""Escobar syndrome""[All Fields] OR ""multiple pterygium""[All Fields] OR ""acetylcholine receptor gamma""[All Fields]) AND gse[Entry Type]",0,0
+"BioStudies, collection ArrayExpress",ais,"""idiopathic scoliosis""",2,2
+"BioStudies, collection ArrayExpress",scoliosis,scoliosis,11,11
+"BioStudies, collection ArrayExpress",paraspinal,paraspinal muscle,2797,100
+"BioStudies, collection ArrayExpress",MYH3,MYH3,0,0
+"BioStudies, collection ArrayExpress",PIEZO2,PIEZO2,1,1
+"BioStudies, collection ArrayExpress",RYR1,RYR1,5,5
+"BioStudies, collection ArrayExpress",FBN2,FBN2,3,3
+"BioStudies, collection ArrayExpress",TNNI2,TNNI2,1,1
+"BioStudies, collection ArrayExpress",CHRNG,CHRNG,1,1
+"BioStudies, collection ArrayExpress",ZC4H2,ZC4H2,0,0

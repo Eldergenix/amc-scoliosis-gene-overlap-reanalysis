@@ -1,0 +1,85 @@
+grouping,group,predictor,n_units,median,q1,q3,mean,share_ddg_ge_1_kcal_per_mol
+gene,MYH3,ddg_thermompnn,43,0.8785,0.23575,1.72515,0.9835162791,0.4418604651
+gene,MYH3,ddg_evoef2,43,6.63,2.54,22.635,15.82930233,
+"gene, pLDDT >= 70",MYH3,ddg_thermompnn,36,0.98615,0.256775,1.8229,1.046327778,0.5
+"gene, pLDDT >= 70",MYH3,ddg_evoef2,36,7.295,2.7275,25.1025,17.44055556,
+"gene and mechanism label, pLDDT >= 70",MYH3 | loss_type,ddg_thermompnn,3,0.8406,0.78835,1.15285,1.013933333,0.3333333333
+"gene and mechanism label, pLDDT >= 70",MYH3 | loss_type,ddg_evoef2,3,4.44,4.04,26.21,18.68666667,
+"gene and mechanism label, pLDDT >= 70",MYH3 | gain_or_dn,ddg_thermompnn,14,1.16605,0.3955,1.81555,1.097171429,0.5
+"gene and mechanism label, pLDDT >= 70",MYH3 | gain_or_dn,ddg_evoef2,14,10.92,3.0775,29.1075,23.23142857,
+"gene and mechanism label, pLDDT >= 70",MYH3 | unlabelled,ddg_thermompnn,19,1.0684,0.16365,1.826,1.013978947,0.5263157895
+"gene and mechanism label, pLDDT >= 70",MYH3 | unlabelled,ddg_evoef2,19,7.29,2.59,11.225,12.97684211,
+gene and location class (M11),MYH3 | core,ddg_thermompnn,26,1.2406,0.5902,1.880125,1.136469231,0.5769230769
+gene and location class (M11),MYH3 | core,ddg_evoef2,26,7.71,3.79,18.805,18.465,
+gene and location class (M11),MYH3 | surface,ddg_thermompnn,17,0.8406,0.1336,0.9462,0.7495882353,0.2352941176
+gene and location class (M11),MYH3 | surface,ddg_evoef2,17,2.64,0.3,24.77,11.79823529,
+gene and location class (M11),MYH3 | interface,ddg_thermompnn,0,,,,,
+gene and location class (M11),MYH3 | interface,ddg_evoef2,0,,,,,
+gene,PIEZO2,ddg_thermompnn,26,0.81145,0.3229,2.1433,1.112442308,0.4230769231
+gene,PIEZO2,ddg_evoef2,26,4.77,1.1575,8.7925,8.531538462,
+"gene, pLDDT >= 70",PIEZO2,ddg_thermompnn,23,0.9147,0.4043,2.30995,1.223156522,0.4782608696
+"gene, pLDDT >= 70",PIEZO2,ddg_evoef2,23,4.93,1.44,9.845,9.398695652,
+"gene and mechanism label, pLDDT >= 70",PIEZO2 | loss_type,ddg_thermompnn,3,1.3438,1.05465,2.0908,1.649033333,0.6666666667
+"gene and mechanism label, pLDDT >= 70",PIEZO2 | loss_type,ddg_evoef2,3,-0.19,-2.55,17.94,10.32333333,
+"gene and mechanism label, pLDDT >= 70",PIEZO2 | gain_or_dn,ddg_thermompnn,11,0.8574,0.54135,2.0071,1.192836364,0.4545454545
+"gene and mechanism label, pLDDT >= 70",PIEZO2 | gain_or_dn,ddg_evoef2,11,6.44,3.27,7.955,8.065454545,
+"gene and mechanism label, pLDDT >= 70",PIEZO2 | unlabelled,ddg_thermompnn,9,0.9147,0.1715,2.3404,1.118255556,0.4444444444
+"gene and mechanism label, pLDDT >= 70",PIEZO2 | unlabelled,ddg_evoef2,9,1.92,1.67,14.51,10.72,
+gene and location class (M11),PIEZO2 | core,ddg_thermompnn,13,1.0067,0.6044,2.2795,1.388853846,0.5384615385
+gene and location class (M11),PIEZO2 | core,ddg_evoef2,13,7.25,4.93,8.92,11.21923077,
+gene and location class (M11),PIEZO2 | surface,ddg_thermompnn,8,0.6266,0.24935,1.698325,1.0614375,0.375
+gene and location class (M11),PIEZO2 | surface,ddg_evoef2,8,0.575,-0.49,8.4225,7.5725,
+gene and location class (M11),PIEZO2 | interface,ddg_thermompnn,5,0.003,-0.1851,0.2788,0.47538,0.2
+gene and location class (M11),PIEZO2 | interface,ddg_evoef2,5,1.67,1.21,1.93,3.078,
+gene,RYR1,ddg_thermompnn,272,0.74645,0.2475,1.540525,0.9188511029,0.3823529412
+gene,RYR1,ddg_evoef2,272,4.145,1.2175,10.3475,12.18003676,
+"gene, pLDDT >= 70",RYR1,ddg_thermompnn,256,0.7897,0.257525,1.58025,0.9463523437,0.3984375
+"gene, pLDDT >= 70",RYR1,ddg_evoef2,256,4.52,1.395,10.6175,12.85417969,
+"gene and mechanism label, pLDDT >= 70",RYR1 | loss_type,ddg_thermompnn,12,1.69155,1.035425,2.33285,1.748908333,0.75
+"gene and mechanism label, pLDDT >= 70",RYR1 | loss_type,ddg_evoef2,12,6.545,3.8725,34.145,22.94916667,
+"gene and mechanism label, pLDDT >= 70",RYR1 | gain_or_dn,ddg_thermompnn,52,0.5975,0.104025,1.260125,0.6848173077,0.3461538462
+"gene and mechanism label, pLDDT >= 70",RYR1 | gain_or_dn,ddg_evoef2,52,4.68,1.0125,10.3475,10.46057692,
+"gene and mechanism label, pLDDT >= 70",RYR1 | unlabelled,ddg_thermompnn,192,0.75825,0.257525,1.636575,0.967025,0.390625
+"gene and mechanism label, pLDDT >= 70",RYR1 | unlabelled,ddg_evoef2,192,4.26,1.395,11.46,12.87151042,
+gene and location class (M11),RYR1 | core,ddg_thermompnn,140,1.0978,0.59585,1.818225,1.199295,0.5285714286
+gene and location class (M11),RYR1 | core,ddg_evoef2,140,8.43,4.01,26.45,20.18935714,
+gene and location class (M11),RYR1 | surface,ddg_thermompnn,132,0.44915,0.11335,0.916275,0.6214106061,0.2272727273
+gene and location class (M11),RYR1 | surface,ddg_evoef2,132,1.735,0.05,4.1225,3.68530303,
+gene and location class (M11),RYR1 | interface,ddg_thermompnn,0,,,,,
+gene and location class (M11),RYR1 | interface,ddg_evoef2,0,,,,,
+gene,FBN2,ddg_thermompnn,89,0.7838,-0.3953,1.4538,0.5975617978,0.393258427
+gene,FBN2,ddg_evoef2,89,19.35,4.25,70.68,40.97202247,
+"gene, pLDDT >= 70",FBN2,ddg_thermompnn,86,0.75635,-0.4016,1.476825,0.5871837209,0.3953488372
+"gene, pLDDT >= 70",FBN2,ddg_evoef2,86,21.19,4.3675,70.86,42.08267442,
+"gene and mechanism label, pLDDT >= 70",FBN2 | loss_type,ddg_thermompnn,0,,,,,
+"gene and mechanism label, pLDDT >= 70",FBN2 | loss_type,ddg_evoef2,0,,,,,
+"gene and mechanism label, pLDDT >= 70",FBN2 | gain_or_dn,ddg_thermompnn,70,0.58095,-0.434975,1.436825,0.5670657143,0.3857142857
+"gene and mechanism label, pLDDT >= 70",FBN2 | gain_or_dn,ddg_evoef2,70,23.59,4.785,73.8225,44.56757143,
+"gene and mechanism label, pLDDT >= 70",FBN2 | unlabelled,ddg_thermompnn,16,0.83885,-0.0967,1.52125,0.6752,0.4375
+"gene and mechanism label, pLDDT >= 70",FBN2 | unlabelled,ddg_evoef2,16,7.585,4.11,47.115,31.21125,
+gene and location class (M11),FBN2 | core,ddg_thermompnn,50,0.98275,-0.31725,1.555675,0.78263,0.5
+gene and location class (M11),FBN2 | core,ddg_evoef2,50,37.915,5.0525,80.7475,47.177,
+gene and location class (M11),FBN2 | surface,ddg_thermompnn,39,0.1919,-0.46395,0.97335,0.3602948718,0.2564102564
+gene and location class (M11),FBN2 | surface,ddg_evoef2,39,11.52,3.32,54.155,33.01692308,
+gene and location class (M11),FBN2 | interface,ddg_thermompnn,0,,,,,
+gene and location class (M11),FBN2 | interface,ddg_evoef2,0,,,,,
+gene,TNNI2,ddg_thermompnn,8,0.40725,0.22155,0.49975,0.4151125,0.125
+gene,TNNI2,ddg_evoef2,8,-0.94,-1.385,-0.705,-0.96125,
+"gene, pLDDT >= 70",TNNI2,ddg_thermompnn,2,0.33695,0.210475,0.463425,0.33695,0
+"gene, pLDDT >= 70",TNNI2,ddg_evoef2,2,-0.815,-0.9825,-0.6475,-0.815,
+"gene and mechanism label, pLDDT >= 70",TNNI2 | loss_type,ddg_thermompnn,0,,,,,
+"gene and mechanism label, pLDDT >= 70",TNNI2 | loss_type,ddg_evoef2,0,,,,,
+"gene and mechanism label, pLDDT >= 70",TNNI2 | gain_or_dn,ddg_thermompnn,1,0.5899,0.5899,0.5899,0.5899,0
+"gene and mechanism label, pLDDT >= 70",TNNI2 | gain_or_dn,ddg_evoef2,1,-1.15,-1.15,-1.15,-1.15,
+"gene and mechanism label, pLDDT >= 70",TNNI2 | unlabelled,ddg_thermompnn,1,0.084,0.084,0.084,0.084,0
+"gene and mechanism label, pLDDT >= 70",TNNI2 | unlabelled,ddg_evoef2,1,-0.48,-0.48,-0.48,-0.48,
+gene and location class (M11),TNNI2 | core,ddg_thermompnn,0,,,,,
+gene and location class (M11),TNNI2 | core,ddg_evoef2,0,,,,,
+gene and location class (M11),TNNI2 | surface,ddg_thermompnn,8,0.40725,0.22155,0.49975,0.4151125,0.125
+gene and location class (M11),TNNI2 | surface,ddg_evoef2,8,-0.94,-1.385,-0.705,-0.96125,
+gene and location class (M11),TNNI2 | interface,ddg_thermompnn,0,,,,,
+gene and location class (M11),TNNI2 | interface,ddg_evoef2,0,,,,,
+FBN2 cysteine removed or created,yes,ddg_thermompnn,72,0.75635,-0.567925,1.49035,0.5444569444,0.3888888889
+FBN2 cysteine removed or created,yes,ddg_evoef2,72,27.845,4.915,77.9125,45.4675,
+FBN2 cysteine removed or created,no,ddg_thermompnn,17,0.9099,0.3804,1.1829,0.8224764706,0.4117647059
+FBN2 cysteine removed or created,no,ddg_evoef2,17,7.17,2.96,20.54,21.93235294,

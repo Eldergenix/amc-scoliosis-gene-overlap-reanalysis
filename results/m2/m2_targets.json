@@ -1,0 +1,13 @@
+{
+ "h1_persistence_intersection_gt_amc_only": {
+  "observed": {
+   "statistic": "sub_diff_h1_total_persistence",
+   "configuration": "diffusion_t2",
+   "difference_intersection_minus_amc_only": 0.0008644759654998779,
+   "p_one_sided": 0.47305389221556887,
+   "alpha": 0.05,
+   "B": 500
+  },
+  "met": false
+ }
+}

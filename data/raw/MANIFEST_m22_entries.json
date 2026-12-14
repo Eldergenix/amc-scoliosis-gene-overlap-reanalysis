@@ -1,0 +1,226 @@
+{
+  "m22/articles/10.1016_j.bpj.2020.12.033.txt": {
+    "bytes": 2963,
+    "http_status": null,
+    "retrieved_utc": "2026-11-30T18:20:52.439993+00:00",
+    "sha256": "ab4f8fa4c328a7e042d2d554cb0056e6890d04d2de3d99becf5e24f9ff405d60",
+    "url": "platform article tool (PubMed Central full text) for doi:10.1016/j.bpj.2020.12.033"
+  },
+  "m22/articles/10.1093_hmg_ddv084.txt": {
+    "bytes": 2951,
+    "http_status": null,
+    "retrieved_utc": "2026-11-30T18:20:52.380953+00:00",
+    "sha256": "f0b81595a590e9bcd5c98ddcc4fded8808ac7c57626e9398d730f31be3a74395",
+    "url": "platform article tool (PubMed Central full text) for doi:10.1093/hmg/ddv084"
+  },
+  "m22/europepmc/PMC10907259_fulltext.xml": {
+    "bytes": 205556,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:14:47.009077+00:00",
+    "sha256": "5d19d6b8b632f0ae0091478645ccbdcf98f672bb8df227f4032a2f7f1a051c25",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10907259/fullTextXML"
+  },
+  "m22/europepmc/PMC11272940_fulltext.xml": {
+    "bytes": 150078,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:19:44.942543+00:00",
+    "sha256": "c88b1cf4a0756a039f479bc98e1881a44579d75b19b53a5ffced68da71f2f1a8",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11272940/fullTextXML"
+  },
+  "m22/europepmc/PMC13408948_fulltext.xml": {
+    "bytes": 76533,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T20:06:01.015536+00:00",
+    "sha256": "47608252dc35bf6f2e3af585f43c9f3f8a2e129e24e3db80dbb3afc71843a7cf",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13408948/fullTextXML"
+  },
+  "m22/europepmc/PMC4858979_fulltext.xml": {
+    "bytes": 135312,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:14:23.750370+00:00",
+    "sha256": "30d308af7e50dbc2f8b04797506f034a50e7c32b39792de18005401d52f4b91c",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4858979/fullTextXML"
+  },
+  "m22/europepmc/PMC6337914_fulltext.xml": {
+    "bytes": 137035,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:15:14.210487+00:00",
+    "sha256": "a76dd7e9cf0d2060512882951344fec2b307569350af0778ff1233fed4074f42",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6337914/fullTextXML"
+  },
+  "m22/europepmc/PMC7015705_fulltext.xml": {
+    "bytes": 94112,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:16:16.089819+00:00",
+    "sha256": "10f46df1f0d6133b79cf0f6ed88da794b2ff1a98c2ddcbbf39e91164528b89a1",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7015705/fullTextXML"
+  },
+  "m22/europepmc/PMC7429702_fulltext.xml": {
+    "bytes": 148631,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:17:02.351130+00:00",
+    "sha256": "97527288f7820fd8525ff622d051c861de4eeb67a2c551d9f61716b8aaa61664",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7429702/fullTextXML"
+  },
+  "m22/europepmc/PMC7645368_fulltext.xml": {
+    "bytes": 142520,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:18:49.685972+00:00",
+    "sha256": "63e389eb1c0ba43ec2c19bbf43c395c3ce62d4bde6cfef43407a0154452fa056",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7645368/fullTextXML"
+  },
+  "m22/europepmc/PMC8847563_fulltext.xml": {
+    "bytes": 124912,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T20:05:58.143658+00:00",
+    "sha256": "f80f89cff008d0f3f3a900fab2b2865a606fd67b4b36bd79f6d1aa4507f39a2e",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8847563/fullTextXML"
+  },
+  "m22/europepmc/search_K1_p0.json": {
+    "bytes": 872949,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:09:52.254682+00:00",
+    "sha256": "73dadcdba4085e57a73acc58f298ca0d9c33978584aee41c7d176507d9ba4d49",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28MYH3+OR+%22embryonic+myosin%22%29+AND+%28ATPase+OR+kinetics+OR+%22cross-bridge%22+OR+relaxation+OR+%22force%22%29+AND+%28mutation+OR+variant+OR+%22Freeman-Sheldon%22+OR+arthrogryposis%29&resultType=core&format=json&pageSize=100&cursorMark=%2A"
+  },
+  "m22/europepmc/search_K1_p1.json": {
+    "bytes": 945593,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:10:22.977027+00:00",
+    "sha256": "247ebb3fa5f4c484d4d62b9f2b9591c27dd36c4789a50a3fa3714c25dc07f516",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28MYH3+OR+%22embryonic+myosin%22%29+AND+%28ATPase+OR+kinetics+OR+%22cross-bridge%22+OR+relaxation+OR+%22force%22%29+AND+%28mutation+OR+variant+OR+%22Freeman-Sheldon%22+OR+arthrogryposis%29&resultType=core&format=json&pageSize=100&cursorMark=AoIIQCQ0TSgzNDQzNTU1Ng%3D%3D"
+  },
+  "m22/europepmc/search_K1_p2.json": {
+    "bytes": 917956,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:10:36.823317+00:00",
+    "sha256": "ab4f282326402d099b441086f29fee1810847371229eff594e97d76efc646e10",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28MYH3+OR+%22embryonic+myosin%22%29+AND+%28ATPase+OR+kinetics+OR+%22cross-bridge%22+OR+relaxation+OR+%22force%22%29+AND+%28mutation+OR+variant+OR+%22Freeman-Sheldon%22+OR+arthrogryposis%29&resultType=core&format=json&pageSize=100&cursorMark=AoIIP9KGOygzNzM3MzQ4Nw%3D%3D"
+  },
+  "m22/europepmc/search_K1_p3.json": {
+    "bytes": 855586,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:10:40.395151+00:00",
+    "sha256": "993f4d36f99a3a5e5c49b4fb58b5954091b3bf40d9fe4f5f76e5bc568f5ac054",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28MYH3+OR+%22embryonic+myosin%22%29+AND+%28ATPase+OR+kinetics+OR+%22cross-bridge%22+OR+relaxation+OR+%22force%22%29+AND+%28mutation+OR+variant+OR+%22Freeman-Sheldon%22+OR+arthrogryposis%29&resultType=core&format=json&pageSize=100&cursorMark=AoIIP55bXig0NTYwMzUxNw%3D%3D"
+  },
+  "m22/europepmc/search_K1_p4.json": {
+    "bytes": 891629,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:10:42.572299+00:00",
+    "sha256": "32e56f3425ea37a7daccb3bbbda21a2f96d876142a40bc9219e1bcc1dda549b7",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28MYH3+OR+%22embryonic+myosin%22%29+AND+%28ATPase+OR+kinetics+OR+%22cross-bridge%22+OR+relaxation+OR+%22force%22%29+AND+%28mutation+OR+variant+OR+%22Freeman-Sheldon%22+OR+arthrogryposis%29&resultType=core&format=json&pageSize=100&cursorMark=AoIIP11BuCgzOTcwNjkwNg%3D%3D"
+  },
+  "m22/europepmc/search_K1_p5.json": {
+    "bytes": 839241,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:10:59.696509+00:00",
+    "sha256": "f2ff44997a84dd553147e17855d02b18a670b37f78ab5395e2c04d7193c0967b",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28MYH3+OR+%22embryonic+myosin%22%29+AND+%28ATPase+OR+kinetics+OR+%22cross-bridge%22+OR+relaxation+OR+%22force%22%29+AND+%28mutation+OR+variant+OR+%22Freeman-Sheldon%22+OR+arthrogryposis%29&resultType=core&format=json&pageSize=100&cursorMark=AoIIPyN7kCgyMjQ5ODgzOQ%3D%3D"
+  },
+  "m22/europepmc/search_K1_p6.json": {
+    "bytes": 814235,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:11:16.195302+00:00",
+    "sha256": "4b17d401445519b6ef504c9b746c8d050477043ca53cb154385fd27d2a589627",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28MYH3+OR+%22embryonic+myosin%22%29+AND+%28ATPase+OR+kinetics+OR+%22cross-bridge%22+OR+relaxation+OR+%22force%22%29+AND+%28mutation+OR+variant+OR+%22Freeman-Sheldon%22+OR+arthrogryposis%29&resultType=core&format=json&pageSize=100&cursorMark=AoIIPtsJ%2BygzOTMxNzUwNw%3D%3D"
+  },
+  "m22/europepmc/search_K1_p7.json": {
+    "bytes": 314122,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:11:18.444613+00:00",
+    "sha256": "59bd53cf4ff24fe1b470a14e694973c8d8fc5353b5b5bb9b9a0c784afd7c0499",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28MYH3+OR+%22embryonic+myosin%22%29+AND+%28ATPase+OR+kinetics+OR+%22cross-bridge%22+OR+relaxation+OR+%22force%22%29+AND+%28mutation+OR+variant+OR+%22Freeman-Sheldon%22+OR+arthrogryposis%29&resultType=core&format=json&pageSize=100&cursorMark=AoIIPk9hCCc3MTc2MDYy"
+  },
+  "m22/europepmc/search_K2_p0.json": {
+    "bytes": 795868,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:11:21.060355+00:00",
+    "sha256": "0105d5bbeeaa3e4f95a79f0e214d4df649c9e7e1bdc63fda15ecc49b5e598c3d",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TNNI2+AND+%28arthrogryposis+OR+mutation%29+AND+%28%22calcium+sensitivity%22+OR+ATPase+OR+force+OR+contractility%29&resultType=core&format=json&pageSize=100&cursorMark=%2A"
+  },
+  "m22/europepmc/search_K2_p1.json": {
+    "bytes": 900820,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:11:23.467979+00:00",
+    "sha256": "290639f5ee4712deb51a81954a03f27d7afd51e9e6cccb58862e3b58160077f7",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TNNI2+AND+%28arthrogryposis+OR+mutation%29+AND+%28%22calcium+sensitivity%22+OR+ATPase+OR+force+OR+contractility%29&resultType=core&format=json&pageSize=100&cursorMark=AoIIP5FNdyg0MzYzMDY1MA%3D%3D"
+  },
+  "m22/europepmc/search_K2_p2.json": {
+    "bytes": 163418,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:11:26.057890+00:00",
+    "sha256": "806ec8868912ca4fd3ec2b67aba90538f88c9d7d6e47eff7f3e9d33918080e61",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TNNI2+AND+%28arthrogryposis+OR+mutation%29+AND+%28%22calcium+sensitivity%22+OR+ATPase+OR+force+OR+contractility%29&resultType=core&format=json&pageSize=100&cursorMark=AoIIPsUIBigyMjQwNTEyNA%3D%3D"
+  },
+  "m22/europepmc/search_P1_p0.json": {
+    "bytes": 955737,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T20:04:07.641533+00:00",
+    "sha256": "3894d5214873b639b581e7e38928e83d3536646c24d88547422b26d56cf2a661",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=MYH3+AND+scoliosis+AND+%28genotype+OR+phenotype+OR+cohort+OR+%22natural+history%22+OR+%22case+series%22%29&resultType=core&format=json&pageSize=100&cursorMark=%2A"
+  },
+  "m22/europepmc/search_P1_p1.json": {
+    "bytes": 700908,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T20:04:19.600393+00:00",
+    "sha256": "772883ce28324ac1dd92ec5d7686f8805ca14fdc018b0e8c27c8c9503afc794e",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=MYH3+AND+scoliosis+AND+%28genotype+OR+phenotype+OR+cohort+OR+%22natural+history%22+OR+%22case+series%22%29&resultType=core&format=json&pageSize=100&cursorMark=AoIIP7eN6Sg0MDk2NDQwNQ%3D%3D"
+  },
+  "m22/europepmc/search_P2_p0.json": {
+    "bytes": 797426,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T20:04:22.035001+00:00",
+    "sha256": "39373bcd109f8fe83282645e91bd639479835186fd441aa2258b14d4a7dc1b50",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TNNI2+AND+scoliosis+AND+%28genotype+OR+phenotype+OR+cohort+OR+family%29&resultType=core&format=json&pageSize=100&cursorMark=%2A"
+  },
+  "m22/europepmc/search_ref_robinson2007.json": {
+    "bytes": 7253,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:48:22.051218+00:00",
+    "sha256": "ec44d6dfed3e7cfc564c77168d92424b3905796df17060efa1634d9214c028da",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Mutations+in+fast+skeletal+troponin+I%2C+troponin+T%2C+and+beta-tropomyosin+that+cause+distal+arthrogryposis+all+increase+contractile+function%22&resultType=core&format=json"
+  },
+  "m22/ncbi_pmc/PMC4481580_article.html": {
+    "bytes": 233216,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:23:20.386861+00:00",
+    "sha256": "685036d7bed15370400f245edff4e02a430e7cbc1bf6344a5ee5252942865a60",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4481580/"
+  },
+  "m22/ncbi_pmc/PMC4481580_efetch.xml": {
+    "bytes": 8785,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:21:34.994175+00:00",
+    "sha256": "46312d021415a49ec91c40d679ab338e2f7a04f2aef49d8bdb130cf6f20c47eb",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=4481580&rettype=xml"
+  },
+  "m22/ncbi_pmc/PMC4858979_article.html": {
+    "bytes": 231521,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:28:27.428060+00:00",
+    "sha256": "3de9cb9a407c8d56d41e3d0785e361bcfde9dc8bd6674c94f5608f8e099b3865",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4858979/"
+  },
+  "m22/ncbi_pmc/PMC4858979_table1.jpg": {
+    "bytes": 151711,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:38:42.898139+00:00",
+    "sha256": "b5aa7bcea2241f7dfedf5793e28ab12766e4820b713a080853db677831b2acb7",
+    "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d033/4858979/876e48a6d017/zbc020164270t001.jpg"
+  },
+  "m22/ncbi_pmc/PMC8008270_article.html": {
+    "bytes": 218015,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:24:16.560502+00:00",
+    "sha256": "28ff358a46d05d9df086377679b7d87cd7e6a220d23610209616b6a9d4578287",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8008270/"
+  },
+  "m22/ncbi_pmc/PMC8008270_efetch.xml": {
+    "bytes": 8348,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T18:21:35.913044+00:00",
+    "sha256": "85ab0f5cc185c303997872808fc034214acc1dc830e8d83a1196c98f39239cf5",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8008270&rettype=xml"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "m25_refs/cellphonedb_README.md.gz": {
+    "bytes": 5772,
+    "content_length_header": "5742",
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T17:03:47.708616+00:00",
+    "sha256": "df4929498ddfe55f4216f148061aea7c869b948d238a83afde13a546988b3599",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 16166,
+    "upstream_sha256": "01c0083adf12e31e22df3733499d5cab3a7b3f00d75881ae0e5adba233407f57",
+    "url": "https://raw.githubusercontent.com/ventolab/CellphoneDB/master/README.md"
+  },
+  "m25_refs/cellphonedb_RESULTS-DOCUMENTATION.md.gz": {
+    "bytes": 17993,
+    "content_length_header": "17948",
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T17:03:48.017367+00:00",
+    "sha256": "15753736902c33e5236cf2598aca49f7bb58dbfee828eeddb4e6ac2335adf0a3",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 59037,
+    "upstream_sha256": "474a071493341613c02806b22d3977443514a6d650f829397061e808e5fa0071",
+    "url": "https://raw.githubusercontent.com/ventolab/CellphoneDB/master/docs/RESULTS-DOCUMENTATION.md"
+  },
+  "m25_refs/cellxgene_gene_expression_data_processing.mdx.gz": {
+    "bytes": 2232,
+    "content_length_header": "2178",
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T17:17:36.261307+00:00",
+    "sha256": "68e89a375d7b340937eb819e5c96886540a42c36084e65b34cd4ce7ff9e198e9",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 5168,
+    "upstream_sha256": "ad16bf68c572c39088cc0cc86e21f5638ec116f8a171ee7e3b009e8cf6a0ffaf",
+    "url": "https://raw.githubusercontent.com/chanzuckerberg/single-cell-data-portal/main/frontend/doc-site/04__Analyze%20Public%20Data/4_2__Gene%20Expression%20Documentation/4_2_3__Gene%20Expression%20Data%20Processing.mdx"
+  },
+  "omnipath/m25_about.txt.gz": {
+    "bytes": 182,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T17:01:57.471251+00:00",
+    "sha256": "f1930f3fda7ded54736d4aabd8273ddafe3ef7838f32687bb96547a385fcac9a",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 186,
+    "upstream_sha256": "71627809f1bd322b86e170a72dbd6c7de3783ec2a6c1cf4eb6f2e3a71acabfdb",
+    "url": "https://omnipathdb.org/about?format=text"
+  },
+  "omnipath/m25_interactions_ligrecextra.tsv.gz": {
+    "bytes": 239476,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T17:01:58.513395+00:00",
+    "sha256": "629a51b15f9be5e12eda1c1fbb2c6520723105a95270c3fb778169551b5b0ce1",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 2253822,
+    "upstream_sha256": "e8c0907a22ec41dd02017aa2763230d649bd4890bf467888bf7f712a02f07813",
+    "url": "https://omnipathdb.org/interactions?datasets=ligrecextra&genesymbols=1&fields=sources,references,curation_effort,datasets,type&license=academic&organisms=9606"
+  },
+  "omnipath/m25_intercell_ligand_receptor.tsv.gz": {
+    "bytes": 315739,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T17:02:05.985547+00:00",
+    "sha256": "d4b94d7e85ee1a8e05c188255a8197466f90d42ace4acbed231f77935b0253f6",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 3651136,
+    "upstream_sha256": "010a0feda712199b403509bf0407887646e42d28f7480e2a14bca50ba7027a7f",
+    "url": "https://omnipathdb.org/intercell?categories=ligand,receptor&entity_types=protein&license=academic"
+  }
+}

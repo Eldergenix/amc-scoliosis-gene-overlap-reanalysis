@@ -1,0 +1,10 @@
+signature,hub_gene,n_m5_drugs_passing,n_m5_drugs_rejected,chembl_id,drug,drug_class,reversal_z,percentile_among_all_compounds,note
+GSE100331|Myh3_KO_vs_WT_diaphragm,MYH3,0,0,,,,,,no M5 drug with a class for this gene is scored in GSE70138
+GSE100331|Myh3_KO_vs_WT_gastrocnemius,MYH3,0,0,,,,,,no M5 drug with a class for this gene is scored in GSE70138
+GSE100331|Myh3_KO_vs_WT_quadriceps,MYH3,0,0,,,,,,no M5 drug with a class for this gene is scored in GSE70138
+GSE100331|Myh3_KO_vs_WT_tibialis_anterior,MYH3,0,0,,,,,,no M5 drug with a class for this gene is scored in GSE70138
+GSE103854|RYR1_patients_vs_controls,RYR1,0,1,CHEMBL1201288,DANTROLENE,rejected,0.1241581066102249,53.34075723830735,descriptive; no test
+GSE208171|ZC4H2_knockdown_vs_control,ZC4H2,0,0,,,,,,no M5 drug with a class for this gene is scored in GSE70138
+GSE256369|Piezo2_cKO_vs_control_gastrocnemius,PIEZO2,0,0,,,,,,no M5 drug with a class for this gene is scored in GSE70138
+GSE256369|Piezo2_cKO_vs_control_soleus,PIEZO2,0,0,,,,,,no M5 drug with a class for this gene is scored in GSE70138
+GSE32401|Tnni2_K175del_vs_WT_bone,TNNI2,0,2,CHEMBL3039529,TIRASEMTIV,rejected,-0.6812363543742777,22.048997772828507,descriptive; no test

@@ -1,0 +1,79 @@
+utc,host,url,purpose,outcome,bytes
+2026-11-30T16:58:47+00:00,www.ebi.ac.uk,https://www.ebi.ac.uk/gwas/rest/api/v2/studies/GCST008789,"AIS outcome study metadata (ancestry, cohort, sample size)",HTTP 200,1061
+2026-11-30T16:58:52+00:00,www.ebi.ac.uk,https://www.ebi.ac.uk/gwas/rest/api/v2/studies/GCST90179478,"AIS outcome study metadata (ancestry, cohort, sample size)",HTTP 200,1258
+2026-11-30T16:59:20+00:00,www.ebi.ac.uk,https://www.ebi.ac.uk/gwas/rest/api/v2/studies,"list GWAS Catalog studies for trait ""grip strength measurement""",HTTP 200,68578
+2026-11-30T17:00:12+00:00,pheweb.jp,https://pheweb.jp/api/phenotypes.json,East Asian biobank PheWeb phenotype list (grip strength / lean mass / BMD exposure search),HTTP 200,110433
+2026-11-30T17:00:15+00:00,koges.leelabsg.org,https://koges.leelabsg.org/api/phenotypes.json,East Asian biobank PheWeb phenotype list (grip strength / lean mass / BMD exposure search),"blocked or failed: ProxyError(MaxRetryError(""HTTPSConnectionPool(host='koges.leelabsg.org', port=44",
+2026-11-30T17:00:15+00:00,pheweb.ckbiobank.org,https://pheweb.ckbiobank.org/api/phenotypes.json,East Asian biobank PheWeb phenotype list (grip strength / lean mass / BMD exposure search),"blocked or failed: ProxyError(MaxRetryError(""HTTPSConnectionPool(host='pheweb.ckbiobank.org', port=",
+2026-11-30T17:00:15+00:00,taiwanview.twbiobank.org.tw,https://taiwanview.twbiobank.org.tw/api/phenotypes.json,East Asian biobank PheWeb phenotype list (grip strength / lean mass / BMD exposure search),"blocked or failed: ProxyError(MaxRetryError(""HTTPSConnectionPool(host='taiwanview.twbiobank.org.tw'",
+2026-11-30T17:45:03+00:00,koges.leelabsg.org,https://koges.leelabsg.org/api/phenotypes.json,East Asian biobank PheWeb phenotype list (after access grant),HTTP 200,41307
+2026-11-30T17:45:04+00:00,pheweb.ckbiobank.org,https://pheweb.ckbiobank.org/api/phenotypes.json,East Asian biobank PheWeb phenotype list (after access grant),HTTP 200,668847
+2026-11-30T17:45:05+00:00,taiwanview.twbiobank.org.tw,https://taiwanview.twbiobank.org.tw/api/phenotypes.json,East Asian biobank PheWeb phenotype list (after access grant),HTTP 404,146
+2026-11-30T17:45:54+00:00,taiwanview.twbiobank.org.tw,https://taiwanview.twbiobank.org.tw/pheweb.php,Taiwan Biobank PheWeb landing page (documented URL) for phenotype list,HTTP 200,4690
+2026-11-30T17:48:04+00:00,pheweb.twbiobank.org.tw,https://pheweb.twbiobank.org.tw/api/phenotypes.json,Taiwan Biobank PheWeb phenotype list,"blocked or failed: ProxyError(MaxRetryError(""HTTPSConnectionPool(host='pheweb.twbiobank.org.tw', po",
+2026-11-30T17:50:23+00:00,pheweb.twbiobank.org.tw,https://pheweb.twbiobank.org.tw/api/phenotypes.json,Taiwan Biobank PheWeb phenotype list (after access grant),HTTP 200,75411
+2026-11-30T17:52:12+00:00,www.ebi.ac.uk,https://www.ebi.ac.uk/gwas/rest/api/v2/studies,"list GWAS Catalog studies for trait ""appendicular lean mass""",HTTP 200,8667
+2026-11-30T17:52:16+00:00,www.ebi.ac.uk,https://www.ebi.ac.uk/gwas/rest/api/v2/studies,"list GWAS Catalog studies for trait ""lean body mass""",HTTP 200,152994
+2026-11-30T17:53:00+00:00,www.ebi.ac.uk,https://www.ebi.ac.uk/gwas/rest/api/v2/studies,"list GWAS Catalog studies for trait ""heel bone mineral density""",HTTP 200,70293
+2026-11-30T17:53:08+00:00,www.ebi.ac.uk,https://www.ebi.ac.uk/gwas/rest/api/v2/studies,"list GWAS Catalog studies for trait ""bone density""",HTTP 200,1218
+2026-11-30T17:53:41+00:00,ftp.ebi.ac.uk,https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90691001-GCST90692000/GCST90691861/,GWAS Catalog FTP directory listing (file names and sizes),HTTP 200,1730
+2026-11-30T17:53:46+00:00,ftp.ebi.ac.uk,https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90000001-GCST90001000/GCST90000025/,GWAS Catalog FTP directory listing (file names and sizes),HTTP 200,1743
+2026-11-30T17:53:52+00:00,ftp.ebi.ac.uk,https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST006001-GCST007000/GCST006979/,GWAS Catalog FTP directory listing (file names and sizes),HTTP 200,1532
+2026-11-30T17:54:41+00:00,ftp.ebi.ac.uk,https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90691001-GCST90692000/GCST90691861/,GWAS Catalog FTP directory listing (file names and sizes),HTTP 200,1730
+2026-11-30T17:54:45+00:00,ftp.ebi.ac.uk,https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90691001-GCST90692000/GCST90691861/harmonised/,GWAS Catalog FTP directory listing (file names and sizes),HTTP 200,2028
+2026-11-30T17:54:47+00:00,ftp.ebi.ac.uk,https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90000001-GCST90001000/GCST90000025/,GWAS Catalog FTP directory listing (file names and sizes),HTTP 200,1743
+2026-11-30T17:54:49+00:00,ftp.ebi.ac.uk,https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90000001-GCST90001000/GCST90000025/harmonised/,GWAS Catalog FTP directory listing (file names and sizes),HTTP 200,1939
+2026-11-30T17:54:52+00:00,ftp.ebi.ac.uk,https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST006001-GCST007000/GCST006979/,GWAS Catalog FTP directory listing (file names and sizes),HTTP 200,1532
+2026-11-30T17:54:55+00:00,ftp.ebi.ac.uk,https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST006001-GCST007000/GCST006979/harmonised/,GWAS Catalog FTP directory listing (file names and sizes),HTTP 200,1909
+2026-11-30T17:54:58+00:00,ftp.ebi.ac.uk,https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90691001-GCST90692000/GCST90691861/GCST90691861.tsv.gz-meta.yaml,exposure study metadata yaml,HTTP 200,1762
+2026-11-30T17:55:31+00:00,ftp.ebi.ac.uk,https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90179001-GCST90180000/GCST90179478/GCST90179478_buildGRCh37.tsv.gz,AIS EUR outcome file header (columns only),HTTP 206,65536
+2026-11-30T17:55:35+00:00,ftp.ebi.ac.uk,https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST008001-GCST009000/GCST008789/AIS_ImputationMETA.RSQR03_MAF005.txt.gz,AIS JP outcome file header (columns only),HTTP 206,65536
+2026-11-30T17:55:40+00:00,ftp.ebi.ac.uk,https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90691001-GCST90692000/GCST90691861/GCST90691861.tsv.gz,grip strength exposure header,HTTP 206,65536
+2026-11-30T17:55:44+00:00,ftp.ebi.ac.uk,https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90000001-GCST90001000/GCST90000025/GCST90000025_GRCh37.tsv,ALM exposure header,HTTP 206,65536
+2026-11-30T17:55:47+00:00,ftp.ebi.ac.uk,https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST006001-GCST007000/GCST006979/Biobank2-British-Bmd-As-C-Gwas-SumStats.txt.gz,eBMD exposure header,HTTP 206,65536
+2026-11-30T17:56:19+00:00,pheweb.twbiobank.org.tw,https://pheweb.twbiobank.org.tw/download/T_SCORE,TWB QUS T-score summary statistics header,HTTP 404,232
+2026-11-30T17:56:20+00:00,ftp.ebi.ac.uk,https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90179001-GCST90180000/GCST90179478/,GWAS Catalog FTP directory listing (file names and sizes),HTTP 200,1774
+2026-11-30T17:56:21+00:00,pheweb.twbiobank.org.tw,https://pheweb.twbiobank.org.tw/api/phenotypes.json,TWB phenotype rows for bone / body composition traits,HTTP 200,75411
+2026-11-30T17:56:40+00:00,pheweb.twbiobank.org.tw,https://pheweb.twbiobank.org.tw/pheno/T_SCORE,TWB phenotype page: download link and API routes,HTTP 200,13892
+2026-11-30T17:56:41+00:00,taiwanview.twbiobank.org.tw,https://taiwanview.twbiobank.org.tw/downloadNote.php,TWB download note page,HTTP 200,6047
+2026-11-30T17:57:11+00:00,www.ebi.ac.uk,https://www.ebi.ac.uk/gwas/rest/api/v2/studies,"list GWAS Catalog studies for trait ""bone mineral density""",HTTP 200,188
+2026-11-30T17:57:12+00:00,www.ebi.ac.uk,https://www.ebi.ac.uk/gwas/rest/api/v2/studies,"list GWAS Catalog studies for trait ""femoral neck bone mineral density""",HTTP 200,53662
+2026-11-30T17:57:19+00:00,www.ebi.ac.uk,https://www.ebi.ac.uk/gwas/rest/api/v2/studies,"list GWAS Catalog studies for trait ""spine bone mineral density""",HTTP 200,41319
+2026-11-30T17:57:26+00:00,www.ebi.ac.uk,https://www.ebi.ac.uk/gwas/rest/api/v2/studies,"list GWAS Catalog studies for trait ""total body bone mineral density""",HTTP 200,199
+2026-11-30T17:57:27+00:00,www.ebi.ac.uk,https://www.ebi.ac.uk/gwas/rest/api/v2/studies,"list GWAS Catalog studies for trait ""fat-free mass""",HTTP 200,181
+2026-11-30T17:57:28+00:00,www.ebi.ac.uk,https://www.ebi.ac.uk/gwas/rest/api/v2/studies,"list GWAS Catalog studies for trait ""muscle measurement""",HTTP 200,7951
+2026-11-30T17:57:31+00:00,www.ebi.ac.uk,https://www.ebi.ac.uk/gwas/rest/api/v2/studies,"list GWAS Catalog studies for trait ""sarcopenia""",HTTP 200,5085
+2026-11-30T17:58:01+00:00,ftp.ebi.ac.uk,https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90179001-GCST90180000/GCST90179478/README.txt,AIS EUR outcome study readme / metadata (allele coding),HTTP 200,29
+2026-11-30T17:58:03+00:00,ftp.ebi.ac.uk,https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90179001-GCST90180000/GCST90179478/GCST90179478_buildGRCh37.tsv.gz-meta.yaml,AIS EUR outcome study readme / metadata (allele coding),HTTP 200,724
+2026-11-30T17:58:04+00:00,ftp.ebi.ac.uk,https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST008001-GCST009000/GCST008789/,GWAS Catalog FTP directory listing (file names and sizes),HTTP 200,1316
+2026-11-30T17:58:05+00:00,ftp.ebi.ac.uk,https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST006001-GCST007000/GCST006979/readme.txt,eBMD readme (column definitions),HTTP 200,2704
+2026-11-30T17:58:05+00:00,ftp.ebi.ac.uk,https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90000001-GCST90001000/GCST90000025/GCST90000025_GRCh37.tsv-meta.yaml,ALM metadata,HTTP 200,682
+2026-11-30T17:59:02+00:00,www.ebi.ac.uk,https://www.ebi.ac.uk/eqtl/api/v2/datasets/,eQTL Catalogue dataset list (search for fetal tissue eQTL for colocalisation),HTTP 410,112
+2026-11-30T17:59:40+00:00,raw.githubusercontent.com,https://raw.githubusercontent.com/eQTL-Catalogue/eQTL-Catalogue-resources/master/data_tables/dataset_metadata.tsv,eQTL Catalogue dataset metadata table (fetal tissue search),HTTP 404,14
+2026-11-30T17:59:58+00:00,www.ebi.ac.uk,https://www.ebi.ac.uk/eqtl/Data_access/,eQTL Catalogue data access documentation (metadata table location),HTTP 200,17802
+2026-11-30T18:00:15+00:00,raw.githubusercontent.com,https://raw.githubusercontent.com/eQTL-Catalogue/eQTL-Catalogue-resources/master/data_tables/dataset_metadata_r7.tsv,eQTL Catalogue release 7 dataset metadata (fetal tissue search),HTTP 200,75969
+2026-11-30T18:00:44+00:00,grch37.rest.ensembl.org,https://grch37.rest.ensembl.org/ld/human/pairwise/rs11190870/rs594791,Ensembl REST LD endpoint (open LD source other than the project panel),HTTP 200,134
+2026-11-30T18:00:46+00:00,ftp.ebi.ac.uk,https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90691001-GCST90692000/GCST90691861/GCST90691861.tsv.gz,download speed test (20 MB range),HTTP 206,20000000
+2026-11-30T18:06:54+00:00,ftp.ebi.ac.uk,https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90691001-GCST90692000/GCST90691861/GCST90691861.tsv.gz,parallel throughput test: 16 x 1 MB ranges,HTTP 206,16000000
+2026-11-30T18:08:55+00:00,www.ebi.ac.uk,https://www.ebi.ac.uk/gwas/rest/api/v2/studies,"list GWAS Catalog studies for trait ""body height""",HTTP 200,223134
+2026-11-30T18:09:34+00:00,www.ebi.ac.uk,https://www.ebi.ac.uk/gwas/rest/api/v2/studies,"list GWAS Catalog studies for trait ""body height""",HTTP 200,15254
+2026-11-30T18:09:37+00:00,www.ebi.ac.uk,https://www.ebi.ac.uk/gwas/rest/api/v2/studies,"list GWAS Catalog studies for trait ""body mass index""",HTTP 200,213867
+2026-11-30T18:10:08+00:00,www.ebi.ac.uk,https://www.ebi.ac.uk/gwas/rest/api/v2/studies,"list GWAS Catalog studies for trait ""body mass index""",HTTP 200,235291
+2026-11-30T18:10:37+00:00,www.ebi.ac.uk,https://www.ebi.ac.uk/gwas/rest/api/v2/studies,"list GWAS Catalog studies for trait ""body mass index""",HTTP 200,36236
+2026-11-30T18:11:19+00:00,ftp.ebi.ac.uk,https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90691001-GCST90692000/GCST90691861/md5sum.txt,publisher md5 list,HTTP 200,160
+2026-11-30T18:11:20+00:00,ftp.ebi.ac.uk,https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90691001-GCST90692000/GCST90691860/md5sum.txt,publisher md5 list,HTTP 200,160
+2026-11-30T18:11:21+00:00,ftp.ebi.ac.uk,https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90691001-GCST90692000/GCST90691864/md5sum.txt,publisher md5 list,HTTP 200,160
+2026-11-30T18:11:21+00:00,ftp.ebi.ac.uk,https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90691001-GCST90692000/GCST90691769/md5sum.txt,publisher md5 list,HTTP 200,160
+2026-11-30T18:11:22+00:00,ftp.ebi.ac.uk,https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90000001-GCST90001000/GCST90000025/md5sum.txt,publisher md5 list,HTTP 200,124
+2026-11-30T18:11:24+00:00,ftp.ebi.ac.uk,https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST006001-GCST007000/GCST006979/md5sum.txt,publisher md5 list,HTTP 404,196
+2026-11-30T18:11:24+00:00,ftp.ebi.ac.uk,https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90179001-GCST90180000/GCST90179478/md5sum.txt,publisher md5 list,HTTP 200,140
+2026-11-30T18:11:25+00:00,ftp.ebi.ac.uk,https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST008001-GCST009000/GCST008789/md5sum.txt,publisher md5 list,HTTP 200,73
+2026-11-30T18:11:28+00:00,ftp.ebi.ac.uk,https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90000001-GCST90001000/GCST90000025/harmonised/md5sum.txt,publisher md5 list,HTTP 200,384
+2026-11-30T18:11:30+00:00,ftp.ebi.ac.uk,https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90000001-GCST90001000/GCST90000025/harmonised/33097823-GCST90000025-EFO_0004980-Build37.f.tsv.gz,ALM formatted build37 file header,HTTP 206,65536
+2026-11-30T18:11:31+00:00,ftp.ebi.ac.uk,https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90691001-GCST90692000/GCST90691860/,GWAS Catalog FTP directory listing (file names and sizes),HTTP 200,1730
+2026-11-30T18:11:32+00:00,ftp.ebi.ac.uk,https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90691001-GCST90692000/GCST90691864/,GWAS Catalog FTP directory listing (file names and sizes),HTTP 200,1730
+2026-11-30T18:11:32+00:00,ftp.ebi.ac.uk,https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90691001-GCST90692000/GCST90691769/,GWAS Catalog FTP directory listing (file names and sizes),HTTP 200,1730
+2026-11-30T18:47:03+00:00,grch37.rest.ensembl.org,https://grch37.rest.ensembl.org/variation/homo_sapiens,GRCh37 positions of the rsIDs curated by the GWAS Catalog for GCST008789 (risk-allele check),HTTP 200,14021
+2026-11-30T18:47:03+00:00,www.ebi.ac.uk,https://www.ebi.ac.uk/gwas/rest/api/v2/associations,curated associations (risk alleles) of the two AIS studies,HTTP 200,
+2026-11-30T19:06:19+00:00,grch37.rest.ensembl.org,https://grch37.rest.ensembl.org/ld/human/pairwise/<rs1>/<rs2>,cross-check of the project LD panel: r2 of 12 variant pairs (answers cached under m27/ensembl_ld/),HTTP 200,
+2026-11-30T19:58:21+00:00,ftp.ebi.ac.uk,https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90179001-GCST90180000/GCST90179478/GCST90179478_buildGRCh37.tsv.gz,reachability and speed after the transfer failures of 19:24-19:49 UTC (4 MB range),HTTP 206,4194304

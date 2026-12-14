@@ -1,0 +1,120 @@
+group,stage,organ,prenatal,n_assays,median_age_weeks,wpc,used_in_primary
+g47,4 week post conception,forebrain,True,3,4,4,True
+g54,5 week post conception,forebrain,True,2,5,5,True
+g67,7 week post conception,forebrain,True,3,7,7,True
+g74,8 week post conception,forebrain,True,4,8,8,True
+g81,9 week post conception,forebrain,True,3,9,9,True
+g1,10 week post conception,forebrain,True,1,10,10,True
+g8,11 week post conception,forebrain,True,4,11,11,True
+g15,12 week post conception,forebrain,True,1,12,12,True
+g22,13 week post conception,forebrain,True,3,13,13,True
+g29,16 week post conception,forebrain,True,2,16,16,True
+g36,18 week post conception,forebrain,True,1,18,18,True
+g42,19 week post conception,forebrain,True,5,19,19,True
+g108,neonate,forebrain,False,3,2.142857143,40.14285714,False
+g97,infant,forebrain,False,2,35.14285714,73.14285714,False
+g117,toddler,forebrain,False,3,208.7142857,246.7142857,False
+g113,school age child,forebrain,False,2,391.3392857,429.3392857,False
+g88,adolescent,forebrain,False,4,782.6785714,820.6785714,False
+g123,young adult,forebrain,False,5,1513.178571,1551.178571,False
+g103,middle adult,forebrain,False,2,2687.196429,2725.196429,False
+g93,elderly,forebrain,False,2,3026.357143,3064.357143,False
+g48,4 week post conception,heart,True,2,4,4,True
+g55,5 week post conception,heart,True,2,5,5,True
+g61,6 week post conception,heart,True,2,6,6,True
+g68,7 week post conception,heart,True,3,7,7,True
+g75,8 week post conception,heart,True,5,8,8,True
+g82,9 week post conception,heart,True,3,9,9,True
+g2,10 week post conception,heart,True,4,10,10,True
+g9,11 week post conception,heart,True,4,11,11,True
+g16,12 week post conception,heart,True,2,12,12,True
+g23,13 week post conception,heart,True,4,13,13,True
+g30,16 week post conception,heart,True,3,16,16,True
+g37,18 week post conception,heart,True,1,18,18,True
+g43,19 week post conception,heart,True,3,19,19,True
+g109,neonate,heart,False,3,0.8571428571,38.85714286,False
+g98,infant,heart,False,4,26.08928571,64.08928571,False
+g118,toddler,heart,False,2,156.5357143,194.5357143,False
+g89,adolescent,heart,False,1,678.3214286,716.3214286,False
+g124,young adult,heart,False,1,1304.464286,1342.464286,False
+g104,middle adult,heart,False,1,2817.642857,2855.642857,False
+g49,4 week post conception,hindbrain,True,3,4,4,True
+g56,5 week post conception,hindbrain,True,2,5,5,True
+g62,6 week post conception,hindbrain,True,4,6,6,True
+g69,7 week post conception,hindbrain,True,3,7,7,True
+g76,8 week post conception,hindbrain,True,4,8,8,True
+g83,9 week post conception,hindbrain,True,2,9,9,True
+g3,10 week post conception,hindbrain,True,2,10,10,True
+g10,11 week post conception,hindbrain,True,4,11,11,True
+g17,12 week post conception,hindbrain,True,3,12,12,True
+g24,13 week post conception,hindbrain,True,3,13,13,True
+g31,16 week post conception,hindbrain,True,3,16,16,True
+g50,4 week post conception,kidney,True,1,4,4,True
+g57,5 week post conception,kidney,True,2,5,5,True
+g63,6 week post conception,kidney,True,2,6,6,True
+g70,7 week post conception,kidney,True,2,7,7,True
+g77,8 week post conception,kidney,True,2,8,8,True
+g84,9 week post conception,kidney,True,2,9,9,True
+g4,10 week post conception,kidney,True,3,10,10,True
+g11,11 week post conception,kidney,True,2,11,11,True
+g18,12 week post conception,kidney,True,2,12,12,True
+g25,13 week post conception,kidney,True,3,13,13,True
+g32,16 week post conception,kidney,True,3,16,16,True
+g38,18 week post conception,kidney,True,3,18,18,True
+g44,19 week post conception,kidney,True,3,20,19,True
+g111,neonate,kidney,False,3,2.571428571,40.57142857,False
+g100,infant,kidney,False,4,26.08928571,64.08928571,False
+g120,toddler,kidney,False,2,156.5357143,194.5357143,False
+g115,school age child,kidney,False,1,417.4285714,455.4285714,False
+g51,4 week post conception,liver,True,4,4,4,True
+g58,5 week post conception,liver,True,2,5,5,True
+g64,6 week post conception,liver,True,2,6,6,True
+g71,7 week post conception,liver,True,4,7,7,True
+g78,8 week post conception,liver,True,4,8,8,True
+g85,9 week post conception,liver,True,3,9,9,True
+g5,10 week post conception,liver,True,4,10,10,True
+g12,11 week post conception,liver,True,3,11,11,True
+g19,12 week post conception,liver,True,1,12,12,True
+g26,13 week post conception,liver,True,1,13,13,True
+g33,16 week post conception,liver,True,2,16,16,True
+g39,18 week post conception,liver,True,3,18,18,True
+g45,19 week post conception,liver,True,4,19.5,19,True
+g112,neonate,liver,False,2,2.142857143,40.14285714,False
+g101,infant,liver,False,2,35.14285714,73.14285714,False
+g121,toddler,liver,False,1,104.3571429,142.3571429,False
+g116,school age child,liver,False,1,365.25,403.25,False
+g91,adolescent,liver,False,1,887.0357143,925.0357143,False
+g126,young adult,liver,False,3,2034.964286,2072.964286,False
+g106,middle adult,liver,False,1,2869.821429,2907.821429,False
+g95,elderly,liver,False,2,3026.357143,3064.357143,False
+g52,4 week post conception,ovary,True,2,4,4,True
+g59,5 week post conception,ovary,True,1,5,5,True
+g65,6 week post conception,ovary,True,1,6,6,True
+g72,7 week post conception,ovary,True,2,7,7,True
+g79,8 week post conception,ovary,True,2,8,8,True
+g86,9 week post conception,ovary,True,1,9,9,True
+g6,10 week post conception,ovary,True,2,10,10,True
+g13,11 week post conception,ovary,True,1,11,11,True
+g20,12 week post conception,ovary,True,2,12,12,True
+g27,13 week post conception,ovary,True,1,13,13,True
+g34,16 week post conception,ovary,True,1,16,16,True
+g40,18 week post conception,ovary,True,2,18,18,True
+g53,4 week post conception,testis,True,1,4,4,True
+g60,5 week post conception,testis,True,2,5,5,True
+g66,6 week post conception,testis,True,2,6,6,True
+g73,7 week post conception,testis,True,3,7,7,True
+g80,8 week post conception,testis,True,3,8,8,True
+g87,9 week post conception,testis,True,2,9,9,True
+g7,10 week post conception,testis,True,2,10,10,True
+g14,11 week post conception,testis,True,2,11,11,True
+g21,12 week post conception,testis,True,2,12,12,True
+g28,13 week post conception,testis,True,3,13,13,True
+g35,16 week post conception,testis,True,3,16,16,True
+g41,18 week post conception,testis,True,1,18,18,True
+g46,19 week post conception,testis,True,1,19,19,True
+g102,infant,testis,False,3,31.57142857,69.57142857,False
+g122,toddler,testis,False,1,52.17857143,90.17857143,False
+g92,adolescent,testis,False,4,782.6785714,820.6785714,False
+g127,young adult,testis,False,4,1513.178571,1551.178571,False
+g107,middle adult,testis,False,1,2400.214286,2438.214286,False
+g96,elderly,testis,False,1,2869.821429,2907.821429,False

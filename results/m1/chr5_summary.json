@@ -1,0 +1,124 @@
+{
+  "interval": {
+    "interval_as_given": "chr5:125286403-136102246",
+    "grch37_lifted_to_grch38": "chr5:125950710-136766557",
+    "n_mapping_segments": 9,
+    "n_genes_grch38_reading": 268,
+    "n_protein_coding_grch38_reading": 81,
+    "n_genes_grch37_reading": 280,
+    "n_protein_coding_grch37_reading": 84,
+    "positive_seeds_removed": [
+      "MEGF10",
+      "FBN2"
+    ],
+    "negative_seeds_removed": [
+      "PITX1"
+    ],
+    "decipher_reported_gene_count": 133,
+    "n_protein_coding_scored": 65
+  },
+  "coverage": {
+    "modules": {
+      "Cytoskeleton": 28,
+      "Enzyme": 51,
+      "Homeostasis": 6,
+      "Intracellular transport": 6,
+      "Kinase": 6,
+      "Membrane Receptor/Ion Channel": 33,
+      "Mitochondria": 6,
+      "Proto-oncogenes": 6,
+      "Signal Transduction": 25,
+      "Structural": 19,
+      "Transcription Factor/regulation": 26
+    },
+    "hit_percentile": 0.95,
+    "observed": {
+      "FBN2": {
+        "n_modules_reached": 2,
+        "sum_best_percentile": 7.40887573964497,
+        "n_genes": 1
+      },
+      "MEGF10": {
+        "n_modules_reached": 0,
+        "sum_best_percentile": 7.598224852071006,
+        "n_genes": 1
+      },
+      "PITX1": {
+        "n_modules_reached": 0,
+        "sum_best_percentile": 6.070414201183431,
+        "n_genes": 1
+      },
+      "FBN2+MEGF10+PITX1": {
+        "n_modules_reached": 2,
+        "sum_best_percentile": 9.01715976331361,
+        "n_genes": 3
+      },
+      "whole_deletion": {
+        "n_modules_reached": 11,
+        "sum_best_percentile": 10.866937345251584,
+        "n_genes": 65
+      }
+    },
+    "n_windows": 1000,
+    "window_gene_count_median": 43.0,
+    "whole_deletion_p_emp_all_windows": {
+      "n_modules_reached": 0.36563436563436563,
+      "sum_best_percentile": 0.1938061938061938
+    },
+    "n_gene_count_matched_windows": 255,
+    "whole_deletion_p_emp_matched_windows": {
+      "n_modules_reached": 0.55078125,
+      "sum_best_percentile": 0.22265625
+    },
+    "trio_vs_random_trios_from_same_deletion_p_emp": {
+      "n_modules_reached": 0.47152847152847155,
+      "sum_best_percentile": 0.26073926073926074
+    },
+    "best_gene_per_module_in_deletion": {
+      "Cytoskeleton": [
+        "FBN2",
+        0.9982248520710059
+      ],
+      "Enzyme": [
+        "CHSY3",
+        0.9875739644970414
+      ],
+      "Homeostasis": [
+        "AFF4",
+        0.9745862884160756
+      ],
+      "Intracellular transport": [
+        "KIF3A",
+        0.9875739644970414
+      ],
+      "Kinase": [
+        "TIFAB",
+        0.9804733727810651
+      ],
+      "Membrane Receptor/Ion Channel": [
+        "PPP2CA",
+        0.9757683215130024
+      ],
+      "Mitochondria": [
+        "VDAC1",
+        0.9958579881656805
+      ],
+      "Proto-oncogenes": [
+        "SMAD5",
+        0.9970414201183432
+      ],
+      "Signal Transduction": [
+        "GDF9",
+        0.9911242603550295
+      ],
+      "Structural": [
+        "JADE2",
+        0.9875886524822695
+      ],
+      "Transcription Factor/regulation": [
+        "C5orf24",
+        0.9911242603550295
+      ]
+    }
+  }
+}

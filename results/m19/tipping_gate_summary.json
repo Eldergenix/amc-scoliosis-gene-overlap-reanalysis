@@ -1,0 +1,62 @@
+{
+  "G1_asymptotic_vs_full_critical_force": {
+    "max_abs_rel_err": 0.03784570596797663,
+    "n_points": 12,
+    "passed": true,
+    "tolerance": 0.05
+  },
+  "G2_asymptotic_vs_full_critical_rise_time": {
+    "max_abs_rel_err": 0.09701324949472266,
+    "n_not_bracketed": 0,
+    "n_points": 8,
+    "passed": true,
+    "tolerance": 0.15
+  },
+  "G3_amplitude_odes_vs_full_critical_force": {
+    "max_abs_rel_err": 0.0039158100832108805,
+    "max_abs_rel_err_excluding_seen_points": 0.0039158100832108805,
+    "n_points": 24,
+    "passed": true,
+    "tolerance": 0.02
+  },
+  "all_upper_edges_contiguous_on_scan": true,
+  "amplitude_field_model_L1_vs_full_max_abs_rel_err": 0.0009789525208026854,
+  "design_logged_utc": "2026-11-30T14:09:15Z",
+  "gate_passed": true,
+  "grid_points_where_M4_homeostatic_rule_differs": 2,
+  "outside_regime_reported_not_gated": {
+    "s_1": {
+      "critical_force_max_abs_rel_err_L2": 0.09161704076958302,
+      "critical_rise_time_max_abs_rel_err_L2": 0.47985458951832777,
+      "epsilon_range": [
+        0.23904194457495878,
+        0.24676580924501973
+      ]
+    },
+    "s_2": {
+      "critical_force_max_abs_rel_err_L2": 0.06152389966871733,
+      "critical_rise_time_max_abs_rel_err_L2": null,
+      "epsilon_range": [
+        0.1196383078838884,
+        0.12405431605608849
+      ]
+    }
+  },
+  "quantity_type": "dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data",
+  "regime_of_validity": "epsilon = tau_fast / tau_E <= 0.07",
+  "step_onset_threshold_Pi_c0_slow_limit": 1.6055564965179323,
+  "time_step_check_L0": [
+    {
+      "Pi_c_at_design_step": 1.7070312499999998,
+      "Pi_c_at_half_step": 1.7070312499999998,
+      "s": 1,
+      "tau_k_weeks": 1.0
+    },
+    {
+      "Pi_c_at_design_step": 1.6351562499999999,
+      "Pi_c_at_half_step": 1.6351562499999999,
+      "s": 4,
+      "tau_k_weeks": 4.0
+    }
+  ]
+}

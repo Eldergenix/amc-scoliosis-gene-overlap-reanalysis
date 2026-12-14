@@ -1,0 +1,160 @@
+{
+  "step": "M13",
+  "seed": 42,
+  "design_logged_utc": "2026-11-30T01:27:54+00:00",
+  "sources": {
+    "geneimprint": {
+      "url": "https://www.geneimprint.com/site/genes-by-species.Homo+sapiens",
+      "release": "none (unversioned web table)"
+    },
+    "epifactors": {
+      "url": "https://epifactors.autosome.org/public_data/v2.1/",
+      "release": "2.1"
+    },
+    "episignature": {
+      "citation": "Levy MA et al. Novel diagnostic DNA methylation episignatures expand and refine the epigenetic landscapes of Mendelian disorders. HGG Adv 2022;3:100075. doi:10.1016/j.xhgg.2021.100075 (PMC8756545), Table 1",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8756545/fullTextXML"
+    },
+    "files": {
+      "geneimprint/genes_by_species_Homo_sapiens.html": {
+        "url": "https://www.geneimprint.com/site/genes-by-species.Homo+sapiens",
+        "sha256": "0a818ddabc54130f0a7d12c1a1184284d08307c91575f016b6d7f1045bbf84b4",
+        "bytes": 100523,
+        "retrieved_utc": "2026-11-30T01:23:29.150833+00:00"
+      },
+      "europepmc/PMC8756545_levy2022_fulltext.xml": {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8756545/fullTextXML",
+        "sha256": "19226a7c1823d4484442426ce0f6ca3ef7932de27492c1b293c906b4e25c22a6",
+        "bytes": 216848,
+        "retrieved_utc": "2026-11-30T01:25:25.881926+00:00"
+      },
+      "epifactors/v2.1_EpiGenes_main.csv": {
+        "url": "https://epifactors.autosome.org/public_data/v2.1/EpiGenes_main.csv",
+        "sha256": "4997647dccc97e067ff1a59408f7b3482746a1bdc00b7c37a32627899d2cbd63",
+        "bytes": 378810,
+        "retrieved_utc": "2026-11-30T01:25:06.537883+00:00"
+      },
+      "epifactors/v2.1_EpiGenes_histones.csv": {
+        "url": "https://epifactors.autosome.org/public_data/v2.1/EpiGenes_histones.csv",
+        "sha256": "5d31782c36812a5fc68aa8ed453bf8e7d4d4c71d81e14d1ce2a1ad4ec6fc17b0",
+        "bytes": 24323,
+        "retrieved_utc": "2026-11-30T01:25:08.769690+00:00"
+      },
+      "epifactors/v2.1_EpiGenes_lncrnas.csv": {
+        "url": "https://epifactors.autosome.org/public_data/v2.1/EpiGenes_lncrnas.csv",
+        "sha256": "e36df63ba2f5ec08d48d002694545f954645f0e341de7c011fa286d8bcbcb5e1",
+        "bytes": 38929,
+        "retrieved_utc": "2026-11-30T01:25:07.422100+00:00"
+      }
+    }
+  },
+  "mapping": {
+    "geneimprint_rows": 281,
+    "geneimprint_rows_by_status": {
+      "Conflicting Data": 10,
+      "Imprinted": 131,
+      "Not Imprinted": 18,
+      "Predicted": 104,
+      "Provisional Data": 5,
+      "Tissue Dependent": 2,
+      "Unknown": 11
+    },
+    "geneimprint_unmapped_by_status": {
+      "Imprinted": 5,
+      "Predicted": 2,
+      "Unknown": 1
+    },
+    "geneimprint_mapped_by_rule": {
+      "alias_symbol": 3,
+      "approved_symbol": 247,
+      "previous_symbol": 23,
+      "unmapped": 8
+    },
+    "geneimprint_imprinted_rows": 131,
+    "geneimprint_imprinted_rows_unmapped": 5,
+    "geneimprint_predicted_rows_unmapped": 2,
+    "geneimprint_imprinted_hgnc_genes": 126,
+    "geneimprint_predicted_hgnc_genes": 99,
+    "geneimprint_imprinted_hgnc_genes_lenient_D1": 205,
+    "epifactors_id_discordant_rows": 1,
+    "epifactors_rows_by_table": {
+      "histones": 101,
+      "lncrnas": 124,
+      "main": 801
+    },
+    "epifactors_unmapped_by_table": {
+      "lncrnas": 37
+    },
+    "epifactors_mapped_by_rule": {
+      "entrez_id": 1,
+      "hgnc_id": 988,
+      "unmapped": 37
+    },
+    "epifactors_main_hgnc_genes": 796,
+    "episignature_table": {
+      "n_table_rows": 57,
+      "n_episignatures_stated_in_abstract": 57,
+      "n_syndromes_stated_in_abstract": 65,
+      "article_title": "Novel diagnostic DNA methylation episignatures expand and refine the epigenetic landscapes of Mendelian disorders"
+    },
+    "episignature_tokens_by_rule": {
+      "approved_symbol": 62,
+      "previous_symbol": 1,
+      "region_not_gene": 8
+    },
+    "episignature_hgnc_genes": 53
+  },
+  "n_disease_universe": 6053,
+  "n_hgnc_protein_coding": 19299,
+  "primary_outcome": "not assessable",
+  "counts": {
+    "intersection/imprinted": 3,
+    "intersection/imprint_predicted": 2,
+    "intersection/imprinted_or_predicted": 5,
+    "intersection/imprinted_lenient": 3,
+    "intersection/chromatin_regulator": 12,
+    "intersection/chromatin_regulator_no_rna_mod": 11,
+    "intersection/chromatin_regulator_incl_histone_lncrna": 13,
+    "intersection/episignature_levy2022": 4,
+    "amc_only/imprinted": 2,
+    "amc_only/imprint_predicted": 1,
+    "amc_only/imprinted_or_predicted": 3,
+    "amc_only/imprinted_lenient": 2,
+    "amc_only/chromatin_regulator": 12,
+    "amc_only/chromatin_regulator_no_rna_mod": 12,
+    "amc_only/chromatin_regulator_incl_histone_lncrna": 12,
+    "amc_only/episignature_levy2022": 1,
+    "scoliosis_only/imprinted": 9,
+    "scoliosis_only/imprint_predicted": 7,
+    "scoliosis_only/imprinted_or_predicted": 16,
+    "scoliosis_only/imprinted_lenient": 11,
+    "scoliosis_only/chromatin_regulator": 64,
+    "scoliosis_only/chromatin_regulator_no_rna_mod": 60,
+    "scoliosis_only/chromatin_regulator_incl_histone_lncrna": 67,
+    "scoliosis_only/episignature_levy2022": 21,
+    "all_amc/imprinted": 5,
+    "all_amc/imprint_predicted": 3,
+    "all_amc/imprinted_or_predicted": 8,
+    "all_amc/imprinted_lenient": 5,
+    "all_amc/chromatin_regulator": 24,
+    "all_amc/chromatin_regulator_no_rna_mod": 23,
+    "all_amc/chromatin_regulator_incl_histone_lncrna": 25,
+    "all_amc/episignature_levy2022": 5,
+    "all_scoliosis/imprinted": 12,
+    "all_scoliosis/imprint_predicted": 9,
+    "all_scoliosis/imprinted_or_predicted": 21,
+    "all_scoliosis/imprinted_lenient": 14,
+    "all_scoliosis/chromatin_regulator": 76,
+    "all_scoliosis/chromatin_regulator_no_rna_mod": 71,
+    "all_scoliosis/chromatin_regulator_incl_histone_lncrna": 80,
+    "all_scoliosis/episignature_levy2022": 25,
+    "all_list_genes/imprinted": 14,
+    "all_list_genes/imprint_predicted": 10,
+    "all_list_genes/imprinted_or_predicted": 24,
+    "all_list_genes/imprinted_lenient": 16,
+    "all_list_genes/chromatin_regulator": 88,
+    "all_list_genes/chromatin_regulator_no_rna_mod": 83,
+    "all_list_genes/chromatin_regulator_incl_histone_lncrna": 92,
+    "all_list_genes/episignature_levy2022": 26
+  }
+}

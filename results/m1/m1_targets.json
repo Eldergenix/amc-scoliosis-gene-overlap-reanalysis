@@ -1,0 +1,48 @@
+{
+  "task1_auroc>=0.78": {
+    "observed": 0.7494687907481867,
+    "met": false
+  },
+  "task1_lift_over_degree_p<0.01": {
+    "observed_p": 1.4629152455655682e-11,
+    "met": true
+  },
+  "task2_signed_vs_chance_p<0.01": {
+    "observed_p": 9.999e-05,
+    "met": true
+  },
+  "fbn2_in_top_5pct_of_scored_chr5_genes_leave_locus_out": {
+    "observed_rank": 4,
+    "n_scored": 65,
+    "rank_cutoff": 3,
+    "met": false,
+    "note": "primary = GRCh37-reading superset of genes (fixed before scoring)",
+    "secondary_grch38_reading": {
+      "observed_rank": 3,
+      "n_scored": 63,
+      "rank_cutoff": 3,
+      "met": true
+    }
+  },
+  "decipher_gene_count_133_reproduced": {
+    "observed": {
+      "interval_as_given": "chr5:125286403-136102246",
+      "grch37_lifted_to_grch38": "chr5:125950710-136766557",
+      "n_mapping_segments": 9,
+      "n_genes_grch38_reading": 268,
+      "n_protein_coding_grch38_reading": 81,
+      "n_genes_grch37_reading": 280,
+      "n_protein_coding_grch37_reading": 84,
+      "positive_seeds_removed": [
+        "MEGF10",
+        "FBN2"
+      ],
+      "negative_seeds_removed": [
+        "PITX1"
+      ],
+      "decipher_reported_gene_count": 133,
+      "n_protein_coding_scored": 65
+    },
+    "met": false
+  }
+}

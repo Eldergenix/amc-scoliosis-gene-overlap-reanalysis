@@ -1,0 +1,91 @@
+{
+  "edges_040": {
+    "string_rows": 13715404,
+    "string_protein_pairs": 6857702,
+    "proteins_mapped_to_hgnc": 19375,
+    "gene_edges": 374083,
+    "threshold": 0.4
+  },
+  "notm040_tissue": {
+    "n_nodes_before_lcc": 17062,
+    "n_components": 67,
+    "n_nodes": 16908,
+    "n_edges": 373970,
+    "nodes_by_partition": {
+      "background": 15854,
+      "scoliosis_only": 632,
+      "amc_sc_intersection": 222,
+      "amc_only": 200
+    }
+  },
+  "harmonized_genes_absent_from_primary_network": {
+    "amc_only": [
+      "ACTG1P10",
+      "ADAMTSL2",
+      "FLVCR2",
+      "GLDN",
+      "LMBR1",
+      "MGP",
+      "MNX1",
+      "PRG4",
+      "PSD3",
+      "SCARF2",
+      "SLC6A9",
+      "UPK3A"
+    ],
+    "amc_sc_intersection": [
+      "ADAMTS10",
+      "CHST14",
+      "MYMK",
+      "RMRP",
+      "SELENON",
+      "SLC2A10",
+      "SLC5A7"
+    ],
+    "scoliosis_only": [
+      "A2ML1",
+      "ABCC6",
+      "AEBP1",
+      "AJAP1",
+      "ALX3",
+      "ANO5",
+      "ARMC9",
+      "BNC2",
+      "CCBE1",
+      "CCN6",
+      "CLCN4",
+      "CPLANE1",
+      "DEAF1",
+      "DSTYK",
+      "FAT4",
+      "FOXE3",
+      "GJC2",
+      "H19",
+      "HES7",
+      "KCNQ1OT1",
+      "KLLN",
+      "KY",
+      "LBX1",
+      "MESD",
+      "MPZ",
+      "NKX6-2",
+      "PAX1",
+      "PWAR1",
+      "PWRN1",
+      "SH3PXD2B",
+      "SH3TC2",
+      "SLC10A7",
+      "SLC52A3",
+      "SLCO2A1",
+      "SNHG14",
+      "SNORD115-1",
+      "SNORD116-1",
+      "TBX2",
+      "TBX4",
+      "TERC",
+      "TTPA",
+      "VDR",
+      "ZBTB20"
+    ]
+  }
+}

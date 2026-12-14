@@ -1,0 +1,41 @@
+{
+  "validated_hpo_list": {
+    "n1": 432,
+    "n2": 106,
+    "m": 94,
+    "observed_union": 444,
+    "N_hat": 486.69473684210527,
+    "var": 216.89581717451523,
+    "se": 14.727383242603393,
+    "ci95_normal": [
+      457.82906568660263,
+      515.560407997608
+    ],
+    "ci95_lognormal_f0": [
+      466.1290711345075,
+      526.3731164736566
+    ],
+    "unseen_hat": 42.69473684210527,
+    "fraction_observed": 0.9122761484557488
+  },
+  "raw_hpo_list": {
+    "n1": 432,
+    "n2": 112,
+    "m": 94,
+    "observed_union": 450,
+    "N_hat": 514.0421052631579,
+    "var": 343.58729916897505,
+    "se": 18.53610798331125,
+    "ci95_normal": [
+      477.71133361586783,
+      550.3728769104479
+    ],
+    "ci95_lognormal_f0": [
+      486.7308211215145,
+      561.6607557715356
+    ],
+    "unseen_hat": 64.04210526315785,
+    "fraction_observed": 0.8754146701068928
+  },
+  "three_source_model": "not run: the input records list sizes and overlap counts only, not per-gene membership of the literature and HPO lists, so a third list cannot be cross-classified against them."
+}

@@ -1,0 +1,125 @@
+{
+  "detected_by_partition": {
+    "detected_any_adult_sample": {
+      "amc_only": {
+        "detected": 137,
+        "n": 212
+      },
+      "amc_sc_intersection": {
+        "detected": 153,
+        "n": 229
+      }
+    },
+    "detected_any_fetal_tissue": {
+      "amc_only": {
+        "detected": 96,
+        "n": 212
+      },
+      "amc_sc_intersection": {
+        "detected": 124,
+        "n": 229
+      }
+    },
+    "detected_fetal_brain": {
+      "amc_only": {
+        "detected": 46,
+        "n": 212
+      },
+      "amc_sc_intersection": {
+        "detected": 75,
+        "n": 229
+      }
+    },
+    "detected_fetal_gut": {
+      "amc_only": {
+        "detected": 43,
+        "n": 212
+      },
+      "amc_sc_intersection": {
+        "detected": 81,
+        "n": 229
+      }
+    },
+    "detected_fetal_heart": {
+      "amc_only": {
+        "detected": 57,
+        "n": 212
+      },
+      "amc_sc_intersection": {
+        "detected": 95,
+        "n": 229
+      }
+    },
+    "detected_fetal_liver": {
+      "amc_only": {
+        "detected": 45,
+        "n": 212
+      },
+      "amc_sc_intersection": {
+        "detected": 77,
+        "n": 229
+      }
+    },
+    "detected_fetal_ovary": {
+      "amc_only": {
+        "detected": 71,
+        "n": 212
+      },
+      "amc_sc_intersection": {
+        "detected": 96,
+        "n": 229
+      }
+    },
+    "detected_fetal_placenta": {
+      "amc_only": {
+        "detected": 35,
+        "n": 212
+      },
+      "amc_sc_intersection": {
+        "detected": 66,
+        "n": 229
+      }
+    },
+    "detected_fetal_testis": {
+      "amc_only": {
+        "detected": 59,
+        "n": 212
+      },
+      "amc_sc_intersection": {
+        "detected": 89,
+        "n": 229
+      }
+    }
+  },
+  "detection_rule": "SpectralCount > 0; genes without a row are not detected",
+  "fetal_groups": [
+    "fetus; brain",
+    "fetus; gut",
+    "fetus; heart",
+    "fetus; liver",
+    "fetus; ovary",
+    "fetus; placenta",
+    "fetus; testis"
+  ],
+  "file": {
+    "bytes": 1341332,
+    "retrieved_utc": "2026-11-30T01:36:06.733410+00:00",
+    "sha256": "80581a00fa8bb7b0f02160bdaaf1be4933e890e9804c68d369824ae6f815f16a",
+    "upstream_bytes": 3532336,
+    "upstream_sha256": "9c6dc9e155cfcfe74c9a4f241d38b0066b057dd32cb28e515f0c501d69c1d6f7",
+    "url": "https://ftp.ebi.ac.uk/pub/databases/microarray/data/atlas/experiments/E-PROT-1/E-PROT-1.tsv"
+  },
+  "not_assessed": "fetal skeletal muscle, cartilage and bone: not assessed (no open gene- or protein-level dataset identified; the Human Proteome Map has no such fetal sample)",
+  "parse_counts": {
+    "genes": 9609,
+    "groups_in_config_missing_from_table": [],
+    "rows": 9641,
+    "rows_unmapped_ensembl": 32,
+    "value_kinds": [
+      "SpectralCount",
+      "WithInSampleAbundance"
+    ]
+  },
+  "source": "Human Proteome Map (Kim et al. 2014) as Expression Atlas E-PROT-1",
+  "status": "ok"
+}

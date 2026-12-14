@@ -1,0 +1,29 @@
+{
+  "caveats": [
+    "No controlled-access data were requested, downloaded or processed (rule R4; NIH Security Best Practices: NIST SP 800-171). Nothing was submitted and nobody was contacted (rule R3).",
+    "The user has no institutional route; the package is written for a collaborating PI who would become the Approved User. Under the Data Use Certification (ver. January 25, 2025) data and data derivatives may not be distributed to anyone not named in the approved request; the code author would receive only results that the DUC and NIH allow.",
+    "Cohort facts come from public dbGaP study files and E-utilities; per-participant phenotype composition (how many carry arthrogryposis or scoliosis diagnoses) is not public for the Mendelian-genomics collections and GREGoR.",
+    "The AIS 1000 Exomes study (phs001677) has cases only; a replication of the M26 case-control statistic there needs an external control exome set with compatible consent and joint calling. The Kids First AIS study (phs001410) has 281 affected participants, below the M26 minimum of 1,000 cases.",
+    "Consent fit is a pre-check by fixed rules; the Data Access Committee decides.",
+    "The pipeline was tested on SYNTHETIC data only; its per-gene statistic is a Fisher exact test on carrier counts (the M26 Genebass statistic was a SAIGE-GENE burden test), so effect sizes are comparable in direction and in the gene-set statistic theta, not in per-gene scale."
+  ],
+  "ci95": [
+    null,
+    null
+  ],
+  "covariate_adjusted": false,
+  "design_logged_utc": "2026-12-01T03:50:17+00:00",
+  "direction_prestated": null,
+  "effect": null,
+  "effect_name": null,
+  "multiplicity": "not a member of any correction family",
+  "n_by_group": {},
+  "n_cohorts_in_table": 7,
+  "n_total": null,
+  "outcome": "not assessable",
+  "p_value": null,
+  "primary_test": "None by design: M30 is a data-access step (verified cohort table, request texts, security questions, pipeline tested on SYNTHETIC data). No hypothesis is tested.",
+  "question": "Which controlled-access human cohorts with exome or genome data could replicate the M26 burden statistic, and what must a collaborating principal investigator, an institutional signing official and an IT director do to apply?",
+  "reason_if_not_assessable": "no test by design (data-access step)",
+  "step": "m30"
+}

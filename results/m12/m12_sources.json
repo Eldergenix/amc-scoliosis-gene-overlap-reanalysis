@@ -1,0 +1,47 @@
+{
+  "alphafold_models": {
+    "FBN2": "AF-P35556-F1..F9 v6",
+    "MYH3": "AF-P11055-F1 v6",
+    "PIEZO2": "AF-Q9H5I5-F1..F8 v6",
+    "RYR1": "AF-P21817-F1..F20 v6",
+    "TNNI2": "AF-P48788-F1 v6"
+  },
+  "clinvar_vcv": {
+    "not_returned": [],
+    "requested": 1380,
+    "retrieved_utc": "2026-11-30T01:32:01+00:00",
+    "returned": 1380,
+    "selection": "448 pathogenic / likely pathogenic single amino-acid substitutions of M3 (five hubs) + all MYH3 single amino-acid substitutions on GRCh38 of the variant_summary extract",
+    "source": "NCBI E-utilities efetch, db=clinvar, rettype=vcv, is_variationid=true",
+    "source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi"
+  },
+  "clinvar_vcv_date_last_updated_range": [
+    "2022-04-25",
+    "2026-11-22"
+  ],
+  "clinvar_vcv_records_of_m3_alleles": 448,
+  "europe_pmc_index": "europepmc/m12_fulltext_index.json",
+  "hpo": {
+    "description": "\"HPO annotations for rare diseases [8478: OMIM; 47: DECIPHER; 4357 ORPHANET]\"",
+    "hpo-version": "http://purl.obolibrary.org/obo/hp/releases/2026-09-01/hp.json",
+    "tracker": "https://github.com/obophenotype/human-phenotype-ontology/issues",
+    "version": "2026-09-02"
+  },
+  "m3_alleles_still_pathogenic_or_likely_pathogenic_in_vcv": 448,
+  "medgen_concepts_with_cross_references": 156,
+  "submissions_counting_pathogenic": 1288,
+  "submissions_of_m3_alleles": 1677,
+  "uniprot_entry_versions": {
+    "FBN2": 239,
+    "MYH3": 223,
+    "PIEZO2": 165,
+    "RYR1": 257,
+    "TNNI2": 192
+  },
+  "variant_summary_extract": {
+    "source_bytes": 458570768,
+    "source_last_modified": "Mon, 23 Nov 2026 13:53:33 GMT",
+    "source_sha256": "1d910abfb5b576d92abcf042e118dd7ae1c6cf9e91382931093ae5555816206a",
+    "source_url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz"
+  }
+}

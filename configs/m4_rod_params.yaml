@@ -1,0 +1,149 @@
+# Track M4 — growing Kirchhoff rod with mechanochemical kinetics: every parameter of the model.
+#
+# All quantities are DIMENSIONLESS (blueprint 5.4): length / L, stiffness / EI_WT, force / (pi^2 EI_WT / L^2).
+# Rates are given per gestational week; multiply by T_gest_weeks for the rate in units of 1 / T_gest.
+#
+# `source` of each parameter is one of
+#   blueprint            value or rule stated in data/raw/amc_sc_agent_blueprint.md (a specification, not a measurement)
+#   cited_measurement    taken from a publication that was actually retrieved (citation given)
+#   normalization        fixed by the choice of units / reference state; carries no information
+#   modelling_assumption chosen a priori for plausibility; NOT fitted to any measurement
+#   calibration          value chosen so that a blueprint behavioural target occurs (see CHANGELOG_m4.md)
+#   numerical            discretization / solver setting
+#
+# NOTHING here is fitted to data.  Positions of genotypes in the phase diagram are consequences of the
+# assumed genotype -> parameter maps below and must not be read as measurements.
+
+meta:
+  track: M4
+  seed: 42
+  written_before_results: true     # regime rules, grids, genotype maps and targets were fixed before the sweeps were run;
+                                   # two later corrections (out_of_range label, E_max varied through its excess) are logged in CHANGELOG_m4.md
+
+parameters:
+  # ---- numerics -------------------------------------------------------------------------------------------
+  N_s:            {value: 60,    source: blueprint,  rationale: "Number of rod segments (blueprint 5.5)."}
+  dt_weeks:       {value: 0.25,  source: blueprint,  rationale: "Developmental time step (blueprint 5.5)."}
+  T_gest_weeks:   {value: 40.0,  source: blueprint,  rationale: "Developmental horizon T_gest; term gestation."}
+  t_start_weeks:  {value: 8.0,   source: modelling_assumption, rationale: "Start of the simulation = assumed onset of fetal trunk movement; before it no active load and no movement-dependent remodelling are modelled."}
+  newton_tol:     {value: 1.0e-10, source: numerical, rationale: "Max-norm tolerance on the equilibrium residual."}
+  max_turn:       {value: 0.25,  source: numerical,  rationale: "Largest segment rotation (rad) accepted per homotopy sub-step when following the equilibrium branch."}
+  cobb_cap_deg:   {value: 150.0, source: modelling_assumption, rationale: "A run is stopped and frozen when the Cobb angle exceeds this value: self-contact and the pinned/roller idealization are meaningless beyond it."}
+  # ---- rod mechanics --------------------------------------------------------------------------------------
+  rho2:           {value: 2.0,   source: modelling_assumption, rationale: "EI_2 / EI_1: sagittal bending stiffer than coronal, so the first instability is coronal."}
+  rho3:           {value: 0.75,  source: modelling_assumption, rationale: "GJ / EI_1 = 1 / (1 + nu) for an isotropic circular section with nu = 1/3."}
+  chi:            {value: 0.0,   source: modelling_assumption, rationale: "Fraction of the axial muscle resultant acting as a tangential follower load. A pure follower compression cannot buckle an unshearable rod (verified in the tests), so the blueprint's Euler/Winkler thresholds require a chord-directed resultant; chi = 0."}
+  kbar:           {value: 1.0,   source: modelling_assumption, rationale: "Wild-type soft-tissue confinement kbar = k L^4 / (pi^4 EI_eff); below 4, so the first mode is a single C curve."}
+  foundation_tracks_stiffness: {value: 1, source: blueprint, rationale: "kbar is defined relative to the current EI_eff (blueprint 5.4), i.e. k_tissue = pi^4 kbar <Pi_E>(t): surrounding tissue matures or atrophies with the column. 0 = fixed tissue stiffness (structural variant in the sensitivity analysis)."}
+  h_arm:          {value: 0.05,  source: modelling_assumption, rationale: "Paraspinal moment arm h / L."}
+  h_gradient:     {value: 0.5,   source: modelling_assumption, rationale: "Linear cranio-caudal gradient of the moment arm, h(s) = h_arm (1 - h_gradient (s - 1/2)); breaks the s <-> 1-s symmetry so that even buckling modes are also reached through an imperfect (not a perfect) bifurcation."}
+  s0_shortening:  {value: 0.4,   source: modelling_assumption, rationale: "Force-length attenuation: axial resultant and muscle couples are multiplied by max(0, 1 - shortening / s0), shortening = 1 - end-to-end distance. Order of magnitude of the ascending limb of the sarcomere force-length relation (no source retrieved). ADDITION to the blueprint (dead load recovered for s0 -> infinity): without it the post-buckled elastica exceeds 100 degrees at 10 % overload."}
+  Pi_F_WT:        {value: 1.0,   source: calibration, rationale: "Wild-type active contractility number at full activation. Chosen with Pi_pass so that the wild type sits inside the corridor (total load 1.3 against a threshold near 2)."}
+  Pi_pass:        {value: 0.3,   source: calibration, rationale: "Passive axial load (intrauterine crowding, passive tissue tension), independent of neuromuscular activation. Chosen above E_min (1 + kbar) = 0.2 so that a fully akinetic column collapses (blueprint Regime I)."}
+  Pi_delta_WT:    {value: 0.01,  source: modelling_assumption, rationale: "Physiological bilateral imbalance |F_L - F_R| / (F_L + F_R)."}
+  # ---- mechanotransduction and stiffness remodelling --------------------------------------------------------
+  Pi_M_WT:        {value: 2.0,   source: modelling_assumption, rationale: "Wild-type ratio of cyclic movement strain to the PIEZO2 half-activation strain; the wild type operates above half activation."}
+  n_P:            {value: 2.0,   source: modelling_assumption, rationale: "Hill exponent of the mechanotransduction response."}
+  tau_kick_weeks: {value: 1.0,   source: modelling_assumption, rationale: "Time constant of the rise of movement and active force after onset, freq_kick(t) = 1 - exp(-(t - t_start) / tau_kick)."}
+  E_max:          {value: 1.5,   source: modelling_assumption, rationale: "Upper bound of Pi_E relative to the age-matched wild type."}
+  E_min:          {value: 0.1,   source: modelling_assumption, rationale: "Disuse floor of Pi_E."}
+  gamma_deg:      {value: 0.25,  source: modelling_assumption, rationale: "Disuse softening rate (1/week): four-week time scale."}
+  K_V_oss:        {value: 0.5,   source: modelling_assumption, rationale: "Half-saturation of VEGF-dependent ossification (V is normalized to 1 in normoxia)."}
+  k_ecm:          {value: derived, source: normalization, rationale: "Fixed by requiring Pi_E = 1 to be the wild-type steady state: k_ecm = gamma_deg (1 - M_WT)(1 - E_min) / (M_WT (1/(K_V_oss + 1)) (E_max - 1))."}
+  # ---- Hueter-Volkmann growth of intrinsic curvature ----------------------------------------------------------
+  tau_HV_weeks:   {value: 4.0,   source: modelling_assumption, rationale: "Growth-modulation time scale."}
+  eta_HV:         {value: 0.5,   source: modelling_assumption, rationale: "Gain converting elastic curvature into intrinsic-curvature growth."}
+  gamma_0:        {value: 2.0,   source: modelling_assumption, rationale: "Relaxation of intrinsic curvature. Together with eta_HV it sets the growth-instability threshold Pi_E (n^2 gamma_0 / (gamma_0 + eta_HV) + kbar / n^2) derived in CHANGELOG_m4.md."}
+  # ---- Hif3a / Vegf axis ---------------------------------------------------------------------------------------
+  slenderness:    {value: 0.03,  source: modelling_assumption, rationale: "Rod radius / length; converts bending moment into outer-fibre stress: sigma = -N_3/pi^2 + 4 |m| / (pi^2 slenderness), in units of P_E / A."}
+  K_sigma:        {value: 7.0,   source: modelling_assumption, rationale: "Half-activation stress of Hif3a. Set a priori to the geometric mean of the wild-type operating stress (about 1.6) and the stress of a wild-type-stiff rod bent to kappa_kink (about 29)."}
+  m_H:            {value: 4.0,   source: modelling_assumption, rationale: "Hill exponent of stress-induced Hif3a."}
+  gamma_H:        {value: 1.0,   source: modelling_assumption, rationale: "Hif3a turnover (1/week); k_H = gamma_H normalizes H to [0, 1]."}
+  ell_H:          {value: 0.05,  source: modelling_assumption, rationale: "Hif3a diffusion length sqrt(D_H / gamma_H) at term, in units of L(T); D_H scales with (L(T) / L(t))^2 on the growing rod."}
+  H_basal:        {value: 0.0,   source: modelling_assumption, rationale: "Stress-independent Hif3a production relative to k_H (non-zero only in the TNNI2-type genotype)."}
+  gamma_V:        {value: 0.5,   source: modelling_assumption, rationale: "Vegf turnover (1/week); k_V = gamma_V normalizes V to 1 in normoxia."}
+  K_H:            {value: 0.3,   source: modelling_assumption, rationale: "Hif3a level halving Vegf production."}
+  m_V:            {value: 2.0,   source: modelling_assumption, rationale: "Hill exponent of Vegf repression."}
+  ell_V:          {value: 0.05,  source: modelling_assumption, rationale: "Vegf diffusion length at term, units of L(T)."}
+  # ---- fusion indicator ---------------------------------------------------------------------------------------
+  k_fuse:         {value: 0.5,   source: modelling_assumption, rationale: "Fusion rate (1/week) when both conditions hold."}
+  kappa_kink:     {value: 2.0,   source: modelling_assumption, rationale: "Kink curvature threshold kappa L (a uniform arc with this curvature has a Cobb angle of 115 degrees)."}
+  V_crit:         {value: 0.4,   source: modelling_assumption, rationale: "Vegf level below which segmentation is impaired."}
+  beta_sig:       {value: 10.0,  source: modelling_assumption, rationale: "Steepness of the sigmoids, applied to the normalized arguments (|kappa| - kappa_kink)/kappa_kink and (V_crit - V)/V_crit so that one dimensionless beta serves both."}
+  # ---- growth ---------------------------------------------------------------------------------------------------
+  length_ratio:   {value: 10.0,  source: modelling_assumption, rationale: "L(T_gest) / L(t_start) of the wild type; g_axial = ln(length_ratio) / (T_gest - t_start), constant. Under the isometric-scaling assumption (CHANGELOG_m4.md) growth enters only the diffusion scale and the relative length of growth mutants."}
+  # ---- acetylcholine-receptor subunit switch -------------------------------------------------------------------
+  t_switch_weeks: {value: 33.0,  source: cited_measurement, rationale: "Fetal (gamma-containing) AChR is made before gestational week 33 in humans and is then replaced by the adult epsilon form.", citation: "Week 33: Latypova et al. 2021, Genes 12:1052, Discussion ('only expressed up to the 33rd week of pregnancy'; verified verbatim in data/raw/latypova_2021_fulltext_pmc.txt) and OMIM *100730 ('expressed before the 33rd week of gestation in humans'). Hoffmann K et al. 2006 (PMID 16826520) is the source for the gamma-to-epsilon switch 'in late fetal development' (abstract); the week number was not verified in that paper's full text. The replacement is gradual in vivo; the model idealizes it as a step."}
+  # ---- optimal control ------------------------------------------------------------------------------------------
+  u_max:          {value: 0.9,   source: modelling_assumption, rationale: "Largest admissible fractional inhibition (u in [0, 1) in the blueprint)."}
+  w1:             {value: 1.0,   source: modelling_assumption, rationale: "Weight of max(0, Cobb(T) - 10 deg)^2, per degree squared."}
+  w2:             {value: 100.0, source: modelling_assumption, rationale: "Weight of the integral of the fusion indicator over the rod."}
+  w3:             {value: 1.0,   source: modelling_assumption, rationale: "Weight of the integral of u^2 over dimensionless time t / T_gest."}
+  n_knots:        {value: 5,     source: numerical, rationale: "Dose schedule = piecewise-linear interpolation of n_knots values equally spaced on [t_start, T_gest]."}
+  n_starts:       {value: 5,     source: numerical, rationale: "Number of optimizer starts (first start: zero dose; second: half the admissible dose; others drawn with seed 42)."}
+  opt_maxfun_lbfgs: {value: 120, source: numerical, rationale: "Function-evaluation budget of the L-BFGS-B stage of each start."}
+  opt_maxfev_nm:  {value: 300,   source: numerical, rationale: "Function-evaluation budget of the Nelder-Mead polish of each start."}
+
+# Genotype classes: multiplicative / additive modifiers of the wild type.  EVERY ROW IS A MODELLING ASSUMPTION.
+# a_nmj         neuromuscular activation (adult and fetal receptor forms alike)
+# a_gamma       additional factor on activation while the fetal gamma receptor is in use (t < t_switch)
+# beta          sarcomere gain
+# K_piezo_factor  multiplies the PIEZO2 half-activation strain (loss > 1, gain < 1)
+# theta_ecm     ECM synthesis factor in the stiffness equation
+# E_scale       multiplies Pi_E at every maturation state (the Pi_E axis of the phase diagram)
+# kbar_factor, delta_factor, growth_factor   multiply kbar, Pi_delta and g_axial
+# H_basal       stress-independent Hif3a production
+genotypes:
+  WT:                      {mods: {}, table1_gene: null, rationale: "Reference wild type: no modifier applied.", source: "definition"}
+  CHRNA1_loss:             {mods: {a_nmj: 0.2}, table1_gene: CHRNA1, rationale: "Loss of adult and fetal AChR function reduces neuromuscular transmission (State I, hypotonic / akinetic). Residual activation 0.2 is a calibration value: chosen so that the hypotonic collapse target occurs.", source: "blueprint 5.1 State I; Latypova et al. 2021 (hypotonic AMC, paralytic curves)"}
+  CHRNG_loss:              {mods: {a_gamma: 0.2}, table1_gene: CHRNG, rationale: "Loss of the fetal gamma subunit: activation reduced only while the fetal receptor is in use, normal after the switch to epsilon.", source: "Hoffmann et al. 2006 (PMID 16826520); blueprint 5.5 benchmark 3"}
+  ZC4H2_loss:              {mods: {a_nmj: 0.4}, table1_gene: ZC4H2, rationale: "Neurogenic hypotonia with early progressive scoliosis; milder loss of drive than receptor loss (assumed).", source: "Latypova et al. 2021, section 3 (ZC4H2: hypotonia, early and progressive scoliosis)"}
+  PIEZO2_loss:             {mods: {K_piezo_factor: 4.0}, table1_gene: PIEZO2, rationale: "Loss of mechanosensation raises the strain needed for half activation.", source: "Latypova et al. 2021 (PIEZO2 as mechanically activated channel); blueprint 5.3"}
+  PIEZO2_gain:             {mods: {K_piezo_factor: 0.5}, table1_gene: PIEZO2, rationale: "Gain of function lowers the half-activation strain.", source: "blueprint 5.5 (PIEZO2 GoF/LoF)"}
+  MYH3_gain:               {mods: {beta: 2.0}, table1_gene: MYH3, rationale: "Hypercontractile sarcomere (State II). The gain 2.0 is a calibration value: chosen so that the load exceeds the wild-type threshold.", source: "Latypova et al. 2021 (smyhc zebrafish, notochord kinks, vertebral fusions; Whittle et al. 2020 cited there)"}
+  TNNI2_gain:              {mods: {beta: 1.5, H_basal: 0.3}, table1_gene: TNNI2, rationale: "Gain of function in troponin I with raised Hif3a and lowered Vegf in bone; a smaller contractile gain than MYH3 plus stress-independent Hif3a production (both assumed).", source: "Latypova et al. 2021 (Tnni2 K175del mice; Zhu et al. 2014 cited there)"}
+  FBN2_haploinsufficiency: {mods: {theta_ecm: 0.5}, table1_gene: FBN2, rationale: "Half the fibrillin-2 dosage: ECM synthesis term halved (State III, ECM laxity).", source: "blueprint 5.1 State III; Latypova et al. 2021 (FBN2, Beals syndrome)"}
+  COL6A1_loss:             {mods: {beta: 0.7, theta_ecm: 0.7}, table1_gene: COL6A1, rationale: "Collagen VI myopathy: weak muscle and lax matrix (both factors assumed).", source: "blueprint 5.1 State III (COL6A1-3)"}
+  FGFR3_gain:              {mods: {growth_factor: 0.85, theta_ecm: 0.8}, table1_gene: FGFR3, rationale: "FGFR3 attenuates cartilage growth: slower axial growth and reduced endochondral maturation (both factors assumed).", source: "Latypova et al. 2021 (FGFR3 attenuates cartilage growth); blueprint 5.2.1"}
+
+# Regime classification, applied to the state at T_gest in this order (fixed before the sweep was run).
+regime_rules:
+  cobb_threshold_deg: 10.0          # Latypova et al. clinical threshold (blueprint 5.4)
+  fusion_threshold: 0.05            # on max_s phi_fuse(s, T)
+  order:
+    - {regime: out_of_range,           rule: "run stopped before T_gest (Cobb above cobb_cap_deg, or equilibrium path lost at a limit point): the frozen partial state is NOT classified. Added after the first sweep, when stopped runs were found to be mislabelled from their frozen state (CHANGELOG_m4.md)."}
+    - {regime: homeostatic,            rule: "Cobb < 10 deg and max phi < 0.05"}
+    - {regime: hypotonic_collapse,     rule: "otherwise, if Pi_M(T) < 1 (mechanotransduction below half activation)"}
+    - {regime: hypercontractile_fusion, rule: "otherwise, if max phi >= 0.05"}
+    - {regime: double_curve,           rule: "otherwise, if the lateral deflection has two or more half waves"}
+    - {regime: single_curve,           rule: "otherwise (C curve without fusion)"}
+
+# Phase-diagram grid (fixed before the sweep was run).  Pi_F is the active contractility number at full
+# activation; mechanotransduction is tied to it, Pi_M = Pi_M_WT Pi_F / Pi_F_WT.
+sweep:
+  Pi_F:     [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.25, 1.5, 1.75, 2.0, 2.25, 2.5, 2.75, 3.0,
+             3.5, 4.0, 4.5, 5.0, 5.5, 6.0, 6.5, 7.0, 7.5, 8.0, 8.5, 9.0, 9.5, 10.0, 10.5, 11.0, 11.5, 12.0, 12.5, 13.0]
+  Pi_E:     [0.5, 0.75, 1.0, 1.25, 1.5]
+  Pi_delta: [0.0025, 0.01, 0.04, 0.1]
+  kbar:     [0.0, 1.0, 2.0, 6.0, 9.0, 16.0]
+
+# Sensitivity analysis (fixed before it was run).
+sensitivity:
+  one_at_a_time_factor: 1.5          # each listed parameter is divided and multiplied by this factor
+  global_samples: 200                # Latin hypercube, log-uniform in [1/1.5, 1.5] for every listed parameter, seed 42
+  parameters: [Pi_pass, Pi_delta_WT, kbar, h_arm, s0_shortening, Pi_M_WT, n_P, E_max, E_min, gamma_deg, K_V_oss,
+               tau_HV_weeks, eta_HV, gamma_0, slenderness, K_sigma, gamma_H, gamma_V, K_H, k_fuse, kappa_kink, V_crit,
+               length_ratio, rho2]
+  calibration_scan:                  # width of the region in which the uncontrolled calibration targets hold
+    Pi_F_WT: [0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6]
+    Pi_pass: [0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.6, 0.7]
+    beta_MYH3: [1.2, 1.4, 1.6, 1.8, 2.0, 2.2, 2.5, 3.0]
+    a_CHRNA1: [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7]
+
+# Calibration targets (blueprint M4 gate numbers); recorded as met / unmet in results/m4/m4_targets.json.
+targets:
+  wt_cobb_lt_deg: 5.0
+  wt_fusion_lt: 0.05
+  uncontrolled_cobb_ge_deg: 20.0
+  controlled_myh3_cobb_lt_deg: 10.0
+  controlled_myh3_fusion_lt: 0.10

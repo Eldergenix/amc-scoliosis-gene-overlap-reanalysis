@@ -1,0 +1,65 @@
+{
+  "atlas": "limb_cellxgene",
+  "calibration_check_post_hoc": {
+    "B": 2000,
+    "chi2_q95_reference": 11.070497693516351,
+    "description": "parametric bootstrap of the omnibus statistic under the fitted covariates-only null (added after the primary result was seen; does not replace the pre-registered p-value)",
+    "null_mean_chi2": 4.9934213306165836,
+    "null_q95_chi2": 11.272908549873824,
+    "p_parametric_bootstrap": 0.0034982508745627187
+  },
+  "caveats": [
+    "Panel entries not assessed (no matching cell-type label in a retrievable fetal aggregate): notochord/sclerotome, motor neuron, proprioceptive sensory neuron. The omnibus test covers the remaining entries only.",
+    "The composite odds ratio is >= 1 by construction; its bootstrap interval cannot include 1 and is not a test.",
+    "Specificity is relative to the cell types of one atlas; cell types absent from the atlas cannot contribute.",
+    "Atlas L covers post-conception weeks 5-9 (embryonic limb), earlier than the onset of fetal akinesia; the myocyte group has 1,656 of 124,311 cells.",
+    "Atlas L aggregates are portal-computed (CZ CELLxGENE Discover) and un-rolled with Cell Ontology v2024-04-05; gestational age and dataset identity rest on the portal's tissue-to-dataset listing."
+  ],
+  "chi2": 18.212080310766737,
+  "ci95": [
+    1.3438168936949684,
+    2.1081956512452438
+  ],
+  "ci_method": "percentile bootstrap of genes stratified by outcome, B = 2000, seed 42",
+  "covariate_adjusted": true,
+  "design_logged_utc": "2026-11-29T23:33:00+00:00",
+  "df": 5,
+  "direction": "two-sided (omnibus)",
+  "effect": 1.5873114802968633,
+  "effect_name": "odds ratio per 1 SD of the fitted panel composite, exp(sqrt(b'Sb))",
+  "n_by_group": {
+    "amc_only": 209,
+    "amc_sc_intersection": 228
+  },
+  "n_total": 437,
+  "outcome": "supported",
+  "p_value": 0.002692023033794428,
+  "panel_entries_assessed": [
+    "skeletal myocyte",
+    "tenocyte/fibroblast",
+    "chondrocyte",
+    "osteoblast",
+    "Schwann cell"
+  ],
+  "panel_entries_not_assessed": [
+    "notochord/sclerotome",
+    "motor neuron",
+    "proprioceptive sensory neuron"
+  ],
+  "partial_r2_cox_snell": 0.04081876725205602,
+  "primary_test": "Firth-penalized logistic regression of intersection (1) vs AMC-only (0) membership on the per-gene specificity z-scores of the assessed panel cell types (skeletal myocyte, tenocyte/fibroblast, chondrocyte, osteoblast, Schwann cell) in the human embryonic limb cell atlas (Zhang et al. 2024; CELLxGENE dataset e595c979-c2de-4dad-8c02-8334a8e56de6; CZ CELLxGENE Discover summary cube; post-conception weeks 5-9 per the publication), adjusted for the four M0 covariates; penalized likelihood-ratio test of the joint contribution of the panel scores (df = 5), two-sided (omnibus), raw p.",
+  "question": "Are intersection genes (AMC and scoliosis) expressed in different fetal cell types or gestational windows than AMC-only genes?",
+  "reason_if_not_assessable": "",
+  "step": "M8",
+  "unadjusted": {
+    "chi2": 12.146086448575034,
+    "ci95": [
+      1.2451491809541766,
+      1.8053426845197618
+    ],
+    "df": 5,
+    "effect": 1.4073706581331353,
+    "n_total": 437,
+    "p_value": 0.032839971365415284
+  }
+}

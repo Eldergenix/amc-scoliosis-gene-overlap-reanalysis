@@ -1,0 +1,16 @@
+{
+  "m20/cdc_lenageinf.csv": {
+    "bytes": 11232,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T13:44:28.237844+00:00",
+    "sha256": "a334b86bc0ecde80d12cdc172dde17b4390ca53ac372b26dd0d72d8502ac2687",
+    "url": "https://www.cdc.gov/growthcharts/data/zscore/lenageinf.csv"
+  },
+  "m20/cdc_statage.csv": {
+    "bytes": 66087,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T13:44:27.194511+00:00",
+    "sha256": "45130d2a9d7c50c54a47e7ba626b66c61d4554bc2d901198cedd9419a53f7251",
+    "url": "https://www.cdc.gov/growthcharts/data/zscore/statage.csv"
+  }
+}

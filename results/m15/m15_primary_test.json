@@ -1,0 +1,47 @@
+{
+  "caveats": [
+    "NOT AN UNSEEN TEST: the outcome on a closely related model and gene subset was known to the project before the design was fixed",
+    "baseline release v2022-02-14 lies 12 months after the HPO data version of the paper (2021-02-08); AMC-only genes annotated at baseline are excluded from the evaluation set and reported separately",
+    "'not annotated by 2026' is not 'no scoliosis': a missing annotation is predictable from the earlier phenotype profile",
+    "the model is trained on labelled versus unlabelled genes; publication count is associated with the label (M0), so the score partly measures how well a gene is studied",
+    "the primary test is a ranking within AMC-only genes, not an intersection versus AMC-only contrast; the four M0 covariates are model features; the covariate-adjusted association is in score_association_firth.json",
+    "limb chondrocyte and osteoblast specificity were not used (project rule R2)",
+    "few events: the interval is wide"
+  ],
+  "ci95": [
+    0.3608137820437759,
+    0.6456530022007859
+  ],
+  "comparison_with_publication_count": {
+    "auroc_publication_count": 0.565108759553204,
+    "comparator": "log10(1 + publications with PubMed entry date <= 2021-04-13)",
+    "difference_ci95": [
+      -0.19646473689499025,
+      0.07271400203314418
+    ],
+    "difference_model_minus_publication_count": -0.061875367430923034,
+    "p_one_sided_model_above": 0.8162225695498453,
+    "p_two_sided": 0.36755486090030953,
+    "test": "paired DeLong test on the same genes"
+  },
+  "covariate_adjusted": false,
+  "design_logged_utc": "2026-11-30T07:55:33Z",
+  "direction": "one-sided, AUROC > 0.5",
+  "effect": 0.5032333921222809,
+  "effect_name": "AUROC of model P",
+  "family_note": "Whether this test, the follow-up session's primary test, or neither enters the Tier 3 correction family is the user's decision, taken later by the lead. The p-value is raw and uncorrected.",
+  "minimum_events_rule": "at least 10 genes in each outcome group",
+  "n_by_group": {
+    "annotated_later": 18,
+    "not_annotated_by_2026": 189
+  },
+  "n_total": 207,
+  "outcome": "not supported",
+  "p_value": 0.48281517184828154,
+  "previously_seen_in_project": true,
+  "primary_test": "Time-split validation: among AMC-only genes without a scoliosis annotation in HPO v2022-02-14, the out-of-fold score of positive-unlabelled model P (features dated on or before 2021-04-13) ranks genes that gained a scoliosis annotation by HPO v2026-09-01 above the others (AUROC > 0.5, one-sided permutation test, 100,000 permutations). Reported next to it: paired DeLong comparison with publication count at the cut-off alone.",
+  "question": "Are some AMC-only genes scoliosis genes that have not been annotated yet?",
+  "reason_if_not_assessable": null,
+  "seen_note": "Not an unseen test: the outcome on a closely related model was known to the project beforehand. A separate session of this project (Track D, files gp_*, design saved 2026-11-30T04:49:05Z) ran a time-split prediction of new HPO scoliosis annotations (v2022-02-14 to v2026-09-01) on 3,677 disease genes (129 gains; AUROC 0.753 against 0.649 for publication count plus annotation depth, p 0.0005) and, as a secondary, on the AMC-list subset (181 genes, 17 gains; AUROC 0.577 against 0.435, difference +0.142, 0.043 to 0.250, p 0.004). These numbers were given to this track by the lead before the M15 design was fixed (CHANGELOG_m15.md, 0.1).",
+  "step": "M15"
+}

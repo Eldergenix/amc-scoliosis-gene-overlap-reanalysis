@@ -1,0 +1,11 @@
+file,bytes,sha256,source_url,resolved_url,downloaded_utc,used_in_analysis
+fish_components_fish.txt,15467529,cb8815cafbdef080776db86a4a7e3bed1968268347b43a75ea2c3943042c0331,https://zfin.org/downloads/fish_components_fish.txt,https://zfin.org/downloads/fish_components_fish.txt,2026-11-30T04:43:26Z,True
+genotype_features.txt,10900002,57dd64d84d4b8f6ff690296c23540c7c58ee30fc4fcf5d03b39f8aa7c1fd803e,https://zfin.org/downloads/genotype_features.txt,https://zfin.org/downloads/genotype_features.txt,2026-11-30T04:43:37Z,False
+human_orthos.txt,9741425,911fd085d1954c608383a9754ce03c42014b4581b701b94c155ef46c81453c0f,https://zfin.org/downloads/human_orthos.txt,https://zfin.org/downloads/human_orthos.txt,2026-11-30T04:43:31Z,True
+pato.obo,771224,951ca3dc2f0821ab56f46c240836cab1719c789dc79508cbec32e6f99cb8174e,http://purl.obolibrary.org/obo/pato.obo,https://raw.githubusercontent.com/pato-ontology/pato/master/pato.obo,2026-11-30T05:08:23Z,True
+phenoGeneCleanData_fish.txt,45267179,d065259fd9fad433743d539e86a1c4d019c5fad6b1e2adc016713be9f04dd10e,https://zfin.org/downloads/phenoGeneCleanData_fish.txt,https://zfin.org/downloads/phenoGeneCleanData_fish.txt,2026-11-30T04:43:19Z,True
+pheno_environment_fish.txt,1800571,f9f91f4c62936f8a121b88e58df6a2d427d79004b012cb752dd0224583bd15d7,https://zfin.org/downloads/pheno_environment_fish.txt,https://zfin.org/downloads/pheno_environment_fish.txt,2026-11-30T05:23:12Z,True
+phenotype_fish.txt,55966334,1f7741f8cc5888545094b5aaeb95bf827c3a26bc093f9256ada1d2f2db7085a5,https://zfin.org/downloads/phenotype_fish.txt,https://zfin.org/downloads/phenotype_fish.txt,2026-11-30T05:24:14Z,True
+stage_ontology.txt,2766,5be4ad7a51ee159098497a22c17819d04a19025c22078f0161f87c9aa557299c,https://zfin.org/downloads/stage_ontology.txt,https://zfin.org/downloads/stage_ontology.txt,2026-11-30T04:43:31Z,True
+zfa.obo,1656680,ee378cb00699a69d8b6fb7c608041ae11db97f0caab5570d63982a9a2d18ee25,http://purl.obolibrary.org/obo/zfa.obo,https://raw.githubusercontent.com/ZFIN/zebrafish-anatomical-ontology/master/zfa.obo,2026-11-30T05:08:22Z,True
+zfin_downloads_page.html,318053,7d973965aa83614d443688175519432a9db93ff9816d41db1102c67db487b9fc,https://zfin.org/downloads,https://zfin.org/downloads,2026-11-30 (page fetched before file downloads),False

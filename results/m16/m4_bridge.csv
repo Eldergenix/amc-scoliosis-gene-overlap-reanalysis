@@ -1,0 +1,4 @@
+m4_tau_kick_weeks,rise_time_10_90_weeks,equivalent_steepness_per_week,n_onset_genes_at_or_above,share_of_onset_genes,share_of_all_determined_amc_genes,note
+1,2.197224577,0.3640956907,21,0.1160220994,0.0515970516,descriptive; exponential approach 1 - exp(-t/tau): 10-90% rise time = tau ln 9
+8,17.57779662,0.04551196133,181,1,0.4447174447,descriptive; exponential approach 1 - exp(-t/tau): 10-90% rise time = tau ln 9
+16,35.15559324,0.02275598067,181,1,0.4447174447,descriptive; exponential approach 1 - exp(-t/tau): 10-90% rise time = tau ln 9

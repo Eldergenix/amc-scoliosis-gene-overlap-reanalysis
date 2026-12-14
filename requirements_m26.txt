@@ -1,0 +1,2 @@
+# M26 adds no package to the environment `amcsc` (requirements.txt): amc_sc.m26, amc_sc.burden, amc_sc.burden_sources and
+# tests/test_m26.py use numpy, scipy, pandas, pyarrow, requests and statsmodels, all already pinned there.

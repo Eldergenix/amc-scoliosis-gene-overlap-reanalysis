@@ -1,0 +1,58 @@
+{
+  "caveats": [
+    "The membership label is curated (Latypova et al. 2021 lists) and may reflect ascertainment; AMC-only genes are not confirmed negatives: 'not annotated with scoliosis' is not 'no scoliosis' (missing HPO scoliosis annotations are predictable from a gene's earlier phenotype profile).",
+    "Specificity is relative to the other adult DRG neuron types (P28-42 mouse), not body-wide and not prenatal; AMC arises prenatally.",
+    "Mouse scores use one-to-one orthologues only; AMC genes without one, or whose orthologue is absent from the D1 file, are not measured (sensitivity S6c enters the absent ones as 0).",
+    "No single-nucleus dataset with author intrafusal-fibre labels was retrievable (E-MTAB-8623 has no processed data or labels); the muscle-spindle secondary uses bulk microdissected spindle vs extrafusal muscle (D4).",
+    "M8 (muscle/tendon specificity) is a property of the curated AMC gene set and did not generalise to other disease genes; this test is likewise confined to the AMC gene set.",
+    "One-sided test as pre-registered; the raw p-value is not family-corrected here (third family, size 4, corrected by the lead).",
+    "Rule R2 respected: no chondrocyte or osteoblast score is computed or used."
+  ],
+  "ci95": [
+    0.763528627645673,
+    1.1261798004540005
+  ],
+  "ci95_method": "profile penalised likelihood",
+  "covariate_adjusted": true,
+  "covariates": [
+    "z_log_cds",
+    "z_log_pubmed",
+    "z_tau",
+    "z_loeuf"
+  ],
+  "design_artifact": "m31_design_snapshot.md (artifact version 3486b346-935e-434a-bb02-d6f58d060698)",
+  "design_logged_utc": "2026-12-01T04:20:45Z",
+  "effect": 0.9275390417861175,
+  "effect_name": "odds ratio per SD of proprioceptor specificity (Firth, M0-covariate adjusted)",
+  "label_qc_all_pass": true,
+  "min_detectable_or_per_sd": 1.2770927868687425,
+  "n_amc_genes": 441,
+  "n_amc_genes_with_d1_score": 418,
+  "n_amc_genes_with_one_to_one_orthologue": 432,
+  "n_by_group": {
+    "amc_only": 195,
+    "amc_sc_intersection": 221
+  },
+  "n_dropped_incomplete_covariates": 2,
+  "n_proprioceptor_cells": 234,
+  "n_total": 416,
+  "n_undetected_in_analysed_set": 13,
+  "outcome": "not supported",
+  "p_two_sided": 0.44686905048248915,
+  "p_value": 0.7765654747587554,
+  "p_value_sidedness": "one-sided, H1: OR > 1 (pre-stated direction)",
+  "primary_test": "Firth logistic regression of intersection (1) vs AMC-only (0) membership on proprioceptor specificity per SD (M8 z-score of the author-labelled 'Proprioceptors' class among 15 adult mouse DRG neuron types, Sharma et al. 2020, GSM4130750; one-to-one orthologues), adjusted for the four M0 covariates; one-sided H1: OR > 1; penalised likelihood-ratio test.",
+  "question": "Do genes shared by AMC and scoliosis act more often through the proprioceptive arc than AMC-only genes, i.e. are intersection genes more specific to proprioceptive sensory neurons (relative to the other dorsal root ganglion neuron types) than AMC-only genes?",
+  "reason_if_not_assessable": "",
+  "step": "M31",
+  "unadjusted": {
+    "ci95": [
+      0.7662325528861245,
+      1.1252389101992601
+    ],
+    "effect": 0.9289046469401371,
+    "n": 416,
+    "p_one_sided": 0.7747033109616752,
+    "p_two_sided": 0.45059337807664945
+  }
+}

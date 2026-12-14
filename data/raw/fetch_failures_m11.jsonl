@@ -1,0 +1,5 @@
+{"url": "https://www.ebi.ac.uk/pdbe/graph-api/uniprot/interface_residues/P11055", "name": "pdbe/interface_residues_P11055.json.gz", "error": "HTTP 404: {\"message\":\"Requested endpoint does not contain any data\"}", "utc": "2026-11-30T01:47:13.934693+00:00"}
+{"url": "https://www.ebi.ac.uk/pdbe/graph-api/uniprot/interface_residues/P21817", "name": "pdbe/interface_residues_P21817.json.gz", "error": "HTTP 404: {\"message\":\"Requested endpoint does not contain any data\"}", "utc": "2026-11-30T01:47:15.227264+00:00"}
+{"url": "https://www.ebi.ac.uk/pdbe/graph-api/uniprot/interface_residues/P35556", "name": "pdbe/interface_residues_P35556.json.gz", "error": "HTTP 404: {\"message\":\"Requested endpoint does not contain any data\"}", "utc": "2026-11-30T01:47:15.774064+00:00"}
+{"url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7157585/fullTextXML", "name": "literature/PMC7157585.xml.gz", "error": "HTTP 500", "utc": "2026-11-30T05:23:51.416197+00:00"}
+{"url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4250098/fullTextXML", "name": "literature/PMC4250098.xml.gz", "error": "HTTP 500", "utc": "2026-11-30T05:34:39.044073+00:00"}

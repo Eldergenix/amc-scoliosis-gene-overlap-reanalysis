@@ -1,0 +1,54 @@
+{
+  "step": "M25",
+  "question": "Are genes that take part in ligand-receptor signalling between fetal skeletal myocytes and chondrocytes enriched for AMC genes, relative to ligand/receptor genes with the same role and expression?",
+  "primary_test": "Among ligand or receptor genes (OmniPath ligrecextra, single-protein pairs with composite ligand and receptor roles, at least two resources) that are expressed (at least 10% of cells) in skeletal myocytes or chondrocytes of the human embryonic limb atlas, AMC genes more often take part in at least one active myocyte-chondrocyte pair (either direction) than other genes with the same role (ligand, receptor, both), the same expression pattern (myocyte only, chondrocyte only, both) and the same expression level in the two cell types: Firth logistic regression, odds ratio of AMC membership with 95% profile-penalized-likelihood interval, one-sided penalized likelihood-ratio test (H1: odds ratio > 1). Supported if one-sided p < 0.05 and odds ratio > 1. Not assessable if fewer than 20 AMC genes are in the analysed set or fewer than 10 analysed genes have either outcome.",
+  "design_logged_utc": "2026-11-30T17:07:17+00:00",
+  "n_total": 52,
+  "n_by_group": {
+    "amc": 3,
+    "other_ligand_receptor_genes": 49,
+    "amc_with_active_pair": 2,
+    "other_with_active_pair": 9,
+    "universe_all": 1156,
+    "universe_amc": 34
+  },
+  "effect_name": "odds ratio of taking part in an active myocyte-chondrocyte ligand-receptor pair, AMC genes vs other ligand/receptor genes, matched on role and expression (Firth)",
+  "effect": null,
+  "ci95": [
+    null,
+    null
+  ],
+  "p_value": null,
+  "p_value_sidedness": "one-sided (H1: odds ratio > 1)",
+  "p_two_sided": null,
+  "outcome": "not assessable",
+  "reason_if_not_assessable": "3 AMC genes in the analysed set (< 20)",
+  "covariate_adjusted": true,
+  "direction_pre_stated": "odds ratio > 1 (enrichment)",
+  "unmatched": {
+    "analysed_set": {
+      "odds_ratio": null,
+      "ci95_low": null,
+      "ci95_high": null,
+      "p_two_sided": null,
+      "p_one_sided": null,
+      "n": 52
+    }
+  },
+  "matching_covariates": "role_receptor_only+role_both+pattern_second_only+pattern_both+z_e_skeletal myocyte+z_e_chondrocyte",
+  "power": {
+    "n_amc": 3,
+    "n_other": 49,
+    "share_y1_other": 0.1836734693877551,
+    "share_y1_amc": 0.6666666666666666,
+    "minimal_detectable_or_80pct_two_sided_2x2": null,
+    "note": "exact power of the two-sided Firth test of the unmatched 2 x 2 table; grid 1.1 to 10"
+  },
+  "caveats": [
+    "Co-expression of a ligand and its receptor in two cell types of dissociated tissue does not show that the cells signal to each other; the atlas has no spatial information.",
+    "Limb atlas at post-conception weeks 5-9 (portal summary of M8, 1,656 myocytes); not spine and not later fetal muscle.",
+    "The number of annotated partners in ligand-receptor databases grows with how much a gene has been studied, and AMC genes are disease genes; the primary test matches on role and expression only (sensitivity S4f adds partner number and publication count).",
+    "The comparison universe is ligand/receptor genes only; whether AMC genes are ligands or receptors more often than other genes is a separate, descriptive table (S5).",
+    "One-sided raw p-value; multiplicity across the Tier 3 family is handled by the lead."
+  ]
+}

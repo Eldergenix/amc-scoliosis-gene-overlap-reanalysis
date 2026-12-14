@@ -1,0 +1,23 @@
+feature,model,definition,date_basis,dated_on_or_before_cutoff
+log_pub_cut,P,log10(1 + gene2pubmed papers with PMID <= cut-off; M0 rule),PubMed entry date <= 2021-04-13 (PMID cut-off calibrated with E-utilities),True
+log_cds,P,log10 CDS length,gnomAD v2.1.1 (2019),True
+loeuf,P,LOEUF,gnomAD v2.1.1 (2019),True
+tau,P,tissue-specificity tau,GTEx v8 (2019),True
+net_rwr_int,P,"log10 mean kernel value to intersection seeds (training fold, self excluded)",STRING v11.0 (2019-01) + GTEx v8; seeds = Latypova 2021 intersection list,True
+net_rwr_sonly,P,log10 mean kernel value to scoliosis-only seeds,STRING v11.0 (2019-01) + GTEx v8; seeds = Latypova 2021 scoliosis-only list,True
+net_log_strength,P,log10 node strength,STRING v11.0 (2019-01) + GTEx v8,True
+net_absent,P,gene is not a node of the network,STRING v11.0 (2019-01),True
+cao_z_myocyte,P,"M8 specificity z, fetal skeletal muscle cells","Cao et al. 2020, GEO GSE156793 (2020)",True
+cao_z_tenocyte,P,"M8 specificity z, fetal muscle stromal cells",Cao et al. 2020 (2020),True
+cao_z_schwann,P,"M8 specificity z, fetal muscle Schwann cells",Cao et al. 2020 (2020),True
+hpm_n_fetal,P,fetal tissues with protein detection (M11),"Human Proteome Map, E-PROT-1 (Kim et al. 2014)",True
+hpm_no_row,P,no row in the Human Proteome Map table,Human Proteome Map (2014),True
+network features on STRING v12.0,"P_net_v12, E",same three network features on the M1 primary network,STRING v12.0 (2023): postdates the cut-off,False
+"m7_any_gof_or_dn, m7_inh_ad, m7_inh_ar, m7_inh_xl",E,M7 mechanism and inheritance flags,"ClinVar, GenCC, ClinGen, G2P, UniProt files of 2026: postdate the cut-off",False
+"limb_z_myocyte, limb_z_tenocyte",E,M8 limb-atlas specificity z,limb atlas published 2024: postdates the cut-off,False
+m11_participation,E,M11 participation coefficient,STRING v12.0 (2023): postdates the cut-off,False
+"m13_imprinted, m13_chromatin_regulator",E,M13 flags,"Geneimprint page of 2026, EpiFactors v2.1: postdate the cut-off",False
+m9_ais_locus_link,E,gene linked to an element at a genome-wide significant AIS locus (M9),one GWAS of three and the rE2G links postdate the cut-off,False
+"h_log_nterms, h_log_ndis, h_log_skel, h_log_muscle, h_log_neuro, h_no_row",H,baseline HPO profile from non-scoliosis terms,"HPO v2022-02-14: after the cut-off, before the outcome window",False
+limb chondrocyte / osteoblast specificity,none,"not used in any model, not tested against any label",project rule R2 (stopping rule of the skeletal-lineage lead),False
+M0 publication count (current),comparator only,"log10(1 + gene2pubmed papers, file of 2026-11-28)","postdates the cut-off; extra comparator, flagged",False

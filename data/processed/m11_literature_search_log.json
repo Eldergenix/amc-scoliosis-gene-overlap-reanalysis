@@ -1,0 +1,268 @@
+[
+ {
+  "query": "TITLE:\"embryonic myosin\" AND TITLE:\"MYH3\" AND TITLE:\"TGF\"",
+  "utc": "2026-11-30T05:11:57+00:00",
+  "hit_count": 0,
+  "cache_file": "literature/epmc_search_m11_52eb3d4fa9.json.gz",
+  "first_hits": []
+ },
+ {
+  "query": "TITLE:\"Myosin heavy chain-embryonic\" AND TITLE:\"skeletal muscle differentiation\"",
+  "utc": "2026-11-30T05:12:51+00:00",
+  "hit_count": 2,
+  "cache_file": "literature/epmc_search_m11_4a4e18467d.json.gz",
+  "first_hits": [
+   {
+    "pmid": "37392376",
+    "pmcid": "PMC7615532",
+    "title": "Zeb1 and Tle3 are trans-factors that differentially regulate the expression of myosin heavy chain-embryonic and skeletal muscle differentiation.",
+    "year": "2023",
+    "isOpenAccess": "N"
+   },
+   {
+    "pmid": "32094117",
+    "pmcid": "PMC7157585",
+    "title": "Myosin heavy chain-embryonic regulates skeletal muscle differentiation during mammalian development.",
+    "year": "2020",
+    "isOpenAccess": "N"
+   }
+  ]
+ },
+ {
+  "query": "TITLE:\"Piezo1/2 mediate mechanotransduction essential for bone formation\"",
+  "utc": "2026-11-30T05:13:14+00:00",
+  "hit_count": 1,
+  "cache_file": "literature/epmc_search_m11_039f1227ea.json.gz",
+  "first_hits": [
+   {
+    "pmid": "32186512",
+    "pmcid": "PMC7112954",
+    "title": "Piezo1/2 mediate mechanotransduction essential for bone formation through concerted activation of NFAT-YAP1-\u00df-catenin.",
+    "year": "2020",
+    "isOpenAccess": "Y"
+   }
+  ]
+ },
+ {
+  "query": "TITLE:\"Abnormal activation of BMP signaling causes myopathy in Fbn2 null mice\"",
+  "utc": "2026-11-30T05:14:25+00:00",
+  "hit_count": 1,
+  "cache_file": "literature/epmc_search_m11_0c627f0699.json.gz",
+  "first_hits": [
+   {
+    "pmid": "26114882",
+    "pmcid": "PMC4482570",
+    "title": "Abnormal Activation of BMP Signaling Causes Myopathy in Fbn2 Null Mice.",
+    "year": "2015",
+    "isOpenAccess": "Y"
+   }
+  ]
+ },
+ {
+  "query": "TITLE:\"Fibrillin-1 and -2 differentially modulate endogenous TGF\" AND TITLE:\"BMP bioavailability\"",
+  "utc": "2026-11-30T05:14:28+00:00",
+  "hit_count": 1,
+  "cache_file": "literature/epmc_search_m11_f379117348.json.gz",
+  "first_hits": [
+   {
+    "pmid": "20855508",
+    "pmcid": "PMC3101602",
+    "title": "Fibrillin-1 and -2 differentially modulate endogenous TGF-\u03b2 and BMP bioavailability during bone formation.",
+    "year": "2010",
+    "isOpenAccess": "Y"
+   }
+  ]
+ },
+ {
+  "query": "TITLE:\"Filamin B\" AND TITLE:\"vertebral fusions\"",
+  "utc": "2026-11-30T05:15:24+00:00",
+  "hit_count": 1,
+  "cache_file": "literature/epmc_search_m11_ecbd56e66d.json.gz",
+  "first_hits": [
+   {
+    "pmid": "27019229",
+    "pmcid": "PMC4809497",
+    "title": "TGF\u03b2 and BMP Dependent Cell Fate Changes Due to Loss of Filamin B Produces Disc Degeneration and Progressive Vertebral Fusions.",
+    "year": "2016",
+    "isOpenAccess": "Y"
+   }
+  ]
+ },
+ {
+  "query": "TITLE:\"Synergy between Piezo1 and Piezo2 channels\" AND TITLE:\"cartilage\"",
+  "utc": "2026-11-30T05:15:52+00:00",
+  "hit_count": 1,
+  "cache_file": "literature/epmc_search_m11_f35aa3f1bb.json.gz",
+  "first_hits": [
+   {
+    "pmid": "25385580",
+    "pmcid": "PMC4250098",
+    "title": "Synergy between Piezo1 and Piezo2 channels confers high-strain mechanosensitivity to articular cartilage.",
+    "year": "2014",
+    "isOpenAccess": "N"
+   }
+  ]
+ },
+ {
+  "query": "TITLE:\"Muscle contraction is necessary to maintain joint progenitor cell fate\"",
+  "utc": "2026-11-30T05:16:05+00:00",
+  "hit_count": 1,
+  "cache_file": "literature/epmc_search_m11_9223bac2d4.json.gz",
+  "first_hits": [
+   {
+    "pmid": "19460349",
+    "pmcid": null,
+    "title": "Muscle contraction is necessary to maintain joint progenitor cell fate.",
+    "year": "2009",
+    "isOpenAccess": "N"
+   }
+  ]
+ },
+ {
+  "query": "TITLE:\"Identification of mechanosensitive genes during skeletal development\"",
+  "utc": "2026-11-30T05:16:36+00:00",
+  "hit_count": 1,
+  "cache_file": "literature/epmc_search_m11_8fac9978ec.json.gz",
+  "first_hits": [
+   {
+    "pmid": "24443808",
+    "pmcid": "PMC3905281",
+    "title": "Identification of mechanosensitive genes during skeletal development: alteration of genes associated with cytoskeletal rearrangement and cell signalling pathways.",
+    "year": "2014",
+    "isOpenAccess": "Y"
+   }
+  ]
+ },
+ {
+  "query": "TITLE:\"Piezo2 expressed in proprioceptive neurons is essential for skeletal integrity\"",
+  "utc": "2026-11-30T05:16:36+00:00",
+  "hit_count": 1,
+  "cache_file": "literature/epmc_search_m11_071d216948.json.gz",
+  "first_hits": [
+   {
+    "pmid": "32576830",
+    "pmcid": "PMC7311488",
+    "title": "Piezo2 expressed in proprioceptive neurons is essential for skeletal integrity.",
+    "year": "2020",
+    "isOpenAccess": "Y"
+   }
+  ]
+ },
+ {
+  "query": "TITLE:\"Role of YAP/TAZ in mechanotransduction\"",
+  "utc": "2026-11-30T05:17:21+00:00",
+  "hit_count": 2,
+  "cache_file": "literature/epmc_search_m11_c8781f23a8.json.gz",
+  "first_hits": [
+   {
+    "pmid": "28616323",
+    "pmcid": "PMC5465147",
+    "title": "The emerging role of YAP/TAZ in mechanotransduction.",
+    "year": "2017",
+    "isOpenAccess": "N"
+   },
+   {
+    "pmid": "21654799",
+    "pmcid": null,
+    "title": "Role of YAP/TAZ in mechanotransduction.",
+    "year": "2011",
+    "isOpenAccess": "N"
+   }
+  ]
+ },
+ {
+  "query": "TITLE:\"TRPV4 as a regulator of chondrogenic differentiation\"",
+  "utc": "2026-11-30T05:17:30+00:00",
+  "hit_count": 1,
+  "cache_file": "literature/epmc_search_m11_cb6490f5b3.json.gz",
+  "first_hits": [
+   {
+    "pmid": "17804410",
+    "pmcid": null,
+    "title": "Functional gene screening system identified TRPV4 as a regulator of chondrogenic differentiation.",
+    "year": "2007",
+    "isOpenAccess": "N"
+   }
+  ]
+ },
+ {
+  "query": "TITLE:\"embryonic myosin\" AND TITLE:\"spondylocarpotarsal\"",
+  "utc": "2026-11-30T05:18:43+00:00",
+  "hit_count": 1,
+  "cache_file": "literature/epmc_search_m11_61657bf439.json.gz",
+  "first_hits": [
+   {
+    "pmid": "28205584",
+    "pmcid": "PMC5311977",
+    "title": "A postnatal role for embryonic myosin revealed by MYH3 mutations that alter TGF\u03b2 signaling and cause autosomal dominant spondylocarpotarsal synostosis.",
+    "year": "2017",
+    "isOpenAccess": "Y"
+   }
+  ]
+ },
+ {
+  "query": "TITLE:\"MYH3\" AND (TITLE:\"TGF\" OR TITLE:\"synostosis\")",
+  "utc": "2026-11-30T05:19:15+00:00",
+  "hit_count": 6,
+  "cache_file": "literature/epmc_search_m11_94ef25e957.json.gz",
+  "first_hits": [
+   {
+    "pmid": "40600006",
+    "pmcid": "PMC12206849",
+    "title": "Vertebral Bone Density Abnormalities in Fetal Ultrasound: A Distinctive Clinical Sign of Spondylocarpotarsal Synostosis Syndrome &lt;i&gt;MYH3&lt;/i&gt;-Related.",
+    "year": "2025",
+    "isOpenAccess": "N"
+   },
+   {
+    "pmid": "31491409",
+    "pmcid": "PMC6731374",
+    "title": "Recessive Spondylocarpotarsal Synostosis Syndrome Due to Compound Heterozygosity for Variants in MYH3.",
+    "year": "2019",
+    "isOpenAccess": "N"
+   },
+   {
+    "pmid": "29805041",
+    "pmcid": "PMC5992117",
+    "title": "Recessive Spondylocarpotarsal Synostosis Syndrome Due to Compound Heterozygosity for Variants in MYH3.",
+    "year": "2018",
+    "isOpenAccess": "N"
+   },
+   {
+    "pmid": "30228365",
+    "pmcid": null,
+    "title": "A novel truncating mutation in MYH3 causes spondylocarpotarsal synostosis syndrome with basilar invagination.",
+    "year": "2018",
+    "isOpenAccess": "N"
+   },
+   {
+    "pmid": "27381093",
+    "pmcid": "PMC5117933",
+    "title": "Protein-altering MYH3 variants are associated with a spectrum of phenotypes extending to spondylocarpotarsal synostosis syndrome.",
+    "year": "2016",
+    "isOpenAccess": "N"
+   },
+   {
+    "pmid": "28205584",
+    "pmcid": "PMC5311977",
+    "title": "A postnatal role for embryonic myosin revealed by MYH3 mutations that alter TGF\u03b2 signaling and cause autosomal dominant spondylocarpotarsal synostosis.",
+    "year": "2017",
+    "isOpenAccess": "Y"
+   }
+  ]
+ },
+ {
+  "query": "TITLE:\"Piezo2 is the principal mechanotransduction channel for proprioception\"",
+  "utc": "2026-11-30T05:40:22+00:00",
+  "hit_count": 1,
+  "cache_file": "literature/epmc_search_m11_d04160a974.json.gz",
+  "first_hits": [
+   {
+    "pmid": "26551544",
+    "pmcid": "PMC4661126",
+    "title": "Piezo2 is the principal mechanotransduction channel for proprioception.",
+    "year": "2015",
+    "isOpenAccess": "Y"
+   }
+  ]
+ }
+]

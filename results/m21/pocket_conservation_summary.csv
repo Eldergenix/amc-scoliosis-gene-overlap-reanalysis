@@ -1,0 +1,15 @@
+isoform,uniprot_acc,class,n_pocket_positions,n_aligned,n_identical_to_MYH3,n_identical_to_structure_1YV3,motor_domain_identity_to_MYH3,pocket_differences_from_MYH3
+MYH1,P12882,sarcomeric,19,19,19,15,0.8624641834,
+MYH2,Q9UKX2,sarcomeric,19,19,19,15,0.8753581662,
+MYH3,P11055,sarcomeric,19,19,19,15,1,
+MYH4,Q9Y623,sarcomeric,19,19,19,15,0.8547008547,
+MYH6,P13533,sarcomeric,19,19,17,16,0.8105413105,F466:L>F; Y634:F>H
+MYH7,P12883,sarcomeric,19,19,17,16,0.8203677511,F466:L>F; Y634:F>H
+MYH7B,A7E2Y1,sarcomeric,19,19,17,16,0.7053824363,F466:L>F; Y634:F>H
+MYH8,P13535,sarcomeric,19,19,19,15,0.8610315186,
+MYH13,Q9UKX3,sarcomeric,19,19,19,15,0.8402282454,
+MYH15,Q9Y2K3,sarcomeric,19,19,17,15,0.6633380884,S456:A>T; Y634:F>H
+MYH9,P35579,smooth or non-muscle,19,19,16,18,0.5262411348,F466:L>F; Y634:F>Y; Q637:N>Q
+MYH10,P35580,smooth or non-muscle,19,19,16,17,0.5427350427,F466:L>F; Y634:F>Y; Q637:N>S
+MYH11,P35749,smooth or non-muscle,19,19,16,18,0.5375886525,F466:L>F; Y634:F>Y; Q637:N>Q
+MYH14,Q7Z406,smooth or non-muscle,19,19,16,17,0.5185714286,F466:L>F; Y634:F>Y; Q637:N>S

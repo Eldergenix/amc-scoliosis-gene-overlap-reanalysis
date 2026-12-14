@@ -1,0 +1,7 @@
+{
+ "check": "extract evA_raw.tar.gz to a clean directory, run scripts/analyze.py, compare per-variant scores with the bundled table",
+ "max_abs_diff_numeric": 0.0,
+ "s2_summary_identical": true,
+ "n_variants": 307,
+ "utc": "2026-11-30T22:24:24Z"
+}

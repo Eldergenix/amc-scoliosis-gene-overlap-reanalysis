@@ -1,0 +1,5 @@
+ligand_hgnc,ligand_symbol,ligand_partition,receptor_hgnc,receptor_symbol,receptor_partition,n_resources,active_M_to_Ch,active_M_to_T,active_Ch_to_M,active_Ch_to_T,active_T_to_M,active_T_to_Ch,ligand_frac_M,ligand_frac_Ch,ligand_frac_T,receptor_frac_M,receptor_frac_Ch,receptor_frac_T
+HGNC:2213,COL6A3,amc_sc_intersection,HGNC:6153,ITGB1,not in catalogue,7,False,False,False,False,True,True,0.01449275362,0.04634525661,0.3515201686,0.1183574879,0.3052877138,0.3808699579
+HGNC:2227,COMP,scoliosis_only,HGNC:6153,ITGB1,not in catalogue,4,False,False,True,True,False,False,0.001207729469,0.1079315708,0.005418422637,0.1183574879,0.3052877138,0.3808699579
+HGNC:3600,FBLN1,amc_only,HGNC:6153,ITGB1,not in catalogue,11,False,False,True,True,True,True,0.02536231884,0.1857698289,0.4696718844,0.1183574879,0.3052877138,0.3808699579
+HGNC:3685,FGF7,not in catalogue,HGNC:3688,FGFR1,amc_sc_intersection,16,True,True,False,False,False,True,0.1316425121,0.0199066874,0.2005568934,0.04528985507,0.1810264386,0.2331426851

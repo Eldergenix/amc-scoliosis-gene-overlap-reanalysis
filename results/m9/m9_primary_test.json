@@ -1,0 +1,57 @@
+{
+  "alpha": 5e-08,
+  "caveats": [
+    "not LD-aware (fixed 500 kb distance windows; no clumping, no fine-mapping)",
+    "Genes at one locus are not independent (shared elements and windows), so the regression p-value is anti-conservative; see the circular-shift check (S9).",
+    "The scoliosis list contains genes listed because of AIS GWAS hits: intersection genes can be enriched by construction and the comparison group contains GWAS-derived scoliosis-only genes (S5).",
+    "Variants with p < 5e-8 at a locus are the LD shadow of the causal variant(s); an overlap with an element does not show that the variant is causal.",
+    "Autosomes only; chrX genes and the extended MHC are not analysed.",
+    "Elements are DNase-accessible candidate elements of bulk tissues and cultured cells; cartilage, bone and spinal cord contribute few biosamples compared with fetal skeletal muscle.",
+    "Wald interval from the Firth fit; the p-value is a penalized likelihood-ratio test. With very few linked AMC genes the Firth penalty moves the odds ratio away from the crude ratio of the counts."
+  ],
+  "ci95": [
+    0.2836175070284416,
+    7.151116581417718
+  ],
+  "circular_shift_check_S9": {
+    "n_shifts": 15437,
+    "n_shifts_ge_observed": 8079,
+    "null_mean": -0.05047004596327568,
+    "null_sd": 1.0051978676703661,
+    "p_one_sided": 0.5233838580126959,
+    "statistic": -0.0864409341741959
+  },
+  "covariate_adjusted": true,
+  "crude_odds_ratio_from_counts": 0.9815541601255887,
+  "descriptive_estimates_if_not_assessable": null,
+  "design_logged_utc": "2026-11-29T22:52:26+00:00",
+  "direction_pre_stated": "odds ratio > 1",
+  "effect": 1.4241424989415368,
+  "effect_name": "odds ratio (AMC vs other genes), covariate-adjusted",
+  "ld_aware": false,
+  "n_by_group": {
+    "amc": 393,
+    "amc_linked": 1,
+    "contributing_loci": 12,
+    "linked_total": 40,
+    "other": 15045,
+    "other_linked": 39
+  },
+  "n_total": 15438,
+  "outcome": "not supported",
+  "p_value": 0.6881273889658291,
+  "primary_test": "Among protein-coding genes with at least one ENCODE-rE2G enhancer-gene link in the tissue set (skeletal muscle, cartilage, bone, spinal cord, embryonic limb; 81 biosamples), are the AMC genes over-represented among genes linked to an accessible element that contains a GCST008789 variant with p < 5e-8? Firth logistic regression of the linked indicator on AMC membership, adjusted for log10 gene length, mean GTEx log2(TPM+1) and log2 number of linked elements; penalized likelihood-ratio test; pre-stated direction odds ratio > 1.",
+  "question": "Do common AIS risk variants lie in regulatory elements of the genes whose rare coding variants cause AMC?",
+  "reason_if_not_assessable": "",
+  "step": "M9",
+  "study": "GCST008789",
+  "unadjusted": {
+    "ci95": [
+      0.2829033937776034,
+      7.451259223741331
+    ],
+    "odds_ratio": 1.4518906716117068,
+    "p_value": 0.672255804183334
+  },
+  "universe": "gene-model genes (HGNC protein-coding, autosomal, outside the extended MHC, gnomAD v2.1.1 coordinates) with >= 1 ENCODE-rE2G link in the tissue set and a GTEx expression value"
+}

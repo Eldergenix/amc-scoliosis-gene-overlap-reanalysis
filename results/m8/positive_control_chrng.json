@@ -1,0 +1,73 @@
+{
+  "CHRNE_ensembl_gene_id": "ENSG00000108556",
+  "CHRNE_listed_as_Ensembl_paralogue_of_CHRNG": true,
+  "CHRNG_FR_A_organs": "kidney",
+  "CHRNG_ensembl_gene_id": "ENSG00000196811",
+  "CHRNG_fetal_restricted_FR_A_evodevo": true,
+  "CHRNG_fetal_restricted_FR_B_skeletal_muscle": false,
+  "CHRNG_in_AMC_catalogue": true,
+  "CHRNG_recovered_as_fetal_restricted": true,
+  "CHRNG_to_CHRNE_recovered_as_replacement_pair": false,
+  "contexts_of_recovered_pair": [],
+  "note": "thresholds were fixed in the design before any list was inspected and were not changed",
+  "thresholds": {
+    "adult_max_tpm_exclusive": 1.0,
+    "fetal_min_tpm": 5.0,
+    "paralogue_adult_min_tpm": 1.0,
+    "paralogue_fold": 2.0
+  },
+  "values": {
+    "CHRNE": {
+      "cao_skeletal_muscle_cells_tpm": 1.6185349471919548,
+      "evodevo": {
+        "forebrain": {
+          "postnatal_max_tpm": 1.0,
+          "prenatal_max_tpm": 2.0
+        },
+        "heart": {
+          "postnatal_max_tpm": 1.0,
+          "prenatal_max_tpm": 4.0
+        },
+        "kidney": {
+          "postnatal_max_tpm": 1.0,
+          "prenatal_max_tpm": 3.0
+        },
+        "liver": {
+          "postnatal_max_tpm": 3.0,
+          "prenatal_max_tpm": 1.0
+        },
+        "testis": {
+          "postnatal_max_tpm": 7.0,
+          "prenatal_max_tpm": 4.0
+        }
+      },
+      "gtex_muscle_skeletal_tpm": 0.799376
+    },
+    "CHRNG": {
+      "cao_skeletal_muscle_cells_tpm": 31.19724694928528,
+      "evodevo": {
+        "forebrain": {
+          "postnatal_max_tpm": 0.1,
+          "prenatal_max_tpm": 0.7
+        },
+        "heart": {
+          "postnatal_max_tpm": 0.1,
+          "prenatal_max_tpm": 1.0
+        },
+        "kidney": {
+          "postnatal_max_tpm": 0.2,
+          "prenatal_max_tpm": 9.0
+        },
+        "liver": {
+          "postnatal_max_tpm": 0.1,
+          "prenatal_max_tpm": 0.4
+        },
+        "testis": {
+          "postnatal_max_tpm": 0.4,
+          "prenatal_max_tpm": 3.0
+        }
+      },
+      "gtex_muscle_skeletal_tpm": 17.0553
+    }
+  }
+}

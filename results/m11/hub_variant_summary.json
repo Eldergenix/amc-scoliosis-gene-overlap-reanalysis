@@ -1,0 +1,38 @@
+{
+  "am_class": {
+    "ambiguous": 16,
+    "likely_benign": 12,
+    "likely_pathogenic": 420
+  },
+  "am_source": {
+    "AlphaFold DB per-protein table": 52,
+    "EBI ProtVar API": 396
+  },
+  "am_status": {
+    "ok": 448
+  },
+  "caveats": [
+    "Every variant in this table is a ClinVar pathogenic or likely pathogenic missense variant selected by M3, so high AlphaMissense scores are expected (the predictor was calibrated on ClinVar-like labels); the comparison between M3 labels is exploratory.",
+    "Accessibility comes from AlphaFold monomer or fragment models: residues buried in a complex, or close to a fragment end or to a low-confidence region, appear exposed.",
+    "Interface status exists only where PDBe-KB lists an experimental complex for the human accession; elsewhere it is 'not assessed', not 'no interface'.",
+    "M3 labels are disease-level (HPO), not patient-level; M3 found no contracture-only class."
+  ],
+  "consistency_afdb_vs_protvar": {
+    "max_abs_difference": 0.0,
+    "n_variants_with_both": 52
+  },
+  "interface_status_by_accession": {
+    "P11055": "not assessed (PDBe-KB has no interface data for this accession)",
+    "P21817": "not assessed (PDBe-KB has no interface data for this accession)",
+    "P35556": "not assessed (PDBe-KB has no interface data for this accession)",
+    "P48788": "assessed (12 interface residues, tag partners excluded)",
+    "Q9H5I5": "assessed (148 interface residues, tag partners excluded)"
+  },
+  "location_class": {
+    "core": 234,
+    "interface": 5,
+    "surface": 209
+  },
+  "n_variants": 448,
+  "rsa_core_threshold": 0.2
+}

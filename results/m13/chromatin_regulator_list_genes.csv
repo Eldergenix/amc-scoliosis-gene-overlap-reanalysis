@@ -1,0 +1,93 @@
+hgnc_id,approved_symbol,partition,locus_group,location,chromatin_regulator,chromatin_regulator_no_rna_mod,epifactors_function
+HGNC:18318,ASXL1,amc_only,protein-coding gene,20q11.21,True,True,"Histone modification erase, Polycomb group (PcG) protein"
+HGNC:795,ATM,amc_only,protein-coding gene,11q22.3,True,True,Histone modification write
+HGNC:1774,CDK5,amc_only,protein-coding gene,7q36.1,True,True,Histone modification write
+HGNC:1974,CHUK,amc_only,protein-coding gene,10q24.31,True,True,Histone modification write
+HGNC:17944,EXOSC3,amc_only,protein-coding gene,9p13.2,True,True,"Scaffold protein, RNA modification"
+HGNC:17035,EXOSC8,amc_only,protein-coding gene,13q13.3,True,True,"Scaffold protein, RNA modification"
+HGNC:6106,FOXP3,amc_only,protein-coding gene,Xp11.23,True,True,TF
+HGNC:17582,KAT6B,amc_only,protein-coding gene,10q22.2,True,True,Histone modification write
+HGNC:18398,SMARCAD1,amc_only,protein-coding gene,4q22.3,True,True,Chromatin remodeling
+HGNC:17300,TAF8,amc_only,protein-coding gene,6p21.1,True,True,Histone chaperone
+HGNC:12614,USP16,amc_only,protein-coding gene,21q21.3,True,True,Histone modification erase
+HGNC:12718,VRK1,amc_only,protein-coding gene,14q32.2,True,True,Histone modification write
+HGNC:132,ACTB,amc_sc_intersection,protein-coding gene,7p22.1,True,True,Chromatin remodeling cofactor
+HGNC:29357,ASXL3,amc_sc_intersection,protein-coding gene,18q12.1,True,True,"Scaffold protein, Polycomb group (PcG) protein"
+HGNC:3033,ATN1,amc_sc_intersection,protein-coding gene,12p13.31,True,True,Histone modification erase cofactor
+HGNC:882,ATR,amc_sc_intersection,protein-coding gene,3q23,True,True,Histone modification write
+HGNC:886,ATRX,amc_sc_intersection,protein-coding gene,Xq21.1,True,True,Chromatin remodeling
+HGNC:3438,ERCC6,amc_sc_intersection,protein-coding gene,10q11.23,True,True,Chromatin remodeling
+HGNC:3527,EZH2,amc_sc_intersection,protein-coding gene,7q36.1,True,True,"Histone modification write, Polycomb group (PcG) protein"
+HGNC:30892,HUWE1,amc_sc_intersection,protein-coding gene,Xp11.22,True,True,Histone modification write
+HGNC:6859,MAP3K7,amc_sc_intersection,protein-coding gene,6q15,True,True,Histone modification write
+HGNC:18591,NEK9,amc_sc_intersection,protein-coding gene,14q24.3,True,True,Histone modification write
+HGNC:14234,NSD1,amc_sc_intersection,protein-coding gene,5q35.3,True,True,Histone modification write
+HGNC:9330,PQBP1,amc_sc_intersection,protein-coding gene,Xp11.23,True,False,RNA modification
+HGNC:10031,RMRP,amc_sc_intersection,non-coding RNA,9p13.3,False,False,
+HGNC:160,ACTL6B,scoliosis_only,protein-coding gene,7q22.1,True,True,Chromatin remodeling cofactor
+HGNC:11110,ARID1A,scoliosis_only,protein-coding gene,1p36.11,True,True,Chromatin remodeling cofactor
+HGNC:18040,ARID1B,scoliosis_only,protein-coding gene,6q25.3,True,True,Histone modification write
+HGNC:18037,ARID2,scoliosis_only,protein-coding gene,12q12,True,True,Chromatin remodeling cofactor
+HGNC:19088,ASH1L,scoliosis_only,protein-coding gene,1q22,True,True,Histone modification write
+HGNC:23805,ASXL2,scoliosis_only,protein-coding gene,2p23.3,True,True,Histone modification read
+HGNC:20893,BCOR,scoliosis_only,protein-coding gene,Xp11.4,True,True,Polycomb group (PcG) protein
+HGNC:25657,BCORL1,scoliosis_only,protein-coding gene,Xq26.1,True,True,Histone modification erase cofactor
+HGNC:3581,BPTF,scoliosis_only,protein-coding gene,17q24.2,True,True,Chromatin remodeling
+HGNC:1100,BRCA1,scoliosis_only,protein-coding gene,17q21.31,True,True,"Histone modification write cofactor, TF"
+HGNC:1101,BRCA2,scoliosis_only,protein-coding gene,13q13.1,True,True,Histone modification write
+HGNC:1918,CHD3,scoliosis_only,protein-coding gene,17p13.1,True,True,Chromatin remodeling
+HGNC:20626,CHD7,scoliosis_only,protein-coding gene,8q12.2,True,True,Chromatin remodeling
+HGNC:2348,CREBBP,scoliosis_only,protein-coding gene,16p13.3,True,True,Histone modification write
+HGNC:2457,CSNK2A1,scoliosis_only,protein-coding gene,20p13,True,True,Histone modification
+HGNC:2494,CTBP1,scoliosis_only,protein-coding gene,4p16.3,True,True,Chromatin remodeling
+HGNC:2555,CUL4B,scoliosis_only,protein-coding gene,Xq24,True,True,Histone modification write
+HGNC:2978,DNMT3A,scoliosis_only,protein-coding gene,2p23.3,True,True,DNA modification
+HGNC:9964,DPF2,scoliosis_only,protein-coding gene,11q13.1,True,True,Chromatin remodeling
+HGNC:3188,EED,scoliosis_only,protein-coding gene,11q14.2,True,True,Polycomb group (PcG) protein
+HGNC:5959,ELP1,scoliosis_only,protein-coding gene,9q31.3,True,True,Scaffold protein
+HGNC:3373,EP300,scoliosis_only,protein-coding gene,22q13.2,True,True,Histone modification write
+HGNC:4718,H1-4,scoliosis_only,protein-coding gene,6p22.2,False,False,
+HGNC:5048,HNRNPU,scoliosis_only,protein-coding gene,1q44,True,False,RNA modification
+HGNC:24565,KANSL1,scoliosis_only,protein-coding gene,17q21.31,True,True,"Histone modification write cofactor, Histone modification write cofactor"
+HGNC:6295,KCNQ1OT1,scoliosis_only,non-coding RNA,11p15.5,False,False,
+HGNC:18039,KDM5B,scoliosis_only,protein-coding gene,1q32.1,True,True,Histone modification erase
+HGNC:12637,KDM6A,scoliosis_only,protein-coding gene,Xp11.3,True,True,Histone modification erase
+HGNC:13726,KMT2C,scoliosis_only,protein-coding gene,7q36.1,True,True,Histone modification write
+HGNC:7133,KMT2D,scoliosis_only,protein-coding gene,12q13.12,True,True,Histone modification write
+HGNC:18541,KMT2E,scoliosis_only,protein-coding gene,7q22.3,True,True,Histone modification write
+HGNC:20444,MBD5,scoliosis_only,protein-coding gene,2q23.1,True,True,Chromatin remodeling
+HGNC:6990,MECP2,scoliosis_only,protein-coding gene,Xq28,True,True,"Histone modification write cofactor, Histone modification write cofactor, TF"
+HGNC:7910,NPM1,scoliosis_only,protein-coding gene,5q35.1,True,True,Histone chaperone
+HGNC:12766,NSD2,scoliosis_only,protein-coding gene,4p16.3,True,True,Histone modification write
+HGNC:25994,NSUN2,scoliosis_only,protein-coding gene,5p15.31,True,False,RNA modification
+HGNC:12929,PCGF2,scoliosis_only,protein-coding gene,17q12,True,True,Polycomb group (PcG) protein
+HGNC:20672,PHF8,scoliosis_only,protein-coding gene,Xp11.22,True,True,Histone modification erase
+HGNC:14000,PRDM16,scoliosis_only,protein-coding gene,1p36.32,True,True,"Histone modification write cofactor, TF"
+HGNC:9349,PRDM5,scoliosis_only,protein-coding gene,4q27,True,True,Histone modification write
+HGNC:17042,PUF60,scoliosis_only,protein-coding gene,8q24.3,True,False,RNA modification
+HGNC:9817,RAD51,scoliosis_only,protein-coding gene,15q15.1,True,True,Histone modification erase
+HGNC:9834,RAI1,scoliosis_only,protein-coding gene,17p11.2,True,True,Chromatin remodeling
+HGNC:9905,RBM8A,scoliosis_only,protein-coding gene,1q21.1,True,False,RNA modification
+HGNC:13429,RLIM,scoliosis_only,protein-coding gene,Xq13.2,True,True,Histone modification erase cofactor
+HGNC:10432,RPS6KA3,scoliosis_only,protein-coding gene,Xp22.12,True,True,Histone modification write cofactor
+HGNC:10760,SET,scoliosis_only,protein-coding gene,9q34.11,True,True,Histone modification
+HGNC:18420,SETD2,scoliosis_only,protein-coding gene,3p21.31,True,True,Histone modification write
+HGNC:25566,SETD5,scoliosis_only,protein-coding gene,3p25.3,True,True,Histone modification write
+HGNC:19353,SIN3A,scoliosis_only,protein-coding gene,15q24.2,True,True,"Histone modification erase cofactor, TF"
+HGNC:11098,SMARCA2,scoliosis_only,protein-coding gene,9p24.3,True,True,"Histone modification read, TF"
+HGNC:11100,SMARCA4,scoliosis_only,protein-coding gene,19p13.2,True,True,"Histone modification read, TF"
+HGNC:11103,SMARCB1,scoliosis_only,protein-coding gene,22q11.23,True,True,Histone modification read
+HGNC:11105,SMARCC2,scoliosis_only,protein-coding gene,12q13.2,True,True,Chromatin remodeling cofactor
+HGNC:11106,SMARCD1,scoliosis_only,protein-coding gene,12q13.12,True,True,Chromatin remodeling
+HGNC:11109,SMARCE1,scoliosis_only,protein-coding gene,17q21.2,True,True,Chromatin remodeling cofactor
+HGNC:37462,SNHG14,scoliosis_only,non-coding RNA,15q11.2,False,False,
+HGNC:17101,SUZ12,scoliosis_only,protein-coding gene,17q11.2,True,True,"Histone modification write cofactor, Histone modification write cofactor, Polycomb group (PcG) protein, TF"
+HGNC:11535,TAF1,scoliosis_only,protein-coding gene,Xq13.1,True,True,Histone modification write
+HGNC:29529,TBL1XR1,scoliosis_only,protein-coding gene,3q26.32,True,True,#
+HGNC:11842,TLK2,scoliosis_only,protein-coding gene,17q23.2,True,True,Histone modification write
+HGNC:7801,TONSL,scoliosis_only,protein-coding gene,8q24.3,True,True,Chromatin remodeling
+HGNC:12347,TRRAP,scoliosis_only,protein-coding gene,7q22.1,True,True,Histone modification write cofactor
+HGNC:25009,UBE2T,scoliosis_only,protein-coding gene,1q32.1,True,True,Histone modification write
+HGNC:12630,USP7,scoliosis_only,protein-coding gene,16p13.2,True,True,"Histone modification erase, DNA modification cofactor"
+HGNC:12679,VDR,scoliosis_only,protein-coding gene,12q13.11,True,True,"Chromatin remodeling cofactor, TF"
+HGNC:16966,ZMYND11,scoliosis_only,protein-coding gene,10p15.3,True,True,Histone modification read

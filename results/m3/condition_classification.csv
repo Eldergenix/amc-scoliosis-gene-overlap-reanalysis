@@ -1,0 +1,86 @@
+gene,condition,omim,orphanet,mondo,class,n_variants
+FBN2,"Macular degeneration, early-onset",OMIM:616118,,MONDO:0014501,other,3
+FBN2,Congenital contractural arachnodactyly,OMIM:121050,ORPHA:115,MONDO:0007363,scoliosis_positive,71
+FBN2,Familial thoracic aortic aneurysm and aortic dissection,,ORPHA:91387,MONDO:0019625,scoliosis_positive,9
+FBN2,Fetal akinesia deformation sequence 1,OMIM:208150,ORPHA:994,MONDO:0100101,scoliosis_positive,1
+FBN2,not provided,,,,uninformative,8
+FBN2,FBN2-related disorders,,,,uninformative,4
+FBN2,Cerebral ischemia,,,MONDO:0005299,uninformative,1
+FBN2,Marfanoid habitus and intellectual disability,,,,uninformative,1
+FBN2,Neonatal death,,,,uninformative,1
+MYH3,Freeman-Sheldon syndrome,OMIM:193700,ORPHA:2053,MONDO:0008675,scoliosis_positive,12
+MYH3,"Arthrogryposis, distal, type 2B3",OMIM:618436,,MONDO:0032751,scoliosis_positive,10
+MYH3,"Contractures, pterygia, and spondylocarpotarsal fusion syndrome 1A",OMIM:178110,ORPHA:65743,MONDO:0008338,scoliosis_positive,8
+MYH3,"Contractures, pterygia, and variable skeletal fusions syndrome 1B",OMIM:618469,,MONDO:0020746,scoliosis_positive,6
+MYH3,Spondylocarpotarsal synostosis syndrome,OMIM:272460,ORPHA:3275,MONDO:0010094,scoliosis_positive,1
+MYH3,not provided,,,,uninformative,15
+MYH3,MYH3-related disorder,,,,uninformative,10
+MYH3,Inborn genetic diseases,,,,uninformative,2
+MYH3,Distal arthrogryposis,,ORPHA:97120,MONDO:0019942,uninformative,1
+PIEZO2,Arthrogryposis- oculomotor limitation-electroretinal anomalies syndrome,OMIM:108145,ORPHA:1154,MONDO:0007158,scoliosis_positive,12
+PIEZO2,"Arthrogryposis, distal, with impaired proprioception and touch",OMIM:617146,,MONDO:0014941,scoliosis_positive,5
+PIEZO2,Gordon syndrome,OMIM:114300,ORPHA:376,MONDO:0007252,scoliosis_positive,5
+PIEZO2,Marden-Walker syndrome,OMIM:248700,ORPHA:2461,MONDO:0009564,scoliosis_positive,2
+PIEZO2,Fetal akinesia deformation sequence 1,OMIM:208150,ORPHA:994,MONDO:0100101,scoliosis_positive,1
+PIEZO2,not provided,,,,uninformative,8
+PIEZO2,Inborn genetic diseases,,,,uninformative,3
+PIEZO2,PIEZO2-related disorder,,,,uninformative,2
+PIEZO2,Arthrogryposis,,,MONDO:0008779,uninformative,1
+PIEZO2,Arthrogryposis multiplex congenita,,ORPHA:1037,MONDO:0015168,uninformative,1
+PIEZO2,Autosomal dominant and autosomal recessive PIEZO2-related disorders,,,,uninformative,1
+RYR1,Lynch syndrome 5,OMIM:614350,ORPHA:144,MONDO:0013710,contracture_only,1
+RYR1,"Malignant hyperthermia, susceptibility to, 1",OMIM:145600,ORPHA:423,MONDO:0007783,other,102
+RYR1,Malignant hyperthermia of anesthesia,,ORPHA:423,MONDO:0018493,other,44
+RYR1,Isolated asymptomatic elevation of creatine phosphokinase,,ORPHA:206599,MONDO:0016103,other,1
+RYR1,Central core myopathy,OMIM:117000,ORPHA:597,MONDO:0007294,scoliosis_positive,87
+RYR1,Congenital multicore myopathy with external ophthalmoplegia,OMIM:255320,ORPHA:598;ORPHA:98905,MONDO:0009712,scoliosis_positive,46
+RYR1,King Denborough syndrome,OMIM:619542,,MONDO:0020485,scoliosis_positive,34
+RYR1,Congenital myopathy with fiber type disproportion,,ORPHA:2020,MONDO:0009711,scoliosis_positive,13
+RYR1,Fetal akinesia deformation sequence 1,OMIM:208150,ORPHA:994,MONDO:0100101,scoliosis_positive,3
+RYR1,Autism spectrum disorder due to AUTS2 deficiency,OMIM:615834,ORPHA:352490,MONDO:0014361,scoliosis_positive,1
+RYR1,Multiminicore myopathy,,ORPHA:598,MONDO:0018948,scoliosis_positive,1
+RYR1,RYR1-related disorder,,,,uninformative,168
+RYR1,not provided,,,,uninformative,150
+RYR1,desflurane response - Toxicity,,,,uninformative,31
+RYR1,enflurane response - Toxicity,,,,uninformative,31
+RYR1,halothane response - Toxicity,,,,uninformative,31
+RYR1,isoflurane response - Toxicity,,,,uninformative,31
+RYR1,methoxyflurane response - Toxicity,,,,uninformative,31
+RYR1,sevoflurane response - Toxicity,,,,uninformative,31
+RYR1,succinylcholine response - Toxicity,,,,uninformative,31
+RYR1,RYR1-related myopathy,,ORPHA:98742,MONDO:0100150,uninformative,25
+RYR1,Inborn genetic diseases,,,,uninformative,20
+RYR1,Centronuclear myopathy,,ORPHA:595,MONDO:0018947,uninformative,7
+RYR1,not specified,,,,uninformative,6
+RYR1,Abnormality of the musculature,,,,uninformative,5
+RYR1,Arthrogryposis multiplex congenita,,ORPHA:1037,MONDO:0015168,uninformative,3
+RYR1,Delayed gross motor development,,,,uninformative,2
+RYR1,Malignant hyperthermia,,,,uninformative,2
+RYR1,"Malignant hyperthermia, susceptibility to",,,MONDO:0800188,uninformative,2
+RYR1,"Myopathy, RYR1-associated",,,,uninformative,2
+RYR1,Absence of the sacrum,,,,uninformative,1
+RYR1,Acute rhabdomyolysis,,,,uninformative,1
+RYR1,Autosomal dominant and autosomal recessive RYR1-related disorders,,,,uninformative,1
+RYR1,Congenital contracture,,,MONDO:0022823,uninformative,1
+RYR1,Congenital muscular dystrophy,,ORPHA:97242,MONDO:0019950,uninformative,1
+RYR1,Distal arthrogryposis,,ORPHA:97120,MONDO:0019942,uninformative,1
+RYR1,History of neonatal hypotonia,,,,uninformative,1
+RYR1,Inborn errors of metabolism,,ORPHA:68367,MONDO:0019052,uninformative,1
+RYR1,Limb-girdle muscular dystrophy,,ORPHA:263,MONDO:0016971,uninformative,1
+RYR1,Myopathy,,,MONDO:0005336,uninformative,1
+RYR1,Neuromuscular disease,,ORPHA:68381,MONDO:0019056,uninformative,1
+RYR1,"Neuromuscular disease, congenital, with uniform type 1 fiber",,,,uninformative,1
+RYR1,Pelvic girdle muscle weakness,,,,uninformative,1
+RYR1,Progressive distal muscle weakness,,,,uninformative,1
+RYR1,Proximal amyotrophy,,,,uninformative,1
+RYR1,Proximal muscle weakness,,,,uninformative,1
+RYR1,Ptosis,,,MONDO:0000728,uninformative,1
+RYR1,Respiratory insufficiency,,,,uninformative,1
+RYR1,Rhabdomyolysis,,,,uninformative,1
+RYR1,Scoliosis,,,MONDO:0005392,uninformative,1
+RYR1,See cases,,,,uninformative,1
+RYR1,Short stature,,,,uninformative,1
+TNNI2,Distal arthrogryposis type 2B1,OMIM:601680,ORPHA:1147,MONDO:0020820,scoliosis_positive,7
+TNNI2,not provided,,,,uninformative,3
+TNNI2,TNNI2-related disorder,,,,uninformative,2
+TNNI2,Inborn genetic diseases,,,,uninformative,1

@@ -1,0 +1,109 @@
+{
+  "step": "M25",
+  "design_logged_utc": "2026-11-30T17:07:17+00:00",
+  "seed": 42,
+  "primary": {
+    "outcome": "not assessable",
+    "effect": null,
+    "ci95": [
+      null,
+      null
+    ],
+    "p_value": null,
+    "n_total": 52,
+    "n_by_group": {
+      "amc": 3,
+      "other_ligand_receptor_genes": 49,
+      "amc_with_active_pair": 2,
+      "other_with_active_pair": 9,
+      "universe_all": 1156,
+      "universe_amc": 34
+    }
+  },
+  "ligand_receptor": {
+    "pair_sets": {
+      "primary": {
+        "rows": 6658,
+        "dropped_complex_endpoint": 2051,
+        "dropped_unmapped_or_noncoding": 93,
+        "dropped_role_filter": 1831,
+        "dropped_resources": 117,
+        "dropped_shared_gene": 0,
+        "rows_kept": 2566,
+        "pairs": 2540
+      },
+      "res1": {
+        "rows": 6658,
+        "dropped_complex_endpoint": 2051,
+        "dropped_unmapped_or_noncoding": 93,
+        "dropped_role_filter": 1831,
+        "dropped_resources": 0,
+        "dropped_shared_gene": 0,
+        "rows_kept": 2683,
+        "pairs": 2657
+      },
+      "res3": {
+        "rows": 6658,
+        "dropped_complex_endpoint": 2051,
+        "dropped_unmapped_or_noncoding": 93,
+        "dropped_role_filter": 1831,
+        "dropped_resources": 280,
+        "dropped_shared_gene": 0,
+        "rows_kept": 2403,
+        "pairs": 2377
+      },
+      "no_role_filter": {
+        "rows": 6658,
+        "dropped_complex_endpoint": 2051,
+        "dropped_unmapped_or_noncoding": 93,
+        "dropped_role_filter": 0,
+        "dropped_resources": 420,
+        "dropped_shared_gene": 0,
+        "rows_kept": 4094,
+        "pairs": 3999
+      },
+      "with_complexes": {
+        "rows": 6658,
+        "dropped_complex_endpoint": 0,
+        "dropped_unmapped_or_noncoding": 95,
+        "dropped_role_filter": 2061,
+        "dropped_resources": 381,
+        "dropped_shared_gene": 1,
+        "rows_kept": 4120,
+        "pairs": 4090
+      },
+      "n_ambiguous_uniprot_accessions_dropped": 71,
+      "intercell_composite_ligand_proteins": 1527,
+      "intercell_composite_receptor_proteins": 4344
+    },
+    "universe_genes": 1156,
+    "universe_amc_genes": 34,
+    "universe_by_role": {
+      "both": 23,
+      "ligand": 603,
+      "receptor": 530
+    },
+    "active_pairs_with_list_gene": 4,
+    "active_M_Ch_pairs_with_list_gene": 3
+  },
+  "signed_reasoning": {
+    "graph_edges": {
+      "G_db": 30311,
+      "G_aug": 30327
+    },
+    "curated_edges_added": 16,
+    "dorothea_edges": 6745,
+    "dorothea_tfs": 335,
+    "start_nodes": 73,
+    "start_nodes_go_defined": 69,
+    "start_nodes_in_graph": 55,
+    "start_nodes_with_outgoing_edge_G_db": 42,
+    "start_nodes_with_outgoing_edge_G_aug": 46,
+    "signatures": 15,
+    "controls": {
+      "as declared": 2,
+      "not assessable (start node not scorable)": 8,
+      "opposite to declared": 4
+    }
+  }
+}

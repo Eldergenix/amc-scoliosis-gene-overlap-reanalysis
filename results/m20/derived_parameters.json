@@ -1,0 +1,8 @@
+{
+ "M_WT": 0.8,
+ "g_fetal_per_week": 0.07195578415606393,
+ "k_ecm": 0.16874999999999998,
+ "postnatal_developmental_weeks": 16.781232665744668,
+ "postnatal_steps": 68,
+ "statement_type": "parameters are not fitted to data; model prediction conditional on the stated assumptions"
+}

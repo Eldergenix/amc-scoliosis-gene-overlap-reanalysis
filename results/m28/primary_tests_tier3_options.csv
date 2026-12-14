@@ -1,0 +1,6 @@
+option,changed_step,changed_step_p_value,changed_step_outcome,n_supported,n_supported_before_correction_only,n_not_supported,n_not_assessable,supported_steps,other_steps_unchanged
+family as entered,,,,3,0,2,3,M17;M21;M26,True
+M15 entered with the follow-up session's primary test (item D),M15,0.0005,supported,4,0,1,3,M15;M17;M21;M26,True
+M15 counted as not assessable,M15,,not assessable,3,0,1,4,M17;M21;M26,True
+M27 entered with the estimate of its step record,M27,0.03719,supported before correction only,3,1,2,2,M17;M21;M26,True
+M26 entered with its post hoc calibrated p-value,M26,0.02439,supported before correction only,2,1,2,3,M17;M21,True

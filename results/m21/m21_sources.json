@@ -1,0 +1,75 @@
+{
+  "benchmark": {
+    "file": "thermompnn/data_all/testing/s669_clean_dir.csv",
+    "name": "S669",
+    "reference": "Pancotti et al. 2022, Brief Bioinform 23:bbab555",
+    "structures": "files.rcsb.org, 94 entries"
+  },
+  "design_logged_utc": "2026-11-30T14:07:00Z",
+  "dictyostelium_accession": "P08799",
+  "evoef2": {
+    "commit": "38df01d305ed728ef067c3e0d22072058f33e255",
+    "licence": "MIT (LICENSE file); README: free to academic users",
+    "reference": "Huang, Pearce and Zhang 2020, Bioinformatics 36:1135",
+    "repository": "github.com/tommyhuangthu/EvoEF2"
+  },
+  "myosin_accessions": {
+    "MYH1": "P12882",
+    "MYH10": "P35580",
+    "MYH11": "P35749",
+    "MYH13": "Q9UKX3",
+    "MYH14": "Q7Z406",
+    "MYH15": "Q9Y2K3",
+    "MYH2": "Q9UKX2",
+    "MYH3": "P11055",
+    "MYH4": "Q9Y623",
+    "MYH6": "P13533",
+    "MYH7": "P12883",
+    "MYH7B": "A7E2Y1",
+    "MYH8": "P13535",
+    "MYH9": "P35579"
+  },
+  "n_alleles": 448,
+  "n_uniprot_only_alleles": 10,
+  "n_units": 438,
+  "pocket": {
+    "chain": "A",
+    "cutoff_angstrom": 4.5,
+    "ligand": "BIT",
+    "n_ligand_heavy_atoms": 22,
+    "n_pocket_residues": 19,
+    "pdb_id": "1YV3",
+    "structure_sequence_length": 762
+  },
+  "pocket_structure": {
+    "doi": "10.1038/nsmb908",
+    "journal": "Nat Struct Mol Biol",
+    "pdb_id": "1YV3",
+    "pmid": "15750603",
+    "title": "The structural basis of blebbistatin inhibition and specificity for myosin II",
+    "year": 2005
+  },
+  "predictor_tables_sha256": {
+    "m21_hub_evoef2.csv": "a0008cedb14ef6e9f672ad8e7fa4954ecb9e7d31e4503a62b6fa2b077b609be8",
+    "m21_hub_prediction_input.csv": "d4851ca30a0998b577145d6372cf3516fa72dc855784e2549248b958f2f24487",
+    "m21_hub_thermompnn.csv": "41aa396ef4d5b3d8c13ecc1b0087522869ade540e4083b87d330333840dbe426",
+    "m21_s669_evoef2.csv": "8d98cd7e4387761bcea582bc1c258fc6455b971e60ecefb4aaab8e2da71a0847",
+    "m21_s669_thermompnn.csv": "f57a01a552f88a0b074075620e59584793b16e9c83acdd426fc51e0735a1d8ac",
+    "m21_thermompnn_ssm_MYH3.parquet": "7506b6df30199f3ba9423cc4aa38166e0f539a467586c8e86e5d84591794108c"
+  },
+  "ryr1_gain_source": {
+    "journal": "Hum Mutat",
+    "level": "abstract (Europe PMC)",
+    "pmid": "42948550",
+    "quote": "Gain of function RYR1 mutations usually affect the biophysical properties of the calcium channel and are associated with malignant hyperthermia susceptibility trait with or without a myopathy.",
+    "year": 2026
+  },
+  "step": "M21",
+  "thermompnn": {
+    "commit": "370f76ec62bd929f7425e311d8df04a0d094990f",
+    "environment": "conda m21-stab (PyTorch, CPU)",
+    "licence": "MIT",
+    "reference": "Dieckhaus et al. 2024, PNAS 121:e2314853121, doi 10.1073/pnas.2314853121",
+    "repository": "github.com/Kuhlman-Lab/ThermoMPNN"
+  }
+}

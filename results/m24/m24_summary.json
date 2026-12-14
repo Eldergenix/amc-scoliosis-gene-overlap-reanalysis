@@ -1,0 +1,36 @@
+{
+  "ais_reference_signatures_scored": [
+    "GSE110359|AIS_vs_healthy",
+    "GSE311180|AIS_vs_control",
+    "GSE324067|apex_vs_noncurve"
+  ],
+  "l1000": {
+    "n_cell_lines": 30,
+    "n_compounds": 1796,
+    "n_l1000_signatures": 107404,
+    "n_landmark_genes_extract": 978,
+    "n_landmark_genes_with_hgnc": 978
+  },
+  "n_contrasts_computed": 17,
+  "n_scored_drugs_by_class_intersection_genes": {
+    "both": 10,
+    "no class": 43,
+    "passing": 7,
+    "rejected": 44
+  },
+  "n_signature_rows": 191522,
+  "n_signatures_included": 15,
+  "registry": {
+    "n_candidates": 23,
+    "n_hits": 311,
+    "n_included": 9,
+    "n_queries": 26
+  },
+  "seed": 42,
+  "signatures_by_role": {
+    "A": 2,
+    "C": 1,
+    "H": 9,
+    "P": 3
+  }
+}

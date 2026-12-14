@@ -1,0 +1,47 @@
+{
+  "convergence": {
+    "max_abs_difference_paths": 0.03150000000000003,
+    "max_abs_difference_time_step": 0.03774999999999995,
+    "n_checks": 70,
+    "n_meeting_criterion": 69
+  },
+  "deterministic_corridor_of_lumped_model": {
+    "Pi_hi": 1.7076171875,
+    "Pi_lo": 0.36871093750000006,
+    "contiguous": true
+  },
+  "dt_weeks": 0.25,
+  "frozen_limit_check": {
+    "max_abs_difference": 0.008357522778025817,
+    "n_forces": 47,
+    "passed": true
+  },
+  "gaussian_approximation_noise_B": {
+    "max_abs_difference_all_defined": 0.5810867101016373,
+    "max_abs_difference_in_range": 0.029184978890291924,
+    "n_points_in_stated_range": 92
+  },
+  "kramers": {
+    "n_cases": 12,
+    "n_cases_with_simulated_escape": 12,
+    "n_defined": 1
+  },
+  "model": "lumped amplitude equations L1' at the M4 baseline; the full rod is used for the spot check only",
+  "n_paths": 4000,
+  "quantity_type": "dimensionless model prediction conditional on the M4 modelling assumptions; parameters are not fitted to data",
+  "seed": 42,
+  "share_of_curves_at_T_that_were_straight_at_week_24": {
+    "A_force_multiplicative|sigma=0.05": 0.04967474866942637,
+    "A_force_multiplicative|sigma=0.1": 0.05409454669476351,
+    "A_force_multiplicative|sigma=0.2": 0.1098565560266239,
+    "A_force_multiplicative|sigma=0.3": 0.198822658342398,
+    "B_asymmetry_additive|sigma=0.01": 0.05221556291801611,
+    "B_asymmetry_additive|sigma=0.02": 0.04953479392678765,
+    "B_asymmetry_additive|sigma=0.05": 0.056032639898366786,
+    "B_asymmetry_additive|sigma=0.1": 0.13004589734940253
+  },
+  "tau_c_weeks": 1.0,
+  "time_average_heuristic_noise_A": {
+    "max_abs_difference": 0.41869632020001596
+  }
+}

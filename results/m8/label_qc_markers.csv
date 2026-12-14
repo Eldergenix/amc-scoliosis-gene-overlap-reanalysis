@@ -1,0 +1,22 @@
+atlas,panel_entry,marker,ensembl_gene_id,status,z,rank_of_panel_cell_type,n_cell_types,z_positive
+cao2020,skeletal myocyte,MYOG,ENSG00000122180,assessed,5.78967665,2,172,True
+cao2020,skeletal myocyte,ACTC1,ENSG00000159251,assessed,3.131291195,2,172,True
+cao2020,skeletal myocyte,MYH3,ENSG00000109063,assessed,5.187316832,1,172,True
+cao2020,tenocyte/fibroblast,SCX,ENSG00000260428,assessed,0,1,172,False
+cao2020,tenocyte/fibroblast,TNMD,ENSG00000000005,assessed,4.015061801,3,172,True
+cao2020,tenocyte/fibroblast,COL1A1,ENSG00000108821,assessed,2.558905431,2,172,True
+cao2020,Schwann cell,SOX10,ENSG00000100146,assessed,4.2903457,3,172,True
+cao2020,Schwann cell,MPZ,ENSG00000158887,assessed,5.082481525,1,172,True
+limb_cellxgene,skeletal myocyte,MYOG,ENSG00000122180,assessed,3.78751527,1,27,True
+limb_cellxgene,skeletal myocyte,ACTC1,ENSG00000159251,assessed,4.025984166,1,27,True
+limb_cellxgene,skeletal myocyte,MYH3,ENSG00000109063,assessed,5.0957566,1,27,True
+limb_cellxgene,tenocyte/fibroblast,SCX,ENSG00000260428,assessed,0.3259033235,3,27,True
+limb_cellxgene,tenocyte/fibroblast,TNMD,ENSG00000000005,assessed,0.3304872868,5,27,True
+limb_cellxgene,tenocyte/fibroblast,COL1A1,ENSG00000108821,assessed,1.811501079,2,27,True
+limb_cellxgene,chondrocyte,SOX9,ENSG00000125398,assessed,4.459366401,1,27,True
+limb_cellxgene,chondrocyte,ACAN,ENSG00000157766,assessed,5.005833413,1,27,True
+limb_cellxgene,chondrocyte,COL2A1,ENSG00000139219,assessed,4.287625903,1,27,True
+limb_cellxgene,osteoblast,RUNX2,ENSG00000124813,assessed,2.301296015,3,27,True
+limb_cellxgene,osteoblast,SP7,ENSG00000170374,assessed,5.047474614,1,27,True
+limb_cellxgene,Schwann cell,SOX10,ENSG00000100146,assessed,4.224084334,1,27,True
+limb_cellxgene,Schwann cell,MPZ,ENSG00000158887,assessed,4.176613932,1,27,True

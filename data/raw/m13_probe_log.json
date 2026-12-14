@@ -1,0 +1,26 @@
+[
+ {
+  "url": "https://www.geneimprint.com/site/genes-by-species.Homo+sapiens",
+  "error": "ProxyError(MaxRetryError(\"HTTPSConnectionPool(host='www.geneimprint.com', port=443): Max retries exceeded with url: /site/genes-by-species.Homo+sapiens (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (host www.geneimprint.com not on the allowlist)",
+  "utc": "2026-11-30T01:19:30+00:00"
+ },
+ {
+  "url": "https://epifactors.autosome.org/",
+  "error": "ProxyError(MaxRetryError(\"HTTPSConnectionPool(host='epifactors.autosome.org', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (host epifactors.autosome.org not on the allowlist)')))\"))",
+  "utc": "2026-11-30T01:19:30+00:00"
+ },
+ {
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC8756545&format=json",
+  "status": 200,
+  "ctype": "application/json;charset=UTF-8",
+  "head": "{\"version\":\"6.9\",\"hitCount\":1,\"request\":{\"queryString\":\"PMCID:PMC8756545\",\"internalQuery\":\"PMCID:PMC8756545\",\"resultType\":\"LITE\",\"cursorMark\":\"*\",\"pageSize\":25,\"sort\":\"\",\"synonym\":false},\"resultList\":",
+  "utc": "2026-11-30T01:19:37+00:00"
+ },
+ {
+  "url": "http://igc.otago.ac.nz/home.html",
+  "status": 403,
+  "ctype": "text/plain; charset=utf-8",
+  "head": "Connection blocked by sandbox network policy \u2014 blocked host: igc.otago.ac.nz (not on the allowlist; ask for access to this host)",
+  "utc": "2026-11-30T01:19:37+00:00"
+ }
+]

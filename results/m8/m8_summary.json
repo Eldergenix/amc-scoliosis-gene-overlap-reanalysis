@@ -1,0 +1,72 @@
+{
+  "cao_atlas": {
+    "cell_types": 172,
+    "genes": 63561
+  },
+  "celltype_expression_genes": {
+    "cao2020": 18884,
+    "limb_cellxgene": 19219
+  },
+  "celltype_expression_rows": 3766961,
+  "evodevo_amc_genes_assessed": 441,
+  "evodevo_amc_genes_expressed": 439,
+  "evodevo_source": "complete table",
+  "evodevo_timeseries_genes": 19199,
+  "fetal_restricted": {
+    "any": 93,
+    "evodevo_not_assessed": 0,
+    "fr_a_any_organ": 63,
+    "fr_a_strict": 2,
+    "fr_b_not_assessed": 2,
+    "fr_b_skeletal_muscle": 47
+  },
+  "label_qc": {
+    "assessed": 21,
+    "z_positive": 20
+  },
+  "limb_atlas": {
+    "batches_cached": 193,
+    "genes_retrieved": 19219,
+    "n_reference_cell_types": 27,
+    "snapshot_id": "1762972271",
+    "tissues": {
+      "forelimb": {
+        "cells": 38746,
+        "genes_closure_checked": 19219,
+        "n_annotated_terms": 39
+      },
+      "hindlimb": {
+        "cells": 85565,
+        "genes_closure_checked": 19219,
+        "n_annotated_terms": 41
+      }
+    }
+  },
+  "limb_atlas_retrieved_for_all_analysed_genes": true,
+  "paralogues": {
+    "amc_genes_not_assessed": 0,
+    "amc_genes_with_cached_response": 441,
+    "genes_with_replacement_pair": 39,
+    "pairs_evaluated": {
+      "evodevo": 1631,
+      "skeletal_muscle": 832
+    },
+    "pairs_not_assessed_no_expression_row": {
+      "evodevo": 4,
+      "skeletal_muscle": 5
+    },
+    "paralogue_links": 5888,
+    "replacement_pairs": 123
+  },
+  "peak_window_counts": {
+    "W1 embryonic (4-8 wpc)": 279,
+    "W2 early fetal (9-13 wpc)": 32,
+    "W3 mid fetal (16-19 wpc)": 69,
+    "W4 infancy/childhood": 27,
+    "W5 adolescent/adult": 32,
+    "not expressed": 2
+  },
+  "positive_control_chrng_recovered_fetal_restricted": true,
+  "positive_control_chrng_to_chrne_pair_recovered": false,
+  "primary_atlas": "limb_cellxgene"
+}

@@ -1,0 +1,17 @@
+pm,symbol,n,k_obs,k_exc,n_individuals_reasoning,n_scoliosis_present_reasoning,n_scoliosis_absent_reasoning,n_not_stated,call_present_verified_reasoning,n_individuals_utility,n_scoliosis_present_utility,n_scoliosis_absent_utility,call_present_verified_utility
+18828908,TBX5,1,0,0,1,0,0,1,False,1,0,0,False
+24465259,DNM2,4,0,0,4,0,0,4,False,6,1,0,True
+27099744,FBXL4,1,0,0,1,0,0,1,False,1,0,0,False
+27146836,TGFBR2,1,0,0,4,0,0,4,False,3,0,0,False
+27977582,FLNB,1,0,1,1,0,0,1,False,1,1,0,True
+28148688,EXTL3,3,1,2,3,1,0,2,True,3,1,0,True
+28587322,FGD1,1,0,0,1,0,0,1,False,1,0,0,False
+28821231,PANK2,1,0,0,1,0,0,1,False,1,0,0,False
+28841907,COL2A1,1,0,0,1,0,0,1,False,1,0,0,False
+30701076,TGFBR1,1,1,0,1,1,0,0,True,1,1,0,True
+31475485,TGFBR1,1,0,0,8,0,0,8,False,17,0,0,False
+36051692,FGD1,2,0,0,7,0,0,7,False,2,0,0,False
+36213268,PRKAR1A,1,0,0,1,0,0,1,False,1,0,0,False
+36444245,TBX5,2,0,0,2,0,0,2,False,2,0,0,False
+39810750,SLC9A6,1,0,0,3,0,0,3,False,3,0,0,False
+41694855,GBA1,1,0,0,1,0,0,1,False,1,0,0,False

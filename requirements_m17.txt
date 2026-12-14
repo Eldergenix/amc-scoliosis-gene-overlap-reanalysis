@@ -1,0 +1,2 @@
+# M17 adds no package. src/amc_sc/modelorg.py imports certifi, which is installed as a dependency of requests
+# (already listed in requirements_m11.txt). Environment: amcsc (requirements.txt).

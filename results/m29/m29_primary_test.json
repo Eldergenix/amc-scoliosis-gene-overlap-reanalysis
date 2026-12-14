@@ -1,0 +1,23 @@
+{
+  "caveats": [
+    "Nothing was uploaded, registered or submitted (rule R3); the user chooses the destination.",
+    "Model rows are predictions of a dimensionless model whose parameters are assumptions.",
+    "Not part of any correction family."
+  ],
+  "ci95": null,
+  "covariate_adjusted": false,
+  "design_logged_utc": "2026-12-01T05:10:53Z",
+  "effect": null,
+  "effect_name": null,
+  "n_by_group": {
+    "inventoried_not_registrable": 11,
+    "registered_items": 25
+  },
+  "n_total": 36,
+  "outcome": "not assessable",
+  "p_value": null,
+  "primary_test": "none: registration step without a hypothesis test",
+  "question": "Which predictions of the project were frozen before their outcome data exist, and how will each be scored?",
+  "reason_if_not_assessable": "no test by design (registration step)",
+  "step": "M29"
+}

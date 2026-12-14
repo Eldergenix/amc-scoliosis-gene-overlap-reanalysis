@@ -1,0 +1,38 @@
+{
+ "mda_oracle_valid": 0.83,
+ "mda_oracle_independence": 0.86,
+ "mda_actual_valid": null,
+ "mda_actual_independence": null,
+ "mda_S1_valid": 0.8,
+ "auprc_at_auroc_0.60_prev_0.1": 0.1401,
+ "auprc_at_auroc_0.58_prev_0.1": 0.1299,
+ "requests_needed_primary_k9": 3840,
+ "requests_needed_S1_k9": 12440,
+ "m_primary": [
+  38,
+  28,
+  1,
+  29
+ ],
+ "m_S1": [
+  4,
+  1,
+  2,
+  1,
+  1,
+  1,
+  22,
+  38,
+  1,
+  5,
+  12,
+  34,
+  6,
+  8,
+  1,
+  4,
+  1,
+  167,
+  2
+ ]
+}

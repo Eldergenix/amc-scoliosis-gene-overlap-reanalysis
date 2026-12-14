@@ -1,0 +1,8 @@
+source,class,entity_inheritance_hpo,n_alleles,n_unique_positions,n_alleles_with_submitter_mode_of_inheritance,submitter_modes_of_inheritance,n_alleles_with_zygosity_counts,sum_homozygote,sum_single_heterozygote,sum_compound_heterozygote
+ClinVar submissions (primary labelling),both,AD,2,2,2,Autosomal dominant inheritance,1,0,1,0
+ClinVar submissions (primary labelling),both,AD|AR,3,3,1,Autosomal dominant inheritance|Unknown mechanism,1,0,2,0
+ClinVar submissions (primary labelling),distal_arthrogryposis,AD,11,11,2,Autosomal dominant inheritance,2,0,2,0
+ClinVar submissions (primary labelling),vertebral_fusion,AD,3,3,0,,0,0,0,0
+ClinVar submissions (primary labelling),vertebral_fusion,AR,4,4,2,Autosomal recessive inheritance,3,0,0,3
+UniProt natural variants (literature-derived),distal_arthrogryposis,AD,14,13,,,,,,
+UniProt natural variants (literature-derived),vertebral_fusion,AD,4,4,,,,,,

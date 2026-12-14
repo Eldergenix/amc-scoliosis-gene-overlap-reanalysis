@@ -1,0 +1,18 @@
+{
+ "m19_table_ids": [
+  "P1",
+  "P5",
+  "P7"
+ ],
+ "m20_table_ids": [
+  "P1",
+  "P2",
+  "P6"
+ ],
+ "m22_table_ids": [
+  "P1",
+  "P2",
+  "P6"
+ ],
+ "m22_text": "M22 (cross-bridge model and the chain from variant to spine). A two-state, strain-dependent cross-bridge model was verified against its closed-form limits and then used to convert published kinetic measurements of MYH3 substitutions into the force parameter of the rod. Measurements whose quoted source sentence or table cell could be checked exist for 3 substitutions only (R672C, R672H, T178I; 26 measurements on human protein or patient muscle in three publications; 12 measurements in Drosophila models are kept separate); TNNI2 could not be modelled. At the central assumptions, 5 of 6 source rows have a solution and all of them stay inside the stability corridor (0.370 to 1.706): recombinant-protein kinetics give a force loss (force parameter 0.51 to 0.80) and patient-myofibril kinetics a moderate gain (1.42). The value 2.0 that M4 assigned to the MYH3 class by calibration is therefore not supported by the measured kinetics; it is reached in 32 of 192 feasible assumption sets, and a regime other than homeostatic appears in 36 of 192, depending on quantities that have not been measured in fetal muscle (attached fraction of heads, activation pattern). The attempt to validate the chain against reported spine status is not assessable (2 genotype-phenotype pairs; pre-set minimum 8). The literature screen read only records that passed a keyword pre-filter, and nine table cells were read from a table image (the lead's second reading agrees for all nine), so the kinetic table is a verified subset, not a complete survey."
+}

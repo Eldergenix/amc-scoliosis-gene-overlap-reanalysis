@@ -1,0 +1,12 @@
+model,path,status,http,latency_observed,returned,use_for_this_paper
+colabfold/msa-search,/biology/colabfold/msa-search/predict,LIVE,200,35.6 s,"ubiquitin: a3m from Uniref30_2302 (101 seqs), colabfold_envdb (125), PDB70 (128), merged 226",Input to a fold; not a finding on its own
+mit/boltz2,/biology/mit/boltz2/predict,LIVE,200,2.6 s mono / 14.7 s +affinity / 48.9 s 5-chain 2489 aa,"structures, confidence, ptm/iptm, affinity_pic50",Complexes AFDB lacks; affinity head gives pIC50
+ipd/proteinmpnn,/biology/ipd/proteinmpnn/predict,LIVE,200,1.5 s,"1UBQ: mfasta + per-residue probs, seq_recovery 0.54 at T=0.1","Per-residue tolerance score; project lacks labels, not scores"
+arc/evo2-40b,/biology/arc/evo2-40b/forward,LIVE,200,3.6 s per 8192 bp,"logits (1, 8192, 512) float64, 1.22 MB payload",Per-base log-probs -> variant / element scoring
+arc/evo2-7b,/biology/arc/evo2-7b/forward,UNRELIABLE,200/504,>300 s on 42 bp,"200 on 15 bp, 504 gateway timeout on 42 bp",Use the 40b endpoint instead
+ipd/rfd4-proteina,/biology/ipd/rfd4-proteina/generative,LIVE (not used),422,0.7 s,validates input; needs complete mmCIF with pdbx_PDB_model_num,Output is a designed molecule; no lab to test it
+openfold/openfold3,/biology/openfold/openfold3/predict,LIVE (not used),422,0.7 s,needs inputs[].molecules schema,"Redundant with Boltz-2, which also gives affinity"
+mit/diffdock,/biology/mit/diffdock,FAILING,500,0.8 s,"upstream InternalServerError on 3 attempts, 2 payload variants",Geometry only; Boltz-2 affinity supersedes it here
+deepmind/alphafold2,/biology/deepmind/alphafold2,RETIRED,410,-,HTTP 410 end-of-life,-
+deepmind/alphafold2-multimer,/biology/deepmind/alphafold2-multimer,RETIRED,410,-,HTTP 410 end-of-life,-
+meta/esm2-650m,/biology/meta/esm2-650m,RETIRED,410,-,HTTP 410 end-of-life,-

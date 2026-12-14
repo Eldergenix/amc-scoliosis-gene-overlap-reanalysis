@@ -1,0 +1,64 @@
+{
+ "covariates": [
+  "z_log_pubmed",
+  "z_log_cds",
+  "z_tau",
+  "z_loeuf"
+ ],
+ "design_sha256": "851f153f2778caad17f5c847d370885a0ef9b619193453f0e98455a62842b629",
+ "excluded_genes_incomplete_m0_covariates": [
+  "HGNC:10031",
+  "HGNC:11190",
+  "HGNC:155",
+  "HGNC:1645"
+ ],
+ "layers": {
+  "L0": [
+   "mechanism_unknown",
+   "inheritance_unknown",
+   "not_in_network",
+   "no_proteome_row",
+   "no_truncating_share"
+  ],
+  "L1": [
+   "heldout_signed_rwr",
+   "log10_degree",
+   "participation_coefficient"
+  ],
+  "L2": [
+   "any_gof_or_dn",
+   "has_lof_evidence",
+   "inh_AD",
+   "inh_AD_AR",
+   "inh_XL",
+   "clinvar_truncating_share"
+  ],
+  "L3": [
+   "limb_z_skeletal_myocyte",
+   "limb_z_tenocyte_fibroblast",
+   "limb_z_schwann_cell",
+   "evodevo_prenatal_bias",
+   "fetal_restricted_any"
+  ],
+  "L4": [],
+  "L5": [
+   "n_fetal_tissues_detected"
+  ],
+  "L6": [
+   "chromatin_regulator"
+  ]
+ },
+ "layers_without_feature": [
+  "L4"
+ ],
+ "n_genes": 437,
+ "n_intersection": 228,
+ "reference_shift_L0": {
+  "x_inheritance_unknown": -0.26660538511543425,
+  "x_mechanism_unknown": -0.5163977794943222,
+  "x_no_proteome_row": -0.6685954438594903,
+  "x_no_truncating_share": -0.321769099721141,
+  "x_not_in_network": -0.20118695404073914
+ },
+ "study_bias_term": "z_log_pubmed"
+}

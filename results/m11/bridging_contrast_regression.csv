@@ -1,0 +1,4 @@
+predictor,n,n_intersection,n_amc_only,model,covariate_adjusted,status,reason,odds_ratio,ci_low,ci_high,log_or,se,p_plrt,n_amc_genes_in_network,n_dropped_incomplete_m0_covariates
+"participation coefficient (z-score, median of 25 runs)",420,222,198,unadjusted,False,ok,,0.969517201,0.80044599,1.174299846,-0.03095706235,0.09776997793,0.7507156148,422,2
+"participation coefficient (z-score, median of 25 runs)",420,222,198,adjusted_m0_covariates,True,ok,,0.8816741378,0.7085948304,1.097029292,-0.1259327495,0.1114993024,0.2538292657,422,2
+"participation coefficient (z-score, median of 25 runs)",420,222,198,adjusted_m0_covariates_plus_z_log_degree,True,ok,,0.8806555132,0.7074899746,1.096205121,-0.1270887474,0.1117056491,0.2497976893,422,2

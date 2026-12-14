@@ -1,0 +1,17 @@
+panel_entry,atlas,atlas_labels,status,reason_if_not_assessed,n_cells,pooling
+skeletal myocyte,limb_cellxgene,CL:0000187,assessed,,1656,"own cells of the listed Cell Ontology terms, forelimb + hindlimb pooled"
+skeletal myocyte,cao2020,Muscle-Skeletal muscle cells,assessed,,,single author column
+tenocyte/fibroblast,limb_cellxgene,CL:0000388|CL:0000057|CL:1001609,assessed,,13288,"own cells of the listed Cell Ontology terms, forelimb + hindlimb pooled"
+tenocyte/fibroblast,cao2020,Muscle-Stromal cells,assessed,,,single author column
+chondrocyte,limb_cellxgene,CL:0000138|CL:1001607|CL:0000743,assessed,,12860,"own cells of the listed Cell Ontology terms, forelimb + hindlimb pooled"
+chondrocyte,cao2020,,not assessed,no matching cell-type label in this atlas,,
+osteoblast,limb_cellxgene,CL:0000062,assessed,,5774,"own cells of the listed Cell Ontology terms, forelimb + hindlimb pooled"
+osteoblast,cao2020,,not assessed,no matching cell-type label in this atlas,,
+notochord/sclerotome,limb_cellxgene,,not assessed,no notochord or sclerotome label in either atlas,,
+notochord/sclerotome,cao2020,,not assessed,no notochord or sclerotome label in either atlas,,
+motor neuron,limb_cellxgene,,not assessed,no motor-neuron label: the limb contains no motor-neuron somata and Cao 2020 sampled no spinal cord,,
+motor neuron,cao2020,,not assessed,no motor-neuron label: the limb contains no motor-neuron somata and Cao 2020 sampled no spinal cord,,
+proprioceptive sensory neuron,limb_cellxgene,,not assessed,no dorsal-root-ganglion or proprioceptor label in either atlas,,
+proprioceptive sensory neuron,cao2020,,not assessed,no dorsal-root-ganglion or proprioceptor label in either atlas,,
+Schwann cell,limb_cellxgene,CL:0002573,assessed,,1072,"own cells of the listed Cell Ontology terms, forelimb + hindlimb pooled"
+Schwann cell,cao2020,Muscle-Schwann cells,assessed,,,single author column

@@ -1,0 +1,18 @@
+{
+  "hgnc_release_latest_date_modified": "2026-11-20",
+  "go_version": "releases/2026-07-26",
+  "n_hgnc_protein_coding": 19299,
+  "n_hgnc_gene_loci": 44467,
+  "partition_primary": {
+    "scoliosis_only": 675,
+    "amc_sc_intersection": 229,
+    "amc_only": 212
+  },
+  "n_A": 441,
+  "n_S": 904,
+  "n_contrast_complete_cases": 437,
+  "n_go_terms_tested": 866,
+  "n_go_scan_q_adj_lt_0.05": 0,
+  "n_go_scan_q_naive_lt_0.05": 1,
+  "n_prespecified_q_adj_lt_0.05": 0
+}

@@ -1,0 +1,6 @@
+item,status,reason
+"S5 East Asian exposures (grip strength, lean mass, bone density) on Japanese AIS (GCST008789)",not assessable,"no East Asian exposure GWAS with retrievable full summary statistics (GWAS Catalog, BioBank Japan, KoGES and China Kadoorie Biobank PheWeb have none for grip strength; Taiwan Biobank states that PheWeb data are not available for download)"
+S6 colocalisation of AIS loci with fetal expression QTL,not assessed,"no openly retrievable fetal eQTL data set from a pre-specified tissue (eQTL Catalogue release 7: only cultured neural progenitors, iPSC-derived floor-plate progenitors and placenta); the colocalisation code is verified on a SYNTHETIC fixture only"
+MR-PRESSO and other outlier-removal estimators,not run,not in the design
+conditional instrument strength for the multivariable analysis (E1),not computed,"needs the phenotypic covariance of the exposures, which summary statistics do not give"
+S4a_AIS_EUR_on_grip_right_reverse,not assessable,3 independent instruments; minimum is 10

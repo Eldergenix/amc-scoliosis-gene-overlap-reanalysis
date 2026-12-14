@@ -1,0 +1,32 @@
+{
+  "note": "One probe per host. Layout-only inspection before the design was logged (2026-11-30T17:07:17+00:00).",
+  "probes": [
+    {
+      "host": "omnipathdb.org",
+      "utc": "2026-11-30T17:01:04+00:00",
+      "url": "https://omnipathdb.org/about?format=text",
+      "http_status": 200,
+      "result": "reachable"
+    },
+    {
+      "host": "omnipathdb.org",
+      "utc": "2026-11-30T17:01:05+00:00",
+      "url": "https://omnipathdb.org/interactions?datasets=ligrecextra&genesymbols=1&fields=sources,references,curation_effort,datasets,type&license=academic&organisms=9606",
+      "http_status": 200,
+      "result": "reachable"
+    },
+    {
+      "host": "raw.githubusercontent.com",
+      "utc": "2026-11-30T17:03:47.708616+00:00",
+      "url": "https://raw.githubusercontent.com/ventolab/CellphoneDB/master/README.md",
+      "http_status": 200,
+      "result": "reachable (documentation of CellPhoneDB and of the CELLxGENE expression processing)"
+    }
+  ],
+  "platform_notice": "After the probe cell a platform notice reported one blocked outbound connection. Both requests of that cell returned HTTP 200, no request of this track failed, and data/raw/fetch_failures.jsonl has no M25 entry; the blocked host could not be identified. No host was requested.",
+  "hosts_requested": [],
+  "hosts_not_used": [
+    "storage.googleapis.com",
+    "public-download-files.storage.googleapis.com"
+  ]
+}

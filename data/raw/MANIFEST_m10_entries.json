@@ -1,0 +1,2067 @@
+{
+  "clingen/ClinGen_gene_curation_list_GRCh37.tsv.gz": {
+    "bytes": 59755,
+    "content_length_header": "250293",
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:19:18.841805+00:00",
+    "sha256": "a89780ec2fd7518cf71c11dee6cc55f4ca89908f8d1c8583d493efd574a2c00b",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 250293,
+    "upstream_sha256": "0f3979c1826cfe49749c95c4e2b7220257b5557aa2e85358dcee2d6505f9a848",
+    "url": "https://ftp.clinicalgenome.org/ClinGen_gene_curation_list_GRCh37.tsv"
+  },
+  "clingen/ClinGen_region_curation_list_GRCh37.tsv.gz": {
+    "bytes": 16448,
+    "content_length_header": "99998",
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:19:19.116018+00:00",
+    "sha256": "2d8ae4ff603562125e8b69042ac548ee67c51002ba9f89e2a139b855b1ed552e",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 99998,
+    "upstream_sha256": "b399672e52271417609867891a5dcdf113315dcf6ac355f45e18ad5ce374423e",
+    "url": "https://ftp.clinicalgenome.org/ClinGen_region_curation_list_GRCh37.tsv"
+  },
+  "clinvar/variant_summary.chr5_chrX_ge1kb_extract.tsv.gz": {
+    "bytes": 985071,
+    "content_length_header": 458570768,
+    "filter": "header line, and rows with Chromosome in {5, X} and Stop - Start + 1 >= 1000 (all variant types, all assemblies)",
+    "http_status": 200,
+    "kept_lines": 13508,
+    "retrieved_utc": "2026-11-30T02:25:15.130754+00:00",
+    "sha256": "3ea9464ef61ecd1e4dc24d4ba8a239f9f1dd299396597f4dd18eb43c8566e534",
+    "stored_as": "gzip of the lines kept by the filter",
+    "upstream_bytes": 458570768,
+    "upstream_lines": 9356210,
+    "upstream_sha256": "1d910abfb5b576d92abcf042e118dd7ae1c6cf9e91382931093ae5555816206a",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz"
+  },
+  "clinvar/vcv/vcv_1035722.xml.gz": {
+    "bytes": 3216,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T03:13:26.978766+00:00",
+    "sha256": "c5a845207f73ec8e69802d1884d03e8068d4c51e00a3ba3f76138e466047c47d",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 10354,
+    "upstream_sha256": "dbb295bfb10b0b36ae31736fdbe7e538b88683007991a53efb83f47515cbbe68",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&rettype=vcv&is_variationid=true&id=1035722"
+  },
+  "clinvar/vcv/vcv_1349684.xml.gz": {
+    "bytes": 3469,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T03:13:27.916269+00:00",
+    "sha256": "190f75602bca0b5bdd67ce6ac10f9abde2d815338dc85e3f22ec8c81f79bda28",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 11378,
+    "upstream_sha256": "fdb198fe170ffa3e196145dde58712e8719e2510449150147a04a2eb026d3f9c",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&rettype=vcv&is_variationid=true&id=1349684"
+  },
+  "clinvar/vcv/vcv_1410550.xml.gz": {
+    "bytes": 3280,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T03:13:29.005161+00:00",
+    "sha256": "cf6654357be960175b0a91c8da927f5f74357fafb2eb9327e2da122bd6183782",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 10587,
+    "upstream_sha256": "ab68d5b9f73044b9dfbbcde047989cd82a43184613f7ca1df79869df95c79b3e",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&rettype=vcv&is_variationid=true&id=1410550"
+  },
+  "clinvar/vcv/vcv_150374.xml.gz": {
+    "bytes": 20543,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T03:13:16.817627+00:00",
+    "sha256": "da0abc0a1ff3c57d3433af19ea1e90e733055e1b2b28814acb9da00e98ad90a2",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 242774,
+    "upstream_sha256": "92a3051241170f987e5df2e29f924eb16920562834f0e68f2fcd2582090e4c5d",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&rettype=vcv&is_variationid=true&id=150374"
+  },
+  "clinvar/vcv/vcv_152430.xml.gz": {
+    "bytes": 2330,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T03:13:17.761281+00:00",
+    "sha256": "2700020ccd605c1dd4d92ed32bdeb94852219577f642cee57ab898840494f54d",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 9508,
+    "upstream_sha256": "fe3a3f0e8bb35d7a718e61abc38c4f21a1cb606ebfc6f6776ef3b58643107af3",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&rettype=vcv&is_variationid=true&id=152430"
+  },
+  "clinvar/vcv/vcv_1706508.xml.gz": {
+    "bytes": 3239,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T03:13:29.905412+00:00",
+    "sha256": "53ae833fcca730e41ff893fca4b7bb0be32583674e14d041f646a211b8d59389",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 17991,
+    "upstream_sha256": "41200e21852a7bede5fe2b2475781378e750ce11aa98b3d9fef5c490ddcf5bb5",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&rettype=vcv&is_variationid=true&id=1706508"
+  },
+  "clinvar/vcv/vcv_1809359.xml.gz": {
+    "bytes": 6992,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T03:13:30.776450+00:00",
+    "sha256": "1ced57bef19afb59725946e50ec2cdec616663c45746f7b7ca404c7c4ae5d93e",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 47862,
+    "upstream_sha256": "91e90390948f3e859556cab21b7ad095f9794a62edb9504fd4654c93cdfc5d4f",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&rettype=vcv&is_variationid=true&id=1809359"
+  },
+  "clinvar/vcv/vcv_1878230.xml.gz": {
+    "bytes": 2576,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T03:13:31.527374+00:00",
+    "sha256": "67b8ef97ceb5d796b610fa5aaae37b96612dc87e4c59c161041095d768b04485",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 8036,
+    "upstream_sha256": "7d5fd01d7631aff7d4add6289eb3879030ff4adb165e39bf97fc78f52ff6e9f1",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&rettype=vcv&is_variationid=true&id=1878230"
+  },
+  "clinvar/vcv/vcv_2424339.xml.gz": {
+    "bytes": 3304,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T03:13:32.522337+00:00",
+    "sha256": "36641690f17fecc2fd04d4c5c0c11760d44f7b245354e22306fb0aff82c446bd",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 10707,
+    "upstream_sha256": "4ccfd61715a35bcb937ac5a121cba13f0f7e0bdecbf292287ecca676ded83159",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&rettype=vcv&is_variationid=true&id=2424339"
+  },
+  "clinvar/vcv/vcv_2424341.xml.gz": {
+    "bytes": 3277,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T03:13:33.375372+00:00",
+    "sha256": "b75f01231778ebb7413b03ab4051af98321ec1f6beee29124cbb71256e632069",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 10497,
+    "upstream_sha256": "dfaeff38802d33f7a7fc1d4c937421e5bcaa1e0648c657581a5b274989091624",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&rettype=vcv&is_variationid=true&id=2424341"
+  },
+  "clinvar/vcv/vcv_2424342.xml.gz": {
+    "bytes": 3287,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T03:13:34.222069+00:00",
+    "sha256": "a35ed4f5269e328a15b01cf2bd61ce2b7fa9b66bace724ba8b888305b9b90f41",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 10522,
+    "upstream_sha256": "36db48ef7f4d8332f58a63fe9b0c870f7a20470e6e608cbb25b30d887b0f4fdd",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&rettype=vcv&is_variationid=true&id=2424342"
+  },
+  "clinvar/vcv/vcv_2506534.xml.gz": {
+    "bytes": 6330,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T03:13:35.258996+00:00",
+    "sha256": "69d80a75346357df2b3c1133a0f45386b15fa27ada96fd9283eccce8d2cb5bc3",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 45113,
+    "upstream_sha256": "9ad1c6271d440071a62767bb76c7088347ad9a2f1b7261a441a86e33fc493683",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&rettype=vcv&is_variationid=true&id=2506534"
+  },
+  "clinvar/vcv/vcv_253630.xml.gz": {
+    "bytes": 2144,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T03:13:18.572662+00:00",
+    "sha256": "18fac95b562804ee2320ac483c5f5e2cb653e90555640811b006a83d235cbe0e",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 7489,
+    "upstream_sha256": "806025b018ff6159e9ce6592b198b0b3c324a730a0691f080ce5c43dc1e5a0a4",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&rettype=vcv&is_variationid=true&id=253630"
+  },
+  "clinvar/vcv/vcv_2685170.xml.gz": {
+    "bytes": 2104,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T03:13:35.976517+00:00",
+    "sha256": "6f0fa571aaebff061ef51fea2624f4b8a73b9e380bfc31b6ed76583d2db8742e",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 7027,
+    "upstream_sha256": "1b639bf1d97dec105aa6ffd5cf4f2a59aaa19bc1e42c2cc8d3b19ab8342d4d0c",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&rettype=vcv&is_variationid=true&id=2685170"
+  },
+  "clinvar/vcv/vcv_3242297.xml.gz": {
+    "bytes": 8111,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T03:13:36.704001+00:00",
+    "sha256": "286cdd4b9649aed06e3c332f9b3532a0963551d87ced97e51ebf128840d7c65f",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 61252,
+    "upstream_sha256": "b4cdb3ea4c62ec6c906794f929b1bdbd24d1a48172e6a1a56e12e306ad6f3552",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&rettype=vcv&is_variationid=true&id=3242297"
+  },
+  "clinvar/vcv/vcv_3246291.xml.gz": {
+    "bytes": 3238,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T03:13:37.802479+00:00",
+    "sha256": "95204371dae8c5c8648b616eac63ee6856f759a57539d6bafff825f583d74315",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 10363,
+    "upstream_sha256": "4129191dd8f64dfdab50182a96375ee6a27b500ab150de411893ed78d8248e4c",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&rettype=vcv&is_variationid=true&id=3246291"
+  },
+  "clinvar/vcv/vcv_3246292.xml.gz": {
+    "bytes": 3298,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T03:13:38.720696+00:00",
+    "sha256": "bbf1591e5924ced8ea6dd4c22c81a8ba557dc6e4d64d280051cac0f94f4fa15e",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 10518,
+    "upstream_sha256": "7fe1858d05c11268426984b129e7fefe9212109cbc00e5ee45d807634cfb0b40",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&rettype=vcv&is_variationid=true&id=3246292"
+  },
+  "clinvar/vcv/vcv_3246293.xml.gz": {
+    "bytes": 3241,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T03:13:39.502826+00:00",
+    "sha256": "60298b6c0cf32397491762eaebe101448f45781d79c2181067e51b4871a5fd23",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 10363,
+    "upstream_sha256": "233ba2ccabc90728506716be7f31cbdd7925f44eb36a661e5caedcac381ac7ff",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&rettype=vcv&is_variationid=true&id=3246293"
+  },
+  "clinvar/vcv/vcv_3246294.xml.gz": {
+    "bytes": 3188,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T03:13:40.634606+00:00",
+    "sha256": "574b2f523119f90a5b65d73682f06b27f9bf0b8325f131452437582a4afcda8a",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 10263,
+    "upstream_sha256": "441075792c51cc1686f0506b6c550a0ba3a7253e6cda821ae54d56c83d32cca4",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&rettype=vcv&is_variationid=true&id=3246294"
+  },
+  "clinvar/vcv/vcv_3337308.xml.gz": {
+    "bytes": 4369,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T03:13:41.418865+00:00",
+    "sha256": "6f5dd3389cd9f9fdca257751e6fc158fb21c4df03ce71aeed7c16c0d8eec38c1",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 19123,
+    "upstream_sha256": "ad8e09952b2d7a6ef5b1818cbdb3f61f14c609822d234dff2732c61996e92517",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&rettype=vcv&is_variationid=true&id=3337308"
+  },
+  "clinvar/vcv/vcv_3374985.xml.gz": {
+    "bytes": 2728,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T03:13:42.251310+00:00",
+    "sha256": "612f4dfc18fc3f6229226acf231c2f6e6231208edfeaadbd1605efbf498cc4f0",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 8726,
+    "upstream_sha256": "ab5df8ab8c2db6b79d0c7bcc771b352fc16bf866b26b86870699cd6b77bdb3dd",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&rettype=vcv&is_variationid=true&id=3374985"
+  },
+  "clinvar/vcv/vcv_397868.xml.gz": {
+    "bytes": 2110,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:21:47.094561+00:00",
+    "sha256": "6bbbcea9f8aecfa04c47b6430d3fbf4b2e01401ba227286ec03d22f2fc3c6896",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 7077,
+    "upstream_sha256": "773f1e3357f23209931bfe8f37250c5a19600cbc53527528296b37a52268097b",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&rettype=vcv&is_variationid=true&id=397868"
+  },
+  "clinvar/vcv/vcv_398810.xml.gz": {
+    "bytes": 2117,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:21:50.376427+00:00",
+    "sha256": "5665d49de6da6cc8650d6faf9621908de095f34095c344b631950ae90d8aacbb",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 7077,
+    "upstream_sha256": "59839ae401b4ff838de99d03ac80037bb06a19e035ef384a1d5d4ff592934163",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&rettype=vcv&is_variationid=true&id=398810"
+  },
+  "clinvar/vcv/vcv_441895.xml.gz": {
+    "bytes": 2681,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T03:13:19.528725+00:00",
+    "sha256": "2c71e2e2084e0aaffa26770866e5bc19eda676216394111f56fc773c8a1e3571",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 9762,
+    "upstream_sha256": "54ebcd06c8c70a0536e5ec602da8ce016ee44ba2c12ee968f64c53896d189b5f",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&rettype=vcv&is_variationid=true&id=441895"
+  },
+  "clinvar/vcv/vcv_4687214.xml.gz": {
+    "bytes": 2708,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T03:13:43.130638+00:00",
+    "sha256": "219b523e653094492829d21501848cf27c04b46ca03a4846cfa4f17a6a3623da",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 8621,
+    "upstream_sha256": "68fbe732183097b35c1858962cbbaf1050f7aad644de815c113221906bb69327",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&rettype=vcv&is_variationid=true&id=4687214"
+  },
+  "clinvar/vcv/vcv_4814032.xml.gz": {
+    "bytes": 7234,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T03:13:44.134030+00:00",
+    "sha256": "4d06e9b4eae4d86ba5a5b7d772ea45586be2e78ae85245184459a3c305109686",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 49646,
+    "upstream_sha256": "c2db15d6db1cb812644d2f51b2f8a883c048135ba6728217e09a40e9ae461e06",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&rettype=vcv&is_variationid=true&id=4814032"
+  },
+  "clinvar/vcv/vcv_528451.xml.gz": {
+    "bytes": 3286,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T03:13:20.578539+00:00",
+    "sha256": "f02e76e487076275358fe8b765f8d35ad2a60d3079917215897a115b64d714f1",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 11331,
+    "upstream_sha256": "f3bcdcf3cf5db97ba46809b53383d105feb42ed3a2192d0b8ff65b2814502c94",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&rettype=vcv&is_variationid=true&id=528451"
+  },
+  "clinvar/vcv/vcv_58356.xml.gz": {
+    "bytes": 12923,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T03:13:12.848166+00:00",
+    "sha256": "0c89592440d30b233a51f80605c1c13e297034a3a894979805a4605f8a68742b",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 135680,
+    "upstream_sha256": "c163e030fe646699512512259d1047a9b912cadbd8dda473a985a9356e9421d3",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&rettype=vcv&is_variationid=true&id=58356"
+  },
+  "clinvar/vcv/vcv_58357.xml.gz": {
+    "bytes": 5553,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T03:13:13.776140+00:00",
+    "sha256": "32a160f89ef0c851bfec6e9079c8ba85ebf3d130d4fdecf2f4e11ae1bfc528f5",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 42609,
+    "upstream_sha256": "610f9205bea2d31d1ec9a7b74c4d8f817c22ac274ed3e6d447821166ff9c2701",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&rettype=vcv&is_variationid=true&id=58357"
+  },
+  "clinvar/vcv/vcv_58358.xml.gz": {
+    "bytes": 2709,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T03:13:15.107744+00:00",
+    "sha256": "3d933b2625ecfd9304a1e124900940370f1b4030376ce8c870bc1d258104d535",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 10867,
+    "upstream_sha256": "012d0094cd90a7e749e565a12ddbed02b493391bbe09dc220673078373195a2e",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&rettype=vcv&is_variationid=true&id=58358"
+  },
+  "clinvar/vcv/vcv_59673.xml.gz": {
+    "bytes": 18261,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T03:13:15.952127+00:00",
+    "sha256": "c404f952ac035258756437f2e4395aa70a4cb9832fd625dc6e892aced79d11e2",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 217506,
+    "upstream_sha256": "3014cb3d7b53ecfa350227b48d0bab5c7102353134965491c5a63eed1f79c77b",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&rettype=vcv&is_variationid=true&id=59673"
+  },
+  "clinvar/vcv/vcv_624508.xml.gz": {
+    "bytes": 8640,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T03:13:21.490818+00:00",
+    "sha256": "308257f3b1f4b0c30ef7bd47e27dd36b2e825c7f814b0f4fcb10d0b147b2b565",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 65536,
+    "upstream_sha256": "36b4fb7360b2426d32753a0252fd9d5ddc7d40cf63c9a013eeb7fd71055dc824",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&rettype=vcv&is_variationid=true&id=624508"
+  },
+  "clinvar/vcv/vcv_647942.xml.gz": {
+    "bytes": 3397,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T03:13:22.683317+00:00",
+    "sha256": "30724b9cd01aa8485bba6697ed7ab3aba4062c4bb9917451b0477f3020708039",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 11508,
+    "upstream_sha256": "6bba6a361006a2a6aafd1fc48f35addc149fb8ba568be4ed37f5adedea6a3540",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&rettype=vcv&is_variationid=true&id=647942"
+  },
+  "clinvar/vcv/vcv_655237.xml.gz": {
+    "bytes": 3484,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T03:13:23.724781+00:00",
+    "sha256": "dcdfd30a005aed0b4b85f2aa7b4b6a4f335f2692f50139c35bac1f3ba27d58d1",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 11996,
+    "upstream_sha256": "e1f2cd9f424e1a6aa9b44eddb3c34ba4017a1bee774a19cf8622b71a808199e2",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&rettype=vcv&is_variationid=true&id=655237"
+  },
+  "clinvar/vcv/vcv_657909.xml.gz": {
+    "bytes": 3248,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T03:13:24.908032+00:00",
+    "sha256": "6284f1336e015de8b5bd7b5ac782fc933238f8d95b74f699ce8ca916e450f066",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 10864,
+    "upstream_sha256": "52b00d779057772aa1d84287997876d389600054216b296dc6c57f53500f3f74",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&rettype=vcv&is_variationid=true&id=657909"
+  },
+  "ensembl/lookup_ENSG00000072682.json": {
+    "bytes": 448,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T03:12:42.842171+00:00",
+    "sha256": "893484f2a3a8343fc421e53f3c169c46b6745895db247be5a6114dbc7db9c918",
+    "url": "https://rest.ensembl.org/lookup/id/ENSG00000072682"
+  },
+  "ensembl/lookup_ENSG00000113658.json": {
+    "bytes": 431,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T03:12:43.482574+00:00",
+    "sha256": "394d138b76a04a6bb37a503af1cc7ba939f57d598f1510160097dc1bed317522",
+    "url": "https://rest.ensembl.org/lookup/id/ENSG00000113658"
+  },
+  "ensembl/lookup_ENSG00000120708.json": {
+    "bytes": 451,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T03:12:44.688723+00:00",
+    "sha256": "d8047481b2b67018eec619a2117e4cc03b0abe17eb23322969bb8f61bb2589f8",
+    "url": "https://rest.ensembl.org/lookup/id/ENSG00000120708"
+  },
+  "ensembl/lookup_ENSG00000138829.json": {
+    "bytes": 422,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T03:12:41.887420+00:00",
+    "sha256": "b6d300352d58189396e08aa82764017fde291dd4980bb2dfec4c1ab951e59220",
+    "url": "https://rest.ensembl.org/lookup/id/ENSG00000138829"
+  },
+  "ensembl/map_chr5_100936443_101538594_NCBI36_to_GRCh38.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:21:00.934784+00:00",
+    "sha256": "c3f17c257d8ee7f09d81e94ef8309f9dc6d768b1ef2d41ba5ae065f7565100a5",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:100936443..101538594:1/GRCh38"
+  },
+  "ensembl/map_chr5_101004073_101144073_NCBI36_to_GRCh38.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:13:46.350940+00:00",
+    "sha256": "f36d5db8c74e25e4f9961e597bcb92f7d87dfaa45fad4db2b405548f23ba0efd",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:101004073..101144073:1/GRCh38"
+  },
+  "ensembl/map_chr5_101004073_101329680_NCBI36_to_GRCh38.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:15:33.395605+00:00",
+    "sha256": "3f62c50c4f22d09c92e53acef2b57c0442e372cce7b08d787ce2fd8ac6f03c1a",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:101004073..101329680:1/GRCh38"
+  },
+  "ensembl/map_chr5_101114519_101420560_NCBI36_to_GRCh38.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:20:22.045687+00:00",
+    "sha256": "63b8b09afd150fe4c27d056f74f806a0a14591e9780aaaa132f9950cbfe2933d",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:101114519..101420560:1/GRCh38"
+  },
+  "ensembl/map_chr5_101191375_101538594_NCBI36_to_GRCh38.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:19:16.712414+00:00",
+    "sha256": "9498aa7ddef7f7365b80551234ab1e54a310548603295672d5ec715e858275d0",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:101191375..101538594:1/GRCh38"
+  },
+  "ensembl/map_chr5_104097523_104302199_NCBI36_to_GRCh38.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:19:59.868343+00:00",
+    "sha256": "6498edc3c6f38d1f8813a1138990e3c72479b0dd2b4408d5f83fc47563c7a645",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:104097523..104302199:1/GRCh38"
+  },
+  "ensembl/map_chr5_104156437_104376152_NCBI36_to_GRCh38.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:17:11.345272+00:00",
+    "sha256": "b6f5606b6f814f6e3cfc839ebd437099e84fc74838caacc94bc83251af6a1174",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:104156437..104376152:1/GRCh38"
+  },
+  "ensembl/map_chr5_104204526_104376152_NCBI36_to_GRCh38.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:16:39.500680+00:00",
+    "sha256": "b004027e1a105cfb3ed5b469e9d9ca33219adb443d8ecb70f6a9a23de141fd38",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:104204526..104376152:1/GRCh38"
+  },
+  "ensembl/map_chr5_104360381_104709742_NCBI36_to_GRCh38.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:20:56.663304+00:00",
+    "sha256": "60b84ab3de3cf6ee50b72ceefe6d13280e0b1fd60e9f70e93fd72e0696af76ce",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:104360381..104709742:1/GRCh38"
+  },
+  "ensembl/map_chr5_104440611_104671889_NCBI36_to_GRCh38.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:14:13.859310+00:00",
+    "sha256": "ffb8b1e13dc646e94ac3c634cc8d03772102dd80632271e2693bd26f848fe07d",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:104440611..104671889:1/GRCh38"
+  },
+  "ensembl/map_chr5_105420893_105607716_NCBI36_to_GRCh38.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:20:11.916611+00:00",
+    "sha256": "f301040647d805f61675ab21b5c5ec07a3f0d5face87c0d1d52d063cff20816b",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:105420893..105607716:1/GRCh38"
+  },
+  "ensembl/map_chr5_108180866_110107341_NCBI36_to_GRCh38.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:16:37.268504+00:00",
+    "sha256": "e5854b01623265a5bd97de9df4427941c70292f830a099df8c9907d5123fdfcb",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:108180866..110107341:1/GRCh38"
+  },
+  "ensembl/map_chr5_110338093_110466475_NCBI36_to_GRCh38.json": {
+    "bytes": 782,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:12:16.996619+00:00",
+    "sha256": "a354d440d8456569a64eb064dec345e98e8e42e94826880628aa3cab7521a475",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:110338093..110466475:1/GRCh38"
+  },
+  "ensembl/map_chr5_112179154_113997542_NCBI36_to_GRCh38.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:20:08.403711+00:00",
+    "sha256": "bab2e2f7a71be2faa7ffd027665ecc699847ff5d66a806b40f8d8f50aa4cd5fe",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:112179154..113997542:1/GRCh38"
+  },
+  "ensembl/map_chr5_113086347_113227541_NCBI36_to_GRCh38.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:17:59.057678+00:00",
+    "sha256": "e6ad9293d0e65a5552176429da0bfb53770fd5f7c481086ffb6441a16bfc14e7",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:113086347..113227541:1/GRCh38"
+  },
+  "ensembl/map_chr5_11328834_14653014_NCBI36_to_GRCh38.json": {
+    "bytes": 1022,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:20:44.845798+00:00",
+    "sha256": "69462365506c220efbd3fb97307a4919dbf859e1c2e35766c395fc4660891a52",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:11328834..14653014:1/GRCh38"
+  },
+  "ensembl/map_chr5_113428437_113527459_NCBI36_to_GRCh38.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:13:20.156706+00:00",
+    "sha256": "560d0b6801aa6a051f7719cf06370f528b1d407b64797bcef3493cd9ee3a5ccf",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:113428437..113527459:1/GRCh38"
+  },
+  "ensembl/map_chr5_114268152_114434091_NCBI36_to_GRCh38.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:15:30.708758+00:00",
+    "sha256": "1afc1825e2aacf5b01b8a991d1f151acb163af973e1f7baa0e6cf503c18cadbd",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:114268152..114434091:1/GRCh38"
+  },
+  "ensembl/map_chr5_115518323_115666698_NCBI36_to_GRCh38.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:16:15.851248+00:00",
+    "sha256": "d27938603cee51ec9e5c6d0ea8596ccff20a3be28eb68832a1769e513ae5c300",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:115518323..115666698:1/GRCh38"
+  },
+  "ensembl/map_chr5_117642401_117813230_NCBI36_to_GRCh38.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:13:31.287752+00:00",
+    "sha256": "74a827f36d8e9bbc4a6aa9db459c35ec4f8707db2fc76b67c4503e1c659f4177",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:117642401..117813230:1/GRCh38"
+  },
+  "ensembl/map_chr5_117780845_117952109_NCBI36_to_GRCh38.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:14:44.783317+00:00",
+    "sha256": "499aa1f4d802d7a460d14cb7cd74ebd8ba307afbf9f19dc85d9e6140a0ea94c1",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:117780845..117952109:1/GRCh38"
+  },
+  "ensembl/map_chr5_117908558_118043398_NCBI36_to_GRCh38.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:19:56.982957+00:00",
+    "sha256": "74231aafafe03c1c8c077f3d773aae0aa56a1541bf7468ed55959e4c600eb7d4",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:117908558..118043398:1/GRCh38"
+  },
+  "ensembl/map_chr5_11868205_21530299_NCBI36_to_GRCh38.json": {
+    "bytes": 13118,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:15:21.770614+00:00",
+    "sha256": "b734895da8cdad52f2a241e6a13e0309de0c4916c8e97bf1d593bdea13023d29",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:11868205..21530299:1/GRCh38"
+  },
+  "ensembl/map_chr5_122436202_130034178_NCBI36_to_GRCh37.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:21:46.600827+00:00",
+    "sha256": "43c8c72fdc7297932d1fa42296f4d4e7c94b36507c3719c54dc6358f7722f89c",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:122436202..130034178:1/GRCh37"
+  },
+  "ensembl/map_chr5_122436202_130034178_NCBI36_to_GRCh38.json": {
+    "bytes": 1294,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:12:19.679312+00:00",
+    "sha256": "27b3dc998d14361d3bec50a91584e7190459c314b102d1c85724eb4d1c488c07",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:122436202..130034178:1/GRCh38"
+  },
+  "ensembl/map_chr5_122950000_124622095_GRCh37_to_GRCh38.json": {
+    "bytes": 526,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:35:59.078430+00:00",
+    "sha256": "f99a76f2ea03dc6d5a8a6d461199acdf413ca820cce62610c274078a5c961732",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/5:122950000..124622095:1/GRCh38"
+  },
+  "ensembl/map_chr5_122950000_125286402_GRCh37_to_GRCh38.json": {
+    "bytes": 526,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:35:50.635089+00:00",
+    "sha256": "621708ef71735c671b67ed2bb87952444003dbf8320fdc6e45631984ff700d9c",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/5:122950000..125286402:1/GRCh38"
+  },
+  "ensembl/map_chr5_122960000_124622095_GRCh37_to_GRCh38.json": {
+    "bytes": 526,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:35:59.615143+00:00",
+    "sha256": "2a4c31ff7c8ec251bddf822fa20a5d71087b13f4bd7139711e71245a7cbd9ebd",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/5:122960000..124622095:1/GRCh38"
+  },
+  "ensembl/map_chr5_122960000_125286402_GRCh37_to_GRCh38.json": {
+    "bytes": 526,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:35:51.195697+00:00",
+    "sha256": "22a3ae900be57c4401727bfef863327556954266d33c2a06de594d755e398f24",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/5:122960000..125286402:1/GRCh38"
+  },
+  "ensembl/map_chr5_123240000_124622095_GRCh37_to_GRCh38.json": {
+    "bytes": 526,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:35:57.827840+00:00",
+    "sha256": "ac296449b016660ff2d249ffc540e767e6724ca5b0d83b8a6049e87c3c974ec0",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/5:123240000..124622095:1/GRCh38"
+  },
+  "ensembl/map_chr5_123240000_125286402_GRCh37_to_GRCh38.json": {
+    "bytes": 526,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:35:49.045476+00:00",
+    "sha256": "301bd158b7c69d64296754c320c21f232ee15252e7122fefd61668d004587dea",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/5:123240000..125286402:1/GRCh38"
+  },
+  "ensembl/map_chr5_123250000_124622095_GRCh37_to_GRCh38.json": {
+    "bytes": 526,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:36:00.692371+00:00",
+    "sha256": "b34a84f72e7f9badf307ba29074a300765ef30b6fb0c3d86892054770c627c3a",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/5:123250000..124622095:1/GRCh38"
+  },
+  "ensembl/map_chr5_123250000_125286402_GRCh37_to_GRCh38.json": {
+    "bytes": 526,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:35:52.452346+00:00",
+    "sha256": "11c5781ec1a80daad494b4c023a47404151294e42b19825f58b3944cd3497b33",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/5:123250000..125286402:1/GRCh38"
+  },
+  "ensembl/map_chr5_123270000_124622095_GRCh37_to_GRCh38.json": {
+    "bytes": 526,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:36:01.224877+00:00",
+    "sha256": "e0852b47f9590b4202dd89249bd9eebbcb8f17caf7b7b4a83dd049922d8a8ee0",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/5:123270000..124622095:1/GRCh38"
+  },
+  "ensembl/map_chr5_123270000_125286402_GRCh37_to_GRCh38.json": {
+    "bytes": 526,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:35:52.977326+00:00",
+    "sha256": "0a8de6880d5cac8b59fe5f4be2e1610e67bdde2fb2a4cb7419a34b402c455e69",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/5:123270000..125286402:1/GRCh38"
+  },
+  "ensembl/map_chr5_123622096_124622095_GRCh37_to_GRCh38.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:48:19.196979+00:00",
+    "sha256": "0a151d574e01196b3ec86e1aa80bbc938d7e149da71c3e8c216731db97984935",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/5:123622096..124622095:1/GRCh38"
+  },
+  "ensembl/map_chr5_124286403_125286402_GRCh37_to_GRCh38.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:48:18.467326+00:00",
+    "sha256": "6d86d415c418e810329bffb363776dfd6638dfe73e12146f9ab0a1b469193201",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/5:124286403..125286402:1/GRCh38"
+  },
+  "ensembl/map_chr5_124310000_124622095_GRCh37_to_GRCh38.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:36:00.160090+00:00",
+    "sha256": "2fb655a8b6ebd3ff764934ca5b10143b0140774cf14ec14852552e63b6c12de1",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/5:124310000..124622095:1/GRCh38"
+  },
+  "ensembl/map_chr5_124310000_125286402_GRCh37_to_GRCh38.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:35:51.816707+00:00",
+    "sha256": "6e9fbc1c9dc1ebe00d7957ebd3205efb535689c697f4e219f47c9252bb9f130c",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/5:124310000..125286402:1/GRCh38"
+  },
+  "ensembl/map_chr5_124345000_124622095_GRCh37_to_GRCh38.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:35:57.186107+00:00",
+    "sha256": "b892fc5f7726f95837f10117754cb509c0bc5b354c1d3ab89b432c8e0f86483d",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/5:124345000..124622095:1/GRCh38"
+  },
+  "ensembl/map_chr5_124345000_125286402_GRCh37_to_GRCh38.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:35:48.490802+00:00",
+    "sha256": "7e58aad64feda66627464a6f7cfa866cc985d59e30b3dcb5f8c83bf7adc653f8",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/5:124345000..125286402:1/GRCh38"
+  },
+  "ensembl/map_chr5_12442191_12982666_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:15:15.953740+00:00",
+    "sha256": "6005582cb451ff50061a04d2e85b97fcc221450ed730a7b356210748ee441ba8",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:12442191..12982666:1/GRCh38"
+  },
+  "ensembl/map_chr5_125286403_125286403_GRCh37_to_GRCh38.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:22:40.242784+00:00",
+    "sha256": "210133e043317f401686262d977ed8f7b8f28da73f462c96a57f14e3e65f9e97",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/5:125286403..125286403:1/GRCh38"
+  },
+  "ensembl/map_chr5_125286403_125286403_GRCh38_to_GRCh37.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:22:36.736457+00:00",
+    "sha256": "0256ae9ac4860f7ab5d2d011e0ff247b1e0d8dfbac1754b859d3444be73178ac",
+    "url": "https://rest.ensembl.org/map/human/GRCh38/5:125286403..125286403:1/GRCh37"
+  },
+  "ensembl/map_chr5_125286403_136102246_GRCh37_to_GRCh38.json": {
+    "bytes": 2318,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:22:42.283109+00:00",
+    "sha256": "834670fd54d8aebc41a9263cdaf4f016975ee3b72c315f977bbcf685e4ad2e77",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/5:125286403..136102246:1/GRCh38"
+  },
+  "ensembl/map_chr5_125286403_136102246_GRCh38_to_GRCh37.json": {
+    "bytes": 1806,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:22:42.873807+00:00",
+    "sha256": "06f07510ed874b2af7aca19611eb16637fe0b49740fe8d824621f6f47bc5f85f",
+    "url": "https://rest.ensembl.org/map/human/GRCh38/5:125286403..136102246:1/GRCh37"
+  },
+  "ensembl/map_chr5_125397418_125512039_NCBI36_to_GRCh38.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:20:33.248043+00:00",
+    "sha256": "be7789bac91a8d350648fa1ee4079e980311d5fbdeec2b06c501a91f2776cc21",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:125397418..125512039:1/GRCh38"
+  },
+  "ensembl/map_chr5_12583778_12839866_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:14:01.379960+00:00",
+    "sha256": "9e960c12a363bf7015c1522e834876132327e879dc751830e82398544e97dcb4",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:12583778..12839866:1/GRCh38"
+  },
+  "ensembl/map_chr5_126864591_135314282_NCBI36_to_GRCh37.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:21:49.979899+00:00",
+    "sha256": "7ccf09a22023c19581ea1b22bda7c3ab2c54b63b53043401f344f7d27a322b66",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:126864591..135314282:1/GRCh37"
+  },
+  "ensembl/map_chr5_126864591_135314282_NCBI36_to_GRCh38.json": {
+    "bytes": 1550,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:15:02.358584+00:00",
+    "sha256": "ac3ca8168751a8eda7e04010c21619a4c616e6d3a695a908126bfeedbbc129da",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:126864591..135314282:1/GRCh38"
+  },
+  "ensembl/map_chr5_128310832_128319664_GRCh38_to_GRCh37.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T04:44:15.025952+00:00",
+    "sha256": "186ceb8d406b604c358af038dcc2cf57a2737de648df6422dba383200b38dd12",
+    "url": "https://rest.ensembl.org/map/human/GRCh38/5:128310832..128319664:1/GRCh37"
+  },
+  "ensembl/map_chr5_128986895_129211386_NCBI36_to_GRCh38.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:20:11.382841+00:00",
+    "sha256": "9abd52e644b51a269ee95619a4f0f79570c31cdafd22871b842ecf99215e0a94",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:128986895..129211386:1/GRCh38"
+  },
+  "ensembl/map_chr5_12902923_13117757_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:16:46.094330+00:00",
+    "sha256": "8003081cbeaeb98a25b418d13ac61af074494e41163511e7682a75ca8a275994",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:12902923..13117757:1/GRCh38"
+  },
+  "ensembl/map_chr5_135437936_135530000_GRCh37_to_GRCh38.json": {
+    "bytes": 526,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:36:02.370034+00:00",
+    "sha256": "58e93c07516e1e09c207ee7d69b9e120d0ce91b90581eae1ef0d85031340b829",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/5:135437936..135530000:1/GRCh38"
+  },
+  "ensembl/map_chr5_135437936_135550000_GRCh37_to_GRCh38.json": {
+    "bytes": 526,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:36:04.664755+00:00",
+    "sha256": "430f806028a4517281eac863ed7d932265e5135142752775d9e1ed3b30895b8a",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/5:135437936..135550000:1/GRCh38"
+  },
+  "ensembl/map_chr5_135437936_135555000_GRCh37_to_GRCh38.json": {
+    "bytes": 526,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:36:01.764935+00:00",
+    "sha256": "22f4ba7cb251dbf31ecc674830665d8f73baff8a93aa2c2560b8523f6da138c6",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/5:135437936..135555000:1/GRCh38"
+  },
+  "ensembl/map_chr5_135437936_135560000_GRCh37_to_GRCh38.json": {
+    "bytes": 526,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:36:04.001192+00:00",
+    "sha256": "decc9b405b6068fb1fe2f6ca43b0e87512cd0b2dffbf93973ec0028ec27f8615",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/5:135437936..135560000:1/GRCh38"
+  },
+  "ensembl/map_chr5_135437936_136400000_GRCh37_to_GRCh38.json": {
+    "bytes": 782,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:36:02.928349+00:00",
+    "sha256": "8cf1a3613b9cec53c3fd64f6d3ae1462b4b40fecfaf0010cea99f5ec98ebc182",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/5:135437936..136400000:1/GRCh38"
+  },
+  "ensembl/map_chr5_136102246_136102246_GRCh37_to_GRCh38.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:22:41.665521+00:00",
+    "sha256": "b9dabe574d5f66f5767b82b837cdb1de2dcff358ad377b42cdc162898a3b70ed",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/5:136102246..136102246:1/GRCh38"
+  },
+  "ensembl/map_chr5_136102246_136102246_GRCh38_to_GRCh37.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:22:41.099856+00:00",
+    "sha256": "5623ad705eca967fdb5c15e68ec1cf8d772bbae4f0b282c6127d35007182d29c",
+    "url": "https://rest.ensembl.org/map/human/GRCh38/5:136102246..136102246:1/GRCh37"
+  },
+  "ensembl/map_chr5_136102247_136110000_GRCh37_to_GRCh38.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:35:56.524068+00:00",
+    "sha256": "ff11f08ec19d4312a623a36d862d51dbdfb8d614c62ed7c147c9af60399ed6b2",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/5:136102247..136110000:1/GRCh38"
+  },
+  "ensembl/map_chr5_136102247_136120000_GRCh37_to_GRCh38.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:35:53.636633+00:00",
+    "sha256": "41faf058c2a39e8f168a7df285933e9be2cf1d796640a4c46140b9cce751cc18",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/5:136102247..136120000:1/GRCh38"
+  },
+  "ensembl/map_chr5_136102247_136130000_GRCh37_to_GRCh38.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:35:55.342578+00:00",
+    "sha256": "ecba8cfbb4546d8ff901e1998b1b100a13c72abed842159afa43b1b09854679f",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/5:136102247..136130000:1/GRCh38"
+  },
+  "ensembl/map_chr5_136102247_136370000_GRCh37_to_GRCh38.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:35:54.791014+00:00",
+    "sha256": "77a9a4779174d258c8bb88bcb51ad8af9cc9c57f6929d8a725e0df9d91464123",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/5:136102247..136370000:1/GRCh38"
+  },
+  "ensembl/map_chr5_136102247_136400000_GRCh37_to_GRCh38.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:35:54.193444+00:00",
+    "sha256": "9ddec6409e18303029555ea2c02eca7e27ff0fdbca74920ce437f9e7d1359a0c",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/5:136102247..136400000:1/GRCh38"
+  },
+  "ensembl/map_chr5_136102247_136640000_GRCh37_to_GRCh38.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:35:55.952570+00:00",
+    "sha256": "18753e8e43c96b0b50473d6c35a278190eac337e87c4f0523be646dd6cc4edd4",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/5:136102247..136640000:1/GRCh38"
+  },
+  "ensembl/map_chr5_152166301_152480479_NCBI36_to_GRCh38.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:13:23.516427+00:00",
+    "sha256": "85847d4f5ef0360c185b181b85c0a012454ae0aac903bf128e1042c13e9c5d13",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:152166301..152480479:1/GRCh38"
+  },
+  "ensembl/map_chr5_16877035_19512469_NCBI36_to_GRCh38.json": {
+    "bytes": 12362,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:21:14.261561+00:00",
+    "sha256": "4995fc0b94610a8dcb2a4e8322beec2fa867401dd2c620c1cedf955b84bead1d",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:16877035..19512469:1/GRCh38"
+  },
+  "ensembl/map_chr5_17237787_22344236_NCBI36_to_GRCh38.json": {
+    "bytes": 12362,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:21:17.701671+00:00",
+    "sha256": "a8ed47ba6d606a7e6d559e512c135c3ba7723e8bbc7c7f7b1f8f1cc3e92be3a9",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:17237787..22344236:1/GRCh38"
+  },
+  "ensembl/map_chr5_175492445_177359136_NCBI36_to_GRCh38.json": {
+    "bytes": 526,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:12:09.950565+00:00",
+    "sha256": "bc7c096cb238c79086a4df7765525ad2024d1252c1173a1139ab3debfd316ea1",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:175492445..177359136:1/GRCh38"
+  },
+  "ensembl/map_chr5_179168140_179599091_NCBI36_to_GRCh38.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:15:56.941969+00:00",
+    "sha256": "a3f0ef940681516791e8cb0153b70a7693c7d713dd7e68668c5c9cabc5c6a810",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:179168140..179599091:1/GRCh38"
+  },
+  "ensembl/map_chr5_180559126_180580988_NCBI36_to_GRCh38.json": {
+    "bytes": 270,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:12:22.091692+00:00",
+    "sha256": "c9dafb65b6966bcd1086188e4fe104009c4b94aa306525632d05d81894d290ed",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:180559126..180580988:1/GRCh38"
+  },
+  "ensembl/map_chr5_18622612_18918948_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:16:06.156389+00:00",
+    "sha256": "70006c06b82ca533f33b6b286e97fc84bb0e12132d5505df596210215ad04366",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:18622612..18918948:1/GRCh38"
+  },
+  "ensembl/map_chr5_19032921_19325652_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:13:06.583964+00:00",
+    "sha256": "207cb20fca39d5fbe2bb07683a1212694f5123df745cc2a1ab06a311a0303113",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:19032921..19325652:1/GRCh38"
+  },
+  "ensembl/map_chr5_19032921_19344577_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:20:24.857955+00:00",
+    "sha256": "d503f78cc6e94fc36b4d34c57925634bf3c770293059611f355df449c5e4a76b",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:19032921..19344577:1/GRCh38"
+  },
+  "ensembl/map_chr5_21413093_21575939_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:20:31.163891+00:00",
+    "sha256": "91a62b17c55a5b87a6ad2966db858d54f435d51d738f04a886b0ea7394bae6f3",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:21413093..21575939:1/GRCh38"
+  },
+  "ensembl/map_chr5_21413093_21619921_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:18:28.643390+00:00",
+    "sha256": "ea619ae74600d0b7a422b010bd72af9eec3303bc0472d28c4a4644f6e5097298",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:21413093..21619921:1/GRCh38"
+  },
+  "ensembl/map_chr5_24656583_28476909_NCBI36_to_GRCh38.json": {
+    "bytes": 770,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:16:02.944556+00:00",
+    "sha256": "717f7a469c14912b852c3ab2cb156afaf76ff146d8dfa46fd92f330c3cf9e0ea",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:24656583..28476909:1/GRCh38"
+  },
+  "ensembl/map_chr5_27373268_27540331_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:20:52.452448+00:00",
+    "sha256": "1ecb33377395e8422b28fe3dba700be929766233a6ada5e91ba5ea17d07ec28e",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:27373268..27540331:1/GRCh38"
+  },
+  "ensembl/map_chr5_29287027_29554281_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:20:26.912147+00:00",
+    "sha256": "d2ad3f89d1bcda22ef1c531cb848d462533bcaf9581bc168b5f02b36d5c582ed",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:29287027..29554281:1/GRCh38"
+  },
+  "ensembl/map_chr5_31921678_32208830_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:16:11.837464+00:00",
+    "sha256": "845994fc7c2c94eab58769c0f11b8af114ddb9e666d7771435b6e6c5e47a5ecc",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:31921678..32208830:1/GRCh38"
+  },
+  "ensembl/map_chr5_33107617_33334755_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:16:55.800972+00:00",
+    "sha256": "e634b8f2cfd6b0b8b7518ab4831a941c76d993779496108deb28826d0304ed92",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:33107617..33334755:1/GRCh38"
+  },
+  "ensembl/map_chr5_33931354_34076939_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:20:49.739628+00:00",
+    "sha256": "24a50ea934d0bf767d733088d35285b388d4feca59a539080738a010bf9ab1f1",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:33931354..34076939:1/GRCh38"
+  },
+  "ensembl/map_chr5_45890792_45924309_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:13:04.255862+00:00",
+    "sha256": "c8aaab139b83871bcc775249336b04a83b54a210d8d0b0be01ab744b00532e37",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:45890792..45924309:1/GRCh38"
+  },
+  "ensembl/map_chr5_46154218_49644707_NCBI36_to_GRCh38.json": {
+    "bytes": 518,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:21:00.110385+00:00",
+    "sha256": "7409cee50b2cfb523be87034af9e121257dd74c3a61c25522be33607ced6e8a5",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:46154218..49644707:1/GRCh38"
+  },
+  "ensembl/map_chr5_51359340_51561654_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:16:33.491456+00:00",
+    "sha256": "3fc7a96703d94f2b67408478f57b408309477937fca25b7def5074b015d0d6e6",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:51359340..51561654:1/GRCh38"
+  },
+  "ensembl/map_chr5_58802053_58956249_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:14:51.094852+00:00",
+    "sha256": "3dd81cfe9355652e72b5d2906ec4772725bf13ad0b610447634fc2f9a61b5e4c",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:58802053..58956249:1/GRCh38"
+  },
+  "ensembl/map_chr5_5985554_6113165_NCBI36_to_GRCh38.json": {
+    "bytes": 262,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:20:42.170114+00:00",
+    "sha256": "11001f932a3d98f382488a5c6a29d3788abd838a6e0d6f61d01dbbedd5dea034",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:5985554..6113165:1/GRCh38"
+  },
+  "ensembl/map_chr5_60001332_60143986_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:15:54.055268+00:00",
+    "sha256": "a3b25dcc8323e2e012c4ec09429a2a87236e94df3c2044a6291dd6ed96229713",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:60001332..60143986:1/GRCh38"
+  },
+  "ensembl/map_chr5_60025762_60236597_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:13:02.150243+00:00",
+    "sha256": "e93461cdc962d2cbd6f58fcfaf894f9774adc42f60b32c73b1092d22abb64a29",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:60025762..60236597:1/GRCh38"
+  },
+  "ensembl/map_chr5_60056201_60464336_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:20:47.129401+00:00",
+    "sha256": "bbd37103b2c5904d248da453b89477297e8458d4cdd8e6717ea50ee7dceee317",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:60056201..60464336:1/GRCh38"
+  },
+  "ensembl/map_chr5_67024782_67177204_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:16:48.103113+00:00",
+    "sha256": "9f51c0a4ac850c0a66d51a59e9c7fcc9166c7f0bee1d485fe900d8a38e66a273",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:67024782..67177204:1/GRCh38"
+  },
+  "ensembl/map_chr5_68859795_69239996_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:20:33.779959+00:00",
+    "sha256": "042737ebca4e497e4a473af0e25dc4022526b263c2de35d83832040745a0dfe5",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:68859795..69239996:1/GRCh38"
+  },
+  "ensembl/map_chr5_68859795_70693465_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:15:38.675364+00:00",
+    "sha256": "f852ec4b374f250e6f744e51fae841f56ac13e23a96ac6e3f76c9a897fdbb440",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:68859795..70693465:1/GRCh38"
+  },
+  "ensembl/map_chr5_68864135_69239996_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:20:56.022116+00:00",
+    "sha256": "2575233ec1e5ac4834dcfcda98da304b2f1f07d4636f0ea7e22359a7a7698988",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:68864135..69239996:1/GRCh38"
+  },
+  "ensembl/map_chr5_68864135_69741324_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:13:35.266035+00:00",
+    "sha256": "c48d564d569a3fb59ce6e432415076ed8f376cfa7da27ab92859ffb7a7656cda",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:68864135..69741324:1/GRCh38"
+  },
+  "ensembl/map_chr5_68864135_70533808_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:14:20.621583+00:00",
+    "sha256": "18b695438d0a7082096477b115909649c35a551e49422045bc68eea2d0b28f45",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:68864135..70533808:1/GRCh38"
+  },
+  "ensembl/map_chr5_68864135_70693465_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:15:09.199272+00:00",
+    "sha256": "a650c0339aacedc8e4b1128a60246f2fcc8c6ed6cb89ea680a444ee034799df9",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:68864135..70693465:1/GRCh38"
+  },
+  "ensembl/map_chr5_68885419_70693465_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:20:38.580869+00:00",
+    "sha256": "37e081cc43b44dadcaa395e691b82dc3deee07eaca0a676f0b54484ac891f2e0",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:68885419..70693465:1/GRCh38"
+  },
+  "ensembl/map_chr5_68938597_70352429_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:20:50.356170+00:00",
+    "sha256": "a6cc265e41d2197c40745a467b64761d61484825c6c136df41c99f82ad7e24da",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:68938597..70352429:1/GRCh38"
+  },
+  "ensembl/map_chr5_68971717_70115074_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:12:59.087854+00:00",
+    "sha256": "92ecd79d71a2467d39909cf2fd8f3b16e5bd7ecc0d6244f43e37b54cc9f68d48",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:68971717..70115074:1/GRCh38"
+  },
+  "ensembl/map_chr5_68971717_70708999_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:20:36.987465+00:00",
+    "sha256": "678b7b5b35932ac360e0c4bb9ecdd813a91fd1b3fb92e3bc43ab685d2383584e",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:68971717..70708999:1/GRCh38"
+  },
+  "ensembl/map_chr5_68971798_70693465_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:19:51.467344+00:00",
+    "sha256": "1c10e591f49dfa2de7e23fc03054f948303d304b7baf47a6458f5a4e9ad34a46",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:68971798..70693465:1/GRCh38"
+  },
+  "ensembl/map_chr5_69206571_69590796_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:12:11.975644+00:00",
+    "sha256": "53feb26fbf5890fd73e6e56ea863598f13fa10e6763471d2ddf8d47a88800efe",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:69206571..69590796:1/GRCh38"
+  },
+  "ensembl/map_chr5_69240056_69486019_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:17:38.227334+00:00",
+    "sha256": "f583ea574cd40f71fd3561e5cdedf95442bb4acb852e5fcef15f83b207b45047",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:69240056..69486019:1/GRCh38"
+  },
+  "ensembl/map_chr5_69240056_69519489_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:18:59.565025+00:00",
+    "sha256": "b4dce08c9a7b8c494a4ab6225c32fe560f5af8743cc2657451a94e9a7bf67c0a",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:69240056..69519489:1/GRCh38"
+  },
+  "ensembl/map_chr5_69240056_69533423_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:14:04.867937+00:00",
+    "sha256": "8b9022cbd3059966f3bf3b2b77deefb69ff6de4626384868e8fcabd4456eeb29",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:69240056..69533423:1/GRCh38"
+  },
+  "ensembl/map_chr5_69551465_70115074_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:12:37.155997+00:00",
+    "sha256": "0af1c55ff94fa103f83b80ac657d6672be6d5de538b080b815970815cff7d731",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:69551465..70115074:1/GRCh38"
+  },
+  "ensembl/map_chr5_69606764_70115074_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:16:13.892331+00:00",
+    "sha256": "dc9165f6e49bb7b28b225ee70dc6fb151ba34c221aff81b99f262cead414915a",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:69606764..70115074:1/GRCh38"
+  },
+  "ensembl/map_chr5_69793756_70316365_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:20:58.493966+00:00",
+    "sha256": "bcd6e5c210cffe9a34c1adbe9f72247792dd01dbb1bcbbebe0bed3d6b7753c74",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:69793756..70316365:1/GRCh38"
+  },
+  "ensembl/map_chr5_69793756_70352429_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:15:27.174592+00:00",
+    "sha256": "81dd8715b174f73a23878ef1ebc0fb1c8df991148c50a4320b7d270f02a172d8",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:69793756..70352429:1/GRCh38"
+  },
+  "ensembl/map_chr5_69847855_70115074_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:15:35.549776+00:00",
+    "sha256": "be46078fc6a2e6ceed161f6523c1aaca04625a97b2dd2fe162533071aad413ab",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:69847855..70115074:1/GRCh38"
+  },
+  "ensembl/map_chr5_69847855_70352429_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:15:41.221984+00:00",
+    "sha256": "b9d2d63ca93d4896a06d76d04d4b66c61e1e0aec9d7dcddc77af6d9abecd1f45",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:69847855..70352429:1/GRCh38"
+  },
+  "ensembl/map_chr5_70082484_70352429_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:15:24.355307+00:00",
+    "sha256": "5c521f851d6ac8c7b07b0d48ebdee3f4944fb78a28c689151e735f4404ecc363",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:70082484..70352429:1/GRCh38"
+  },
+  "ensembl/map_chr5_7390366_7672143_NCBI36_to_GRCh38.json": {
+    "bytes": 262,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:17:39.484783+00:00",
+    "sha256": "d70a5a9650fabb4d00a7bb0e6ab28126da27eb3f8a1dc9cc1bcfb680aabcd231",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:7390366..7672143:1/GRCh38"
+  },
+  "ensembl/map_chr5_75149_17824563_NCBI36_to_GRCh38.json": {
+    "bytes": 18178,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:21:10.447196+00:00",
+    "sha256": "594c44d7356caf924cdcf6309a2ce435ea658cd2044926342723426203417ed8",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:75149..17824563:1/GRCh38"
+  },
+  "ensembl/map_chr5_75149_245773_NCBI36_to_GRCh38.json": {
+    "bytes": 4578,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:20:15.535519+00:00",
+    "sha256": "5c378e33fc2ef99a53582b079f8285b5e22ef6adb5937b3b860ef5ae81b9d954",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:75149..245773:1/GRCh38"
+  },
+  "ensembl/map_chr5_75149_273420_NCBI36_to_GRCh38.json": {
+    "bytes": 4578,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:20:07.857878+00:00",
+    "sha256": "fa2d87be3f371aafc0c6101aec84ec81caa92a0fe0cfa86ef50d249b76284c2a",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:75149..273420:1/GRCh38"
+  },
+  "ensembl/map_chr5_75824280_75972738_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:16:35.781782+00:00",
+    "sha256": "5bbb82ad7edc3988d2ac807402b3ad0ac57fa8548f98e0c1c91eb96c0bfb67e0",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:75824280..75972738:1/GRCh38"
+  },
+  "ensembl/map_chr5_79306850_79639368_NCBI36_to_GRCh38.json": {
+    "bytes": 1274,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:18:17.170012+00:00",
+    "sha256": "fb0364be11c8ab6c99302d7169e564de9a758f88a1eb2feec315012613b32d14",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:79306850..79639368:1/GRCh38"
+  },
+  "ensembl/map_chr5_82243098_83063511_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:21:06.850682+00:00",
+    "sha256": "82606886eef9d3c6d401d02ab8c9038d668303ce93c1409a4b6f9f1003384892",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:82243098..83063511:1/GRCh38"
+  },
+  "ensembl/map_chr5_8369496_8779098_NCBI36_to_GRCh38.json": {
+    "bytes": 510,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:15:59.906331+00:00",
+    "sha256": "457688a9915a4d3771130479746773b46fc5d9d33469faa14a3cdbbd4299eaed",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:8369496..8779098:1/GRCh38"
+  },
+  "ensembl/map_chr5_8427159_8635368_NCBI36_to_GRCh38.json": {
+    "bytes": 510,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:14:24.551052+00:00",
+    "sha256": "24f3a5f70bdaef390f984409e9d0616c1b806ec69996f8fd47081310e0d770c9",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:8427159..8635368:1/GRCh38"
+  },
+  "ensembl/map_chr5_84878813_85032170_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:20:02.017748+00:00",
+    "sha256": "71ab0895d28cde3b38de21df5da8f27a26b1009e1878218d6f0dd9a156e5d689",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:84878813..85032170:1/GRCh38"
+  },
+  "ensembl/map_chr5_85081381_89338394_NCBI36_to_GRCh38.json": {
+    "bytes": 1022,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:19:54.241822+00:00",
+    "sha256": "ec522a19232af4a8febc78c9dd06cfe6df043ea16904ed9147e2783f7ef1276c",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:85081381..89338394:1/GRCh38"
+  },
+  "ensembl/map_chr5_91234_220259_NCBI36_to_GRCh38.json": {
+    "bytes": 3378,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:18:14.886256+00:00",
+    "sha256": "22c62b8b99da279e0974ef4db084af43a1cce06b3d518c6b4066eab3c17a94f8",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:91234..220259:1/GRCh38"
+  },
+  "ensembl/map_chr5_91864555_92007820_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:20:54.939816+00:00",
+    "sha256": "ed70e2693e4121b50e13ed50ef68f9043dc079e70253cb7d7b785ab26fc8069b",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:91864555..92007820:1/GRCh38"
+  },
+  "ensembl/map_chr5_93642118_93987826_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:12:14.420821+00:00",
+    "sha256": "3fe07dd22ac7721797f2a52d4f1f5101073afda5878f66bff3dc284f3f7e09ba",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:93642118..93987826:1/GRCh38"
+  },
+  "ensembl/map_chr5_96728257_97290451_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:20:55.480870+00:00",
+    "sha256": "5d8ccc76578bef68e46e244444a9bd3725ff9ea6fcca419c9cc086c4387ed051",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:96728257..97290451:1/GRCh38"
+  },
+  "ensembl/map_chr5_97050049_97648037_NCBI36_to_GRCh38.json": {
+    "bytes": 2030,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:17:57.084157+00:00",
+    "sha256": "80fb64063bab76c58800f86ffcd41a891b641523e05a19c04f11514bff7282f0",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:97050049..97648037:1/GRCh38"
+  },
+  "ensembl/map_chr5_97581408_97733060_NCBI36_to_GRCh38.json": {
+    "bytes": 2534,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:20:04.607063+00:00",
+    "sha256": "b670087436e4871280516aedf169cb3a88972b3cc88cb6cbd207dfec056a5acb",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:97581408..97733060:1/GRCh38"
+  },
+  "ensembl/map_chr5_97807853_97996612_NCBI36_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:12:41.738515+00:00",
+    "sha256": "625beca24331c882788c039aec2374d061f82979a7a33a4fa27b34503228dfb1",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:97807853..97996612:1/GRCh38"
+  },
+  "ensembl/map_chr5_98280999_98900794_NCBI36_to_GRCh38.json": {
+    "bytes": 518,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:18:16.136379+00:00",
+    "sha256": "6571eaaf5e31a1ba177b423cea349ba340c85a64d2fbe78dcb104c8017cf5bb3",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:98280999..98900794:1/GRCh38"
+  },
+  "ensembl/map_chr5_99476718_99597022_NCBI36_to_GRCh38.json": {
+    "bytes": 268,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:15:11.924615+00:00",
+    "sha256": "b2582414bb6f4b4f0ac9e7368722d6976c1f0d2c6fdf0312693f0ce8220ccaeb",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:99476718..99597022:1/GRCh38"
+  },
+  "ensembl/map_chr5_99530293_99675294_NCBI36_to_GRCh38.json": {
+    "bytes": 268,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:16:08.776443+00:00",
+    "sha256": "7f907190fbec95712013e775a65f67add3359fbafdf3acbee2fc735417264dee",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:99530293..99675294:1/GRCh38"
+  },
+  "ensembl/map_chr5_99550757_99722428_NCBI36_to_GRCh38.json": {
+    "bytes": 268,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:19:46.112872+00:00",
+    "sha256": "df78c438f8101b030c5015c5864f9fdc2afb860fa45ff8c637c869fa155d1578",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:99550757..99722428:1/GRCh38"
+  },
+  "ensembl/map_chr5_99743180_100184629_NCBI36_to_GRCh38.json": {
+    "bytes": 269,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:15:46.039484+00:00",
+    "sha256": "c52ecf2b5ce6228e66ddc3d1efc571b9ced8a71a1e59493e30d05145507f0c77",
+    "url": "https://rest.ensembl.org/map/human/NCBI36/5:99743180..100184629:1/GRCh38"
+  },
+  "ensembl/map_chrX_53700000_64174318_GRCh37_to_GRCh38.json": {
+    "bytes": 18170,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:36:27.705026+00:00",
+    "sha256": "e9ae0e6a65118d25b6d64d57bef88f6e84e8f91a21dfd44d65d249ae1275957f",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/X:53700000..64174318:1/GRCh38"
+  },
+  "ensembl/map_chrX_53700000_64954438_GRCh37_to_GRCh38.json": {
+    "bytes": 19682,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:36:07.380100+00:00",
+    "sha256": "5d1c53b77410bb13de7dcf8658aa90b068aa2a090118c825ac6d1767dc3fe62b",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/X:53700000..64954438:1/GRCh38"
+  },
+  "ensembl/map_chrX_57020000_64174318_GRCh37_to_GRCh38.json": {
+    "bytes": 7082,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:36:16.951259+00:00",
+    "sha256": "6007dc553ded6d247d2f1f2d7201c32705ac07532fce265defa3146f546d3f59",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/X:57020000..64174318:1/GRCh38"
+  },
+  "ensembl/map_chrX_58440000_64174318_GRCh37_to_GRCh38.json": {
+    "bytes": 6578,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:36:28.629160+00:00",
+    "sha256": "b55ad226727445d89283a7f47641a26996a6fa08303609d729ebe2276fca08aa",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/X:58440000..64174318:1/GRCh38"
+  },
+  "ensembl/map_chrX_62350000_64174318_GRCh37_to_GRCh38.json": {
+    "bytes": 6326,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:36:30.551113+00:00",
+    "sha256": "37ff66e77652fdaf13b2e30a43eadc95132f945a3baa342bfb425d8315966d19",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/X:62350000..64174318:1/GRCh38"
+  },
+  "ensembl/map_chrX_62985000_64174318_GRCh37_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:36:15.381447+00:00",
+    "sha256": "d2fef0f43b8e38baa89dad44b1aaf6f54ca7da84e370365e08ebaba28211a9e5",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/X:62985000..64174318:1/GRCh38"
+  },
+  "ensembl/map_chrX_63150000_64174318_GRCh37_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:36:32.056198+00:00",
+    "sha256": "098afee7686cd3e007b84002f76d654560d13c0c1323863a063e0fa47ac11cd6",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/X:63150000..64174318:1/GRCh38"
+  },
+  "ensembl/map_chrX_63174319_64174318_GRCh37_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:48:22.531861+00:00",
+    "sha256": "bfec6afdffe561e21b60fa53ce4f9ab9271e05c4b9e7ad885916ecb3bb23f126",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/X:63174319..64174318:1/GRCh38"
+  },
+  "ensembl/map_chrX_63954439_64954438_GRCh37_to_GRCh38.json": {
+    "bytes": 1778,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:48:19.811583+00:00",
+    "sha256": "5e5e6100298511e8684940edddf39c273c18fb9977eabd6c3e7aefec038aa875",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/X:63954439..64954438:1/GRCh38"
+  },
+  "ensembl/map_chrX_64100000_64174318_GRCh37_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:36:31.309881+00:00",
+    "sha256": "90ba8dfb5b094a43a46c4657f8253ffde89551ff32f919beae03467221e09749",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/X:64100000..64174318:1/GRCh38"
+  },
+  "ensembl/map_chrX_64407465_64730000_GRCh37_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:36:36.993235+00:00",
+    "sha256": "f9ac71efcb0b7598b7027e40a5afa082f6ee715acae2c1181404f5d242949b70",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/X:64407465..64730000:1/GRCh38"
+  },
+  "ensembl/map_chrX_64407465_64750000_GRCh37_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:36:37.550101+00:00",
+    "sha256": "0cf8a1c01232a8818a7e118e2179be0c3bc276684bb63cd6652302105a8e6a1d",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/X:64407465..64750000:1/GRCh38"
+  },
+  "ensembl/map_chrX_64407465_64760000_GRCh37_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:36:36.193516+00:00",
+    "sha256": "7e08e7d66244de1634af8fe4547e621748831c4e3c819286fc58d1192ceb65a4",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/X:64407465..64760000:1/GRCh38"
+  },
+  "ensembl/map_chrX_64407465_64790000_GRCh37_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:36:32.927274+00:00",
+    "sha256": "9101ec54f13b4d5e61b730fee2c46795d7d06abc40c3809608919f246b0bb98d",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/X:64407465..64790000:1/GRCh38"
+  },
+  "ensembl/map_chrX_64407465_64800000_GRCh37_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:36:33.477608+00:00",
+    "sha256": "5855e5d0f0f7469fdcb6183b2d4d1082e582dd4d497447b2a943960e5f7196c8",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/X:64407465..64800000:1/GRCh38"
+  },
+  "ensembl/map_chrX_64407465_65407464_GRCh37_to_GRCh38.json": {
+    "bytes": 2282,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:48:23.058081+00:00",
+    "sha256": "fdcd1081bc2dce1b43165a57242a66a8d215111ba2f8bae7b5ebcaf7ada69d27",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/X:64407465..65407464:1/GRCh38"
+  },
+  "ensembl/map_chrX_64407465_67740000_GRCh37_to_GRCh38.json": {
+    "bytes": 2282,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:36:35.479010+00:00",
+    "sha256": "c91a6f16f4c9170cb2810fa70793c63fca20559df3552a9c7833f34109330ffb",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/X:64407465..67740000:1/GRCh38"
+  },
+  "ensembl/map_chrX_64760000_64954438_GRCh37_to_GRCh38.json": {
+    "bytes": 1778,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:36:08.294854+00:00",
+    "sha256": "7e94346e8f2ee33678616e721fe2d0a9d2d65e1b4506cf6c2e172ee9d4d65c3b",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/X:64760000..64954438:1/GRCh38"
+  },
+  "ensembl/map_chrX_64790000_64954438_GRCh37_to_GRCh38.json": {
+    "bytes": 1778,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:36:05.524846+00:00",
+    "sha256": "3583aa97e0778be3d68da358f4942a1dded51931d5247a6c462a9f3779d7bef4",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/X:64790000..64954438:1/GRCh38"
+  },
+  "ensembl/map_chrX_64800000_64954438_GRCh37_to_GRCh38.json": {
+    "bytes": 1778,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:36:06.362031+00:00",
+    "sha256": "798ec36c6350a55aee2ee711fcd16dcf805696faeed68658951a9b1559e39864",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/X:64800000..64954438:1/GRCh38"
+  },
+  "ensembl/map_chrX_64950000_64954438_GRCh37_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:36:09.220174+00:00",
+    "sha256": "9f7d0e91cfad855bf7ff9fe2382860bd8cd6067fef82f090a9f0e0807331c65d",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/X:64950000..64954438:1/GRCh38"
+  },
+  "ensembl/map_chrX_64954439_64954439_GRCh37_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:22:49.881164+00:00",
+    "sha256": "754d5e1ecf7103a1f5f5298a79eac1a90a229b66109721dce076202a4cd77142",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/X:64954439..64954439:1/GRCh38"
+  },
+  "ensembl/map_chrX_64954439_64954439_GRCh38_to_GRCh37.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:22:43.518684+00:00",
+    "sha256": "3119068daa228096dc7428c99727882241a0badca23f947f3b87cfd523d56fed",
+    "url": "https://rest.ensembl.org/map/human/GRCh38/X:64954439..64954439:1/GRCh37"
+  },
+  "ensembl/map_chrX_64954439_65187584_GRCh37_to_GRCh38.json": {
+    "bytes": 770,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:22:54.975822+00:00",
+    "sha256": "686ffbb42a2388013ce99a391fcc72c7fecc58000c324af7d5e670a56041cb37",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/X:64954439..65187584:1/GRCh38"
+  },
+  "ensembl/map_chrX_64954439_65187584_GRCh38_to_GRCh37.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:22:55.611790+00:00",
+    "sha256": "8d3ba612ec2664e264b6926ee10ff453003e84f5a8e4a7e0974395ad709c1c63",
+    "url": "https://rest.ensembl.org/map/human/GRCh38/X:64954439..65187584:1/GRCh37"
+  },
+  "ensembl/map_chrX_65187584_65187584_GRCh37_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:22:54.155444+00:00",
+    "sha256": "0515fc8d9fe608ef96c3d564b18ec7c399dd00810f24ee81b390bea36053a127",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/X:65187584..65187584:1/GRCh38"
+  },
+  "ensembl/map_chrX_65187584_65187584_GRCh38_to_GRCh37.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:22:52.739407+00:00",
+    "sha256": "61c468e3cb7f635fd8c1c87aa59758b8b859500c6b5820af9286e5b8d393e3e2",
+    "url": "https://rest.ensembl.org/map/human/GRCh38/X:65187584..65187584:1/GRCh37"
+  },
+  "ensembl/map_chrX_65187585_65230000_GRCh37_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:36:12.690834+00:00",
+    "sha256": "0b3358747d2618c6d032144559c3795d7f625bfaed2fe0650dc9da093d315812",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/X:65187585..65230000:1/GRCh38"
+  },
+  "ensembl/map_chrX_65187585_65235000_GRCh37_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:36:09.800463+00:00",
+    "sha256": "f58df7440799b7d2a2c743a7e3b4e8993990847a14f3804e5c5ffb954595c6f7",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/X:65187585..65235000:1/GRCh38"
+  },
+  "ensembl/map_chrX_65187585_65240000_GRCh37_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:36:14.060412+00:00",
+    "sha256": "8a50a8bdc1176cd7596dbc662c791b093a8fbc13092bb6cdd5191fdbb5c3ae4a",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/X:65187585..65240000:1/GRCh38"
+  },
+  "ensembl/map_chrX_65187585_65250000_GRCh37_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:36:14.598870+00:00",
+    "sha256": "014edaf9441f2b03faef618bd2d7cb413764123eb83680ceb6f229b7101b0dcf",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/X:65187585..65250000:1/GRCh38"
+  },
+  "ensembl/map_chrX_65187585_65430000_GRCh37_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:36:13.215445+00:00",
+    "sha256": "26898a3e4ad7a863424360e2766ab64426cdf5dc4d507769773d8bfdb4f3c211",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/X:65187585..65430000:1/GRCh38"
+  },
+  "ensembl/map_chrX_65187585_66187584_GRCh37_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:48:20.737652+00:00",
+    "sha256": "17948b4ff14ce4aab1e9c3c0f1904cac42b3eb8292f8680a1fad3416bfb4b514",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/X:65187585..66187584:1/GRCh38"
+  },
+  "ensembl/map_chrX_65187585_67410000_GRCh37_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:36:10.821878+00:00",
+    "sha256": "a7d9c7ed5bad64dda12354fabeaa43a074a998e813cb9f5229d94315052bae03",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/X:65187585..67410000:1/GRCh38"
+  },
+  "ensembl/map_chrX_65187585_67740000_GRCh37_to_GRCh38.json": {
+    "bytes": 266,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:36:11.452510+00:00",
+    "sha256": "a961c54917b434d1e8e65f8064c2b3e7bcbb67c88e180009f46e10f616c5bdab",
+    "url": "https://rest.ensembl.org/map/human/GRCh37/X:65187585..67740000:1/GRCh38"
+  },
+  "ensembl/overlap_grch38_chr5_123624306_125286402.json": {
+    "bytes": 10302,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:48:44.552345+00:00",
+    "sha256": "f13f22db7c0fe1876523b23288df1be98165afe29281691db5ee8469a29be742",
+    "url": "https://rest.ensembl.org/overlap/region/human/5:123624306-125286402?feature=gene"
+  },
+  "ensembl/overlap_grch38_chr5_123624306_125950709.json": {
+    "bytes": 12086,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:48:24.964156+00:00",
+    "sha256": "00efadf4a3832f17a68dfb04548a56554e670c09f15ac93da12308742bd620e5",
+    "url": "https://rest.ensembl.org/overlap/region/human/5:123624306-125950709?feature=gene"
+  },
+  "ensembl/overlap_grch38_chr5_124286403_125286402.json": {
+    "bytes": 7074,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:48:43.564387+00:00",
+    "sha256": "c4688a163757b911c634eb7ce59199cbbd24c348640fbf94e063c0b7050b78c2",
+    "url": "https://rest.ensembl.org/overlap/region/human/5:124286403-125286402?feature=gene"
+  },
+  "ensembl/overlap_grch38_chr5_124950710_125950709.json": {
+    "bytes": 3313,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:48:24.278097+00:00",
+    "sha256": "4bb8066857331804affff26df458eb0ffc60f342b49c3e7e22a103b24483ee13",
+    "url": "https://rest.ensembl.org/overlap/region/human/5:124950710-125950709?feature=gene"
+  },
+  "ensembl/overlap_grch38_chr5_124974307_125286402.json": {
+    "bytes": 1529,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:48:45.099226+00:00",
+    "sha256": "b48cf0335c773bf966743a6d415485f97ef3876fe153aab35b7544b276e12f28",
+    "url": "https://rest.ensembl.org/overlap/region/human/5:124974307-125286402?feature=gene"
+  },
+  "ensembl/overlap_grch38_chr5_124974307_125950709.json": {
+    "bytes": 3313,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:48:26.107059+00:00",
+    "sha256": "033ff195f7bd0c86ace40867748ccaa979a5270022e8a84a2947070379d54336",
+    "url": "https://rest.ensembl.org/overlap/region/human/5:124974307-125950709?feature=gene"
+  },
+  "ensembl/overlap_grch38_chr5_125009307_125286402.json": {
+    "bytes": 1187,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:48:42.576439+00:00",
+    "sha256": "b5997e4256b924267e1be7b19b806db8a81c2a42943fee6f750fc1b913d9e55c",
+    "url": "https://rest.ensembl.org/overlap/region/human/5:125009307-125286402?feature=gene"
+  },
+  "ensembl/overlap_grch38_chr5_125009307_125950709.json": {
+    "bytes": 2971,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:48:23.691861+00:00",
+    "sha256": "3bc8e7d69256a5a904533448df31d7036400da5fcbacad79c4a3306bf9567b08",
+    "url": "https://rest.ensembl.org/overlap/region/human/5:125009307-125950709?feature=gene"
+  },
+  "ensembl/overlap_grch38_chr5_136102247_136194312.json": {
+    "bytes": 3353,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:48:48.687115+00:00",
+    "sha256": "30f62a921b7e1d7692c50117714562cbdbd2f1b89f36c7946fbf5419b75d99b8",
+    "url": "https://rest.ensembl.org/overlap/region/human/5:136102247-136194312?feature=gene"
+  },
+  "ensembl/overlap_grch38_chr5_136102247_136214312.json": {
+    "bytes": 3819,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:48:52.495380+00:00",
+    "sha256": "2eae97451ab4b3ea6eb73fff2841ec9805eba5f077fb0197400d446f609b68ba",
+    "url": "https://rest.ensembl.org/overlap/region/human/5:136102247-136214312?feature=gene"
+  },
+  "ensembl/overlap_grch38_chr5_136102247_136219312.json": {
+    "bytes": 3819,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:48:48.014840+00:00",
+    "sha256": "88ee28e37e1726270bb6166c438cb98395b950a04741c64704d02477e301a707",
+    "url": "https://rest.ensembl.org/overlap/region/human/5:136102247-136219312?feature=gene"
+  },
+  "ensembl/overlap_grch38_chr5_136102247_136224312.json": {
+    "bytes": 3819,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:48:51.253691+00:00",
+    "sha256": "4577851f7b6a447473c6d0c801afc0c9c2ff399756640a6c4c17d6cf0cc3da47",
+    "url": "https://rest.ensembl.org/overlap/region/human/5:136102247-136224312?feature=gene"
+  },
+  "ensembl/overlap_grch38_chr5_136102247_137064311.json": {
+    "bytes": 8189,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:48:49.296051+00:00",
+    "sha256": "bf38b87c956d013899ecb32b8fc43a4be906012f8c5a96c2e4ecff16ae65e8b3",
+    "url": "https://rest.ensembl.org/overlap/region/human/5:136102247-137064311?feature=gene"
+  },
+  "ensembl/overlap_grch38_chr5_136766558_136774311.json": {
+    "bytes": 2,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:48:39.366855+00:00",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "url": "https://rest.ensembl.org/overlap/region/human/5:136766558-136774311?feature=gene"
+  },
+  "ensembl/overlap_grch38_chr5_136766558_136784311.json": {
+    "bytes": 2,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:48:26.667023+00:00",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "url": "https://rest.ensembl.org/overlap/region/human/5:136766558-136784311?feature=gene"
+  },
+  "ensembl/overlap_grch38_chr5_136766558_136794311.json": {
+    "bytes": 2,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:48:30.563955+00:00",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "url": "https://rest.ensembl.org/overlap/region/human/5:136766558-136794311?feature=gene"
+  },
+  "ensembl/overlap_grch38_chr5_136766558_137034311.json": {
+    "bytes": 1293,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:48:30.022453+00:00",
+    "sha256": "fb362c28d01c5f4685bd760d0d8c5ab57c968d9202fa0949970b7ae847e81c72",
+    "url": "https://rest.ensembl.org/overlap/region/human/5:136766558-137034311?feature=gene"
+  },
+  "ensembl/overlap_grch38_chr5_136766558_137064311.json": {
+    "bytes": 1293,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:48:27.280579+00:00",
+    "sha256": "deaf9a458abfc137eb9205655f632dde89c094afa629bf2d81e15f00283f3748",
+    "url": "https://rest.ensembl.org/overlap/region/human/5:136766558-137064311?feature=gene"
+  },
+  "ensembl/overlap_grch38_chr5_136766558_137304311.json": {
+    "bytes": 2379,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:48:38.122207+00:00",
+    "sha256": "38fbed875fc1efb09b0aa8f5d48422ea6ebbce4d4abaf6eadb2048ccf3f8f372",
+    "url": "https://rest.ensembl.org/overlap/region/human/5:136766558-137304311?feature=gene"
+  },
+  "ensembl/overlap_grch38_chrX_63930120_64954438.json": {
+    "bytes": 7204,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:49:09.158519+00:00",
+    "sha256": "3840e3fffa7de4a3c081ea0cec44c298e163534e6142ec11e7eb24e298c47be8",
+    "url": "https://rest.ensembl.org/overlap/region/human/X:63930120-64954438?feature=gene"
+  },
+  "ensembl/overlap_grch38_chrX_63954439_64954438.json": {
+    "bytes": 7204,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:49:06.914486+00:00",
+    "sha256": "916fc37993aae432cf88c7f38d74c5bc3f8c2d6f91d6a6f25014dfd81cdb5b32",
+    "url": "https://rest.ensembl.org/overlap/region/human/X:63954439-64954438?feature=gene"
+  },
+  "ensembl/overlap_grch38_chrX_64354439_65787584.json": {
+    "bytes": 10396,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:50:23.316698+00:00",
+    "sha256": "a5d5f585548e796f446c298101a39211bd9c8f593594f360424491cce65c683f",
+    "url": "https://rest.ensembl.org/overlap/region/human/X:64354439-65787584?feature=gene"
+  },
+  "ensembl/overlap_grch38_chrX_64734559_65734576.json": {
+    "bytes": 5307,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:48:54.933630+00:00",
+    "sha256": "6d6eb6423589becffbf20bb3c22be9645d6d15a1888be287107443a4f9420c9a",
+    "url": "https://rest.ensembl.org/overlap/region/human/X:64734559-65734576?feature=gene"
+  },
+  "ensembl/overlap_grch38_chrX_64880120_64954438.json": {
+    "bytes": 433,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:49:07.805554+00:00",
+    "sha256": "b689a472029293026966a8786eb37d1572bdc4fec19d5e526ee8bc28e127c573",
+    "url": "https://rest.ensembl.org/overlap/region/human/X:64880120-64954438?feature=gene"
+  },
+  "ensembl/overlap_grch38_chrX_64954439_65187584.json": {
+    "bytes": 1265,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:50:22.245819+00:00",
+    "sha256": "7d9a3403706b5c05c558274566f129f9beb4839916d356e7f028667a3eb3072e",
+    "url": "https://rest.ensembl.org/overlap/region/human/X:64954439-65187584?feature=gene"
+  },
+  "ensembl/overlap_grch38_chrX_65187585_65510120.json": {
+    "bytes": 2958,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:49:13.270448+00:00",
+    "sha256": "f1a6d466fbd0e01c2d0337c9d0c156ef1655c11b25d93528bd76417dfb9ff288",
+    "url": "https://rest.ensembl.org/overlap/region/human/X:65187585-65510120?feature=gene"
+  },
+  "ensembl/overlap_grch38_chrX_65187585_65530120.json": {
+    "bytes": 2958,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:49:13.864528+00:00",
+    "sha256": "9dbba5d6d53b8941242350cd900dbf5dbca2dc79e8284bfd751f868b9cccff61",
+    "url": "https://rest.ensembl.org/overlap/region/human/X:65187585-65530120?feature=gene"
+  },
+  "ensembl/overlap_grch38_chrX_65187585_65540120.json": {
+    "bytes": 2958,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:49:12.148610+00:00",
+    "sha256": "16eaa1d307661f38ead16925aee002108330105e86761fafbe666bb315ef4755",
+    "url": "https://rest.ensembl.org/overlap/region/human/X:65187585-65540120?feature=gene"
+  },
+  "ensembl/overlap_grch38_chrX_65187585_65570120.json": {
+    "bytes": 3381,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:49:09.785955+00:00",
+    "sha256": "1052699aad66d54e669f5078252f786a400bdf0e08bb5571037cf0ee3ceacbf3",
+    "url": "https://rest.ensembl.org/overlap/region/human/X:65187585-65570120?feature=gene"
+  },
+  "ensembl/overlap_grch38_chrX_65187585_65580120.json": {
+    "bytes": 3739,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:49:10.322513+00:00",
+    "sha256": "ee2d7e1a1e2c3bed8c281c0ef9b9707bd07e9ce249c0e2354363d306e1c2381d",
+    "url": "https://rest.ensembl.org/overlap/region/human/X:65187585-65580120?feature=gene"
+  },
+  "ensembl/overlap_grch38_chrX_65187585_66187622.json": {
+    "bytes": 9332,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:49:11.469798+00:00",
+    "sha256": "6dc5acb0041891d973ad5c612b94942108bfea51e9729b36188e30fc9b9066b7",
+    "url": "https://rest.ensembl.org/overlap/region/human/X:65187585-66187622?feature=gene"
+  },
+  "ensembl/overlap_grch38_chrX_65540120_65734576.json": {
+    "bytes": 1184,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:48:59.073227+00:00",
+    "sha256": "74fe0ba06ec66acd1cde73477510bc8788b6b20a8b789d51157fde23c3934dd9",
+    "url": "https://rest.ensembl.org/overlap/region/human/X:65540120-65734576?feature=gene"
+  },
+  "ensembl/overlap_grch38_chrX_65570120_65734576.json": {
+    "bytes": 761,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:48:53.290504+00:00",
+    "sha256": "7674608469b81ac175ac5c410ba536cfb1375d9ce3ed386af268733ce7bfd647",
+    "url": "https://rest.ensembl.org/overlap/region/human/X:65570120-65734576?feature=gene"
+  },
+  "ensembl/overlap_grch38_chrX_65580120_65734576.json": {
+    "bytes": 761,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:48:54.207156+00:00",
+    "sha256": "d586db30342e6c81ca31333c5a51cb8c91a1078f24183739cd983ab4c1244475",
+    "url": "https://rest.ensembl.org/overlap/region/human/X:65580120-65734576?feature=gene"
+  },
+  "ensembl/overlap_grch38_chrX_65730138_65734576.json": {
+    "bytes": 403,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:49:00.819973+00:00",
+    "sha256": "b96d6fa6141afddddffdfd3c89136c46682ff06ef48285376c35657b8878b5de",
+    "url": "https://rest.ensembl.org/overlap/region/human/X:65730138-65734576?feature=gene"
+  },
+  "ensembl/overlap_grch38_chrX_65734577_65967742.json": {
+    "bytes": 3123,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:50:21.363579+00:00",
+    "sha256": "0a2be485e0fb685092281c2648d112151768d7871c290ecb35711074387f2742",
+    "url": "https://rest.ensembl.org/overlap/region/human/X:65734577-65967742?feature=gene"
+  },
+  "ensembl/overlap_grch38_chrX_65967743_66010158.json": {
+    "bytes": 326,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:49:03.087356+00:00",
+    "sha256": "beb21eade9c8d06ea984e75d9847aaaa7a798dc216fcc183e683c00920d17119",
+    "url": "https://rest.ensembl.org/overlap/region/human/X:65967743-66010158?feature=gene"
+  },
+  "ensembl/overlap_grch38_chrX_65967743_66015158.json": {
+    "bytes": 715,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:49:01.895176+00:00",
+    "sha256": "5137e1d7152f53322d62c83b63e62c76ad257a401aa894fe7fa4a9b95cdaecd1",
+    "url": "https://rest.ensembl.org/overlap/region/human/X:65967743-66015158?feature=gene"
+  },
+  "ensembl/overlap_grch38_chrX_65967743_66020158.json": {
+    "bytes": 1096,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:49:05.171969+00:00",
+    "sha256": "58291d14b5b85be2e4793a3f6e51fc400509435962dbc85b965343c5ce7c489a",
+    "url": "https://rest.ensembl.org/overlap/region/human/X:65967743-66020158?feature=gene"
+  },
+  "ensembl/overlap_grch38_chrX_65967743_66030158.json": {
+    "bytes": 1540,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:49:05.826198+00:00",
+    "sha256": "7be27c28c996035ec5b79f17d7d570fd67e890ee82160cf38fa4902ef356c312",
+    "url": "https://rest.ensembl.org/overlap/region/human/X:65967743-66030158?feature=gene"
+  },
+  "ensembl/overlap_grch38_chrX_65967743_66210158.json": {
+    "bytes": 2797,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:49:04.576059+00:00",
+    "sha256": "481f07ca5c455f555ed92e3a4dda47011baa200ef6b5afbebdfa83d6e234beeb",
+    "url": "https://rest.ensembl.org/overlap/region/human/X:65967743-66210158?feature=gene"
+  },
+  "ensembl/overlap_grch38_chrX_65967743_66967742.json": {
+    "bytes": 4793,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:49:02.510922+00:00",
+    "sha256": "3fd004a7428464a6ed457d4f87ad8330b89f1c7298e9446ec668979782610dad",
+    "url": "https://rest.ensembl.org/overlap/region/human/X:65967743-66967742?feature=gene"
+  },
+  "europepmc/m10_PMC10379344_fulltext.xml.gz": {
+    "bytes": 24783,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T04:41:09.160799+00:00",
+    "sha256": "54c44a625454f6739d7386f1f3274a108c80763c31babc0906f6adc45a7a1294",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 138288,
+    "upstream_sha256": "bd2329a1e8952a494aad0d8448a8fb7bb913e155dd588441ffc4cf722d6fe13c",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10379344/fullTextXML"
+  },
+  "europepmc/m10_PMC10978947_fulltext.xml.gz": {
+    "bytes": 10480,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T05:31:05.483019+00:00",
+    "sha256": "bdb1de28bad484718aa2b8ab23706ba5eb3f136b3374dac9cfecceab6ecf2cfc",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 42524,
+    "upstream_sha256": "25d975500c557f7b41ef029c1a0bf305919db7f0b946b23937fe4eba80d8af47",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10978947/fullTextXML"
+  },
+  "europepmc/m10_PMC8826123_fulltext.xml.gz": {
+    "bytes": 12910,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T04:40:36.076416+00:00",
+    "sha256": "00d91bb63555249bce3f198cd6f75d7f7ef71ec1c162733acb40e3a02e3d0fab",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 53184,
+    "upstream_sha256": "30c87c3ecb069643ae125b76c8118ecdbcc77c555465299e81c87ed157ed83a0",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8826123/fullTextXML"
+  },
+  "europepmc/m10_search_q1_fbn2_p00.json.gz": {
+    "bytes": 105208,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T04:33:10.090318+00:00",
+    "sha256": "693f9122880d9c85ed957bc6a12a94abbd4a0cbe4b1c369609308e97fd2ac55d",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 539064,
+    "upstream_sha256": "e85df7caeae4e2f2aff3f1b0784427757d26406cf8f5a0905bb014fc8724bfbd",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28FBN2+OR+%22fibrillin-2%22+OR+%22fibrillin+2%22%29+AND+%28microdeletion+OR+%22whole+gene+deletion%22+OR+%22contiguous+gene%22+OR+%22interstitial+deletion%22%29+AND+HAS_ABSTRACT%3Ay&format=json&pageSize=100&resultType=core&cursorMark=%2A"
+  },
+  "europepmc/m10_search_q2_5q23_p00.json.gz": {
+    "bytes": 107801,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T04:33:22.139725+00:00",
+    "sha256": "a05dde01109844c8ee400507034d3f7232eb2bb4764cb643a2ec10c2b40c1b18",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 551561,
+    "upstream_sha256": "a96e8c68528ca852c1e9ee40aa5c771c12095642aa59016563d7e9052ba77b3f",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%225q23%22+OR+%225q23.2%22+OR+%225q23.3%22+OR+%225q22%22+OR+%225q31.1%22%29+AND+%28%22interstitial+deletion%22+OR+microdeletion%29+AND+%28%22chromosome+5%22+OR+5q%29+AND+HAS_ABSTRACT%3Ay&format=json&pageSize=100&resultType=core&cursorMark=%2A"
+  },
+  "evodevo/E-MTAB-6814-tpms_m10_loci.tsv.gz": {
+    "bytes": 70175,
+    "content_length_header": 89757820,
+    "filter": "rows whose first field is the Ensembl gene ID of a gene in the M10 loci: the chr5 interval of patient 260667 (both readings, results/m1/chr5_interval_gene_content.csv), the chrX interval of patient 262492 (both readings) and the genes in retained segments of disrupted or flanking contact domains (7 cell types); the header line is not part of this extract",
+    "http_status": 200,
+    "kept_lines": 284,
+    "retrieved_utc": "2026-11-30T04:23:13.181426+00:00",
+    "sha256": "9fdafd17d829e8e2390d5887da10cbc3a2c418be86501343a812e306f37696da",
+    "stored_as": "gzip of the lines kept by the filter",
+    "upstream_bytes": 89757820,
+    "upstream_lines": 58736,
+    "upstream_sha256": "92484a979fb8e262fe1f535b2b902ba8088310bbbec76969ba873b51d593f4be",
+    "url": "https://ftp.ebi.ac.uk/pub/databases/microarray/data/atlas/experiments/E-MTAB-6814/E-MTAB-6814-tpms.tsv"
+  },
+  "hic/GSE63525_GM12878_primary+replicate_Arrowhead_domainlist.txt.gz": {
+    "bytes": 248065,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:12:55.818193+00:00",
+    "sha256": "39a19ccf36b53f07ebb230ae027672f7cbaf0f9694994b4f8caaba85894a9d5e",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE63nnn/GSE63525/suppl/GSE63525_GM12878_primary+replicate_Arrowhead_domainlist.txt.gz"
+  },
+  "hic/GSE63525_HMEC_Arrowhead_domainlist.txt.gz": {
+    "bytes": 106482,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:15:22.959246+00:00",
+    "sha256": "0d98456a1c08fac282c6a2b332975016ab12609a469bf2086eeda3ec79992cc8",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE63nnn/GSE63525/suppl/GSE63525_HMEC_Arrowhead_domainlist.txt.gz"
+  },
+  "hic/GSE63525_HUVEC_Arrowhead_domainlist.txt.gz": {
+    "bytes": 110264,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:15:34.723920+00:00",
+    "sha256": "9239bcd0c53113e3908168016f7c282aa8b4d813e5c96d8c8d8f4506503538db",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE63nnn/GSE63525/suppl/GSE63525_HUVEC_Arrowhead_domainlist.txt.gz"
+  },
+  "hic/GSE63525_IMR90_Arrowhead_domainlist.txt.gz": {
+    "bytes": 200028,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:15:38.582787+00:00",
+    "sha256": "4dc8ec3bfdaa017134118fea2ab101466ead7f3412385cc0cf64e0f500c669da",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE63nnn/GSE63525/suppl/GSE63525_IMR90_Arrowhead_domainlist.txt.gz"
+  },
+  "hic/GSE63525_K562_Arrowhead_domainlist.txt.gz": {
+    "bytes": 155527,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:15:42.356414+00:00",
+    "sha256": "c4f2e727abc190212802dd977c9a0c885d03bbbd708664e176ea3fe927315989",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE63nnn/GSE63525/suppl/GSE63525_K562_Arrowhead_domainlist.txt.gz"
+  },
+  "hic/GSE63525_KBM7_Arrowhead_domainlist.txt.gz": {
+    "bytes": 129749,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:15:53.039370+00:00",
+    "sha256": "1d44dae01cd1c0e1bd52b000aef8056e0ea13bc7fe641d5649405494d5f21795",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE63nnn/GSE63525/suppl/GSE63525_KBM7_Arrowhead_domainlist.txt.gz"
+  },
+  "hic/GSE63525_NHEK_Arrowhead_domainlist.txt.gz": {
+    "bytes": 156576,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-30T02:16:05.242931+00:00",
+    "sha256": "b4cfcc1f6302d41306431ec216ee435c69a7e7a359fc2b91bd1156bcc2dc4f5d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE63nnn/GSE63525/suppl/GSE63525_NHEK_Arrowhead_domainlist.txt.gz"
+  }
+}

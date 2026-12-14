@@ -1,0 +1,44 @@
+{
+  "step": "M10",
+  "question": "Does the chr5 deletion of DECIPHER patient 260667 act through position effects or non-coding genes, and what does the same analysis say about the chrX deletion of patient 262492?",
+  "primary_test": "ECM-BMP dosage cluster: in independent chr5 deletions that include FBN2 (patient 260667 excluded), scoliosis is more frequent when SMAD5, TGFBI or P4HA2 is co-deleted than when none of them is. Fisher exact test, one-sided (odds of scoliosis higher in the co-deleted group); effect = conditional maximum-likelihood odds ratio.",
+  "direction": "one-sided: odds ratio > 1 (scoliosis more frequent with co-deletion)",
+  "design_logged_utc": "2026-11-30T01:22:30Z",
+  "n_total": 8,
+  "n_by_group": {
+    "exposed_informative": 2,
+    "control_informative": 6,
+    "exposed_all_units": 6,
+    "control_all_units": 28
+  },
+  "table": {
+    "exposed_scoliosis": 0,
+    "exposed_no_scoliosis_term": 2,
+    "control_scoliosis": 1,
+    "control_no_scoliosis_term": 5
+  },
+  "effect_name": "conditional maximum-likelihood odds ratio (exposed vs control)",
+  "effect": null,
+  "ci95": [
+    null,
+    null
+  ],
+  "p_value": null,
+  "outcome": "not assessable",
+  "reason_if_not_assessable": "fewer than 5 independent deletions with informative phenotype data in the exposed group (exposed 2, control 6)",
+  "min_per_group": 5,
+  "covariate_adjusted": false,
+  "sources": {
+    "ClinVar": "assessed (variant_summary extract and record XML)",
+    "DECIPHER open access": "not assessed (site refuses automated clients; robots.txt disallows patient and search paths)",
+    "published case reports": "assessed through Europe PMC: 145 records screened, 1 case admitted"
+  },
+  "caveats": [
+    "Phenotype terms in public copy-number records are incomplete: absence of a scoliosis term is not absence of scoliosis.",
+    "Deletion size is confounded with gene content: exposed deletions must reach from FBN2 to at least P4HA2 (about 3.5 Mb apart).",
+    "Intragenic FBN2 deletions may act as dominant-negative alleles (congenital contractural arachnodactyly), so the control group is heterogeneous.",
+    "DECIPHER open-access records were not assessed (the site refuses automated clients and disallows the patient and search paths).",
+    "Case reports that give cytobands only could not be assigned to a group under the pre-set rule and are not in the table.",
+    "Scoliosis onset is age dependent; records of infants or fetuses can be negative because of age."
+  ]
+}

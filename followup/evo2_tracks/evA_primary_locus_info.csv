@@ -1,0 +1,5 @@
+gene,gwas_rows_in_window,gwas_sig_in_window,panel_matched,panel_matched_sig,dropped_defective,dropped_defective_sig,lead_id,lead_pos,lead_p,lead_is_hint,n_cases,n_sig_r2_lt_thr
+ADGRG6,3014,115,2195,109,0,0,6:142653898:A:G,142653898,3.506e-20,True,38,71
+BNC2,4573,69,3242,60,0,0,9:16690612:G:C,16690612,2.19e-17,True,28,32
+LBX1,2520,113,1736,105,0,0,10:102979207:T:C,102979207,2.009e-82,True,1,104
+CDH13,5739,34,4401,30,0,0,16:82894817:G:A,82894817,8.694e-09,True,29,1

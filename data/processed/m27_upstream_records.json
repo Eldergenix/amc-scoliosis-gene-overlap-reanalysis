@@ -1,0 +1,108 @@
+{
+ "ais_eur": [
+  {
+   "bytes": 122437859,
+   "last_modified": "Wed, 17 Jun 2026 04:58:51 GMT",
+   "md5": "ff19b75efae12c582e87c5054643b073",
+   "md5_verified_against_publisher": true,
+   "retrieved_utc": "2026-11-30T18:26:11+00:00",
+   "sha256": "4fbcde429a98ed02443510af800c4ec1b6f1a49f169118cdd6d279f9adb6ac16",
+   "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90179001-GCST90180000/GCST90179478/GCST90179478_buildGRCh37.tsv.gz"
+  },
+  {
+   "bytes": 122437859,
+   "last_modified": "Wed, 17 Jun 2026 04:58:51 GMT",
+   "md5": "ff19b75efae12c582e87c5054643b073",
+   "md5_verified_against_publisher": true,
+   "retrieved_utc": "2026-11-30T20:00:38+00:00",
+   "sha256": "4fbcde429a98ed02443510af800c4ec1b6f1a49f169118cdd6d279f9adb6ac16",
+   "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90179001-GCST90180000/GCST90179478/GCST90179478_buildGRCh37.tsv.gz"
+  }
+ ],
+ "ais_jp": [
+  {
+   "bytes": 217991744,
+   "last_modified": "Tue, 01 Oct 2019 23:02:24 GMT",
+   "md5": "31c702165df7e29ba49923f8a30febeb",
+   "md5_verified_against_publisher": true,
+   "retrieved_utc": "2026-11-30T18:34:32+00:00",
+   "sha256": "684519c2af37f297d0a5ede4f5f995e3c22f13256d66a452d2854bd9090f4a83",
+   "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST008001-GCST009000/GCST008789/AIS_ImputationMETA.RSQR03_MAF005.txt.gz"
+  },
+  {
+   "bytes": 217991744,
+   "last_modified": "Tue, 01 Oct 2019 23:02:24 GMT",
+   "md5": "31c702165df7e29ba49923f8a30febeb",
+   "md5_verified_against_publisher": true,
+   "retrieved_utc": "2026-11-30T20:03:09+00:00",
+   "sha256": "684519c2af37f297d0a5ede4f5f995e3c22f13256d66a452d2854bd9090f4a83",
+   "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST008001-GCST009000/GCST008789/AIS_ImputationMETA.RSQR03_MAF005.txt.gz"
+  }
+ ],
+ "alm": [
+  {
+   "bytes": 419909069,
+   "last_modified": "Wed, 08 Dec 2021 16:13:36 GMT",
+   "md5": "1dcc733e167e3b1dac5841ad50d3fc0b",
+   "md5_verified_against_publisher": true,
+   "retrieved_utc": "2026-11-30T18:41:33+00:00",
+   "sha256": "6f9acef032690bcb4d89c9f8e6e1e7b279e28ea7749987fec51f04f06292bf11",
+   "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90000001-GCST90001000/GCST90000025/harmonised/33097823-GCST90000025-EFO_0004980-Build37.f.tsv.gz"
+  }
+ ],
+ "bmi": [
+  {
+   "bytes": 464118296,
+   "last_modified": "Thu, 09 Oct 2025 01:52:48 GMT",
+   "md5": "27d63e97431eb62640b0b68ec49f90d9",
+   "md5_verified_against_publisher": true,
+   "retrieved_utc": "2026-11-30T18:58:16+00:00",
+   "sha256": "f55bb2f9ecd5efba9c655c597eb56b228085d6736e2c8e040a9d81f296174ca5",
+   "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90691001-GCST90692000/GCST90691769/GCST90691769.tsv.gz"
+  }
+ ],
+ "ebmd": [
+  {
+   "bytes": 477256721,
+   "last_modified": "Thu, 14 Feb 2019 16:03:44 GMT",
+   "md5": "1dc1ed023b57779515f76e95ea06d7c7",
+   "md5_verified_against_publisher": false,
+   "retrieved_utc": "2026-11-30T18:47:54+00:00",
+   "sha256": "bb5fa6e079a06f9129ae37f94f11f1feb90bb04f995f3c4544a4e6ac3f8fc4ac",
+   "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST006001-GCST007000/GCST006979/Biobank2-British-Bmd-As-C-Gwas-SumStats.txt.gz"
+  }
+ ],
+ "grip_l": [
+  {
+   "bytes": 465050247,
+   "last_modified": "Thu, 09 Oct 2025 00:33:56 GMT",
+   "md5": "dfc9cf07fae1a84032daf95cbf433458",
+   "md5_verified_against_publisher": true,
+   "retrieved_utc": "2026-11-30T20:11:12+00:00",
+   "sha256": "accc30ffc6075bbd3d7f31a1732adc355fc60ccd2f11f18d4f81b047963e51a0",
+   "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90691001-GCST90692000/GCST90691860/GCST90691860.tsv.gz"
+  }
+ ],
+ "grip_r": [
+  {
+   "bytes": 465032247,
+   "last_modified": "Thu, 09 Oct 2025 01:51:23 GMT",
+   "md5": "4d7e808075fde522a1ebf2dd66b6bbd8",
+   "md5_verified_against_publisher": true,
+   "retrieved_utc": "2026-11-30T18:31:57+00:00",
+   "sha256": "20e5b14e3c79d6504d6421e00498d35f5f21a5b9426e52d10bf0e99bb39d1a42",
+   "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90691001-GCST90692000/GCST90691861/GCST90691861.tsv.gz"
+  }
+ ],
+ "height": [
+  {
+   "bytes": 464248667,
+   "last_modified": "Wed, 08 Oct 2025 23:41:58 GMT",
+   "md5": "fa496e6cec31aa2f63dfc3eb8e23e9f1",
+   "md5_verified_against_publisher": true,
+   "retrieved_utc": "2026-11-30T18:53:09+00:00",
+   "sha256": "a2550e032809e8029f9f9bf1533ec1ea8f0e4610acdaa38e51810d9cbc68060f",
+   "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90691001-GCST90692000/GCST90691864/GCST90691864.tsv.gz"
+  }
+ ]
+}

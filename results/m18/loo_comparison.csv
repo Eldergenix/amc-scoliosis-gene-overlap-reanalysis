@@ -1,0 +1,3 @@
+model,elpd_loo,se,p_loo,pareto_k_max,n_pareto_k_gt_0.7,elpd_diff_to_full,se_diff,auroc_in_sample_posterior_mean,auroc_loo_predictive
+full,-268.3121394,7.856435116,19.08176327,0.5397834925,0,0,0,0.7605976664,0.6941996139
+covariates_only,-301.9797587,3.502942419,5.100006793,0.2587583728,0,-33.66761926,7.238676387,0.5829346093,0.5473012675

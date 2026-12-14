@@ -1,0 +1,102 @@
+{
+ "_calibration_summary": {
+  "kind": "bookkeeping (not a target)",
+  "met": true,
+  "observed": {
+   "fraction_of_Pi_F_WT_x_Pi_pass_grid_with_all_targets": 0.30128205128205127,
+   "fraction_of_global_samples_with_all_targets": 0.53,
+   "parameters_changed_after_first_run": 0,
+   "parameters_set_with_the_targets_in_mind": [
+    "Pi_F_WT",
+    "Pi_pass",
+    "beta (MYH3_gain)",
+    "a_nmj (CHRNA1_loss)"
+   ],
+   "range_where_target_holds_a_CHRNA1": [
+    0.0,
+    0.3
+   ],
+   "range_where_target_holds_beta_MYH3": [
+    1.8,
+    3.0
+   ],
+   "range_where_targets_hold_Pi_F_WT": [
+    0.9,
+    1.3
+   ],
+   "range_where_targets_hold_Pi_pass": [
+    0.2,
+    0.6
+   ]
+  }
+ },
+ "buckling_load_within_1pct_modes_1_to_3_N60": {
+  "kind": "verified mathematics",
+  "met": true,
+  "observed": 0.002054477199,
+  "threshold": "max abs(relative error) < 0.01"
+ },
+ "chrna1_uncontrolled_cobb_ge_20deg": {
+  "kind": "calibration",
+  "met": true,
+  "note": "CALIBRATION target, not validation: Pi_F_WT, Pi_pass, the MYH3 gain and the CHRNA1 residual activation were set by hand calculation so that this behaviour occurs; no parameter was changed after the first run.",
+  "observed": 91.7792,
+  "threshold": "Cobb(T) >= 20.0 deg"
+ },
+ "mode_switch_at_kbar_4_pm_0.1_N60": {
+  "kind": "verified mathematics",
+  "met": true,
+  "observed": 3.995433331,
+  "threshold": "abs(kbar_switch - 4) <= 0.1"
+ },
+ "myh3_chrna1_distinct_mechanisms": {
+  "kind": "calibration",
+  "met": true,
+  "note": "CALIBRATION target, not validation: Pi_F_WT, Pi_pass, the MYH3 gain and the CHRNA1 residual activation were set by hand calculation so that this behaviour occurs; no parameter was changed after the first run.",
+  "observed": {
+   "chrna1_Pi_E": 0.189809,
+   "chrna1_Pi_ax": 0.5,
+   "chrna1_fusion": 0.00308611,
+   "myh3_Pi_E": 1.07889,
+   "myh3_Pi_ax": 2.3,
+   "myh3_fusion": 0.966507,
+   "wt_Pi_ax": 1.3
+  },
+  "threshold": "MYH3: Pi_ax above wild type with Pi_E(T) >= 0.9; CHRNA1: Pi_ax below wild type with Pi_E(T) < 0.5"
+ },
+ "myh3_optimized_cobb_lt_10deg": {
+  "kind": "calibration",
+  "met": true,
+  "note": "Follows from the model structure: any dose that returns beta (1 - u) into the wild-type corridor restores the wild-type behaviour.",
+  "observed": 9.866255851767384,
+  "threshold": "Cobb(T) < 10.0 deg under the optimized inhibitor schedule"
+ },
+ "myh3_optimized_fusion_lt_0.10": {
+  "kind": "calibration",
+  "met": true,
+  "note": "See myh3_optimized_cobb_lt_10deg.",
+  "observed": 4.686257909614078e-06,
+  "threshold": "max fusion < 0.1 under the optimized inhibitor schedule"
+ },
+ "myh3_uncontrolled_cobb_ge_20deg": {
+  "kind": "calibration",
+  "met": true,
+  "note": "CALIBRATION target, not validation: Pi_F_WT, Pi_pass, the MYH3 gain and the CHRNA1 residual activation were set by hand calculation so that this behaviour occurs; no parameter was changed after the first run.",
+  "observed": 67.255,
+  "threshold": "Cobb(T) >= 20.0 deg"
+ },
+ "wt_cobb_lt_5deg": {
+  "kind": "calibration",
+  "met": true,
+  "note": "CALIBRATION target, not validation: Pi_F_WT, Pi_pass, the MYH3 gain and the CHRNA1 residual activation were set by hand calculation so that this behaviour occurs; no parameter was changed after the first run.",
+  "observed": 0.698036,
+  "threshold": "Cobb(T) < 5.0 deg"
+ },
+ "wt_fusion_lt_0.05": {
+  "kind": "calibration",
+  "met": true,
+  "note": "CALIBRATION target, not validation: Pi_F_WT, Pi_pass, the MYH3 gain and the CHRNA1 residual activation were set by hand calculation so that this behaviour occurs; no parameter was changed after the first run.",
+  "observed": 2.40222e-10,
+  "threshold": "max fusion < 0.05"
+ }
+}

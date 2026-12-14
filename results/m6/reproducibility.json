@@ -1,0 +1,56 @@
+{
+ "description": "Re-run of the runners M0-M5 after moving results/ and data/processed/ away. Only the files listed under 'reused_not_regenerated' were copied back before the run. SHA-256 of every file compared with the build before the re-run.",
+ "utc_finished": "10:37:20 2026-11-29",
+ "runner_failures": 0,
+ "runner_seconds": {
+  "m0": 22,
+  "m1": 907,
+  "m2": 658,
+  "m3": 63,
+  "m4": 1157,
+  "m5": 8
+ },
+ "files_before": 89,
+ "files_after": 83,
+ "identical": 83,
+ "changed": [],
+ "changed_explained": {},
+ "new_after": [],
+ "missing_after": [
+  "data/processed/cov_gnomad_constraint_by_ensg.parquet",
+  "data/processed/cov_gnomad_v2_constraint_by_ensg.parquet",
+  "data/processed/cov_gtex_expression_by_ensg.parquet",
+  "data/processed/cov_pubmed_counts_by_entrez.parquet",
+  "data/processed/interactome_W_notm040.npz",
+  "data/processed/interactome_nodes_notm040.parquet"
+ ],
+ "removed_before_rerun": {
+  "data/processed/cov_gnomad_constraint_by_ensg.parquet": "orphan intermediate written during interactive work in M0/M1; no runner writes it. M1 read two of the cov_* tables; it now parses the cached raw files instead (tables verified equal). The notm040 interactome files belong to the sensitivity networks, whose cross-validation was not run.",
+  "data/processed/cov_gnomad_v2_constraint_by_ensg.parquet": "orphan intermediate written during interactive work in M0/M1; no runner writes it. M1 read two of the cov_* tables; it now parses the cached raw files instead (tables verified equal). The notm040 interactome files belong to the sensitivity networks, whose cross-validation was not run.",
+  "data/processed/cov_gtex_expression_by_ensg.parquet": "orphan intermediate written during interactive work in M0/M1; no runner writes it. M1 read two of the cov_* tables; it now parses the cached raw files instead (tables verified equal). The notm040 interactome files belong to the sensitivity networks, whose cross-validation was not run.",
+  "data/processed/cov_pubmed_counts_by_entrez.parquet": "orphan intermediate written during interactive work in M0/M1; no runner writes it. M1 read two of the cov_* tables; it now parses the cached raw files instead (tables verified equal). The notm040 interactome files belong to the sensitivity networks, whose cross-validation was not run.",
+  "data/processed/interactome_W_notm040.npz": "orphan intermediate written during interactive work in M0/M1; no runner writes it. M1 read two of the cov_* tables; it now parses the cached raw files instead (tables verified equal). The notm040 interactome files belong to the sensitivity networks, whose cross-validation was not run.",
+  "data/processed/interactome_nodes_notm040.parquet": "orphan intermediate written during interactive work in M0/M1; no runner writes it. M1 read two of the cov_* tables; it now parses the cached raw files instead (tables verified equal). The notm040 interactome files belong to the sensitivity networks, whose cross-validation was not run."
+ },
+ "reused_not_regenerated": {
+  "data/processed/gwas_gene_level_GCST006902.parquet": "gene-level GWAS intermediate; its raw summary-statistics file is not in the repository",
+  "data/processed/gwas_gene_level_GCST008789.parquet": "gene-level GWAS intermediate; its raw summary-statistics file is not in the repository",
+  "data/processed/gwas_gene_level_GCST90179478.parquet": "gene-level GWAS intermediate; its raw summary-statistics file is not in the repository",
+  "data/processed/gwas_qc_GCST006902.json": "gene-level GWAS intermediate; its raw summary-statistics file is not in the repository",
+  "data/processed/gwas_qc_GCST008789.json": "gene-level GWAS intermediate; its raw summary-statistics file is not in the repository",
+  "data/processed/gwas_qc_GCST90179478.json": "gene-level GWAS intermediate; its raw summary-statistics file is not in the repository",
+  "data/processed/ld_score_probe.json": "recorded outcome of the LD-score download probe (a network observation, kept so that re-runs are offline and deterministic)"
+ },
+ "regenerated": 76,
+ "regenerated_identical": 76,
+ "not_regenerated": 7,
+ "earlier_overwrite_rerun": {
+  "identical": 89,
+  "changed": 0,
+  "note": "first re-run without emptying the folders; 13 files were not rewritten, which exposed the orphan intermediates"
+ },
+ "changes_after_the_rerun": {
+  "results/m4/m4_rod_params.yaml": "citation text of one parameter corrected in configs/m4_rod_params.yaml (week-33 source); M4 was re-run afterwards and this copy of the configuration was the only one of 85 hashed files that changed",
+  "results/m6/network_absence_breakdown.json": "new file written by scripts/network_absence.py"
+ }
+}

@@ -1,0 +1,24 @@
+{
+  "clingen/clingen_gene_validity.csv.gz": {
+    "bytes": 228107,
+    "content_length_header": null,
+    "http_status": 200,
+    "retrieved_utc": "2026-11-29T22:48:19.807011+00:00",
+    "sha256": "445aeb28032275adc58fa8ae97005995e942b241bdff26a296641b72fb15499d",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 1142445,
+    "upstream_sha256": "c223acfd441e126dd7eb2cd58368a0d3513f88d60b4a38eaa39b31cdcc39141e",
+    "url": "https://search.clinicalgenome.org/kb/gene-validity/download"
+  },
+  "gencc/gencc_submissions.tsv.gz": {
+    "bytes": 5316765,
+    "content_length_header": "27536251",
+    "http_status": 200,
+    "retrieved_utc": "2026-11-29T22:48:16.666046+00:00",
+    "sha256": "9174a3ce7a0ae93322cb18ce281a1e942ae2674fa14bd401a6e0c58c2ac4f7c6",
+    "stored_as": "gzip of the complete body",
+    "upstream_bytes": 27536251,
+    "upstream_sha256": "21367bbba6500e0910bd76330fd479a3d77a4ba965de959029c3669d3b152830",
+    "url": "https://thegencc.org/download/action/submissions-export-tsv"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "caveats": [
+    "The classes differ in target class: passing drugs are mostly kinase inhibitors (FGFR2, AKT1 gain of function), rejected drugs mostly ion-channel and receptor blockers; a difference can reflect drug class or transcriptional potency instead of the sign filter.",
+    "L1000 profiles come from cancer and other cell lines, not from muscle, bone or stromal cells of patients.",
+    "The M5 classes refer to congenital single-gene mechanisms; the scored signatures are idiopathic scoliosis tissue contrasts (one is confounded with age, one uses concave-side samples only, two rely on gene symbols).",
+    "Only compounds profiled in LINCS phase II (GEO GSE70138, 1,796 compounds) can be scored; phase I (GSE92742) was not retrieved.",
+    "'SAFE' in M5 is a sign statement only; nothing here is treatment guidance.",
+    "Differential expression uses a numpy re-implementation of voom / limma that was not compared with the R packages.",
+    "The M0 gene covariates do not apply (unit = drug, no intersection versus AMC-only gene contrast)."
+  ],
+  "ci95": [
+    null,
+    null
+  ],
+  "covariate_adjusted": false,
+  "design_logged_utc": "2026-11-30T12:14:05+00:00",
+  "direction": "one-sided: passing drugs have higher reversal scores than rejected drugs",
+  "effect": null,
+  "effect_name": "AUROC (probability that a passing drug has a higher reversal score than a rejected drug)",
+  "n_by_group": {
+    "passing": 7,
+    "rejected": 44
+  },
+  "n_total": 51,
+  "outcome": "not assessable",
+  "p_value": null,
+  "primary_test": "Unit = drug (ChEMBL ID, M5 database rows). Outcome = mean over the qualifying AIS-versus-reference signatures of the drug's standardised reversal score (-Spearman correlation between the disease moderated t and the L1000 level-5 z-scores on the landmark genes; highest dose per cell line, median over cell lines; GEO GSE70138). Classes on the scoliosis-annotated AMC genes: passing = at least one SAFE row and no REJECTED row; rejected = the reverse; drugs in both classes excluded. Mann-Whitney U, one-sided (passing drugs reverse more), p by 200,000 label permutations (seed 42); effect = AUROC with a bootstrap 95 % interval; at least 10 scored drugs per class, otherwise not assessable.",
+  "qualifying_signatures": [],
+  "question": "Do drugs that pass the M5 sign filter reverse disease expression signatures more than drugs the filter rejects?",
+  "reason_if_not_assessable": "fewer than 10 scored drugs in a class on every AIS-versus-reference signature (passing 7, rejected 44 scored drugs)",
+  "step": "M24"
+}

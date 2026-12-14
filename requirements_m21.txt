@@ -1,0 +1,24 @@
+# M21 - additions to the software stack (all free and open source).
+#
+# 1. Conda environment `amcsc`: NO package added. `amc_sc.m21.run()` and tests/test_m21.py use only the pinned
+#    packages of requirements.txt (numpy, scipy, pandas, pyarrow, statsmodels, biopython).
+#
+# 2. Separate conda environment `m21-stab` (conda-forge, Python 3.11.18, osx-arm64), needed ONLY to regenerate the
+#    ThermoMPNN tables data/processed/m21_hub_thermompnn.csv, m21_s669_thermompnn.csv and
+#    m21_thermompnn_ssm_MYH3.parquet with amc_sc.m21_predict.run_thermompnn_hub() / run_thermompnn_s669():
+pytorch==2.15.0        # CPU build (conda-forge)
+numpy==2.4.6
+pandas==3.1.1
+pyarrow==26.0.1
+biopython==1.88
+omegaconf==2.4.0
+scipy==1.17.1
+tqdm==4.70.1
+#
+# 3. Third-party source code used as data (cached under data/raw/external/, hashes in data/raw/MANIFEST.json):
+#    ThermoMPNN  github.com/Kuhlman-Lab/ThermoMPNN   commit 370f76ec62bd929f7425e311d8df04a0d094990f  (MIT)
+#                files: transfer_model.py, model_utils.py, protein_mpnn_utils.py, models/thermoMPNN_default.pt,
+#                vanilla_model_weights/v_48_020.pt, data_all/testing/s669_clean_dir.csv
+#    EvoEF2      github.com/tommyhuangthu/EvoEF2     commit 38df01d305ed728ef067c3e0d22072058f33e255  (MIT LICENSE file)
+#                built outside the repository with:  g++ -O3 -ffast-math -o EvoEF2 src/*.cpp   (Apple clang, arm64)
+#                the executable path is passed to amc_sc.m21_predict.run_evoef2_hub(exe) / run_evoef2_s669(exe)

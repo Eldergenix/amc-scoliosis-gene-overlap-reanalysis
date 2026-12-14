@@ -1,0 +1,37 @@
+{
+ "note": "SHA-256 of every file under results/m19/ after two executions of each stage of amc_sc.m19.run() from scratch (seed 42). Recorded by the track after the runs; not produced by run() itself.",
+ "run_1": {
+  "control_schedules.csv": "10807ec8fb1029d463ca0c1776c34c47ef4aaf816cc9c5178e663f62a9d8fd99",
+  "critical_rate_asymptotic_vs_numeric.csv": "f7b7875bef56bcd181e7a32367d36ae68a33c5fa5555430a6bf75c0ed2467155",
+  "kramers_escape.csv": "3638a4f055eb4a7369e0f497e5624859235203c8a39bfaa0c0da4feec38c402a",
+  "m19_primary_test.json": "4095f2af8b497f0b4276f0666050cd490542ffbe8a54de81027ca177a242d602",
+  "penetrance_curve.csv": "0cedd1311013fbb4417513d71fb4e1e1a71c94e00973cde2e56bf99227acdc34",
+  "pontryagin_costates.csv": "519b116be2b20e1caf84c7a52c3688777d9d1e675cc2b9dc30ebe0c7076a2ca1",
+  "pontryagin_vs_numeric.json": "9db6fae7b5fa438672aafdf7cd9d919482cad1b221f55765dddb320cf60b6a29",
+  "predictions.csv": "880c942acc2f80d8ea9bf0666904bdf3a6e3c3a5278468bf8d056acf3f6f64c0",
+  "stochastic_convergence.csv": "9d87cab7f7be9bcfa5bf190f6ad1d60e7c7898b27e3bd825ed45eb6203ee9e20",
+  "stochastic_full_rod_spot_check.csv": "ad4a257022b21c0f9a38d8f7dd9fd834f5614acd31e452f6164cb0f28a873286",
+  "stochastic_summary.json": "22f132cf65d80326b9b05beacb28ef228c8f69a0f2ffdff9ed07b48a064956a8",
+  "tipping_fusion_rule_check.csv": "cdd036c41a424bbc12092bc59af1104012997d759616f9421024d8242b7456ff",
+  "tipping_gate_summary.json": "c3088712621411204634e74e7357cc3988d47a443a1b785b6bd643d69e768656",
+  "tipping_rise_times_raw.csv": "559d78aa227753d667b7fd40d2f344c9fbe175f4c2f424ce977943fcb6aaf551",
+  "tipping_thresholds_raw.csv": "cdf11c70bdaf653acbc64174ff37e22a58cb5da5d40b1e7cd39cc45e662e2b75"
+ },
+ "run_2": {
+  "control_schedules.csv": "10807ec8fb1029d463ca0c1776c34c47ef4aaf816cc9c5178e663f62a9d8fd99",
+  "critical_rate_asymptotic_vs_numeric.csv": "f7b7875bef56bcd181e7a32367d36ae68a33c5fa5555430a6bf75c0ed2467155",
+  "kramers_escape.csv": "3638a4f055eb4a7369e0f497e5624859235203c8a39bfaa0c0da4feec38c402a",
+  "m19_primary_test.json": "4095f2af8b497f0b4276f0666050cd490542ffbe8a54de81027ca177a242d602",
+  "penetrance_curve.csv": "0cedd1311013fbb4417513d71fb4e1e1a71c94e00973cde2e56bf99227acdc34",
+  "pontryagin_costates.csv": "519b116be2b20e1caf84c7a52c3688777d9d1e675cc2b9dc30ebe0c7076a2ca1",
+  "pontryagin_vs_numeric.json": "9db6fae7b5fa438672aafdf7cd9d919482cad1b221f55765dddb320cf60b6a29",
+  "predictions.csv": "880c942acc2f80d8ea9bf0666904bdf3a6e3c3a5278468bf8d056acf3f6f64c0",
+  "stochastic_convergence.csv": "9d87cab7f7be9bcfa5bf190f6ad1d60e7c7898b27e3bd825ed45eb6203ee9e20",
+  "stochastic_full_rod_spot_check.csv": "ad4a257022b21c0f9a38d8f7dd9fd834f5614acd31e452f6164cb0f28a873286",
+  "stochastic_summary.json": "22f132cf65d80326b9b05beacb28ef228c8f69a0f2ffdff9ed07b48a064956a8",
+  "tipping_fusion_rule_check.csv": "cdd036c41a424bbc12092bc59af1104012997d759616f9421024d8242b7456ff",
+  "tipping_gate_summary.json": "c3088712621411204634e74e7357cc3988d47a443a1b785b6bd643d69e768656",
+  "tipping_rise_times_raw.csv": "559d78aa227753d667b7fd40d2f344c9fbe175f4c2f424ce977943fcb6aaf551",
+  "tipping_thresholds_raw.csv": "cdf11c70bdaf653acbc64174ff37e22a58cb5da5d40b1e7cd39cc45e662e2b75"
+ }
+}

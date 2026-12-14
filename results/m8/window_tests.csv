@@ -1,0 +1,8 @@
+test,covariate_adjusted,n,n_intersection,n_amc_only,df,statistic,or,or_ci_low,or_ci_high,p_uncorrected,label
+"peak window (categories) vs partition, chi-square of independence",False,436,227,209,4,6.41650299,,,,0.1701279878,"secondary, uncorrected"
+"peak window dummies (reference: W1 embryonic (4-8 wpc)), penalized LR in the Firth model",False,436,227,209,4,6.291983079,,,,0.178378146,"secondary, uncorrected"
+"peak window dummies (reference: W1 embryonic (4-8 wpc)), penalized LR in the Firth model",True,436,227,209,4,7.868986284,,,,0.09649701719,"secondary, uncorrected"
+"peak in a prenatal window (W1-W3) vs postnatal (W4-W5), odds ratio",False,436,227,209,1,,1.92142171,1.0896852,3.388007277,0.02109332878,"secondary, uncorrected"
+"peak in a prenatal window (W1-W3) vs postnatal (W4-W5), odds ratio",True,436,227,209,1,,2.050050726,1.12216257,3.745186386,0.01664275098,"secondary, uncorrected"
+"prenatal-bias index, odds ratio per SD",False,436,227,209,1,,1.288576703,1.058789477,1.568234247,0.009338755697,"secondary, uncorrected"
+"prenatal-bias index, odds ratio per SD",True,436,227,209,1,,1.240011838,1.003232765,1.532674582,0.04056116372,"secondary, uncorrected"

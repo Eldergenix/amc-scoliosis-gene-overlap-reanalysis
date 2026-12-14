@@ -1,0 +1,33 @@
+{
+ "note": "SHA-256 of every file under results/m22/ after two complete executions of amc_sc.m22.run() (seed 42): run_1 wrote results/m22/, run_2 wrote a separate directory (scripts/run_m22.py --out). Recorded by the track after the runs; not produced by run() itself.",
+ "run_1": {
+  "chain_predictions.csv": "87f12747f1473ceec107a86c0e10ff1df42a95e6eac0408a7ef1e94b63142ab8",
+  "literature_screening.csv": "ffebf10ea2e5e9cd7658ff54996cd06e3be0b8974c8d0ccb9d067b2939010eb0",
+  "m22_primary_test.json": "de8a2e1cc0a6dad3d811b548008b79ef16a9446d2b092f526d5e1ae5626aae7c",
+  "predictions.csv": "63864fd4ad5137a212ad0ca0dff53bd96436122a825e14d68b9e47560850b33d",
+  "sources_not_modelled.csv": "791beb6535460fa7d2bf682081fe1b20112c0cfae3a0ea2224ee0cb3a98e0531",
+  "stability_entry_predictions.csv": "efdd645805516a90785ccf52b80e15dc767774a063051f3b4c10f821997e3167",
+  "stability_kinetics_link.csv": "e63577920dc0ac561cf6b956b703708935066d47133bb85e0d934b075b8d458f",
+  "uncertainty_by_link.csv": "d1314c88b4a9bc8277d86f032b1729d2cd4d9ed0cf3dca53b726ab8f96878369",
+  "uncertainty_summary.csv": "e71d2e24d80ccb532b75b5a19b9a1ca16436db9e2086c24de607e977620ba985",
+  "validation_pairs.csv": "55aaf7a4cd3edf4b5781ec7f090ae8e418717982e528b39772f46623bf794a70",
+  "validation_summary.json": "8d83ea868e2b626033f2c9a7de20fef3dc1d8b2d6cd79238d22fa821e6e9e24a",
+  "variant_kinetics_sources.csv": "90634d0d41e6592e7ffc55518af32eb7fe17ace52abbf619d7182513884d3994",
+  "xbridge_verification.json": "6cdd9a7854e7c91d9497596da34296b980cb54029cc29e638906efac68cd263a"
+ },
+ "run_2": {
+  "chain_predictions.csv": "87f12747f1473ceec107a86c0e10ff1df42a95e6eac0408a7ef1e94b63142ab8",
+  "literature_screening.csv": "ffebf10ea2e5e9cd7658ff54996cd06e3be0b8974c8d0ccb9d067b2939010eb0",
+  "m22_primary_test.json": "de8a2e1cc0a6dad3d811b548008b79ef16a9446d2b092f526d5e1ae5626aae7c",
+  "predictions.csv": "63864fd4ad5137a212ad0ca0dff53bd96436122a825e14d68b9e47560850b33d",
+  "sources_not_modelled.csv": "791beb6535460fa7d2bf682081fe1b20112c0cfae3a0ea2224ee0cb3a98e0531",
+  "stability_entry_predictions.csv": "efdd645805516a90785ccf52b80e15dc767774a063051f3b4c10f821997e3167",
+  "stability_kinetics_link.csv": "e63577920dc0ac561cf6b956b703708935066d47133bb85e0d934b075b8d458f",
+  "uncertainty_by_link.csv": "d1314c88b4a9bc8277d86f032b1729d2cd4d9ed0cf3dca53b726ab8f96878369",
+  "uncertainty_summary.csv": "e71d2e24d80ccb532b75b5a19b9a1ca16436db9e2086c24de607e977620ba985",
+  "validation_pairs.csv": "55aaf7a4cd3edf4b5781ec7f090ae8e418717982e528b39772f46623bf794a70",
+  "validation_summary.json": "8d83ea868e2b626033f2c9a7de20fef3dc1d8b2d6cd79238d22fa821e6e9e24a",
+  "variant_kinetics_sources.csv": "90634d0d41e6592e7ffc55518af32eb7fe17ace52abbf619d7182513884d3994",
+  "xbridge_verification.json": "6cdd9a7854e7c91d9497596da34296b980cb54029cc29e638906efac68cd263a"
+ }
+}

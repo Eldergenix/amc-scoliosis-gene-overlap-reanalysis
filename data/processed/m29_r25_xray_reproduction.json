@@ -1,0 +1,32 @@
+{
+  "built_utc": "2026-12-01T05:34:59Z",
+  "columns_read": [
+    "Gene Accession Id",
+    "Procedure Name: Successful"
+  ],
+  "exact_name_rule_identical": true,
+  "exact_name_rule_n": 5846,
+  "examples_frozen_only": [],
+  "examples_scorer_only": [
+    "MGI:102674",
+    "MGI:102795",
+    "MGI:103150",
+    "MGI:103301",
+    "MGI:103309",
+    "MGI:104659",
+    "MGI:104662",
+    "MGI:104681",
+    "MGI:104684",
+    "MGI:104753"
+  ],
+  "identical": false,
+  "input": "impc/procedureCompletenessAndPhenotypeHits.csv.gz (release 25.0, M17 cache)",
+  "input_sha256": "f38d63c3fa631315ccb6d71a31ac1f9d46b7d41507af9ae6109b66d48c6dcb54",
+  "input_sha256_in_manifest": "f38d63c3fa631315ccb6d71a31ac1f9d46b7d41507af9ae6109b66d48c6dcb54",
+  "n_frozen_list": 5846,
+  "n_frozen_only": 0,
+  "n_in_both": 5846,
+  "n_scorer_only": 166,
+  "n_xray_done_by_scorer_rule": 6012,
+  "resolution": "the frozen list is the exact-name rule ('X-ray'); M29 excludes all 6,012 any-spelling release-25.0 genes from the new-release universes (data/processed/m29_r25_xray_done_case_insensitive.csv)"
+}

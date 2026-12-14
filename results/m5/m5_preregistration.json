@@ -1,0 +1,69 @@
+{
+  "action_negative": [
+    "ANTAGONIST",
+    "INHIBITOR",
+    "BLOCKER",
+    "NEGATIVE ALLOSTERIC MODULATOR",
+    "NEGATIVE MODULATOR",
+    "INVERSE AGONIST",
+    "ALLOSTERIC ANTAGONIST",
+    "ANTISENSE INHIBITOR",
+    "RNAI INHIBITOR",
+    "DEGRADER",
+    "SEQUESTERING AGENT",
+    "DISRUPTING AGENT"
+  ],
+  "action_other": "undirected (never SAFE)",
+  "action_positive": [
+    "AGONIST",
+    "PARTIAL AGONIST",
+    "ACTIVATOR",
+    "OPENER",
+    "POSITIVE ALLOSTERIC MODULATOR",
+    "POSITIVE MODULATOR"
+  ],
+  "beta_fraction": 0.5,
+  "beta_rule": "beta = 0.5 / spectral_radius(|A|) of the primary graph",
+  "clinvar_min_plp": 10,
+  "clinvar_plp": [
+    "Pathogenic",
+    "Likely_pathogenic",
+    "Pathogenic/Likely_pathogenic"
+  ],
+  "clinvar_review_ok": [
+    "criteria_provided,_single_submitter",
+    "criteria_provided,_multiple_submitters,_no_conflicts",
+    "reviewed_by_expert_panel",
+    "practice_guideline"
+  ],
+  "clinvar_truncating_mc": [
+    "nonsense",
+    "frameshift_variant",
+    "splice_donor_variant",
+    "splice_acceptor_variant"
+  ],
+  "clinvar_truncating_share": 0.5,
+  "g2p_confidence_ok": [
+    "definitive",
+    "strong",
+    "moderate"
+  ],
+  "g2p_mechanism_map": {
+    "dominant negative": "DN",
+    "gain of function": "GoF",
+    "loss of function": "LoF"
+  },
+  "katz_order": 3,
+  "merge_rule": "one edge per ordered HGNC pair; OmniPath vs SIGNOR disagreement dropped; self-loops removed",
+  "omnipath_sign_rule": "directed; stimulation xor inhibition; if both, consensus_stimulation xor consensus_inhibition; else dropped (conflicting); neither -> dropped (unsigned)",
+  "propagation": "K = sum_{k=1..3} beta^k (A^T)^k, A[u,v] = sign(u->v)",
+  "sign_filter": "undirected tau -> REVIEW; undefined m -> REVIEW; sign(tau)==sign(m) -> REJECTED; opposite -> SAFE if gene call definite else REVIEW",
+  "signor_sign_rule": "up-regulates* -> +1, down-regulates* -> -1, else dropped; majority of rows per ordered pair, tie dropped",
+  "targets": [
+    "curarizing_agents_rejected_CHRNG_CHRNA1_LoF",
+    "myosin_inhibitor_positive_MYH3_GoF",
+    "hif_modulator_positive_TNNI2_GoF"
+  ],
+  "tpm_expressed": 1.0,
+  "window_filter": "prenatal-only target rejects the postnatal dosing window"
+}

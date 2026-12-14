@@ -1,0 +1,12 @@
+{
+ "family": "tier3",
+ "family_size": 8,
+ "alpha": 0.05,
+ "n_assessable": 5,
+ "outcomes": {
+  "supported": 3,
+  "not assessable": 3,
+  "not supported": 2
+ },
+ "rule": "Benjamini-Hochberg with fixed family size; not-assessable tests count towards the family size"
+}

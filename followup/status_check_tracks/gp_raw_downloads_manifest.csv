@@ -1,0 +1,12 @@
+path,bytes,sha256,source,in_tar
+raw/eutils/esummary_coarse.json,170852,e0f8a41fa00565a93b90db2fee9b5bd7d6de16c0a4f1c1129c8bae09e7bbb645,https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi (db=pubmed),True
+raw/eutils/esummary_fine.json,87686,13a8a0ae9467b8ae5ddf14f5cf973397636cb149743a26b762a33f3d9c546ace,https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi (db=pubmed),True
+raw/eutils/esummary_random_0.json,418142,5e9a3163a4f2b79e4c3824660ec5492ff7e6a51d286e93af0ff44b4cad68f44b,https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi (db=pubmed),True
+raw/eutils/esummary_random_1.json,425310,bbc045d8cc67c5eb8def89f2ca34f4d30d8f3ff2f094946043a3a4e6f411f083,https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi (db=pubmed),True
+raw/hpo_v2022-02-14/genes_to_phenotype.txt,19482239,3bbf42b5a39f44bfe47991b9cc783ed73e603ee6117770e98cfd7d337f56358c,https://github.com/obophenotype/human-phenotype-ontology/releases/download/v2022-02-14/genes_to_phenotype.txt,True
+raw/hpo_v2022-02-14/hp.obo,7755369,142a967826e4252b11524b5b4dccccba55ec31d3754cfd1a9298536e89111ed6,https://raw.githubusercontent.com/obophenotype/human-phenotype-ontology/v2022-02-14/hp.obo,True
+raw/hpo_v2022-02-14/phenotype.hpoa,28005709,ac2146fc00fe78c5a1645ac1de0b2b13c82d30c8c1b4f35cabe976f0816aae49,https://github.com/obophenotype/human-phenotype-ontology/releases/download/v2022-02-14/phenotype.hpoa,True
+raw/hpo_v2022-02-14/phenotype_annotation.tab,30572541,fe7a63d651af888e9d39d3abfbfb751b2928049f41a84745bbee03cdb891b2fb,https://github.com/obophenotype/human-phenotype-ontology/releases/download/v2022-02-14/phenotype_annotation.tab,True
+raw/hpo_v2022-02-14/phenotype_annotation_negated.tab,249612,63e1ba10326826f3f8a33888efc08341d968b8b9626fa5a1bd207219a55a6d0b,https://github.com/obophenotype/human-phenotype-ontology/releases/download/v2022-02-14/phenotype_annotation_negated.tab,True
+raw/hpo_v2022-02-14/phenotype_to_genes.txt,77674786,5487dc832c01936be00196235540c76d0175718086406f06755c729eb29d6c8a,https://github.com/obophenotype/human-phenotype-ontology/releases/download/v2022-02-14/phenotype_to_genes.txt,True
+data/raw/external/ncbi/gene2pubmed.gz,292550625,5adce9903b3940f4f49c111414cc2040ff3cf225099bb7c9a83801d17c0c27d8,pipeline raw cache artifact 3a6983e0 (NCBI ftp gene/DATA/gene2pubmed.gz); not re-packed,False

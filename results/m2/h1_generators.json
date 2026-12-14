@@ -1,0 +1,344 @@
+{
+ "gene_set": "amc_sc_intersection",
+ "method": "shortest loop through the birth edge: the birth edge of an H1 class plus the shortest path (summed distance) between its endpoints in the Rips graph of strictly shorter edges",
+ "non_uniqueness": "Generators are not unique. A cycle through the birth edge is a class born at that filtration value; it equals the persistence generator only modulo earlier-born classes.",
+ "interpretation": "Cycles are loops in the metric space of the gene set, not necessarily cycles of direct interactions; n_direct_network_edges counts consecutive gene pairs that are STRING edges.",
+ "generators": [
+  {
+   "configuration": "diffusion_t2",
+   "rank": 1,
+   "birth": 0.2106773555278778,
+   "death": 0.21623224020004272,
+   "persistence": 0.005554884672164917,
+   "n_vertices": 4,
+   "cycle_symbols": [
+    "KLHL41",
+    "KBTBD13",
+    "MYBPC1",
+    "MYH2"
+   ],
+   "cycle_hgnc_ids": [
+    "HGNC:16905",
+    "HGNC:37227",
+    "HGNC:7549",
+    "HGNC:7572"
+   ],
+   "birth_edge_symbols": [
+    "KLHL41",
+    "MYH2"
+   ],
+   "birth_edge_ties": 1,
+   "n_direct_network_edges": 3,
+   "n_cycle_edges": 4,
+   "local_indices": [
+    57,
+    147,
+    184,
+    185
+   ]
+  },
+  {
+   "configuration": "diffusion_t2",
+   "rank": 2,
+   "birth": 0.2123519778251648,
+   "death": 0.21630199253559113,
+   "persistence": 0.003950014710426331,
+   "n_vertices": 5,
+   "cycle_symbols": [
+    "FLNB",
+    "EZH2",
+    "EGR2",
+    "PRX",
+    "LAMA2"
+   ],
+   "cycle_hgnc_ids": [
+    "HGNC:3755",
+    "HGNC:3527",
+    "HGNC:3239",
+    "HGNC:13797",
+    "HGNC:6482"
+   ],
+   "birth_edge_symbols": [
+    "FLNB",
+    "LAMA2"
+   ],
+   "birth_edge_ties": 1,
+   "n_direct_network_edges": 3,
+   "n_cycle_edges": 5,
+   "local_indices": [
+    150,
+    138,
+    131,
+    39,
+    171
+   ]
+  },
+  {
+   "configuration": "diffusion_t2",
+   "rank": 3,
+   "birth": 0.21640539169311523,
+   "death": 0.22024235129356384,
+   "persistence": 0.0038369596004486084,
+   "n_vertices": 4,
+   "cycle_symbols": [
+    "COL1A2",
+    "COL2A1",
+    "FBN2",
+    "FBN1"
+   ],
+   "cycle_hgnc_ids": [
+    "HGNC:2198",
+    "HGNC:2200",
+    "HGNC:3604",
+    "HGNC:3603"
+   ],
+   "birth_edge_symbols": [
+    "COL1A2",
+    "FBN1"
+   ],
+   "birth_edge_ties": 1,
+   "n_direct_network_edges": 3,
+   "n_cycle_edges": 4,
+   "local_indices": [
+    94,
+    95,
+    140,
+    139
+   ]
+  },
+  {
+   "configuration": "diffusion_t2",
+   "rank": 4,
+   "birth": 0.20766468346118927,
+   "death": 0.21011847257614136,
+   "persistence": 0.0024537891149520874,
+   "n_vertices": 4,
+   "cycle_symbols": [
+    "FGFR3",
+    "MEGF10",
+    "NF1",
+    "HRAS"
+   ],
+   "cycle_hgnc_ids": [
+    "HGNC:3690",
+    "HGNC:29634",
+    "HGNC:7765",
+    "HGNC:5173"
+   ],
+   "birth_edge_symbols": [
+    "FGFR3",
+    "HRAS"
+   ],
+   "birth_edge_ties": 1,
+   "n_direct_network_edges": 2,
+   "n_cycle_edges": 4,
+   "local_indices": [
+    145,
+    122,
+    191,
+    162
+   ]
+  },
+  {
+   "configuration": "diffusion_t2",
+   "rank": 5,
+   "birth": 0.21313834190368652,
+   "death": 0.21552680432796478,
+   "persistence": 0.0023884624242782593,
+   "n_vertices": 4,
+   "cycle_symbols": [
+    "HSD17B4",
+    "PEX5",
+    "PEX7",
+    "KCNA1"
+   ],
+   "cycle_hgnc_ids": [
+    "HGNC:5213",
+    "HGNC:9719",
+    "HGNC:8860",
+    "HGNC:6218"
+   ],
+   "birth_edge_symbols": [
+    "HSD17B4",
+    "KCNA1"
+   ],
+   "birth_edge_ties": 1,
+   "n_direct_network_edges": 2,
+   "n_cycle_edges": 4,
+   "local_indices": [
+    163,
+    218,
+    200,
+    169
+   ]
+  },
+  {
+   "configuration": "shortest_path",
+   "rank": 1,
+   "birth": 1.3302465677261353,
+   "death": 1.5138607025146484,
+   "persistence": 0.18361413478851318,
+   "n_vertices": 5,
+   "cycle_symbols": [
+    "UBA1",
+    "ACTA1",
+    "FKRP",
+    "FKTN",
+    "CRPPA"
+   ],
+   "cycle_hgnc_ids": [
+    "HGNC:12469",
+    "HGNC:129",
+    "HGNC:17997",
+    "HGNC:3622",
+    "HGNC:37276"
+   ],
+   "birth_edge_symbols": [
+    "UBA1",
+    "CRPPA"
+   ],
+   "birth_edge_ties": 1,
+   "n_direct_network_edges": 2,
+   "n_cycle_edges": 5,
+   "local_indices": [
+    28,
+    34,
+    64,
+    141,
+    148
+   ]
+  },
+  {
+   "configuration": "shortest_path",
+   "rank": 2,
+   "birth": 1.1573338508605957,
+   "death": 1.2859177589416504,
+   "persistence": 0.1285839080810547,
+   "n_vertices": 4,
+   "cycle_symbols": [
+    "UBA1",
+    "ACTB",
+    "MASP1",
+    "COLEC11"
+   ],
+   "cycle_hgnc_ids": [
+    "HGNC:12469",
+    "HGNC:132",
+    "HGNC:6901",
+    "HGNC:17213"
+   ],
+   "birth_edge_symbols": [
+    "UBA1",
+    "COLEC11"
+   ],
+   "birth_edge_ties": 1,
+   "n_direct_network_edges": 1,
+   "n_cycle_edges": 4,
+   "local_indices": [
+    28,
+    35,
+    179,
+    63
+   ]
+  },
+  {
+   "configuration": "shortest_path",
+   "rank": 3,
+   "birth": 0.5531026721000671,
+   "death": 0.6717085838317871,
+   "persistence": 0.11860591173171997,
+   "n_vertices": 4,
+   "cycle_symbols": [
+    "ERCC2",
+    "ACTB",
+    "GBA1",
+    "NEU1"
+   ],
+   "cycle_hgnc_ids": [
+    "HGNC:3434",
+    "HGNC:132",
+    "HGNC:4177",
+    "HGNC:7758"
+   ],
+   "birth_edge_symbols": [
+    "ERCC2",
+    "NEU1"
+   ],
+   "birth_edge_ties": 1,
+   "n_direct_network_edges": 0,
+   "n_cycle_edges": 4,
+   "local_indices": [
+    135,
+    35,
+    154,
+    190
+   ]
+  },
+  {
+   "configuration": "shortest_path",
+   "rank": 4,
+   "birth": 0.24535617232322693,
+   "death": 0.3623441457748413,
+   "persistence": 0.11698797345161438,
+   "n_vertices": 4,
+   "cycle_symbols": [
+    "RYR1",
+    "ACTB",
+    "TGFBR2",
+    "TGFBR1"
+   ],
+   "cycle_hgnc_ids": [
+    "HGNC:10483",
+    "HGNC:132",
+    "HGNC:11773",
+    "HGNC:11772"
+   ],
+   "birth_edge_symbols": [
+    "RYR1",
+    "TGFBR1"
+   ],
+   "birth_edge_ties": 1,
+   "n_direct_network_edges": 1,
+   "n_cycle_edges": 4,
+   "local_indices": [
+    1,
+    35,
+    19,
+    18
+   ]
+  },
+  {
+   "configuration": "shortest_path",
+   "rank": 5,
+   "birth": 0.5006738901138306,
+   "death": 0.5857270956039429,
+   "persistence": 0.0850532054901123,
+   "n_vertices": 4,
+   "cycle_symbols": [
+    "COL1A1",
+    "AKT1",
+    "PPIB",
+    "CRTAP"
+   ],
+   "cycle_hgnc_ids": [
+    "HGNC:2197",
+    "HGNC:391",
+    "HGNC:9255",
+    "HGNC:2379"
+   ],
+   "birth_edge_symbols": [
+    "COL1A1",
+    "CRTAP"
+   ],
+   "birth_edge_ties": 1,
+   "n_direct_network_edges": 2,
+   "n_cycle_edges": 4,
+   "local_indices": [
+    93,
+    151,
+    211,
+    104
+   ]
+  }
+ ]
+}

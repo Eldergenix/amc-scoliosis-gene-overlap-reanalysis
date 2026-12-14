@@ -1,0 +1,57 @@
+{
+  "build_verification": {
+    "position_overlap_with": {
+      "GCST008789": {
+        "fraction_positions_shared": 0.948246043017995,
+        "fraction_shared_after_1kb_shift": 0.004580581870360338
+      },
+      "GCST90179478": {
+        "fraction_positions_shared": 0.9415523375843742,
+        "fraction_shared_after_1kb_shift": 0.004107354642224402
+      }
+    },
+    "rsid_check": {
+      "found_in_ensembl_GRCh37": 60,
+      "found_in_ensembl_GRCh38": 60,
+      "fraction_matching_GRCh37": 1.0,
+      "fraction_matching_GRCh38": 0.0,
+      "n_sentinel_rsids": 60
+    },
+    "top_association": {
+      "chr": 10,
+      "genes_within_250kb_in_grch37_model": [
+        "BTRC",
+        "KAZALD1",
+        "LBX1",
+        "LZTS2",
+        "MRPL43",
+        "PDZD7",
+        "SEMA4G",
+        "SFXN3",
+        "TLX1",
+        "TWNK"
+      ],
+      "p": 2.327e-55,
+      "pos": 102979207
+    }
+  },
+  "duplicated_chr_pos": 0,
+  "invalid_p_or_position": 0,
+  "lambda_gc": 1.0659177914999074,
+  "mean_chi2": 1.0952026714792547,
+  "min_p": 2.327e-55,
+  "n_p_below_5e-8": 411,
+  "non_autosomal_or_unparsed_chr": 69030,
+  "p_below_floor": 0,
+  "rows": 3483880,
+  "snps_used": 3414850,
+  "source": {
+    "bytes": 55486840,
+    "last_modified": "Tue, 21 Apr 2020 23:01:22 GMT",
+    "md5": "9b2aa55d3b00e27cc4f9f02ce744579d",
+    "md5_verified_against_publisher": true,
+    "retrieved_utc": "2026-11-29T07:53:24.863907+00:00",
+    "sha256": "216afc1f2b8fe034f32761f274155a1eb091b2f903adafd31296dd863e6bb4e9",
+    "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST006001-GCST007000/GCST006902/Genomewide_Summmary_Stats_TSRH.tsv.valid.gz"
+  }
+}

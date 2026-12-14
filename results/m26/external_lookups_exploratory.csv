@@ -1,0 +1,21 @@
+label,source,phenotype,gene_symbol_source,hgnc_id,ensembl_gene_id,partition,beta,p_value,detail
+EXPLORATORY look-up,FinnGen R12 /api/lof (p < 0.001 subset),M13_SCOLIOSIS,ASK2,,,symbol not an approved HGNC symbol,0.458956,0.0002230077726,chr1_27362252_T_C
+EXPLORATORY look-up,FinnGen R12 /api/lof (p < 0.001 subset),M13_SCOLIOSIS,MAP3K6,HGNC:6858,,none,0.458956,0.0002230077726,chr1_27362252_T_C
+EXPLORATORY look-up,FinnGen R12 /api/lof (p < 0.001 subset),M13_SCOLIOSIS,MAPKKK6,,,symbol not an approved HGNC symbol,0.458956,0.0002230077726,chr1_27362252_T_C
+EXPLORATORY look-up,FinnGen R12 /api/lof (p < 0.001 subset),M13_SCOLIOSIS,MEKK6,,,symbol not an approved HGNC symbol,0.458956,0.0002230077726,chr1_27362252_T_C
+EXPLORATORY look-up,FinnGen R12 /api/lof (p < 0.001 subset),M13_SCOLIOSIS,C1orf2,,,symbol not an approved HGNC symbol,1.19622,0.0003019534527,chr1_155250823_T_C
+EXPLORATORY look-up,FinnGen R12 /api/lof (p < 0.001 subset),M13_SCOLIOSIS,ENTREP3,HGNC:1233,,none,1.19622,0.0003019534527,chr1_155250823_T_C
+EXPLORATORY look-up,FinnGen R12 /api/lof (p < 0.001 subset),M13_SCOLIOSIS,FAM189B,,,symbol not an approved HGNC symbol,1.19622,0.0003019534527,chr1_155250823_T_C
+EXPLORATORY look-up,FinnGen R12 /api/lof (p < 0.001 subset),M13_SCOLIOSIS,cote1,,,symbol not an approved HGNC symbol,1.19622,0.0003019534527,chr1_155250823_T_C
+EXPLORATORY look-up,FinnGen R12 /api/lof (p < 0.001 subset),M13_SCOLIOSIS,TCTP,,,symbol not an approved HGNC symbol,1.31241,0.0005058945491,chr13_45337480_AG_A
+EXPLORATORY look-up,FinnGen R12 /api/lof (p < 0.001 subset),M13_SCOLIOSIS,TPT1,HGNC:12022,,none,1.31241,0.0005058945491,chr13_45337480_AG_A
+EXPLORATORY look-up,FinnGen R12 /api/lof (p < 0.001 subset),M13_SCOLIOSIS,fortilin,,,symbol not an approved HGNC symbol,1.31241,0.0005058945491,chr13_45337480_AG_A
+EXPLORATORY look-up,FinnGen R12 /api/lof (p < 0.001 subset),M13_SCOLIOSIS,HIP,,,symbol not an approved HGNC symbol,2.14497,0.0006512833866,chr3_51994977_TGA_T
+EXPLORATORY look-up,FinnGen R12 /api/lof (p < 0.001 subset),M13_SCOLIOSIS,HUMRPL29,,,symbol not an approved HGNC symbol,2.14497,0.0006512833866,chr3_51994977_TGA_T
+EXPLORATORY look-up,FinnGen R12 /api/lof (p < 0.001 subset),M13_SCOLIOSIS,L29,,,symbol not an approved HGNC symbol,2.14497,0.0006512833866,chr3_51994977_TGA_T
+EXPLORATORY look-up,FinnGen R12 /api/lof (p < 0.001 subset),M13_SCOLIOSIS,RPL29,HGNC:10331,,none,2.14497,0.0006512833866,chr3_51994977_TGA_T
+EXPLORATORY look-up,FinnGen R12 /api/lof (p < 0.001 subset),M13_SCOLIOSIS,RPL29P10,,,symbol not an approved HGNC symbol,2.14497,0.0006512833866,chr3_51994977_TGA_T
+EXPLORATORY look-up,FinnGen R12 /api/lof (p < 0.001 subset),M13_SCOLIOSIS,eL29,,,symbol not an approved HGNC symbol,2.14497,0.0006512833866,chr3_51994977_TGA_T
+EXPLORATORY look-up,FinnGen R12 /api/lof (p < 0.001 subset),M13_SCOLIOSIS,AIM1L,,,symbol not an approved HGNC symbol,-0.678812,0.0009943058624,chr1_26336105_G_GGTGAGACTGAGGTCTC
+EXPLORATORY look-up,FinnGen R12 /api/lof (p < 0.001 subset),M13_SCOLIOSIS,CRYBG2,HGNC:17295,,none,-0.678812,0.0009943058624,chr1_26336105_G_GGTGAGACTGAGGTCTC
+EXPLORATORY look-up,FinnGen R12 /api/lof (p < 0.001 subset),M13_SCOLIOSIS,FLJ38020,,,symbol not an approved HGNC symbol,-0.678812,0.0009943058624,chr1_26336105_G_GGTGAGACTGAGGTCTC

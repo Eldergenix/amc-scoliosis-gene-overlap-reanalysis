@@ -1,0 +1,83 @@
+{
+  "task1_paired_wilcoxon": [
+    {
+      "a": "rwr",
+      "b": "degree",
+      "mean_auroc_a": 0.7478706862202008,
+      "mean_auroc_b": 0.636206055030219,
+      "mean_diff": 0.1116646311899818,
+      "p_one_sided": 1.4629152455655682e-11,
+      "n_genes": 222
+    },
+    {
+      "a": "heat",
+      "b": "degree",
+      "mean_auroc_a": 0.7494409188044571,
+      "mean_auroc_b": 0.636206055030219,
+      "mean_diff": 0.1132348637742381,
+      "p_one_sided": 2.0106923555452692e-11,
+      "n_genes": 222
+    },
+    {
+      "a": "degree",
+      "b": "random",
+      "mean_auroc_a": 0.636206055030219,
+      "mean_auroc_b": 0.5075792081185825,
+      "mean_diff": 0.12862684691163656,
+      "p_one_sided": 5.228060357829682e-10,
+      "n_genes": 222
+    }
+  ],
+  "task2": [
+    {
+      "method": "degree",
+      "mean_fold_auroc_repeat0": 0.5304570707,
+      "p_perm_vs_chance": 0.1388861114,
+      "diff_vs_degree": 0.0,
+      "diff_vs_degree_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "method": "signed_heat",
+      "mean_fold_auroc_repeat0": 0.6286111111,
+      "p_perm_vs_chance": 9.999e-05,
+      "diff_vs_degree": 0.0981540404,
+      "diff_vs_degree_ci95": [
+        0.0194400884,
+        0.1713297348
+      ]
+    },
+    {
+      "method": "signed_rwr",
+      "mean_fold_auroc_repeat0": 0.6332348485,
+      "p_perm_vs_chance": 9.999e-05,
+      "diff_vs_degree": 0.1027777778,
+      "diff_vs_degree_ci95": [
+        0.0231839646,
+        0.1822126263
+      ]
+    },
+    {
+      "method": "unsigned_heat",
+      "mean_fold_auroc_repeat0": 0.5822575758,
+      "p_perm_vs_chance": 0.00169983,
+      "diff_vs_degree": 0.0518005051,
+      "diff_vs_degree_ci95": [
+        -0.0022791667,
+        0.1084470328
+      ]
+    },
+    {
+      "method": "unsigned_rwr",
+      "mean_fold_auroc_repeat0": 0.5779823232,
+      "p_perm_vs_chance": 0.00239976,
+      "diff_vs_degree": 0.0475252525,
+      "diff_vs_degree_ci95": [
+        -0.0062335227,
+        0.1002207071
+      ]
+    }
+  ]
+}

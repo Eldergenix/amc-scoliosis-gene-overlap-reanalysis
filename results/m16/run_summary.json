@@ -1,0 +1,176 @@
+{
+  "amc_category_counts": {
+    "decreasing": 119,
+    "flat": 58,
+    "not_expressed": 2,
+    "onset": 181,
+    "transient": 47,
+    "unresolved": 34
+  },
+  "amc_onset_organ_counts": {
+    "forebrain": 35,
+    "heart": 13,
+    "hindbrain": 30,
+    "kidney": 17,
+    "liver": 6,
+    "ovary": 40,
+    "testis": 40
+  },
+  "category_by_outcome_chi2": {
+    "categories": [
+      "onset",
+      "unresolved",
+      "transient",
+      "decreasing",
+      "flat"
+    ],
+    "chi2": 2.952812674024022,
+    "df": 4,
+    "label": "secondary, uncorrected",
+    "merged_into_flat": [
+      "not_expressed"
+    ],
+    "p": 0.5657528904680049
+  },
+  "coverage": {
+    "amc_genes": 441,
+    "amc_genes_in_evodevo": 441,
+    "genes_in_tidy_table": 19199,
+    "organs": [
+      "forebrain",
+      "heart",
+      "hindbrain",
+      "kidney",
+      "liver",
+      "ovary",
+      "testis"
+    ],
+    "postnatal_stages_per_organ": {
+      "forebrain": 8,
+      "heart": 6,
+      "kidney": 4,
+      "liver": 8,
+      "testis": 6
+    },
+    "prenatal_stages_per_organ": {
+      "forebrain": 12,
+      "heart": 13,
+      "hindbrain": 11,
+      "kidney": 13,
+      "liver": 13,
+      "ovary": 12,
+      "testis": 13
+    },
+    "prenatal_weeks": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      16,
+      18,
+      19
+    ],
+    "single_sample_prenatal_groups_per_organ": {
+      "forebrain": 3,
+      "heart": 1,
+      "hindbrain": 0,
+      "kidney": 1,
+      "liver": 2,
+      "ovary": 6,
+      "testis": 3
+    }
+  },
+  "definition": {
+    "amp_min_log2": 1.0,
+    "axis": "post-conception weeks (linear)",
+    "fit": "least-squares monotone (isotonic)",
+    "gene_level": "organ with the largest rise among organs with an onset; 0 if none",
+    "r2_min": 0.5,
+    "scale": "log2(1 + median TPM)",
+    "smoothing": "running median of 3, Tukey end-point rule",
+    "steepness": "0.8 / (t90 - t10), per week",
+    "tpm_expressed": 1.0,
+    "window": "prenatal stages, 4-19 wpc"
+  },
+  "design_logged_utc": "2026-11-30T08:07:02+00:00",
+  "fetal_skeletal_muscle_series": {
+    "assessed": false,
+    "reason": "the cell-atlas table of M8 (columns: atlas, ensembl_gene_id, hgnc_id, cell_type, expr, frac_expressing, expr_unit, n_cells) holds one value per gene and cell type; neither the limb atlas summary nor the Cao 2020 aggregate in the cache is resolved by developmental stage, so onset steepness in fetal skeletal myocytes cannot be computed from cached data",
+    "status": "not assessable"
+  },
+  "go_subsets": {
+    "contractile fibre (GO:0043292; M0 mapping of 'Structural')": {
+      "amc_genes": 43,
+      "amc_only": 15,
+      "intersection": 28
+    },
+    "contractile fibre or extracellular matrix (GO:0043292, GO:0031012)": {
+      "amc_genes": 83,
+      "amc_only": 34,
+      "intersection": 49
+    },
+    "extracellular matrix (GO:0031012; M0 mapping of 'Extra Cellular Matrix')": {
+      "amc_genes": 43,
+      "amc_only": 20,
+      "intersection": 23
+    }
+  },
+  "not_used": "limb chondrocyte and osteoblast specificity scores (stopping rule R2)",
+  "primary_outcome": "not supported",
+  "seed": 42,
+  "variant_category_counts": {
+    "7d ordinal stage axis (S per stage)": {
+      "decreasing": 119,
+      "flat": 58,
+      "not_expressed": 2,
+      "onset": 181,
+      "transient": 47,
+      "unresolved": 34
+    },
+    "7e linear TPM scale": {
+      "decreasing": 124,
+      "flat": 59,
+      "not_expressed": 2,
+      "onset": 168,
+      "transient": 43,
+      "unresolved": 45
+    },
+    "7f whole series incl. postnatal stages, log2 post-conception age, five organs": {
+      "decreasing": 196,
+      "flat": 5,
+      "not_expressed": 2,
+      "onset": 109,
+      "transient": 80,
+      "unresolved": 49
+    },
+    "7g somatic organs only (ovary and testis left out)": {
+      "decreasing": 169,
+      "flat": 76,
+      "not_expressed": 3,
+      "onset": 121,
+      "transient": 44,
+      "unresolved": 28
+    },
+    "7i rise-to-peak (unimodal) model, transient profiles count as onsets": {
+      "decreasing": 120,
+      "flat": 58,
+      "not_expressed": 2,
+      "onset": 232,
+      "unresolved": 29
+    },
+    "7j no pre-smoothing": {
+      "decreasing": 100,
+      "flat": 5,
+      "not_expressed": 2,
+      "onset": 218,
+      "transient": 76,
+      "unresolved": 40
+    }
+  }
+}

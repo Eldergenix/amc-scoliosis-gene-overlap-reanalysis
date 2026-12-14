@@ -1,0 +1,47 @@
+{
+  "step": "M7",
+  "question": "Does how a gene breaks (loss of function, gain of function, dominant-negative) or its inheritance mode predict whether an AMC gene is also on the scoliosis list?",
+  "primary_test": "Among AMC genes with complete M0 covariates, Firth-penalized logistic regression of intersection membership (intersection = 1, AMC-only = 0) on the binary predictor 'any gain-of-function or dominant-negative evidence' (Gene2Phenotype mechanism field or curated literature quote, as in results/m5/mechanism_annotations.csv; genes with unknown mechanism coded 0), adjusted for log10 CDS length, log10(1 + publication count), tau and LOEUF; two-sided penalized likelihood-ratio test at alpha = 0.05.",
+  "design_logged_utc": "2026-11-29T22:50:54Z",
+  "sidedness": "two-sided",
+  "n_total": 437,
+  "n_by_group": {
+    "intersection": 228,
+    "amc_only": 209,
+    "evidence_yes": 49,
+    "evidence_no": 388,
+    "evidence_yes_intersection": 33,
+    "evidence_yes_amc_only": 16,
+    "evidence_no_intersection": 195,
+    "evidence_no_amc_only": 193
+  },
+  "effect_name": "odds ratio of intersection membership, genes with any GoF or DN evidence vs without (Firth, covariate-adjusted)",
+  "effect": 1.5265886340890935,
+  "ci95": [
+    0.7973377827551064,
+    3.008148781407694
+  ],
+  "ci95_method": "profile penalized likelihood",
+  "p_value": 0.203811874657756,
+  "outcome": "not supported",
+  "direction": "more often in the intersection",
+  "reason_if_not_assessable": "",
+  "covariate_adjusted": true,
+  "unadjusted": {
+    "effect": 2.009532666819838,
+    "ci95": [
+      1.0939442942107387,
+      3.825822256508642
+    ],
+    "p_value": 0.024139844166892237
+  },
+  "caveats": [
+    "The predictor records evidence found in Gene2Phenotype's mechanism field (mostly flagged 'inferred' by G2P) or in six curated literature quotes; absence of evidence is coded 0 and is not evidence of a pure loss-of-function mechanism.",
+    "The curated literature quotes were collected at M5 for a few genes chosen for their role in the paper (CHRNG, MYH3, TNNI2, PIEZO2), not blind to the outcome; the database-only predictor (S4) gives OR 1.31 (95% CI 0.674-2.62, p = 0.427).",
+    "Ascertainment: genes with the evidence have a median of 416 publications versus 75 without (Mann-Whitney p = 1.36e-11; OR for having the evidence per SD of log publications 2.84, p = 6.81e-12). Unadjusted OR 2.01, without the publication covariate 1.82, fully adjusted 1.53; among G2P-assessed genes only (S3) 1.01.",
+    "The outcome is membership of a literature-derived scoliosis list; AMC-only genes may include unlabelled scoliosis genes (M0), which biases any contrast toward the null or toward well-studied genes.",
+    "Power: with 49 genes carrying the evidence, the smallest odds ratio detectable with 80% power in the unadjusted test is 2.5 (exact enumeration).",
+    "Inheritance mode and mechanism are gene-level summaries over all curated disease entities of a gene, not specific to its AMC or scoliosis phenotype.",
+    "The p-value is raw; the family correction across M7-M13 is applied by the integration step."
+  ]
+}

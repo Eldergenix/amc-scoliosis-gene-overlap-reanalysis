@@ -1,0 +1,9 @@
+[
+ {"utc": "2026-11-29T22:43:00Z", "url": "https://search.thegencc.org/download/action/submissions-export-tsv", "result": "blocked by the sandbox allowlist (proxy 403, host search.thegencc.org)", "action": "access requested, granted by the user"},
+ {"utc": "2026-11-29T22:43:00Z", "url": "https://search.clinicalgenome.org/kb/gene-validity/download", "result": "tunnel established; TLS certificate did not verify against the sandbox CA bundle (unable to get local issuer certificate)", "action": "verification repeated against the certifi root store of the conda environment; verification never disabled"},
+ {"utc": "2026-11-29T22:45:00Z", "url": "https://clinicalgenome.org/", "result": "blocked by the sandbox allowlist (proxy 403)", "action": "diagnostic request only; host not needed, access not requested"},
+ {"utc": "2026-11-29T22:46:21Z", "url": "https://search.thegencc.org/download/action/submissions-export-tsv", "result": "redirect to thegencc.org blocked by the sandbox allowlist (proxy 403)", "action": "access to thegencc.org requested, granted by the user"},
+ {"utc": "2026-11-29T22:46:22Z", "url": "https://search.clinicalgenome.org/kb/gene-validity/download", "result": "HTTP 200 text/plain (certifi root store)", "action": "downloaded through the fetch adapter 22:48:19Z"},
+ {"utc": "2026-11-29T22:47:34Z", "url": "https://search.thegencc.org/download/action/submissions-export-tsv", "result": "HTTP 200 text/tab-separated-values, Content-Length 27536251, final URL https://thegencc.org/download/action/submissions-export-tsv", "action": "downloaded through the fetch adapter 22:48:16Z"},
+ {"utc": null, "url": "https://www.ebi.ac.uk/gene2phenotype/api/panel/all/download/", "result": "not probed", "action": "file cached at M5 (2026-11-29T04:44:08Z) used as instructed"}
+]

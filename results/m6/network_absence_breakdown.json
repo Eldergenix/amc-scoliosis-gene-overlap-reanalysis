@@ -1,0 +1,96 @@
+{
+ "catalogue_genes": 1116,
+ "absent_from_primary_network": 62,
+ "threshold": 0.4,
+ "by_cause": {
+  "no_string_protein": 12,
+  "no_edge_at_threshold_without_text_mining": 47,
+  "outside_largest_component": 3
+ },
+ "by_cause_and_partition": {
+  "no_string_protein": {
+   "amc_only": 1,
+   "amc_sc_intersection": 1,
+   "scoliosis_only": 10
+  },
+  "no_edge_at_threshold_without_text_mining": {
+   "amc_only": 11,
+   "amc_sc_intersection": 4,
+   "scoliosis_only": 32
+  },
+  "outside_largest_component": {
+   "amc_sc_intersection": 2,
+   "scoliosis_only": 1
+  }
+ },
+ "genes": {
+  "no_string_protein": [
+   "ACTG1P10",
+   "H19",
+   "KCNQ1OT1",
+   "MPZ",
+   "PWAR1",
+   "PWRN1",
+   "RMRP",
+   "SNHG14",
+   "SNORD115-1",
+   "SNORD116-1",
+   "TERC",
+   "VDR"
+  ],
+  "no_edge_at_threshold_without_text_mining": [
+   "A2ML1",
+   "ABCC6",
+   "ADAMTS10",
+   "ADAMTSL2",
+   "AEBP1",
+   "AJAP1",
+   "ALX3",
+   "ANO5",
+   "ARMC9",
+   "BNC2",
+   "CCBE1",
+   "CCN6",
+   "CLCN4",
+   "CPLANE1",
+   "DEAF1",
+   "DSTYK",
+   "FAT4",
+   "FLVCR2",
+   "FOXE3",
+   "GLDN",
+   "HES7",
+   "KLLN",
+   "KY",
+   "LBX1",
+   "LMBR1",
+   "MESD",
+   "MGP",
+   "MNX1",
+   "MYMK",
+   "NKX6-2",
+   "PAX1",
+   "PRG4",
+   "PSD3",
+   "SCARF2",
+   "SH3PXD2B",
+   "SH3TC2",
+   "SLC10A7",
+   "SLC2A10",
+   "SLC52A3",
+   "SLC5A7",
+   "SLC6A9",
+   "SLCO2A1",
+   "TBX2",
+   "TBX4",
+   "TTPA",
+   "UPK3A",
+   "ZBTB20"
+  ],
+  "outside_largest_component": [
+   "CHST14",
+   "GJC2",
+   "SELENON"
+  ]
+ }
+}

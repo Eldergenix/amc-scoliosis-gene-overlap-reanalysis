@@ -1,0 +1,7 @@
+{
+ "repeat_1_window": "6:142648056:A:T ref_fwd",
+ "max_abs_diff_repeat_1": 0.0,
+ "repeat_2_window": "10:50591739:G:A alt_rev",
+ "max_abs_diff_repeat_2": 2.3525904779830853e-07,
+ "note": "comparison of float32-stored per-base log-probs of the identical window sent twice"
+}

@@ -1,0 +1,8 @@
+{
+ "_what": "Decisions of the lead on how a step's primary test enters the Tier 3 family when the step record and its pre-registered design disagree. The step records are not edited.",
+ "M27": {
+  "enter_as": "not assessable",
+  "reason": "literal pre-registered rule: neither of the two effect-allele conventions named in the design reached 90% sign concordance for the outcome GWAS; a third convention was added after the outcome file had been opened (step deviation D2). The estimate obtained with it (IVW OR 0.57, 0.34-0.97, p 0.037) is reported as a secondary result.",
+  "decided_utc": "2026-11-30T20:45:00Z"
+ }
+}

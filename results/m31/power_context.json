@@ -1,0 +1,8 @@
+{
+  "formula": "exp((z_0.95 + z_0.80) / sqrt(n p (1 - p) (1 - R2)))",
+  "min_detectable_or_per_sd": 1.2770927868687425,
+  "n": 416,
+  "note": "context only, not a test",
+  "r2_score_on_covariates": 0.0023675450486505545,
+  "share_intersection": 0.53125
+}

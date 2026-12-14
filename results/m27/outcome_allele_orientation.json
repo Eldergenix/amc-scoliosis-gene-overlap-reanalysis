@@ -1,0 +1,195 @@
+{
+ "adopted": "allele7",
+ "allele7_equals_alt_share": 0.5022226511,
+ "allele7_equals_ref_share": 0.4977773489,
+ "conventions": {
+  "allele7": {
+   "n": 101,
+   "n_loci_1mb": 5,
+   "share_same_sign": 0.9504950495
+  },
+  "alt": {
+   "n": 101,
+   "n_loci_1mb": 5,
+   "share_same_sign": 0.7623762376
+  },
+  "ref": {
+   "n": 101,
+   "n_loci_1mb": 5,
+   "share_same_sign": 0.2376237624
+  }
+ },
+ "effect_column_nonnegative_share": 1.0,
+ "gcst008789_or_refers_to_a1_catalog_check": {
+  "n_checked": 19,
+  "n_consistent": 19,
+  "rows": [
+   {
+    "catalog_or": 1.12,
+    "consistent_with_or_for_a1": true,
+    "file_a1": "G",
+    "file_or_a1": 0.8907,
+    "risk_allele": "A",
+    "rsid": "rs11057071"
+   },
+   {
+    "catalog_or": 1.13,
+    "consistent_with_or_for_a1": true,
+    "file_a1": "A",
+    "file_or_a1": 0.8827,
+    "risk_allele": "T",
+    "rsid": "rs13290451"
+   },
+   {
+    "catalog_or": 1.19,
+    "consistent_with_or_for_a1": true,
+    "file_a1": "G",
+    "file_or_a1": 1.1938,
+    "risk_allele": "G",
+    "rsid": "rs2194285"
+   },
+   {
+    "catalog_or": 1.15,
+    "consistent_with_or_for_a1": true,
+    "file_a1": "C",
+    "file_or_a1": 1.1514,
+    "risk_allele": "C",
+    "rsid": "rs6047716"
+   },
+   {
+    "catalog_or": 1.2,
+    "consistent_with_or_for_a1": true,
+    "file_a1": "C",
+    "file_or_a1": 1.1978,
+    "risk_allele": "C",
+    "rsid": "rs7028900"
+   },
+   {
+    "catalog_or": 1.21,
+    "consistent_with_or_for_a1": true,
+    "file_a1": "G",
+    "file_or_a1": 1.2109,
+    "risk_allele": "G",
+    "rsid": "rs9389985"
+   },
+   {
+    "catalog_or": 1.52,
+    "consistent_with_or_for_a1": true,
+    "file_a1": "C",
+    "file_or_a1": 0.6575,
+    "risk_allele": "T",
+    "rsid": "rs11190870"
+   },
+   {
+    "catalog_or": 1.16,
+    "consistent_with_or_for_a1": true,
+    "file_a1": "A",
+    "file_or_a1": 0.864,
+    "risk_allele": "G",
+    "rsid": "rs12149832"
+   },
+   {
+    "catalog_or": 1.2,
+    "consistent_with_or_for_a1": true,
+    "file_a1": "A",
+    "file_or_a1": 1.2018,
+    "risk_allele": "A",
+    "rsid": "rs17011903"
+   },
+   {
+    "catalog_or": 1.14,
+    "consistent_with_or_for_a1": true,
+    "file_a1": "G",
+    "file_or_a1": 0.877,
+    "risk_allele": "T",
+    "rsid": "rs482012"
+   },
+   {
+    "catalog_or": 1.13,
+    "consistent_with_or_for_a1": true,
+    "file_a1": "A",
+    "file_or_a1": 0.8866,
+    "risk_allele": "G",
+    "rsid": "rs160335"
+   },
+   {
+    "catalog_or": 1.14,
+    "consistent_with_or_for_a1": true,
+    "file_a1": "A",
+    "file_or_a1": 0.8759,
+    "risk_allele": "G",
+    "rsid": "rs658839"
+   },
+   {
+    "catalog_or": 1.66,
+    "consistent_with_or_for_a1": true,
+    "file_a1": "T",
+    "file_or_a1": 1.6597,
+    "risk_allele": "T",
+    "rsid": "rs188915802"
+   },
+   {
+    "catalog_or": 1.14,
+    "consistent_with_or_for_a1": true,
+    "file_a1": "A",
+    "file_or_a1": 1.1359,
+    "risk_allele": "A",
+    "rsid": "rs11787412"
+   },
+   {
+    "catalog_or": 1.15,
+    "consistent_with_or_for_a1": true,
+    "file_a1": "G",
+    "file_or_a1": 0.8694,
+    "risk_allele": "A",
+    "rsid": "rs2467146"
+   },
+   {
+    "catalog_or": 1.16,
+    "consistent_with_or_for_a1": true,
+    "file_a1": "G",
+    "file_or_a1": 1.1603,
+    "risk_allele": "G",
+    "rsid": "rs1978060"
+   },
+   {
+    "catalog_or": 1.18,
+    "consistent_with_or_for_a1": true,
+    "file_a1": "C",
+    "file_or_a1": 0.8466,
+    "risk_allele": "G",
+    "rsid": "rs12029076"
+   },
+   {
+    "catalog_or": 1.17,
+    "consistent_with_or_for_a1": true,
+    "file_a1": "C",
+    "file_or_a1": 1.1694,
+    "risk_allele": "C",
+    "rsid": "rs11205303"
+   },
+   {
+    "catalog_or": 1.33,
+    "consistent_with_or_for_a1": true,
+    "file_a1": "C",
+    "file_or_a1": 1.3284,
+    "risk_allele": "C",
+    "rsid": "rs141903557"
+   }
+  ],
+  "share_consistent": 1.0
+ },
+ "gcst008789_se_derivation": {
+  "k_by_number_of_studies": {
+   "2": 0.03105746906,
+   "3": 0.01470260518
+  },
+  "n_calibration": 189590,
+  "rows_se_from_ratio": 244875,
+  "rows_se_predicted": 10573,
+  "rows_without_se": 425
+ },
+ "n_variants_p_rule": 101,
+ "rule": "adopt the single convention with >= 90 percent sign concordance with GCST008789 on >= 10 variants (p < 5e-8 in GCST008789, p < 1e-4 in GCST90179478); otherwise undetermined",
+ "wald_check_median_abs_log10_p_ratio": 0.00325969496
+}

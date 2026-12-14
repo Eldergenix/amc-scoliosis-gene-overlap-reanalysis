@@ -1,0 +1,141 @@
+analysis,role,term,estimate,ci_low,ci_high,p,df,n_genes,events_k,patients_n,verdict,note
+atlas,eb_prior,"gene-disease prior Beta(a,b)",1.4333764004296594,1.6154472380799925,,,,,,,,"estimate=a, ci_low column holds b; prior mean a/(a+b)=0.4701"
+atlas,eb_prior,"gene prior Beta(a,b)",1.4824154059487265,1.7102737780362576,,,,,,,,"estimate=a, ci_low column holds b; prior mean a/(a+b)=0.4643"
+atlas,source_agreement,Spearman HPO primary freq vs phenopacket recorded fraction,0.9259201873844655,,,1.766426993724226e-27,,63.0,,,,
+atlas,source_agreement,"Spearman, gene flag pmid_shared",0.9306375472372699,,,1.9326012706430072e-27,,61.0,,,,
+atlas,count,branch_rows,2041.0,,,,,,,,,
+atlas,count,branch_genes,1190.0,,,,,,,,,
+atlas,count,kn_rows,730.0,,,,,,,,,
+atlas,count,kn_gene_disease,677.0,,,,,,,,,
+atlas,count,kn_genes,612.0,,,,,,,,,
+atlas,count,atlas_gene_disease_rows,2490.0,,,,,,,,,
+atlas,count,atlas_gene_rows,1641.0,,,,,,,,,
+atlas,count,atlas_genes_with_kn,612.0,,,,,,,,,
+atlas,count,pp_files,10377.0,,,,,,,,,
+atlas,count,pp_with_one_gene,10308.0,,,,,,,,,
+atlas,count,pp_genes,699.0,,,,,,,,,
+atlas,count,kn_entrez_without_hgnc,2.0,,,,,,,,,
+atlas,count,branch_rows_kind_class,1054.0,,,,,,,,,
+atlas,count,branch_rows_kind_kn,730.0,,,,,,,,,
+atlas,count,branch_rows_kind_none,256.0,,,,,,,,,
+atlas,count,branch_rows_kind_pct,1.0,,,,,,,,,
+atlas,count,gd_flag_hpo_only,1709.0,,,,,,,,,
+atlas,count,gd_flag_phenopacket_only,581.0,,,,,,,,,
+atlas,count,gd_flag_pmid_shared,154.0,,,,,,,,,
+atlas,count,gd_flag_disease_in_both,45.0,,,,,,,,,
+atlas,count,gd_flag_probable_same_curation,1.0,,,,,,,,,
+atlas,count,gd_kn_flag_hpo_only,499.0,,,,,,,,,
+atlas,count,gd_kn_flag_pmid_shared,154.0,,,,,,,,,
+atlas,count,gd_kn_flag_disease_in_both,23.0,,,,,,,,,
+atlas,count,gd_kn_flag_probable_same_curation,1.0,,,,,,,,,
+atlas,count,gene_kn_flag_hpo_only,441.0,,,,,,,,,
+atlas,count,gene_kn_flag_pmid_shared,146.0,,,,,,,,,
+atlas,count,gene_kn_flag_disease_in_both,24.0,,,,,,,,,
+atlas,count,gene_kn_flag_probable_same_curation,1.0,,,,,,,,,
+atlas,count,genes_primary_and_pp_recorded_ge5,63.0,,,,,,,,,
+go,count,go_version,,,,,,,,,,releases/2026-07-26
+go,count,rows_used,904944.0,,,,,,,,,
+go,count,rows_unmapped,48616.0,,,,,,,,,
+go,count,not_rows,1501.0,,,,,,,,,
+go,count,rows_obsolete_or_unknown_term,159.0,,,,,,,,,
+go,count,genes_with_propagated_go,19545.0,,,,,,,,,
+go,count,genes_with_propagated_go_nonIEA,19109.0,,,,,,,,,
+primary,count,eligible_gene_disease_rows,358.0,,,,,,,,,
+primary,count,genes_before_GO_requirement,335.0,,,,,,,,,
+primary,count,genes_without_GO_excluded,2.0,,,,,,,,,
+primary,primary,"omnibus LRT, 11 TABLE1_TO_GO categories",18.926942013915777,,,0.06241759548259788,11.0,333.0,2101.0,5880.0,not supported,effect = LRT chi-square; two-sided; alpha 0.05
+primary,category_retention,Homeostasis,31.0,,,,,,,,,retained
+primary,category_retention,Cytoskeleton,65.0,,,,,,,,,retained
+primary,category_retention,Extra Cellular Matrix,26.0,,,,,,,,,retained
+primary,category_retention,Signal Transduction,86.0,,,,,,,,,retained
+primary,category_retention,Enzyme,142.0,,,,,,,,,retained
+primary,category_retention,Transcription Factor/regulation,90.0,,,,,,,,,retained
+primary,category_retention,Mitochondria,33.0,,,,,,,,,retained
+primary,category_retention,Membrane Receptor/Ion Channel,23.0,,,,,,,,,retained
+primary,category_retention,Kinase,28.0,,,,,,,,,retained
+primary,category_retention,Intracellular transport,28.0,,,,,,,,,retained
+primary,category_retention,Structural,22.0,,,,,,,,,retained
+primary,model,"rho (intra-class correlation), full model",0.2045637036806198,,,,,,,,,
+primary,model,"rho, null model",0.21628051972058054,,,,,,,,,
+primary,model,loglik null / full,-806.0931212207863,-796.6296502138284,,,,,,,,
+primary,category_or,Homeostasis,1.211990103316364,0.8021832483845419,1.831152686739546,0.36116825560937493,,31.0,,,,OR conditional on other categories; Wald
+primary,category_marginal,Homeostasis,0.4249533696158065,0.3344489185789879,0.5207849785647699,,,31.0,309.0,792.0,,intercept-only beta-binomial in members; rho=0.223
+primary,category_or,Cytoskeleton,0.8088863784057146,0.5916846165152027,1.105820829048885,0.18368787054919655,,65.0,,,,OR conditional on other categories; Wald
+primary,category_marginal,Cytoskeleton,0.3374181373586815,0.2811136754769416,0.3987447017233234,,,65.0,582.0,1451.0,,intercept-only beta-binomial in members; rho=0.197
+primary,category_or,Extra Cellular Matrix,0.9622461550308528,0.6139513678682078,1.5081286748927312,0.8666900806770063,,26.0,,,,OR conditional on other categories; Wald
+primary,category_marginal,Extra Cellular Matrix,0.39244765203622783,0.29651185909633454,0.49747338100658206,,,26.0,200.0,526.0,,intercept-only beta-binomial in members; rho=0.219
+primary,category_or,Signal Transduction,1.0647852520592311,0.801254469390906,1.4149907130810797,0.6652399405531109,,86.0,,,,OR conditional on other categories; Wald
+primary,category_marginal,Signal Transduction,0.39865291023414895,0.34554823878443097,0.4542541191387974,,,86.0,962.0,2501.0,,intercept-only beta-binomial in members; rho=0.207
+primary,category_or,Enzyme,0.8399066392135908,0.6467368758739658,1.0907730622933332,0.19073953389164022,,142.0,,,,OR conditional on other categories; Wald
+primary,category_marginal,Enzyme,0.37052158971678834,0.3265806360730061,0.41671623291218796,,,142.0,647.0,1965.0,,intercept-only beta-binomial in members; rho=0.247
+primary,category_or,Transcription Factor/regulation,0.7387738154904163,0.5655327965863121,0.965084171508291,0.026373026081711166,,90.0,,,,OR conditional on other categories; Wald
+primary,category_marginal,Transcription Factor/regulation,0.32735410136195703,0.2807882597222789,0.37758809332520527,,,90.0,881.0,2346.0,,intercept-only beta-binomial in members; rho=0.184
+primary,category_or,Mitochondria,0.7868936221022444,0.5267266421663743,1.175565317824964,0.24191412535324097,,33.0,,,,OR conditional on other categories; Wald
+primary,category_marginal,Mitochondria,0.31400969169049403,0.24364949807698702,0.39410123210382836,,,33.0,133.0,507.0,,intercept-only beta-binomial in members; rho=0.131
+primary,category_or,Membrane Receptor/Ion Channel,1.3358311689176685,0.8361911363639111,2.134015578796273,0.22570715252098017,,23.0,,,,OR conditional on other categories; Wald
+primary,category_marginal,Membrane Receptor/Ion Channel,0.48490259165123717,0.3984537229789445,0.5722644581546639,,,23.0,197.0,396.0,,intercept-only beta-binomial in members; rho=0.111
+primary,category_or,Kinase,1.6607947280929756,1.0315316455434298,2.6739258468491576,0.03681915166812469,,28.0,,,,OR conditional on other categories; Wald
+primary,category_marginal,Kinase,0.47249233158165377,0.36853418143190336,0.5788919946707478,,,28.0,148.0,329.0,,intercept-only beta-binomial in members; rho=0.244
+primary,category_or,Intracellular transport,1.1696809217635613,0.7690691181625903,1.7789733411820738,0.4637884720006269,,28.0,,,,OR conditional on other categories; Wald
+primary,category_marginal,Intracellular transport,0.3989061262064038,0.3145848361004633,0.4896817003439444,,,28.0,404.0,922.0,,intercept-only beta-binomial in members; rho=0.170
+primary,category_or,Structural,0.8065474195789181,0.4885603690904489,1.3315012456709898,0.4005799008154808,,22.0,,,,OR conditional on other categories; Wald
+primary,category_marginal,Structural,0.33239560916207767,0.24009102888669734,0.4396557437501964,,,22.0,110.0,293.0,,intercept-only beta-binomial in members; rho=0.195
+primary,category_marginal,ALL genes in universe,0.3792920238172454,0.3514292379874965,0.4079742985094337,,,333.0,2101.0,5880.0,,
+control,calibration,fraction permuted p < 0.05,0.033,,,,,333.0,,,,"1000 permutations of category rows, seed 42"
+control,calibration,permutation p of observed chi2,0.04495504495504495,,,,,,,,,
+control,positive,"muscle weakness ~ Structural (GO:0043292), OR",1.4183393008131435,0.7488187309642693,2.6864797701315872,0.13709909509794221,,237.0,2460.0,3796.0,,one-sided p (OR>1); expected OR>1
+control,positive,muscle weakness omnibus LRT,18.96850081122227,,,0.06166127820615777,11.0,237.0,,,not supported,expected heterogeneity
+bias,D1_small_study,"Spearman n vs k/n (gene-disease, n>=1)",-0.5439288158543413,,,2.1641629367206063e-53,,677.0,,,,
+bias,D1_stratum,n 1,1.0,1.0,1.0,,,103.0,100.0,103.0,,median [IQR] raw k/n; pooled 0.9709; share k=n 0.971
+bias,D1_stratum,n 2-4,0.5,0.3333333333333333,1.0,,,186.0,303.0,535.0,,median [IQR] raw k/n; pooled 0.5664; share k=n 0.301
+bias,D1_stratum,n 5-9,0.3333333333333333,0.16666666666666666,0.6,,,184.0,491.0,1239.0,,median [IQR] raw k/n; pooled 0.3963; share k=n 0.082
+bias,D1_stratum,n 10-19,0.2792207792207792,0.11764705882352941,0.5,,,132.0,649.0,1775.0,,median [IQR] raw k/n; pooled 0.3656; share k=n 0.030
+bias,D1_stratum,n >=20,0.31761006289308175,0.12375,0.6054054054054054,,,72.0,2577.0,5089.0,,median [IQR] raw k/n; pooled 0.5064; share k=n 0.014
+bias,D1_stratum_single_gene,n 1,0.9696969696969697,,,,,99.0,96.0,99.0,,"pooled k/n, diseases attached to one gene only; post hoc descriptive (added after seeing D1)"
+bias,D1_stratum_single_gene,n 2-4,0.5597722960151803,,,,,184.0,295.0,527.0,,"pooled k/n, diseases attached to one gene only; post hoc descriptive (added after seeing D1)"
+bias,D1_stratum_single_gene,n 5-9,0.3906633906633907,,,,,182.0,477.0,1221.0,,"pooled k/n, diseases attached to one gene only; post hoc descriptive (added after seeing D1)"
+bias,D1_stratum_single_gene,n 10-19,0.36640292148508824,,,,,123.0,602.0,1643.0,,"pooled k/n, diseases attached to one gene only; post hoc descriptive (added after seeing D1)"
+bias,D1_stratum_single_gene,n >=20,0.3327038086244885,,,,,58.0,1057.0,3177.0,,"pooled k/n, diseases attached to one gene only; post hoc descriptive (added after seeing D1)"
+bias,D1_small_study,beta-binomial OR per SD log10 n (gene-disease rows),0.6075303312194963,0.5381780536760948,0.6858196851962516,8.550159063865125e-19,,677.0,,,,
+bias,D2_zeros,observed 0/n rows (gene-disease),16.0,,,,,,,,,
+bias,D2_zeros,expected 0/n rows under fitted prior,132.97646414960718,,,,,,,,,
+bias,D2_zeros,Excluded-class rows in branch,0.0,,,,,,,,,
+bias,D2_zeros,raw 0/n rows (all branch rows),16.0,,,,,,,,,
+bias,D3_not_recorded,protein-coding HPO disease genes (genes_to_disease),5477.0,,,,,,,,,
+bias,D3_not_recorded,... with no scoliosis-branch row,4305.0,,,,,,,,,
+bias,D3_not_recorded,... with branch rows but no k/n,572.0,,,,,,,,,
+bias,D3_not_recorded,... with a scoliosis k/n row,600.0,,,,,,,,,
+bias,D3_not_recorded,diseases with any k/n row (any term),5432.0,,,,,,,,,
+bias,D3_not_recorded,... with a scoliosis k/n row,655.0,,,,,,,,,
+bias,D3_not_recorded,... with any scoliosis-branch row,833.0,,,,,,,,,
+bias,D4_publication,"any scoliosis row ~ z_log_pubmed (Firth, joint model), OR per SD",0.7518923520031274,0.6937211720871703,0.8149414083757505,1.7728247900979177e-12,,5203.0,1172.0,,,
+bias,D4_publication,"any scoliosis row ~ z_log_depth (Firth, joint model), OR per SD",7.881606283191089,6.82404511277495,9.103063736631233,3.002280176112627e-309,,5203.0,1172.0,,,
+bias,D4_publication,"gene penetrance ~ z log pubmed (beta-binomial), OR per SD",0.9754750283070776,0.8670880524826587,1.0974104972686431,0.679057993965303,,335.0,,,,
+bias,D4_publication,Spearman pubmed vs gene raw penetrance,-0.04648042229450279,,,0.3964324039923519,,335.0,,,,
+bias,D4_publication,Spearman pubmed vs gene pooled n,0.17694855941047916,,,0.0011448086777661325,,335.0,,,,
+S1_in_A,secondary,"OR AMC-list vs other genes, unadjusted",1.621060888446865,1.2486217209538975,2.1045912945071743,0.00035979958330116177,,335.0,2107.0,5910.0,,n in_A = 87; two-sided LRT
+S1_in_A,secondary,"OR AMC-list vs other genes, adjusted z log pubmed",1.662738820456706,1.2753416235706927,2.1678116153012934,0.00021851238698225963,,335.0,2107.0,5910.0,,n in_A = 87; two-sided LRT
+S1_in_A,secondary,"marginal penetrance, in_A",0.4654399131532047,0.40817016936219447,0.5236355489331213,,,87.0,707.0,1761.0,,
+S1_in_A,secondary,"marginal penetrance, not in_A",0.3442989116711116,0.31386335049628394,0.37606820607828767,,,248.0,1400.0,4149.0,,
+S2_S3_limb,secondary,"OR per SD composite K (myocyte+tenocyte), unadjusted",1.0727465240342724,0.9556528476567572,1.2041873862975632,0.236697216253741,,335.0,2107.0,,,feeds the two-route model; secondary
+S2_S3_limb,secondary,"OR per SD composite K (myocyte+tenocyte), adjusted 4 M0 covariates",1.009899387956733,0.8862347742240233,1.150820080027207,0.8825471139786275,,332.0,2099.0,,,feeds the two-route model; secondary
+S2_S3_limb,secondary,"OR per SD chondrocyte z, unadjusted",1.2370646580560904,1.0983160363351774,1.3933411855824123,0.0004644261685775007,,335.0,2107.0,,,feeds the two-route model; secondary
+S2_S3_limb,secondary,"OR per SD chondrocyte z, adjusted 4 M0 covariates",1.2150948097657772,1.0761757770937674,1.3719463196866644,0.0015249492626525243,,332.0,2099.0,,,feeds the two-route model; secondary
+S4_n_threshold,secondary,"omnibus, row n >= 1",15.463224786659794,,,0.16225690622286115,11.0,580.0,2490.0,6501.0,not supported,
+S4_n_threshold,secondary,"omnibus, row n >= 10",14.705270941016806,,,0.1963912463703701,11.0,166.0,1625.0,4667.0,not supported,
+S4_n_threshold,secondary,"omnibus, row n >= 20",,,,,7.0,52.0,1039.0,3091.0,not assessable,
+S5_ordinal,secondary,"proportional-odds omnibus, primary rules (k/n rows n>=5, single-gene diseases) + class/pct rows",17.995166177058536,,,0.08169284327542907,11.0,536.0,,,,"levels: Excluded,Very rare,Occasional,Frequent,Very frequent,Obligate; converged=True"
+S5_ordinal,secondary,"proportional-odds omnibus, S5b all values (any n, all diseases)",27.740556173825553,,,0.0035469692290463995,11.0,1101.0,,,,"levels: Excluded,Very rare,Occasional,Frequent,Very frequent,Obligate; converged=True"
+S6_multigene,secondary,omnibus incl. multi-gene diseases,18.01318617658353,,,0.08127515163936126,11.0,349.0,2782.0,,not supported,
+S7_glmm,secondary,binomial GLMM omnibus (gene random intercept),19.162295391578482,,,0.058241746142090906,11.0,333.0,,5880.0,,"sigma null 1.235, full 1.192; converged True; rows 356"
+S8_covariates,secondary,omnibus + z log pubmed + z log n,18.68376616408841,,,0.06701162595378952,11.0,333.0,,,,
+S8_covariates,secondary,covariate OR per SD z_log_pubmed (full model),1.0033581690039906,0.8638884391234971,1.1653444700897588,,,333.0,,,,
+S8_covariates,secondary,covariate OR per SD z_log_n (full model),0.8848117942651184,0.7859132622772854,0.9961556177358903,,,333.0,,,,
+S9_nonIEA,secondary,"omnibus, GO without IEA",17.892809442989574,,,0.0841013712969679,11.0,333.0,,,not supported,
+S10_row_rule,secondary,"omnibus, largest-n row rule",18.901977139963037,,,0.06287590436445997,11.0,335.0,,,not supported,
+PH1_post_hoc,post_hoc,chondrocyte z + in_A jointly: OR for zChon,1.224590716212614,1.0873358442360928,1.3791713297998391,0.0007835646608469879,,335.0,,,,"post hoc, exploratory; unadjusted for M0 covariates"
+PH1_post_hoc,post_hoc,chondrocyte z + in_A jointly: OR for in_A_f,1.5868404403229972,1.223742179849478,2.057674095497966,0.000606273018003469,,335.0,,,,"post hoc, exploratory; unadjusted for M0 covariates"
+PH1_post_hoc,post_hoc,K + in_A jointly: OR for zK,1.0056025994307396,0.891609969732233,1.1341692245607724,0.9274997217117801,,335.0,,,,"post hoc, exploratory; unadjusted for M0 covariates"
+PH1_post_hoc,post_hoc,K + in_A jointly: OR for in_A_f,1.6146312721512577,1.226764367307871,2.1251303139248443,0.0007592422012690686,,335.0,,,,"post hoc, exploratory; unadjusted for M0 covariates"
+PH1_post_hoc,post_hoc,chondrocyte z within in_A (z from full set),1.2423839231184555,1.016141848410521,1.5189983709829686,0.02866874420431451,,87.0,707.0,,,"post hoc, exploratory"
+PH1_post_hoc,post_hoc,chondrocyte z within not in_A (z from full set),1.2139715065146146,1.044942986162538,1.4103418446220652,0.012336622576615212,,248.0,1400.0,,,"post hoc, exploratory"

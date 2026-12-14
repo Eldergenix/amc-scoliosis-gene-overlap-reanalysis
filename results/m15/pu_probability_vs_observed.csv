@@ -1,0 +1,7 @@
+set,tertile_of_pu_probability,n,mean_pu_probability,n_annotated,observed_share_annotated_lower_bound
+"at risk, y = annotated later",low,69,0.36513106,7,0.10144928
+"at risk, y = annotated later",middle,69,0.74945882,5,0.072463768
+"at risk, y = annotated later",high,69,0.99929962,6,0.086956522
+"all AMC-only, y = annotated at baseline or later",low,71,0.36528259,9,0.12676056
+"all AMC-only, y = annotated at baseline or later",middle,70,0.74651209,7,0.1
+"all AMC-only, y = annotated at baseline or later",high,71,0.99893388,7,0.098591549

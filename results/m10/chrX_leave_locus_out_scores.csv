@@ -1,0 +1,37 @@
+gene_id,external_name,biotype,hgnc_id,in_grch37_reading,in_grch38_reading,in_deletion,network,symbol,partition,degree,rwr_z,rwr_p_emp,contrast_z,contrast_p_emp,n_seed_neighbors,ns_rwr,ns_contrast,ns_dosage,ns_expression,composite,composite_percentile_among_nonseed,LOEUF
+ENSG00000001497,LAS1L,protein_coding,HGNC:25726,False,False,False,scored,LAS1L,background,187,-2.4172810121445445,1.0,-2.187236345825828,0.9856014398560144,0.0,-2.147416810069218,-1.8659462423713833,1.6312595618835326,0.6359009343577213,-0.4365506390498368,0.24672615226601619,0.179
+ENSG00000102043,MTMR8,protein_coding,HGNC:16825,False,False,False,scored,MTMR8,background,39,-0.034071672699684454,0.43166054671562626,-0.4245883217364962,0.630936906309369,0.0,0.6004565128619077,-0.1895015205661145,-1.6271637336915932,-0.7536855818364557,-0.4924735808080639,0.21809603286686352,1.84
+ENSG00000102053,ZC3H12B,protein_coding,HGNC:17407,False,True,True,not assessed (gene absent from the network),,,,,,,,,,,,,,,
+ENSG00000126970,ZC4H2,protein_coding,HGNC:24931,False,True,True,scored,ZC4H2,amc_sc_intersection,4,-0.24054744741622172,0.43398136897529366,-0.6990851008363533,0.6566343365663434,0.0,0.12149343674321032,-0.37452686472265995,0.8333350922956908,-0.4124533040178204,0.041962090074605204,0.5169790730517396,0.39
+ENSG00000147065,MSN,protein_coding,HGNC:7373,True,False,True,scored,MSN,background,107,1.9582980632418594,0.04577033101757254,1.5704329106836763,0.05909409059094091,5.0,1.4091170239068878,1.3667265105058906,1.9661453540098734,1.777883340375648,1.629968057199575,0.9977853382975992,0.13
+ENSG00000184675,AMER1,protein_coding,HGNC:26837,False,False,False,scored,AMER1,scoliosis_only,36,-0.49679597173439827,0.5597930824627244,0.8833212717283724,0.19658034196580343,0.0,-0.4183166229202433,0.6657829770402199,0.8866866136913603,-0.5480707182146815,0.14652056239916386,0.5793747592759019,0.371
+ENSG00000198881,ASB12,protein_coding,HGNC:19763,False,False,False,scored,ASB12,background,42,0.1162261864318055,0.32837342030167144,1.247363413005195,0.1254874512548745,1.0,0.7319188147886798,1.0342377076843405,-1.2821515176693525,0.5512194341127401,0.258806109729102,0.6490884580819104,1.68
+ENSG00000213754,KPNA4P1,processed_pseudogene,HGNC:54976,False,False,False,not assessed (gene absent from the network),,,,,,,,,,,,,,,
+ENSG00000217835,RBMXP5,processed_pseudogene,HGNC:54979,True,False,True,not assessed (gene absent from the network),,,,,,,,,,,,,,,
+ENSG00000225569,CCT4P2,processed_pseudogene,HGNC:35141,False,False,False,not assessed (gene absent from the network),,,,,,,,,,,,,,,
+ENSG00000225814,GRPEL2P2,processed_pseudogene,HGNC:41970,False,False,False,not assessed (gene absent from the network),,,,,,,,,,,,,,,
+ENSG00000226010,,processed_pseudogene,,False,False,False,not assessed (gene absent from the network),,,,,,,,,,,,,,,
+ENSG00000226502,KRT8P27,processed_pseudogene,HGNC:33379,False,False,False,not assessed (gene absent from the network),,,,,,,,,,,,,,,
+ENSG00000227261,YWHAZP7,processed_pseudogene,HGNC:39028,False,False,False,not assessed (gene absent from the network),,,,,,,,,,,,,,,
+ENSG00000227534,AP1M2P1,processed_pseudogene,HGNC:54978,False,False,False,not assessed (gene absent from the network),,,,,,,,,,,,,,,
+ENSG00000227942,FRMD8P1,processed_pseudogene,HGNC:24690,False,False,False,not assessed (gene absent from the network),,,,,,,,,,,,,,,
+ENSG00000228158,TLE1P1,processed_pseudogene,HGNC:39438,False,False,False,not assessed (gene absent from the network),,,,,,,,,,,,,,,
+ENSG00000230039,CCNYL5,processed_pseudogene,HGNC:54656,True,False,True,not assessed (gene absent from the network),,,,,,,,,,,,,,,
+ENSG00000230889,SHC1P1,processed_pseudogene,HGNC:10841,False,False,False,not assessed (gene absent from the network),,,,,,,,,,,,,,,
+ENSG00000231809,NANOGP9,processed_pseudogene,HGNC:23107,True,False,True,not assessed (gene absent from the network),,,,,,,,,,,,,,,
+ENSG00000231857,MORF4L1P5,processed_pseudogene,HGNC:35425,False,False,False,not assessed (gene absent from the network),,,,,,,,,,,,,,,
+ENSG00000232794,HNRNPDP1,processed_pseudogene,HGNC:5038,False,False,False,not assessed (gene absent from the network),,,,,,,,,,,,,,,
+ENSG00000233833,ETF1P3,processed_pseudogene,HGNC:3480,True,False,True,not assessed (gene absent from the network),,,,,,,,,,,,,,,
+ENSG00000236982,BLOC1S2P1,processed_pseudogene,HGNC:51427,False,False,False,not assessed (gene absent from the network),,,,,,,,,,,,,,,
+ENSG00000237311,,lncRNA,,True,False,True,not assessed (gene absent from the network),,,,,,,,,,,,,,,
+ENSG00000237963,PRXL2CP1,processed_pseudogene,HGNC:54977,False,False,False,not assessed (gene absent from the network),,,,,,,,,,,,,,,
+ENSG00000237971,,processed_pseudogene,,False,True,True,not assessed (gene absent from the network),,,,,,,,,,,,,,,
+ENSG00000244006,RN7SL799P,misc_RNA,HGNC:46815,False,False,False,not assessed (gene absent from the network),,,,,,,,,,,,,,,
+ENSG00000276689,,processed_pseudogene,,True,False,True,not assessed (gene absent from the network),,,,,,,,,,,,,,,
+ENSG00000283349,PFN5P,transcribed_unitary_pseudogene,HGNC:53808,False,False,False,not assessed (gene absent from the network),,,,,,,,,,,,,,,
+ENSG00000287370,,lncRNA,,False,False,False,not assessed (gene absent from the network),,,,,,,,,,,,,,,
+ENSG00000293387,,lncRNA,,False,False,False,not assessed (gene absent from the network),,,,,,,,,,,,,,,
+ENSG00000295275,,lncRNA,,False,False,False,not assessed (gene absent from the network),,,,,,,,,,,,,,,
+ENSG00000297011,,lncRNA,,False,False,False,not assessed (gene absent from the network),,,,,,,,,,,,,,,
+ENSG00000299699,,lncRNA,,True,False,True,not assessed (gene absent from the network),,,,,,,,,,,,,,,
+ENSG00000301275,,lncRNA,,False,False,False,not assessed (gene absent from the network),,,,,,,,,,,,,,,

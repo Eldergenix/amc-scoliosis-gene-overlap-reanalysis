@@ -1,0 +1,5 @@
+class_intersection_genes,matched,no structure in ChEMBL record,structure not in GSE70138
+both,10,2,13
+no class,43,113,75
+passing,7,3,17
+rejected,44,17,66

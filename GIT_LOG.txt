@@ -1,0 +1,38 @@
+a28e2bf 2026-11-30 21:34:23 -0500 M28: follow-up session 11 tests in own table (Section 9, cited not re-run); GCST006902 sign guard; M27 allele convention check
+3ae2b50 2026-11-30 20:15:17 -0500 GIT_LOG.txt updated
+7166b91 2026-11-30 20:15:17 -0500 CHANGELOG_m26: escape pipes in matching-column table rows (formatting only)
+3420dff 2026-11-30 19:51:34 -0500 GIT_LOG.txt updated
+12acf67 2026-11-30 19:51:34 -0500 M28: Figure 8 caption states covariate exclusions (from the M17 record); PDF rebuilt
+a24c80a 2026-11-30 19:33:22 -0500 GIT_LOG.txt updated
+6d01e43 2026-11-30 19:33:22 -0500 M28: Tier 3 data sources in manuscript; prediction-table widths; PDF rebuilt
+9d0ce79 2026-11-30 18:08:15 -0500 M28: integration of Tier 3 (M15-M22, M24-M27); family of eight tests; lead audit; re-run record; Section 8; Figure 8
+0adadcf 2026-11-30 17:06:01 -0500 M22: merge cross-bridge chain track; report table annotations
+31b6a3b 2026-11-30 16:16:06 -0500 M26, M27: merge burden and Mendelian-randomisation tracks (gates passed in main repo); M28 tooling (family entries, report part III, figure 8, tests, re-run check, lead audit)
+19db9c1 2026-11-30 13:00:29 -0500 M19: merge rod-mathematics track (gate passed in main repo); merge tool accepts an empty manifest list
+4f5acac 2026-11-30 12:39:51 -0500 M25: merge pathway-signalling track (gate passed in main repo)
+598b1e7 2026-11-30 11:57:11 -0500 M20: merge 3D postnatal closed-loop rod track (gate passed in main repo)
+0b1e02b 2026-11-30 11:20:33 -0500 M21: merge variant-chemistry track (gate passed in main repo)
+ede0431 2026-11-30 11:19:23 -0500 M24: merge RNA re-analysis track (gate passed in main repo); remove one unsupported attribution from its log
+5ba0085 2026-11-30 08:54:20 -0500 M18: merge bounded-nulls track (gate passed in main repo)
+2709551 2026-11-30 06:01:30 -0500 Update commit log file (after M15-M17 merges)
+ba32abe 2026-11-30 02:55:36 -0500 Update commit log file
+925109b 2026-11-30 02:55:36 -0500 M14 addendum: cite follow-up session tests (Section 7.9), M8 framing, README cache note, tests
+5c2ceb5 2026-11-30 01:43:00 -0500 M10, M11: merge tracks (gates passed in main repo); M14 tooling
+eca3451 2026-11-29 20:14:50 -0500 M7, M9: merge allele-mechanism and regulatory-DNA tracks (gates passed in main repo); merge tool
+8882496 2026-11-29 17:39:29 -0500 Extension M7-M28: protocol recorded
+c3227eb 2026-11-29 09:59:31 -0500 M6: reviewer findings (absent-gene breakdown, week-33 citation), final manuscript PDF
+63cd019 2026-11-29 09:16:47 -0500 M6: integration gate, clean-state re-run record, figures from a fresh process, manuscript (md/tex/pdf), README, integrated changelog; M1 reads covariates from raw caches
+ac9c696 2026-11-29 03:52:06 -0500 M3, M4: merge variant/GWAS and rod-model tracks (gates passed)
+2eec296 2026-11-29 03:42:01 -0500 Figure 6 (M5 sign filter and coverage)
+991c3bb 2026-11-29 03:31:04 -0500 M5: merge sign-aware drug repurposing track (gate passed)
+61ab00b 2026-11-29 03:21:33 -0500 Figure 3 (M2 persistent homology)
+e5bb460 2026-11-29 02:14:38 -0500 M2: merge topology/PDS track (gate passed)
+5626786 2026-11-28 23:02:44 -0500 M6 prep: plotting module, figures 1-2 (M0, M1)
+84a489c 2026-11-28 22:50:27 -0500 Make checkout self-contained (no installed copy); add Latypova PMC full text
+bc5a117 2026-11-28 22:45:34 -0500 M1 gate record
+8496156 2026-11-28 22:45:30 -0500 M1: no-text-mining STRING network, diffusion, nested CV, atlas, chr5 dissection
+19ef184 2026-11-28 21:04:34 -0500 M0 gate record
+4db0063 2026-11-28 21:04:28 -0500 M0: HGNC harmonization, covariates, overlap/contrast/capture-recapture; gate passed
+577a781 2026-11-28 20:01:44 -0500 M0: test suite (HGNC-dependent tests pending), GO sources
+a89e029 2026-11-28 19:42:00 -0500 M0: covariate builders, stats, survival, hygiene module (HGNC file pending)
+bf3da0d 2026-11-28 18:04:49 -0500 M0: scaffold repository, register inputs, fetch adapter

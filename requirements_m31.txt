@@ -1,0 +1,2 @@
+# M31 additions (already present in env amcsc; nothing newly installed)
+openpyxl==3.1.5  # reads GSE208147_Deseq_all_results.xlsx (pandas.read_excel)
